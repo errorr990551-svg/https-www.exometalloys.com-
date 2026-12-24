@@ -1,0 +1,193 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * EXOMET ALLOYS — PHP 8.2+ Core Database & Helper Layer (PDO SQLite)
+ */
+
+if (session_status() === PHP_SESSION_NONE && !headers_sent()) {
+    session_start();
+}
+
+final class ExometDB
+{
+    private static ?PDO $pdo = null;
+
+    public static function conn(): PDO
+    {
+        if (self::$pdo !== null) {
+            return self::$pdo;
+        }
+
+        $dataDir = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'data';
+        if (!is_dir($dataDir)) {
+            mkdir($dataDir, 0775, true);
+        }
+
+        $dbPath = $dataDir . DIRECTORY_SEPARATOR . 'exomet.sqlite';
+        $pdo = new PDO('sqlite:' . $dbPath, null, null, [
+            PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        ]);
+
+        self::initSchema($pdo);
+        self::$pdo = $pdo;
+        return $pdo;
+    }
+
+    private static function initSchema(PDO $pdo): void
+    {
+        $pdo->exec("
+            CREATE TABLE IF NOT EXISTS settings (
+                s_key TEXT PRIMARY KEY,
+                s_val TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS banners (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                badge TEXT NOT NULL DEFAULT '',
+                title TEXT NOT NULL,
+                subtitle TEXT NOT NULL DEFAULT '',
+                cta_text TEXT NOT NULL DEFAULT 'Explore Products',
+                cta_link TEXT NOT NULL DEFAULT 'nickel-alloy.php',
+                cta2_text TEXT NOT NULL DEFAULT 'Request Quote',
+                cta2_link TEXT NOT NULL DEFAULT '#quote-section',
+                image_path TEXT NOT NULL,
+                sort_order INTEGER NOT NULL DEFAULT 1,
+                is_active INTEGER NOT NULL DEFAULT 1,
+                updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            );
+
+            CREATE TABLE IF NOT EXISTS inquiries (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                name TEXT NOT NULL,
+                email TEXT NOT NULL,
+                phone TEXT NOT NULL DEFAULT '',
+                grade TEXT NOT NULL DEFAULT '',
+                product TEXT NOT NULL DEFAULT '',
+                message TEXT NOT NULL,
+                page_url TEXT NOT NULL DEFAULT '',
+                status TEXT NOT NULL DEFAULT 'New',
+                created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            );
+
+            CREATE TABLE IF NOT EXISTS admins (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                username TEXT UNIQUE NOT NULL,
+                password_hash TEXT NOT NULL,
+                created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            );
+        ");
+
+        // Seed default settings if empty
+        $defaults = [
+            'site_name'       => 'EXOMET ALLOYS',
+            'tagline'         => 'Precision Metallurgy',
+            'email'           => 'info@exometalloys.com',
+            'phone'           => '+91 7666666522',
+            'location'        => 'Mumbai, India • Worldwide Export',
+            'footer_about'    => 'Precision manufacturer and global exporter of high-performance nickel-based superalloys—serving aerospace, marine, oil & gas, power generation, and chemical industries worldwide from Mumbai, India.',
+            'footer_copy'     => '© 2026 EXOMET ALLOYS. All rights reserved.',
+            'seo_title'       => 'EXOMET ALLOYS — Precision Nickel Superalloy Manufacturer & Global Supplier',
+            'seo_description' => 'EXOMET ALLOYS manufactures and exports Monel, Inconel, Incoloy, and Hastelloy pipes, fittings, bars, sheets, and wires from Mumbai, India.',
+        ];
+        $stmt = $pdo->prepare('INSERT OR IGNORE INTO settings (s_key, s_val) VALUES (:k, :v)');
+        foreach ($defaults as $k => $v) {
+            $stmt->execute([':k' => $k, ':v' => $v]);
+        }
+
+        // Seed default 3x 1920x700 AI banners if empty
+        $bannerCount = (int) $pdo->query('SELECT COUNT(*) FROM banners')->fetchColumn();
+        if ($bannerCount === 0) {
+            $bStmt = $pdo->prepare('
+                INSERT INTO banners (badge, title, subtitle, cta_text, cta_link, cta2_text, cta2_link, image_path, sort_order, is_active)
+                VALUES (:badge, :title, :subtitle, :cta_text, :cta_link, :cta2_text, :cta2_link, :image_path, :sort_order, 1)
+            ');
+            $seedBanners = [
+                [
+                    ':badge'      => 'EN 10204 / 3.1 Certified • Mumbai, India',
+                    ':title'      => 'Engineered Nickel Superalloys Built for Extreme Environments',
+                    ':subtitle'   => 'Precision-manufactured Monel, Inconel, Incoloy & Hastelloy pipes, forged fittings, bars, plates, and welding consumables exported globally.',
+                    ':cta_text'   => 'Explore Product Range',
+                    ':cta_link'   => '#products',
+                    ':cta2_text'  => 'Browse 85+ Grades',
+                    ':cta2_link'  => '#grades',
+                    ':image_path' => 'exomet/image/banners/banner-1.jpg',
+                    ':sort_order' => 1,
+                ],
+                [
+                    ':badge'      => 'ASTM B165 / B444 / B622 • 100% Hydrostatic Tested',
+                    ':title'      => 'Seamless Pipes, Forged Flanges & Precision Alloy Tubing',
+                    ':subtitle'   => 'Cold-pilgered seamless pipes (OD 3–600 mm), ASME B16.9 butt-weld fittings, and solution-annealed heat exchanger tubes ready for global dispatch.',
+                    ':cta_text'   => 'View Monel 400 Pipes',
+                    ':cta_link'   => 'monel-400-nickel-alloy-seamless-pipe-tube.php',
+                    ':cta2_text'  => 'Request Mill Quote',
+                    ':cta2_link'  => '#quote-section',
+                    ':image_path' => 'exomet/image/banners/banner-2.jpg',
+                    ':sort_order' => 2,
+                ],
+                [
+                    ':badge'      => 'Aerospace • Offshore Oil & Gas • Chemical Processing',
+                    ':title'      => 'High-Temperature & Corrosion-Resistant Alloy Solutions',
+                    ':subtitle'   => 'Trusted by mission-critical engineering projects in 50+ countries with full PMI spectroscopy, ultrasonic NDT, and third-party inspection.',
+                    ':cta_text'   => 'Explore Inconel 625',
+                    ':cta_link'   => '625.php',
+                    ':cta2_text'  => 'Industry Solutions',
+                    ':cta2_link'  => 'solutions.php',
+                    ':image_path' => 'exomet/image/banners/banner-3.jpg',
+                    ':sort_order' => 3,
+                ],
+            ];
+            foreach ($seedBanners as $b) {
+                $bStmt->execute($b);
+            }
+        }
+
+        // Create the first admin account only when EXOMET_ADMIN_PASSWORD is set on the server.
+        // Existing accounts are never changed here.
+        $adminCount = (int) $pdo->query('SELECT COUNT(*) FROM admins')->fetchColumn();
+        $adminPass = (string) getenv('EXOMET_ADMIN_PASSWORD');
+        if ($adminCount === 0 && strlen($adminPass) >= 8) {
+            $aStmt = $pdo->prepare('INSERT INTO admins (username, password_hash) VALUES (:u, :p)');
+            $aStmt->execute([
+                ':u' => 'admin',
+                ':p' => password_hash($adminPass, PASSWORD_DEFAULT),
+            ]);
+        }
+    }
+
+    public static function getSettings(): array
+    {
+        $rows = self::conn()->query('SELECT s_key, s_val FROM settings')->fetchAll();
+        $out = [];
+        foreach ($rows as $r) {
+            $out[$r['s_key']] = $r['s_val'];
+        }
+        return $out;
+    }
+
+    public static function getActiveBanners(): array
+    {
+        return self::conn()
+            ->query('SELECT * FROM banners WHERE is_active = 1 ORDER BY sort_order ASC, id ASC')
+            ->fetchAll();
+    }
+}
+
+function ex_h(string $str): string
+{
+    return htmlspecialchars($str, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+function ex_csrf_token(): string
+{
+    if (empty($_SESSION['ex_csrf'])) {
+        $_SESSION['ex_csrf'] = bin2hex(random_bytes(32));
+    }
+    return $_SESSION['ex_csrf'];
+}
+
+function ex_verify_csrf(?string $token): bool
+{
+    return is_string($token) && !empty($_SESSION['ex_csrf']) && hash_equals($_SESSION['ex_csrf'], $token);
+}

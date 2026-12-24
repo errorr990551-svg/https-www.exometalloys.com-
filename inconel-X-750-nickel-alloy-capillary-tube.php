@@ -1,0 +1,370 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+        
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Inconel Alloy X-750 Capillary Tube Manufacturer / Supplier in Mumbai, India</title>
+    	<meta name="keywords" content="capillary tube, Inconel Alloy X-750">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise InconelX-750 capillary tube.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Inconel Alloy X-750 Capillary Tube in Mumbai, India">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-X-750-nickel-alloy-capillary-tube.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise InconelX-750 capillary tube.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-capillary-tube.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <style type="text/css">
+            :root{
+                --drawing1: url("exomet/image/products/drawing/capillarytubedrawing1.svg");
+                --drawing2: url("exomet/image/products/drawing/capillarytubedrawing2.svg");
+                --process1: url("exomet/image/products/process2/capillarytubeprocessaging1.svg");--process2: url("exomet/image/products/process2/capillarytubeprocessaging2.svg");            }
+        </style>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <main class="process-page" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page" class="drawing-page">
+                <div id="main-text">
+                    <h1 itemprop="name" class="Inconel-color"><span id="big-h">Inconel Alloy X-750</span> <span id="small-h">(UNS N07750)</span><span id="normal-h">Capillary Tube</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
+                        <li>
+                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        </li>
+                        <li>
+                            <a href="inconel-X-750-nickel-alloy-pipes.php" itemprop="brand" itemprop="manufacturer"><b>Inconel Alloy X-750 Pipes</b></a>
+                        </li>
+                        <li>Capillary Tube</li>
+                    </ol>
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy X-750 capillary tube by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div> 
+                </div>
+                <div id="main-advantage">                    
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                        <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                        <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <p class="main-advantage-text">Complete <br>Aging Treatment</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test">
+                        <p class="main-advantage-text">100% Tested by <br>Hydrostatic Pressure</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel X-750 Welded Pipe & Tube">
+                        <p class="main-advantage-text">Excellent High <br>Temperature Strength</p>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/capillary-tube/img1.webp?v=2026" alt="Mumbai, India — Inconel X-750 capillary tube supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/img2.webp?v=2026" alt="EXOMET ALLOYS Inconel X-750 capillary tube manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/capillary-tube/main-photo-3.jpg?v=2026" alt="Inconel X-750 sand blasted capillary tube stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/capillary-tube/main-photo-4.jpg?v=2026" alt="Inconel X-750 capillary tube from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="Get factory price for sale from Inconel X-750 capillary tube manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/capillary-tube/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel X-750 capillary tube supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/capillary-tube/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel X-750 capillary tube manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/capillary-tube/main-photo-small-3.jpg?v=2026" alt="Inconel X-750 sand blasted capillary tube stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/capillary-tube/main-photo-small-4.jpg?v=2026" alt="Inconel X-750 capillary tube from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/capillary-tube/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel X-750 capillary tube manufacturer EXOMET ALLOYS">
+                </div>
+            </section>
+            <section id="intro-page" class="drawing-page">
+                <h2 class="spec-h"><span>Inconel X-750 Capillary Tube Supplier</span></h2>
+                <p itemprop="description">As a EXOMET ALLOYS leading Inconel supplier, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures precise <strong>Inconel X-750 capillary tube</strong>.</p><p itemprop="description">INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p><p>Inconel X-750 capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Inconel X-750 coil tube straightened and polished. Inconel X-750 capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Inconel X-750 capillary tube and welded Inconel X-750 capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Inconel X-750 capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
+            <section id="drawing-page"></section>
+            <section id="grades-page" class="drawing-page">
+                <h2 class="spec-h"><span>Chemical Composition of Inconel X-750</span></h2>
+                <div class="chemicalc" id="GX-750">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+                <p class="detail-ps">*Chemical Composition According to SAE AMS 5582|ASTM B829|ASME SB 829</p>            </section>
+            <section id="dimension-page" class="drawing-page">
+                <h2 class="spec-h"><span>Customized Dimensions</span></h2>
+                <div id="dimension-page-2" class="Inconel-color">
+                    <div>
+                        <div class="dimension-name">Outside Diameter (OD)</div>
+                        <div class="dimension-number">0.4<span>~</span>16</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Wall Thickness (THK)</div>
+                        <div class="dimension-number">0.1<span>~</span>3.0</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Length (L)</div>
+                        <div class="dimension-number">0.5<span>~</span>12</div>
+                        <div class="dimension-unit">m</div>
+                    </div>
+                    <p class="detail-ex Inconel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
+                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                </div>
+            </section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel X-750 Capillary Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>SAE AMS 5582</div><div>ASTM B829</div><div>ASME SB 829</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel X-750 Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+                <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
+                <div id="gallery-page-2">
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/1.jpg?v=2026" alt="Inconel X-750 capillary tube in wooden case">
+                        <img src="exomet/image/products/capillary-tube/gallery/2.jpg?v=2026" alt="cold drawing for Inconel X-750 capillary tube size inspection">
+                        <img src="exomet/image/products/capillary-tube/gallery/3.jpg?v=2026" alt="Inconel X-750 capillary tube diameter inspection">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/4.jpg?v=2026" alt="Inconel X-750 capillary tube packaging">
+                        <img src="exomet/image/products/capillary-tube/gallery/5.jpg?v=2026" alt="Inconel X-750 capillary tube small size">
+                        <img src="exomet/image/products/capillary-tube/gallery/6.jpg?v=2026" alt="Inconel X-750 capillary tube processing">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/7.jpg?v=2026" alt="Inconel X-750 capillary tube bright surface">
+                        <img src="exomet/image/products/capillary-tube/gallery/8.jpg?v=2026" alt="Inconel X-750 capillary tube packed">
+                        <img src="exomet/image/products/capillary-tube/gallery/9.jpg?v=2026" alt="Inconel X-750 capillary tube rolling">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/10.jpg?v=2026" alt="Inconel X-750 capillary tube">
+                        <img src="exomet/image/products/capillary-tube/gallery/11.jpg?v=2026" alt="Inconel X-750 capillary tube">
+                        <img src="12.php" alt="Inconel X-750 capillary tube wall thickness inspection">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/13.jpg?v=2026" alt="Inconel X-750 capillary tube outer diamter inspection">
+                        <img src="exomet/image/products/capillary-tube/gallery/14.jpg?v=2026" alt="Inconel X-750 capillary tube PMI test">
+                        <img src="exomet/image/products/capillary-tube/gallery/15.jpg?v=2026" alt="Inconel X-750 capillary tube bright annealing">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/16.jpg?v=2026" alt="Inconel X-750 capillary tube length inspection">
+                        <img src="exomet/image/products/capillary-tube/gallery/17.jpg?v=2026" alt="Inconel X-750 capillary tube small size">
+                        <img src="exomet/image/products/capillary-tube/gallery/18.jpg?v=2026" alt="Inconel X-750 capillary tube">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/capillary-tube/gallery/19.jpg?v=2026" alt="Inconel X-750 capillary tubes">
+                        <img src="exomet/image/products/capillary-tube/gallery/20.jpg?v=2026" alt="Inconel X-750 capillary tube shipping">
+                        <img src="exomet/image/products/capillary-tube/gallery/21.jpg?v=2026" alt="Inconel X-750 capillary tube">
+                    </div>
+                </div>
+            </section>
+            <section id="process-page"></section>
+            <section id="surface-page" class="process-page">
+                <h2 class="spec-h"><span>Surface to be Customized</span></h2>
+                <div id="surface-page-2" class="Inconel-color">
+                    <div>
+                        <img src="exomet/image/products/surface/capillarytubebright.jpg?v=2026" alt="photo of Capillary Tube with BA Surface">
+                        <div>MP / EP / BA Surface</div>
+                    </div>
+                    <div>
+                        <img src="exomet/image/products/surface/capillarytubeAP.jpg?v=2026" alt="photo of Capillary Tube with AP Surface">
+                        <div>AP Surface</div>
+                    </div>
+                </div>
+                            </section>
+            <section id="data-sheet" class="process-page">
+                <h2 class="spec-h"><span>Data Sheet</span></h2>
+                <div id="p-p">
+                    <h3>Physical Properties</h3>
+                    <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                                                <tr>
+                            <th rowspan="2" colspan="2">Density</th>
+                            <td>g/cm<span class="up-word">3</span></td>
+                            <td>8.28</td>
+                        </tr>
+                        <tr>
+                            <td>lb/in.<span class="up-word">3</span></td>
+                            <td>0.299</td>
+                        </tr>
+                        <tr><th rowspan="2" colspan="2">Melting Range</th><td>°F</td><td>2540 - 2600</td></tr><tr><td>°C</td><td>1393 - 1427</td></tr>                    </table>
+                </div>
+                <div id="m-p"><h3>Mechanical Properties</h3><table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table"><tr><th rowspan="2" class="condition-size">Condition & Size</th><th>Tensile Strength</th><th>Yield Strength<br>(0.2% Offset)</th><th>Elongation</th><th>Reduction of Area</th><th>Hardness</th></tr><tr><th>MPa, min</th><th>MPa, min</th><th>%, min</th><th>%, min</th><th>Rockwell</th></tr><tr><td>Solution Treated</td><td>965</td><td>552</td><td>35</td><td>...</td><td>...</td></tr><tr><td>Aging Treated</td><td>1069</td><td>689</td><td>20</td><td>...</td><td>...</td></tr></table></div><p class="detail-ps">*Mechanical Properties According to SAE AMS 5582|ASTM B829|ASME SB 829</p>            </section>
+            <section id="solution-page" class="process-page">
+                <h2 class="spec-h"><span>Inconel X-750 Applications</span></h2>
+                <div id="solution-container">                    
+                    <a href="aerospace.php"><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg"><h3>Aerospace</h3></a><a href="automotive.php"><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg"><h3>Automotive</h3></a><a href="oil-gas.php"><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg"><h3>Petro Processing</h3></a><a href="power-generation.php"><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg"><h3>Power Generation</h3></a>                </div>
+            </section>
+            <section id="other-page" class="process-page">
+                <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
+                <div id="other-container">
+                    <div id="package-div">
+                        <h3>Package</h3>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                    </div>
+                    <div id="logistics-div">
+                        <h3>Logistics</h3>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>
+                    </div>
+                    <div id="price-term-div">
+                        <h3>Price Term</h3>
+                        <div>
+                            <div>FOB</div>
+                            <div>FCA</div>
+                            <div>FAS</div>                            
+                        </div>
+                        <div>
+                            <div>CFR</div>
+                            <div>CIF</div>
+                            <div>CPT</div>
+                            <div>CIP</div>                            
+                        </div>
+                        <div>                            
+                            <div>DDU</div>
+                            <div>DDP</div>
+                            <div>DAF</div>
+                            <div>DES</div>
+                            <div>DEQ</div>
+                        </div>
+                        <div>
+                            <div>EXW</div>                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contactbutton-2">
+                <div class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy X-750 capillary tube by press the button">
+                        <p>Request Technical Quote</p>
+                    </div> 
+                </div>                
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/detail/products-detail.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4aca8ad80b85f',t:'MTc3NjY5MzYxOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

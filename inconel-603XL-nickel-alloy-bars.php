@@ -1,0 +1,170 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+        
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Mumbai, India — Inconel Alloy 603XL Bars Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<meta name="keywords" content="Bar, Rod, Inconel Alloy 603XL">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy 603XL bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Mumbai, India — Inconel Alloy 603XL Bars Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-603XL-nickel-alloy-bars.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="EXOMET ALLOYS supplies full range of Inconel alloy 603XL bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <main>
+            <section id="main-page">
+                <div id="title-bread">
+                    <h1 itemprop="name"><span>Inconel Alloy 603XL</span> <br>Bars</h1>
+                    <ol id="breadol" itemprop="breadcrumb">
+                        <li>
+                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        </li>
+                        <li>
+                            <a href="nickel-alloy.php"><b>PRODUCTS</b></a>
+                        </li>
+                        <li>Inconel Alloy 603XL Bars</li>
+                    </ol>
+                </div>
+                <div id="detail-description">
+                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Inconel Alloy 603XL bars. INCONEL® alloy 603XL (patent applied for) is a Ni-Cr alloy with the addition of silicon, molybdenum and rare earth elements. The outstanding characteristics of INCONEL alloy 603XL are its resistance to high temperature oxidation and nitridation.</p>
+                </div>
+                <div id="contactbutton" class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 603XL bars by press the button">
+                    <p>Request Technical Quote</p>
+                </div>
+            </section>
+            <section id="choose-page">
+                <div id="pro-dot">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+                <div id="choose-div">
+                    <div class="products-frame"><a href="inconel-603XL-nickel-alloy-round-bar-rod.php"><picture itemprop="image" class="choose-img"><source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026"><img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod"></picture><img class="choose-logo-1" src="exomet/image/logos/roundbarlogo.svg" alt="nickel alloy rod"><h2><span>Inconel Alloy 603XL</span> <br>Round Bar & Rod</h2><ul><li>• OD: 4 - 300mm</li><li>• State: Cold Drawn, Hot Rolled ...</li><li>• Finish: Bright, Polishing ...</li><li>• Standards:  ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-14"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="inconel-603XL-nickel-alloy-flat-bar.php"><picture itemprop="image" class="choose-img"><source media="(max-width: 600px)" srcset="exomet/image/products/flat-bar/main-photo-small-1.jpg?v=2026"><img src="exomet/image/products/flat-bar/main-photo-1.jpg?v=2026" alt="nickel alloy flat bar"></picture><img class="choose-logo-1" src="exomet/image/logos/flatbarlogo.svg" alt="nickel alloy flat bar"><h2><span>Inconel Alloy 603XL</span> <br>Flat Bar</h2><ul><li>• Thickness: 0.5 - 200mm</li><li>• State: Cold Drawn, Hot Rolled ...</li><li>• Width: 1.5 - 250mm</li><li>• Standards:  ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-17"></div></a><div class="s-e-1 click-event"></div></div>                </div>
+            </section>
+            <section id="grades-page">
+                <h2><span>Chemical Composition</span></h2>
+                <div class="chemicalc" id="G603XL">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+            </section>
+            <section id="gallery-page">
+                <h2><span>Gallery</span></h2>
+                <div id="gallery-page-2">
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p36.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p36.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p54.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p54.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p3.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p25.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p58.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p58.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p78.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p78.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p73.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p73.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p51.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p51.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p27.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p27.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p81.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p31.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p31.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p45.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p45.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p79.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p79.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p30.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p30.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p63.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p63.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p69.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p69.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p89.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p89.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p44.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p44.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p71.jpg?v=2026"><img src="exomet/image/gallery/gallery-5.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p37.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p37.jpg?v=2026"></picture></div>                </div>
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/products/detail/products.js"></script>
+        <script src="exomet/nav.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4cf67fa4c80b0',t:'MTc3NjY5NTA0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

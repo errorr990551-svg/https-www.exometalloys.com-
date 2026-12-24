@@ -1,0 +1,1857 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+    
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Mumbai, India — Nickel Alloy Thick-walled Pipe Manufacturer (Monel, Inconel, Incoloy & Hatselloy)</title>
+    	<meta name="keywords" content="thick-walled pipe, Nickel Alloy">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy thick-walled pipe.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Thick-walled Pipe Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/nickel-alloy-thick-walled-pipe.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/thick-walled-pipe/img3.webp">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy thick-walled pipe.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-thick-walled-pipe.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <aside id="background-thing">
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+        </aside>
+
+
+        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page">
+                <div id="main-text">
+                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Thick-walled Pipe</h1>
+                    <div class="grade-point">
+                        <a href="monel.php" class="monel-point">MONEL</a>
+                        <a href="inconel.php" class="inconel-point">INCONEL</a>
+                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
+                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                    </div>
+                    <div id="main-advantage">
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                            <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test">
+                            <p class="main-advantage-text">100% Tested by <br>Hydrostatic Pressure</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="button-div">
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy thick-walled pipe by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div>
+                    <div id="learn-button">
+                        <div id="learn-button-1">You May Concern About ...</div>
+                        <div id="learn-button-2">
+                            <div>Catalog</div>
+                            <div>Specifications & Standards</div>
+                            <div>Grades Available</div>
+                            <div>Manufacturing Process</div>
+                            <div>Technical Sheet</div>
+                            <div>Package & Logistics</div>
+                        </div>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="Mumbai, India — Incoloy thick-walled pipe supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/capillary-tube/img1.webp?v=2026" alt="EXOMET ALLOYS Hastelloy thick-walled pipe manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/thick-walled-pipe/main-photo-3.jpg?v=2026" alt="Monel sand blasted thick-walled pipe stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/thick-walled-pipe/main-photo-4.jpg?v=2026" alt="Inconel thick-walled pipe from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil-tube/img2.webp?v=2026" alt="Get factory price for sale from Incoloy thick-walled pipe manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/thick-walled-pipe/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy thick-walled pipe supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/thick-walled-pipe/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy thick-walled pipe manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/thick-walled-pipe/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted thick-walled pipe stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/thick-walled-pipe/main-photo-small-4.jpg?v=2026" alt="Inconel thick-walled pipe from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/thick-walled-pipe/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy thick-walled pipe manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="mouse"></div>
+                <ol id="breadol" itemprop="breadcrumb">
+                    <li>
+                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                    </li>
+                    <li>
+                        <a href="nickel-alloy-pipes.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Pipes</b></a>
+                    </li>
+                    <li>Thick-walled Pipe</li>
+                </ol>
+            </section>
+
+
+            <section id="description-catalogue-1">
+                <div id="description-catalogue-2">
+                    <h2>Overview</h2>
+                    <p itemprop="description">As a EXOMET ALLOYS leading nickel alloy pipe supplier, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> manufactures and produces a wide range of <strong>nickel alloy thick-walled pipe</strong>. Nickel alloy thick-walled pipe is a seamless, thick-walled nickel alloy pipe. Compared with <a class="link" target="_blank" href="nickel-alloy-seamless-pipe-tube.php">nickel alloy seamless pipe</a>, it not only inherits high temperature resistance and corrosion resistance, but also has better high pressure resistance. Therefore, nickel alloy thick-walled tubes are often used in high-pressure equipment. In the manufacturing process, due to the thicker wall thickness, cold rolling and cold drawing processes are no longer applicable, so the nickel alloy thick-walled pipe is perforated and hot-rolled from <a class="link" target="_blank" href="nickel-alloy-round-bar-rod.php">nickel alloy round bar</a>.</p>
+                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy coil tube ranges from 10m to 600mm. Customized size is also available.</p>
+                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                </div>
+                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                    <h2>Catalogue</h2>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-exomet.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipes%26Tubes.jpg?v=2026" alt="catalogue of nickel alloy pipes" itemprop="image"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-exomet.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Pipes Catalog</a>
+                </div> -->
+            </section>
+            <section id="specifications-features-1">
+                <div id="specifications-features-2"></div>
+                <div id="specifications-features-3">
+                    <div id="specifications">
+                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <ul>
+                            <li>• Outside Diameter: Φ10 - Φ600mm</li>
+                            <li>• Wall Thickness: SCH80S, SCH120, SCH160, XXS</li>
+                            <li>• Length ≤ 12000mm</li>
+                            <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
+                        </ul>
+                    </div>
+                    <div id="standards" itemprop="additionalProperty">
+                        <h2>Standards</h2>
+                        <ul>
+                            <li>ASTM B161, ASTM B165, ASTM B167</li>
+                            <li>ASTM B407, ASTM B423, ASTM B444</li>
+                            <li>ASTM B535</li>
+                            <li>ASTM B622, ASTM B677, ASTM B690</li>
+                            <li>ASTM B729</li>
+                            <li>ASTM B829</li>
+                            <li>ASTM B983</li>
+                        </ul>
+                    </div>
+                    <div id="features" itemprop="additionalProperty">
+                        <h2>Features</h2>
+                        <ul>
+                            <li>Excellent corrosion resistance and high temperature resistance, outstanding high pressure resistance and sealing performance.</li>
+                        </ul>
+                    </div>
+                    <div id="applications" itemprop="additionalProperty">
+                        <h2>Applications</h2>
+                        <ul>
+                            <li>Nozzles, reducers, couplings, petroleum, chemical, shipbuilding, pharmaceuticals, electronic components, etc.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section id="grades-page">
+                <div id="grades-h">
+                    <h2>Grades Available</h2>
+                </div>
+                <div id="leftbutton1"></div>
+                <div id="rightbutton1"></div>
+                <div id="alloypage-out">
+                    <div id="alloypage">
+                        <div class="gradeframe1" id="gradeframe1">
+                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                                <h3>MONEL</h3>
+                            </a>
+                            <a class="gradebar" href="monel-400-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">400</p>
+                                <div class="chemical monel-chemical" id="G400">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="monel-K-500-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">K-500</p>
+                                <div class="chemical monel-chemical" id="GK-500">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-600-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">600</p>
+                                <div class="chemical inconel-chemical" id="G600">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-601-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">601</p>
+                                <div class="chemical inconel-chemical" id="G601">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-625-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">625</p>
+                                <div class="chemical inconel-chemical" id="G625">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-718-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">718</p>
+                                <div class="chemical inconel-chemical" id="G718">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-800-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">800</p>
+                                <div class="chemical incoloy-chemical" id="G800">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-800H-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">800H</p>
+                                <div class="chemical incoloy-chemical" id="G800H">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-825-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">825</p>
+                                <div class="chemical incoloy-chemical" id="G825">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-A-286-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">A-286</p>
+                                <div class="chemical incoloy-chemical" id="GA-286">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-3</p>
+                                <div class="chemical hastelloy-chemical" id="GB-3">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-276</p>
+                                <div class="chemical hastelloy-chemical" id="GC-276">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-30</p>
+                                <div class="chemical hastelloy-chemical" id="GG-30">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-X-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">X</p>
+                                <div class="chemical hastelloy-chemical" id="GX">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe11">
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-601GC-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">601GC</p>
+                                <div class="chemical inconel-chemical" id="G601GC">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="N"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-602CA-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">602CA</p>
+                                <div class="chemical inconel-chemical" id="G602CA">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Y"><p class="chemeicalp">Y</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-603XL-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">603XL</p>
+                                <div class="chemical inconel-chemical" id="G603XL">
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="RE"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-617-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">617</p>
+                                <div class="chemical inconel-chemical" id="G617">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-686-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">686</p>
+                                <div class="chemical inconel-chemical" id="G686">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-690-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">690</p>
+                                <div class="chemical inconel-chemical" id="G690">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-693-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">693</p>
+                                <div class="chemical inconel-chemical" id="G693">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-740H-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">740H</p>
+                                <div class="chemical inconel-chemical" id="G740H">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-X-750-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">X-750</p>
+                                <div class="chemical inconel-chemical" id="GX-750">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-MA754-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">MA754</p>
+                                <div class="chemical inconel-chemical" id="GMA754">
+                                    <div class="C"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Y2O3"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-MA758-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">MA758</p>
+                                <div class="chemical inconel-chemical" id="GMA758">
+                                    <div class="C"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Y2O3"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar">
+                            </a>
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-800HT-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">800HT</p>
+                                <div class="chemical incoloy-chemical" id="G800HT">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-803-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">803</p>
+                                <div class="chemical incoloy-chemical" id="G803">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-890-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">890</p>
+                                <div class="chemical incoloy-chemical" id="G890">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-925-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">925</p>
+                                <div class="chemical incoloy-chemical" id="G925">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-926-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">926</p>
+                                <div class="chemical incoloy-chemical" id="G926">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-945-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">945</p>
+                                <div class="chemical incoloy-chemical" id="G945">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-945X-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">945X</p>
+                                <div class="chemical incoloy-chemical" id="G945X">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-MA956-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">MA956</p>
+                                <div class="chemical incoloy-chemical" id="GMA956">
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Y2O3"></div>
+                                    <div class="Co"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe22">
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-020-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">020</p>
+                                <div class="chemical incoloy-chemical" id="G020">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-028-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">028</p>
+                                <div class="chemical incoloy-chemical" id="G028">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-DS-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">DS</p>
+                                <div class="chemical incoloy-chemical" id="GDS">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-330-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">330</p>
+                                <div class="chemical incoloy-chemical" id="G330">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-25-6HN-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">25-6HN</p>
+                                <div class="chemical incoloy-chemical" id="G25-6HN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-27-7MO-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">27-7MO</p>
+                                <div class="chemical incoloy-chemical" id="G27-7MO">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">B</p>
+                                <div class="chemical hastelloy-chemical" id="GB">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-2</p>
+                                <div class="chemical hastelloy-chemical" id="GB-2">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C</p>
+                                <div class="chemical hastelloy-chemical" id="GC">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-4</p>
+                                <div class="chemical hastelloy-chemical" id="GC-4">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22HS-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22HS</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22HS">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-2000</p>
+                                <div class="chemical hastelloy-chemical" id="GC-2000">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-3</p>
+                                <div class="chemical hastelloy-chemical" id="GG-3">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-35</p>
+                                <div class="chemical hastelloy-chemical" id="GG-35">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-N-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">N</p>
+                                <div class="chemical hastelloy-chemical" id="GN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-S-nickel-alloy-thick-walled-pipe.php" target="_blank">
+                                <p class="gradename" itemprop="model">S</p>
+                                <div class="chemical hastelloy-chemical" id="GS">
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="La"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <div class="gradebar"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="process-formula-1">
+                <div id="manufacturing-process">
+                    <h2>Manufacturing Process of Nickel Alloy Thick-walled Pipe</h2>
+                    <div id="process-button">                        
+                        <div class="process-button">Thick-walled Pipe</div>
+                    </div>
+                    <div class="process-choose">
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/round-bar.svg" alt="hastelloy round bar">
+                                <p>Round Bar</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <p>Inspection</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <p>Analytic</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/cut-to-length.svg" alt="Cut to Length">
+                                <p>Cut to Length</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/centering.svg" alt="Centering">
+                                <p>Centering</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/peel.svg" alt="Peel">
+                                <p>Peel</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Heating">
+                                <p>Heating</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/thick-perforation.svg" alt="Perforation">
+                                <p>Perforation</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/three-roll.svg" alt="Three Skew-Roll Piercing">
+                                <p>Three Skew-Roll Piercing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/sizing.svg" alt="Sizing">
+                                <p>Sizing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection of Size">
+                                <p>Inspection of Size</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing">
+                                <p>Annealing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening">
+                                <p>Straightening</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/thick-x-ray-test.svg" alt="X-ray Test">
+                                <p>X-ray Test</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/hydro-statio-test.svg" alt="Hydro-statio Test">
+                                <p>Hydro-statio Test</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/thick-walled-pipe-pickling.svg" alt="Pickling / Passivating">
+                                <p>Pickling / Passivating</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <p>Inspection</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <p>Analytic</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking">
+                                <p>Marking</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping">
+                                <p>Packing & Shipping</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="drawingandformula">
+                    <h2>Drawing & Formula</h2>
+                    <img class="drawing" src="exomet/image/products/roundpipetubedrawing.svg" alt="drawing of nickel alloy thick-walled pipe">
+                    <p class="formula"><b>Formula</b>: m = (OD - THK) × THK (mm) × L (m) × ρ (g/cm³) × π ÷ 1000<br><span id="formula2">OD = Outside Diameter, THK = Wall Thickness, L = Length<br>ρ = Density, π = 3.1415926...</span></p>
+                </div>
+            </section>
+            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+                <h2><span>Technical Sheet</span></h2>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <caption>Size Range</caption>
+                            <tr>
+                                <td>Outside Diameter</td>
+                                <td>Wall Thickness</td>
+                                <td>Outside Diameter</td>
+                                <td>Wall Thickness</td>
+                                <td>Outside Diameter</td>
+                                <td>Wall Thickness</td>
+                                <td>Outside Diameter</td>
+                                <td>Wall Thickness</td>
+                            </tr>
+                            <tr>
+                                <td>1/8</td>
+                                <td>1</td>
+                                <td>1</td>
+                                <td>5</td>
+                                <td>15/8</td>
+                                <td>6</td>
+                                <td>7/2</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>1/8</td>
+                                <td>1.5</td>
+                                <td>1</td>
+                                <td>6</td>
+                                <td>15/8</td>
+                                <td>8</td>
+                                <td>4</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td>1/8</td>
+                                <td>2</td>
+                                <td>9/8</td>
+                                <td>2</td>
+                                <td>2</td>
+                                <td>2</td>
+                                <td>4</td>
+                                <td>3.5</td>
+                            </tr>
+                            <tr>
+                                <td>1/4</td>
+                                <td>1</td>
+                                <td>9/8</td>
+                                <td>2.5</td>
+                                <td>2</td>
+                                <td>2.5</td>
+                                <td>4</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>1/4</td>
+                                <td>1.5</td>
+                                <td>9/8</td>
+                                <td>3</td>
+                                <td>2</td>
+                                <td>3</td>
+                                <td>4</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>1/4</td>
+                                <td>2</td>
+                                <td>9/8</td>
+                                <td>3.5</td>
+                                <td>2</td>
+                                <td>3.5</td>
+                                <td>4</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>3/8</td>
+                                <td>1</td>
+                                <td>9/8</td>
+                                <td>4</td>
+                                <td>2</td>
+                                <td>4</td>
+                                <td>4</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>3/8</td>
+                                <td>1.5</td>
+                                <td>9/8</td>
+                                <td>5</td>
+                                <td>2</td>
+                                <td>5</td>
+                                <td>4</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>3/8</td>
+                                <td>2</td>
+                                <td>9/8</td>
+                                <td>6</td>
+                                <td>2</td>
+                                <td>6</td>
+                                <td>4</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>3/8</td>
+                                <td>2.5</td>
+                                <td>5/4</td>
+                                <td>2</td>
+                                <td>2</td>
+                                <td>8</td>
+                                <td>5</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>3/8</td>
+                                <td>3</td>
+                                <td>5/4</td>
+                                <td>2.5</td>
+                                <td>2</td>
+                                <td>10</td>
+                                <td>5</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>7/16</td>
+                                <td>2</td>
+                                <td>5/4</td>
+                                <td>3</td>
+                                <td>2</td>
+                                <td>12</td>
+                                <td>5</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>7/16</td>
+                                <td>2.5</td>
+                                <td>5/4</td>
+                                <td>3.5</td>
+                                <td>9/4</td>
+                                <td>2</td>
+                                <td>5</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>7/16</td>
+                                <td>3</td>
+                                <td>5/4</td>
+                                <td>4</td>
+                                <td>9/4</td>
+                                <td>2.5</td>
+                                <td>5</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>7/16</td>
+                                <td>3.5</td>
+                                <td>5/4</td>
+                                <td>5</td>
+                                <td>9/4</td>
+                                <td>3</td>
+                                <td>5</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>7/16</td>
+                                <td>4</td>
+                                <td>5/4</td>
+                                <td>6</td>
+                                <td>9/4</td>
+                                <td>3.5</td>
+                                <td>6</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>1/2</td>
+                                <td>2</td>
+                                <td>11/8</td>
+                                <td>2</td>
+                                <td>9/4</td>
+                                <td>4</td>
+                                <td>6</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>1/2</td>
+                                <td>2.5</td>
+                                <td>11/8</td>
+                                <td>2.5</td>
+                                <td>9/4</td>
+                                <td>5</td>
+                                <td>6</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>1/2</td>
+                                <td>3</td>
+                                <td>11/8</td>
+                                <td>3</td>
+                                <td>9/4</td>
+                                <td>6</td>
+                                <td>6</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>1/2</td>
+                                <td>3.5</td>
+                                <td>11/8</td>
+                                <td>3.5</td>
+                                <td>9/4</td>
+                                <td>8</td>
+                                <td>6</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>1/2</td>
+                                <td>4</td>
+                                <td>11/8</td>
+                                <td>4</td>
+                                <td>9/4</td>
+                                <td>10</td>
+                                <td>6</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>5/8</td>
+                                <td>2</td>
+                                <td>11/8</td>
+                                <td>5</td>
+                                <td>9/4</td>
+                                <td>12</td>
+                                <td>8</td>
+                                <td>4</td>
+                            </tr>
+                            <tr>
+                                <td>5/8</td>
+                                <td>2.5</td>
+                                <td>11/8</td>
+                                <td>6</td>
+                                <td>5/2</td>
+                                <td>3</td>
+                                <td>8</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <td>5/8</td>
+                                <td>3</td>
+                                <td>3/2</td>
+                                <td>2</td>
+                                <td>5/2</td>
+                                <td>3.5</td>
+                                <td>8</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>5/8</td>
+                                <td>3.5</td>
+                                <td>3/2</td>
+                                <td>2.5</td>
+                                <td>5/2</td>
+                                <td>4</td>
+                                <td>8</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>5/8</td>
+                                <td>4</td>
+                                <td>3/2</td>
+                                <td>3</td>
+                                <td>5/2</td>
+                                <td>5</td>
+                                <td>8</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>2</td>
+                                <td>3/2</td>
+                                <td>3.5</td>
+                                <td>5/2</td>
+                                <td>6</td>
+                                <td>8</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>2.5</td>
+                                <td>3/2</td>
+                                <td>4</td>
+                                <td>5/2</td>
+                                <td>8</td>
+                                <td>10</td>
+                                <td>6</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>3</td>
+                                <td>3/2</td>
+                                <td>5</td>
+                                <td>5/2</td>
+                                <td>10</td>
+                                <td>10</td>
+                                <td>8</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>3.5</td>
+                                <td>3/2</td>
+                                <td>6</td>
+                                <td>5/2</td>
+                                <td>12</td>
+                                <td>10</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>4</td>
+                                <td>3/2</td>
+                                <td>8</td>
+                                <td>3</td>
+                                <td>3</td>
+                                <td>10</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>5</td>
+                                <td>7/4</td>
+                                <td>2</td>
+                                <td>3</td>
+                                <td>3.5</td>
+                                <td>12</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>3/4</td>
+                                <td>6</td>
+                                <td>7/4</td>
+                                <td>2.5</td>
+                                <td>3</td>
+                                <td>4</td>
+                                <td>12</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>2</td>
+                                <td>7/4</td>
+                                <td>3</td>
+                                <td>3</td>
+                                <td>5</td>
+                                <td>14</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>2.5</td>
+                                <td>7/4</td>
+                                <td>3.5</td>
+                                <td>3</td>
+                                <td>6</td>
+                                <td>14</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>3</td>
+                                <td>7/4</td>
+                                <td>4</td>
+                                <td>3</td>
+                                <td>8</td>
+                                <td>16</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>3.5</td>
+                                <td>7/4</td>
+                                <td>5</td>
+                                <td>3</td>
+                                <td>10</td>
+                                <td>16</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>4</td>
+                                <td>7/4</td>
+                                <td>6</td>
+                                <td>3</td>
+                                <td>12</td>
+                                <td>18</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>5</td>
+                                <td>7/4</td>
+                                <td>8</td>
+                                <td>7/2</td>
+                                <td>3</td>
+                                <td>18</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>7/8</td>
+                                <td>6</td>
+                                <td>15/8</td>
+                                <td>2</td>
+                                <td>7/2</td>
+                                <td>3.5</td>
+                                <td>20</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>2</td>
+                                <td>15/8</td>
+                                <td>2.5</td>
+                                <td>7/2</td>
+                                <td>4</td>
+                                <td>20</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>2.5</td>
+                                <td>15/8</td>
+                                <td>3</td>
+                                <td>7/2</td>
+                                <td>5</td>
+                                <td>24</td>
+                                <td>10</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>3</td>
+                                <td>15/8</td>
+                                <td>3.5</td>
+                                <td>7/2</td>
+                                <td>6</td>
+                                <td>24</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>3.5</td>
+                                <td>15/8</td>
+                                <td>4</td>
+                                <td>7/2</td>
+                                <td>8</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td>1</td>
+                                <td>4</td>
+                                <td>15/8</td>
+                                <td>5</td>
+                                <td>7/2</td>
+                                <td>10</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td colspan="14">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <caption>Tolerance</caption>
+                            <tr>
+                                <th rowspan="3">Nominal Outside Diameter, in. (mm)</th>
+                                <th colspan="6">Permissible Variations</th>
+                            </tr>
+                            <tr>
+                                <th colspan="2">Outside Diameter, in. (mm)</th>
+                                <th colspan="2">Thickness of Specified Nominal Wall, %</th>
+                                <th colspan="2">Thickness of Specified Minimal Wall, %</th>
+                            </tr>
+                            <tr>
+                                <th>Plus</th>
+                                <th>Minus</th>
+                                <th>Plus</th>
+                                <th>Minus</th>
+                                <th>Plus</th>
+                                <th>Minus</th>
+                            </tr>
+                            <tr>
+                                <td>1(25) to 1.900(48), incl</td>
+                                <td>0.015(0.40)</td>
+                                <td>0.31(0.79)</td>
+                                <td>16.0</td>
+                                <td>12.5</td>
+                                <td>28.5</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>over 1.900(48) to 41⁄2(114), incl</td>
+                                <td>0.031(0.79)</td>
+                                <td>0.031(0.79)</td>
+                                <td>16.0</td>
+                                <td>12.5</td>
+                                <td>28.5</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>over 41⁄2(114) to 61⁄2(165), incl</td>
+                                <td>0.047(1.2)</td>
+                                <td>0.047(1.2)</td>
+                                <td>16.0</td>
+                                <td>12.5</td>
+                                <td>28.5</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <td>over 61⁄2(165) to 91⁄4(235), incl</td>
+                                <td>0.062(1.6)</td>
+                                <td>0.062(1.6)</td>
+                                <td>16.0</td>
+                                <td>12.5</td>
+                                <td>28.5</td>
+                                <td>0</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <caption>Delivery State</caption>
+                            <tr>
+                                <th itemprop="name">Delivery State Choice</th>
+                                <th>Surface Condition</th>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Hot Rolled</td>
+                                <td>Pickled</td>
+                            </tr>
+                            <tr>
+                                <td>Sand Blasted</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Annealed</td>
+                                <td>Pickled</td>
+                            </tr>
+                            <tr>
+                                <td>Sand Blasted</td>
+                            </tr>
+                            <tr id="dnote">
+                                <td colspan="2">Note:<br>1.  If you require different deliver state than the above listed, kindly confirm with us.<br>2.  In case of any enquiry or order, please kindly let us know any extra requirement not indicated here.</td>
+                            </tr>
+                        </table>
+                    </div>
+                <div id="fold"><div>Unfold</div></div>
+                <div id="fold2"><div>Unfold</div></div>
+            </section>
+            <section id="package-faq-1">
+                <div id="packagelogistics">
+                    <div id="package">
+                        <h2>Package</h2>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                        <p>At EXOMET ALLOYS, our nickel alloy thick-walled pipe are packed tightly as per international standard to prevent any possible damage. By default we will use thick woven plastic bags to bundle several pieces together (always one bundle ≤1500KGs). However, for those tube pipes that are susceptible to dirt pollution, scraping, stress or man-handling damages, we suggest wooden case for protection. Please be kindly noted that wooden case can incur extra cost by its own, and at times can increase the freight, which is especially remarkable for air transportation. For enhanced user experience, we will pack as per your diverged requirements.</p>
+                    </div>
+                    <div id="logistics">
+                        <h2>Logistics</h2>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>       
+                        <p>Sea transportation is the most popular for most orders, hence regarded as the default transportation mode. Accordingly, quotation is thus made as per FOB, CFR, CIF etc.. For urgent demand, we can also offer as per air transportation.</p>             
+                    </div>
+                </div>
+                <div id="faq">                
+                    <h2>FAQ</h2>
+                    <div>
+                        <div>
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can you polish the nickel alloy thick-walled pipes?</span></div>
+                            <p class="A long-text"><span class="A-text">Yes, we can polish these pipes into 200 to 600 mesh according to your requirements. We can also perform 8K polishing/mirror polishing.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What are the main grades of nickel alloy thick-walled pipe?</span></div>
+                            <p class="A long-text"><span class="A-text">Monel 400, Monel K-500, Inconel 600, Inconel 625, Inconel 718, Incoloy 800, Incoloy 825, Hastelloy B-2, Hastelloy C-276, etc.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What is your standard length?</span></div>
+                            <p class="A short-text"><span class="A-text">Random length, 1m, 2m, 3m, 4m, 5m, 6m or customized.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Where is your main market?</span></div>
+                            <p class="A short-text"><span class="A-text">South / North America, East Asia, Middle-East, Europe and so on.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What is your standard packaging?</span></div>
+                            <p class="A long-text"><span class="A-text">We will use thick woven plastic bags to bundle the finished nickel alloy pipes together in batches. Wooden cases are also available.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div id="FAQ-fold"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/products-all.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a7055e4ab85f',t:'MTc3NjY5MzM4Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

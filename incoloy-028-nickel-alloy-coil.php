@@ -1,0 +1,329 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+        
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Incoloy Alloy 028 Coil Manufacturer / Supplier in Mumbai, India</title>
+    	<meta name="keywords" content="coil, Incoloy Alloy 028">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Incoloy028 coil.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Incoloy Alloy 028 Coil in Mumbai, India">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/incoloy-028-nickel-alloy-coil.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.jpg">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Incoloy028 coil.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-coil.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <style type="text/css">
+            :root{
+                --drawing1: url("exomet/image/products/drawing/coildrawing1.svg");
+                --drawing2: url("exomet/image/products/drawing/coildrawing2.svg");
+                --process1: url("exomet/image/products/process2/coilprocesssolution1.svg");--process2: url("exomet/image/products/process2/coilprocesssolution2.svg");            }
+        </style>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <main class="process-page" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page" class="drawing-page">
+                <div id="main-text">
+                    <h1 itemprop="name" class="Incoloy-color"><span id="big-h">Incoloy Alloy 028</span> <span id="small-h">(UNS N08028 / W.Nr. 1.4563)</span><span id="normal-h">Coil</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
+                        <li>
+                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        </li>
+                        <li>
+                            <a href="incoloy-028-nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Incoloy Alloy 028 Sheets</b></a>
+                        </li>
+                        <li>Coil</li>
+                    </ol>
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 028 coil by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div> 
+                </div>
+                <div id="main-advantage">                    
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                        <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                        <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <p class="main-advantage-text">Complete <br>Solution Treatment</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands">
+                        <p class="main-advantage-text">Multiple Worldwide <br>Brands Available</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy 028 Seamless Pipe & Tube">
+                        <p class="main-advantage-text">Oxidation Resistance & <br>Reduction Resistance</p>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/coil/main-photo-1.jpg?v=2026" alt="Mumbai, India — Incoloy 028 coil supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 028 coil manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/coil/main-photo-3.jpg?v=2026" alt="Incoloy 028 coil stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/coil/main-photo-4.jpg?v=2026" alt="Incoloy 028 coil from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil/img9.png?v=2026" alt="Get factory price for sale from Incoloy 028 coil manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/coil/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy 028 coil supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/coil/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 028 coil manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/coil/main-photo-small-3.jpg?v=2026" alt="Incoloy 028 coil stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/coil/main-photo-small-4.jpg?v=2026" alt="Incoloy 028 coil from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/coil/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 028 coil manufacturer EXOMET ALLOYS">
+                </div>
+            </section>
+            <section id="intro-page" class="drawing-page">
+                <h2 class="spec-h"><span>Incoloy 028 Coil Supplier</span></h2>
+                <p itemprop="description">As a powerful <span itemprop="material">Incoloy</span> materials supplier, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures Incoloy 028 coil of high quality and low price.</p><p itemprop="description">INCOLOY® alloy 028 (UNS N08028 / W.Nr. 1.4563) is a highly alloyed austenitic stainless steel offering resistance to a variety of corrosive media. By virtue of its contents of chromium and molybdenum, the alloy offers resistance to both oxidizing and reducing acids and salts. The presence of copper increases its resistance to sulfuric acid.</p><p>Incoloy 028 coil is a nickel alloy raw material manufactured by rolling up a Incoloy 028 sheet/plate. According to different production processes, Incoloy 028 coils are divided into Incoloy 028 hot rolled coils and Incoloy 028 cold rolled coils. After they are flattened, they can be made into plate and sheet. The default finish of Incoloy 028 cold rolled coil is 2B finish and the default finish of Incoloy 028 hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>            </section>
+            <section id="drawing-page"></section>
+            <section id="grades-page" class="drawing-page">
+                <h2 class="spec-h"><span>Chemical Composition of Incoloy 028</span></h2>
+                <div class="chemicalc" id="G028">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+                <p class="detail-ps">*Chemical Composition According to ASTM B709</p>            </section>
+            <section id="dimension-page" class="drawing-page">
+                <h2 class="spec-h"><span>Customized Dimensions</span></h2>
+                <div id="dimension-page-3" class="Incoloy-color">
+                    <div>
+                        <div class="dimension-name">Thickness (THK)</div>
+                        <div class="dimension-number-2">0.1<span> ~ </span>5.0</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Width (A)</div>
+                        <div class="dimension-number-2">0.5<span> ~ </span>1.2</div>
+                        <div class="dimension-unit">m</div>
+                    </div>
+                    <p class="detail-ex Incoloy-color">Tolerance according to ASTM B906</p>
+                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                </div>
+            </section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 028 Coil</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B709</div><div>ASME SB 709</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 028 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="surface-page" class="process-page">
+                <h2 class="spec-h"><span>Surface to be Customized</span></h2>
+                <div id="surface-page-2" class="Incoloy-color">
+                    <div>
+                        <img src="exomet/image/products/surface/coilsba.jpg?v=2026" alt="Photo of Coil with BA Surface">
+                        <div>BA Surface</div>
+                    </div>
+                    <div>
+                        <img src="exomet/image/products/surface/coils2b.jpg?v=2026" alt="Photo of Coil with No.2B Surface">
+                        <div>No.2B Surface</div>
+                    </div>
+                    <div>
+                        <img src="exomet/image/products/surface/coilsno1.jpg?v=2026" alt="Photo of Coil with No.1 Surface">
+                        <div>No.1 Surface</div>
+                    </div>
+                </div>
+            </section>
+            <section id="data-sheet" class="process-page">
+                <h2 class="spec-h"><span>Data Sheet</span></h2>
+                <div id="p-p">
+                    <h3>Physical Properties</h3>
+                    <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                                                <tr>
+                            <th rowspan="2" colspan="2">Density</th>
+                            <td>g/cm<span class="up-word">3</span></td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>lb/in.<span class="up-word">3</span></td>
+                            <td>0.29</td>
+                        </tr>
+                                            </table>
+                </div>
+                <div id="m-p"><h3>Mechanical Properties</h3><table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table"><tr><th rowspan="2" class="condition-size">Condition & Size</th><th>Tensile Strength</th><th>Yield Strength<br>(0.2% Offset)</th><th>Elongation</th><th>Reduction of Area</th><th>Hardness</th></tr><tr><th>MPa, min</th><th>MPa, min</th><th>%, min</th><th>%, min</th><th>Rockwell</th></tr><tr><td>All</td><td>500</td><td>214</td><td>40</td><td>...</td><td>70B to 90B</td></tr></table></div><p class="detail-ps">*Mechanical Properties According to ASTM B709</p>            </section>
+            <section id="other-page" class="process-page">
+                <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
+                <div id="other-container">
+                    <div id="package-div">
+                        <h3>Package</h3>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package9.svg" alt="film">
+                            </div>
+                            <p class="packagep">Film</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet">
+                            </div>
+                            <p class="packagep">Wooden Pallet</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper">
+                            </div>
+                            <p class="packagep">Brown Paper</p>
+                        </div>
+                    </div>
+                    <div id="logistics-div">
+                        <h3>Logistics</h3>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>
+                    </div>
+                    <div id="price-term-div">
+                        <h3>Price Term</h3>
+                        <div>
+                            <div>FOB</div>
+                            <div>FCA</div>
+                            <div>FAS</div>                            
+                        </div>
+                        <div>
+                            <div>CFR</div>
+                            <div>CIF</div>
+                            <div>CPT</div>
+                            <div>CIP</div>                            
+                        </div>
+                        <div>                            
+                            <div>DDU</div>
+                            <div>DDP</div>
+                            <div>DAF</div>
+                            <div>DES</div>
+                            <div>DEQ</div>
+                        </div>
+                        <div>
+                            <div>EXW</div>                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contactbutton-2">
+                <div class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 028 coil by press the button">
+                    <p>Request Technical Quote</p>
+                </div>                
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/detail/products-detail.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b6969eae0b23',t:'MTc3NjY5NDAyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

@@ -1,0 +1,73 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/auth.php';
+require_once __DIR__ . '/layout.php';
+ex_require_admin();
+
+$pdo = ExometDB::conn();
+$msg = '';
+$err = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (!ex_verify_csrf($_POST['csrf'] ?? null)) {
+        $err = 'Invalid CSRF token.';
+    } else {
+        $action = (string) ($_POST['action'] ?? 'settings');
+        if ($action === 'settings') {
+            $keys = ['site_name', 'tagline', 'email', 'phone', 'location', 'footer_about', 'footer_copy', 'seo_title', 'seo_description'];
+            $stmt = $pdo->prepare('INSERT INTO settings (s_key, s_val) VALUES (:k, :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val');
+            foreach ($keys as $k) {
+                $stmt->execute([':k' => $k, ':v' => trim((string) ($_POST[$k] ?? ''))]);
+            }
+            $msg = 'Site settings saved and applied to header.php, footer.php, and index.php!';
+        } elseif ($action === 'password') {
+            $newPass = (string) ($_POST['new_password'] ?? '');
+            if (strlen($newPass) < 8) {
+                $err = 'Password must be at least 8 characters.';
+            } else {
+                $pdo->prepare('UPDATE admins SET password_hash = :h WHERE id = :id')->execute([
+                    ':h'  => password_hash($newPass, PASSWORD_DEFAULT),
+                    ':id' => (int) $_SESSION['ex_admin_id'],
+                ]);
+                $msg = 'Admin password updated successfully!';
+            }
+        }
+    }
+}
+
+$s = ExometDB::getSettings();
+ex_admin_header('Site Settings', 'settings');
+?>
+<?php if ($msg): ?><div class="alert alert-ok"><?= ex_h($msg) ?></div><?php endif; ?>
+<?php if ($err): ?><div class="alert alert-err"><?= ex_h($err) ?></div><?php endif; ?>
+
+<div class="card">
+  <h2>Company Profile, Header/Footer &amp; SEO</h2>
+  <form method="post">
+    <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
+    <input type="hidden" name="action" value="settings" />
+    <div class="form-grid">
+      <div class="fg"><label>Company Name</label><input type="text" name="site_name" value="<?= ex_h($s['site_name'] ?? '') ?>" required /></div>
+      <div class="fg"><label>Brand Tagline</label><input type="text" name="tagline" value="<?= ex_h($s['tagline'] ?? '') ?>" /></div>
+      <div class="fg"><label>Sales Email</label><input type="email" name="email" value="<?= ex_h($s['email'] ?? '') ?>" required /></div>
+      <div class="fg"><label>Phone Number</label><input type="text" name="phone" value="<?= ex_h($s['phone'] ?? '') ?>" /></div>
+      <div class="fg"><label>Top Bar Location Text</label><input type="text" name="location" value="<?= ex_h($s['location'] ?? '') ?>" /></div>
+      <div class="fg"><label>Footer Copyright</label><input type="text" name="footer_copy" value="<?= ex_h($s['footer_copy'] ?? '') ?>" /></div>
+    </div>
+    <div class="fg"><label>Footer Brand Summary</label><textarea name="footer_about" rows="2"><?= ex_h($s['footer_about'] ?? '') ?></textarea></div>
+    <div class="fg"><label>Homepage SEO Title</label><input type="text" name="seo_title" value="<?= ex_h($s['seo_title'] ?? '') ?>" /></div>
+    <div class="fg"><label>Homepage SEO Meta Description</label><textarea name="seo_description" rows="2"><?= ex_h($s['seo_description'] ?? '') ?></textarea></div>
+    <button type="submit" class="btn btn-primary">Save Settings</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Change Admin Password</h2>
+  <form method="post" style="max-width:420px;">
+    <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
+    <input type="hidden" name="action" value="password" />
+    <div class="fg"><label>New Password (min 8 characters)</label><input type="password" name="new_password" minlength="8" required /></div>
+    <button type="submit" class="btn btn-gold">Update Password</button>
+  </form>
+</div>
+<?php ex_admin_footer(); ?>

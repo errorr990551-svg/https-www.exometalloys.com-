@@ -1,0 +1,1346 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+    
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Mumbai, India — Nickel Alloy Wire Manufacturer (Monel, Inconel, Incoloy & Hatselloy)</title>
+    	<meta name="keywords" content="wire, Nickel Alloy">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of nickel alloy wires.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Wire Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/nickel-alloy-wire.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of nickel alloy wires.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-wire.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <aside id="background-thing">
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+        </aside>
+
+
+        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page">
+                <div id="main-text">
+                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Wire</h1>
+                    <div class="grade-point">
+                        <a href="monel.php" class="monel-point">MONEL</a>
+                        <a href="inconel.php" class="inconel-point">INCONEL</a>
+                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
+                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                    </div>
+                    <div id="main-advantage">
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                            <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength">
+                            <p class="main-advantage-text">Customized Tensile <br>Strength as Required</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="button-div">
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wire by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div>
+                    <div id="learn-button">
+                        <div id="learn-button-1">You May Concern About ...</div>
+                        <div id="learn-button-2">
+                            <div>Catalog</div>
+                            <div>Specifications & Standards</div>
+                            <div>Grades Available</div>
+                            <div>Manufacturing Process</div>
+                            <div>Technical Sheet</div>
+                            <div>Package & Logistics</div>
+                        </div>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="Mumbai, India — Incoloy wire supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/wire/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy wire manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/wire/main-photo-3.jpg?v=2026" alt="Monel sand blasted wire stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/wire/main-photo-4.jpg?v=2026" alt="Inconel wire from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/wire/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy wire supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy wire manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted wire stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire/main-photo-small-4.jpg?v=2026" alt="Inconel wire from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="mouse"></div>
+                <ol id="breadol" itemprop="breadcrumb">
+                    <li>
+                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                    </li>
+                    <li>
+                        <a href="nickel-alloy-wires.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Wires</b></a>
+                    </li>
+                    <li>Wire</li>
+                </ol>
+            </section>
+
+
+            <section id="description-catalogue-1">
+                <div id="description-catalogue-2">
+                    <h2>Overview</h2>
+                    <p itemprop="description">As a powerful nickel alloy materials supplier in Mumbai, India, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures a wide range of <strong>nickel alloy wires</strong>. Nickel alloy wire is a thinner nickel alloy round material, which is manufactured by cold drawing the <a class="link" target="_blank" href="nickel-alloy-wire-rod.php">nickel alloy wire rods</a>. Compared with ordinary stainless steel wire, it has better corrosion resistance and high temperature performance. As we have complete heat treatment equipment and surface treatment technology, we can provide the nickel alloy wires with different hardness and different finishes. In addition, if you need nickel alloy spring wires with higher mechanical performance requirements, we can also meet your needs.</p>
+                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The diameter of our nickel alloy wire ranges from 0.05mm to 15mm. Customized size is also available.</p>
+                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                </div>
+                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                    <h2>Catalogue</h2>
+                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-exomet.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Wires%26Electrodes.jpg?v=2026" alt="catalogue of nickel alloy wires & electrodes" itemprop="image"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-exomet.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Wires Catalog</a>
+                </div> -->
+            </section>
+            <section id="specifications-features-1">
+                <div id="specifications-features-2"></div>
+                <div id="specifications-features-3">
+                    <div id="specifications">
+                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <ul>
+                            <li>• Dimensions: <br>Diameter: 0.05mm - 15mm<br>*Customized size needs to be confirmed with us</li>
+                            <li>• Classification: Spring wire, welding wire, hydrogen wire, bright wire, half-soft wire, soft wire, cold-forging wire, electrolytic wire as well as special-shaped wires.</li>
+                        </ul>
+                    </div>
+                    <div id="standards" itemprop="additionalProperty">
+                        <h2>Standards</h2>
+                        <ul>
+                            <li>ASTM B164, ASTM B166</li>
+                            <li>ASTM B473</li>
+                            <li>ASTM B649, ASTM B691</li>
+                            <li>ASTM B805</li>
+                        </ul>
+                    </div>
+                    <div id="features" itemprop="additionalProperty">
+                        <h2>Features</h2>
+                        <ul>
+                            <li>Good corrosion resistance, high temperature resistance and fatigue resistance, bright surface, precise size, optional hardness and shape.</li>
+                        </ul>
+                    </div>
+                    <div id="applications" itemprop="additionalProperty">
+                        <h2>Applications</h2>
+                        <ul>
+                            <li>Industrial electric furnaces, household appliances, far-infrared devices, petrochemicals, LNG, high-pressure boilers, nuclear power, marine industry, shipbuilding, energy conservation and environmental protection, aerospace and military industry, health care, etc.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section id="grades-page">
+                <div id="grades-h">
+                    <h2>Grades Available</h2>
+                </div>
+                <div id="leftbutton1"></div>
+                <div id="rightbutton1"></div>
+                <div id="alloypage-out">
+                    <div id="alloypage">
+                        <div class="gradeframe1" id="gradeframe1">
+                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                                <h3>MONEL</h3>
+                            </a>
+                            <a class="gradebar" href="monel-400-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">400</p>
+                                <div class="chemical monel-chemical" id="G400">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="monel-K-500-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">K-500</p>
+                                <div class="chemical monel-chemical" id="GK-500">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-600-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">600</p>
+                                <div class="chemical inconel-chemical" id="G600">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-601-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">601</p>
+                                <div class="chemical inconel-chemical" id="G601">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-625-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">625</p>
+                                <div class="chemical inconel-chemical" id="G625">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-718-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">718</p>
+                                <div class="chemical inconel-chemical" id="G718">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-800-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">800</p>
+                                <div class="chemical incoloy-chemical" id="G800">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-800H-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">800H</p>
+                                <div class="chemical incoloy-chemical" id="G800H">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-825-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">825</p>
+                                <div class="chemical incoloy-chemical" id="G825">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-A-286-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">A-286</p>
+                                <div class="chemical incoloy-chemical" id="GA-286">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-3</p>
+                                <div class="chemical hastelloy-chemical" id="GB-3">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-276</p>
+                                <div class="chemical hastelloy-chemical" id="GC-276">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-30</p>
+                                <div class="chemical hastelloy-chemical" id="GG-30">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe11">
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-602CA-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">602CA</p>
+                                <div class="chemical inconel-chemical" id="G602CA">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Y"><p class="chemeicalp">Y</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-603XL-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">603XL</p>
+                                <div class="chemical inconel-chemical" id="G603XL">
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="RE"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-617-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">617</p>
+                                <div class="chemical inconel-chemical" id="G617">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-686-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">686</p>
+                                <div class="chemical inconel-chemical" id="G686">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-690-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">690</p>
+                                <div class="chemical inconel-chemical" id="G690">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-693-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">693</p>
+                                <div class="chemical inconel-chemical" id="G693">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-706-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">706</p>
+                                <div class="chemical inconel-chemical" id="G706">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-725-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">725</p>
+                                <div class="chemical inconel-chemical" id="G725">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-X-750-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">X-750</p>
+                                <div class="chemical inconel-chemical" id="GX-750">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar">
+                            </a>
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-800HT-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">800HT</p>
+                                <div class="chemical incoloy-chemical" id="G800HT">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-890-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">890</p>
+                                <div class="chemical incoloy-chemical" id="G890">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-926-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">926</p>
+                                <div class="chemical incoloy-chemical" id="G926">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-MA956-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">MA956</p>
+                                <div class="chemical incoloy-chemical" id="GMA956">
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Y2O3"></div>
+                                    <div class="Co"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-020-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">020</p>
+                                <div class="chemical incoloy-chemical" id="G020">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-028-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">028</p>
+                                <div class="chemical incoloy-chemical" id="G028">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-DS-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">DS</p>
+                                <div class="chemical incoloy-chemical" id="GDS">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-330-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">330</p>
+                                <div class="chemical incoloy-chemical" id="G330">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe22">
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-25-6HN-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">25-6HN</p>
+                                <div class="chemical incoloy-chemical" id="G25-6HN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-27-7MO-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">27-7MO</p>
+                                <div class="chemical incoloy-chemical" id="G27-7MO">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                                <h3>MONEL</h3>
+                            </a>
+                            <a class="gradebar" href="monel-401-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">401</p>
+                                <div class="chemical monel-chemical" id="G401">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Co"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="monel-404-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">404</p>
+                                <div class="chemical monel-chemical" id="G404">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Al"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">B</p>
+                                <div class="chemical hastelloy-chemical" id="GB">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-2</p>
+                                <div class="chemical hastelloy-chemical" id="GB-2">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C</p>
+                                <div class="chemical hastelloy-chemical" id="GC">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-4</p>
+                                <div class="chemical hastelloy-chemical" id="GC-4">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22HS-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22HS</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22HS">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-2000</p>
+                                <div class="chemical hastelloy-chemical" id="GC-2000">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-3</p>
+                                <div class="chemical hastelloy-chemical" id="GG-3">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-35</p>
+                                <div class="chemical hastelloy-chemical" id="GG-35">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-N-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">N</p>
+                                <div class="chemical hastelloy-chemical" id="GN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-S-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">S</p>
+                                <div class="chemical hastelloy-chemical" id="GS">
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="La"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-W-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">W</p>
+                                <div class="chemical hastelloy-chemical" id="GW">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-X-nickel-alloy-wire.php" target="_blank">
+                                <p class="gradename" itemprop="model">X</p>
+                                <div class="chemical hastelloy-chemical" id="GX">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="process-formula-1">
+                <div id="manufacturing-process">
+                    <h2>Manufacturing Process of Nickel Alloy Wire</h2>
+                    <div id="process-button">
+                        <div class="process-button">Wire</div>
+                    </div>
+                    <div class="process-choose">
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making">
+                                <p>Steel Making</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/ingot-casting.svg" alt="Ingot Casting">
+                                <p>Ingot Casting</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/ingot.svg" alt="Ingot">
+                                <p>Ingot</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Heating">
+                                <p>Heating</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/hot-rolling.svg" alt="Hot Rolling">
+                                <p>Hot Rolling</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/wire-rod.svg" alt="Hot Rolled Wire Rod">
+                                <p>Hot Rolled Wire Rod</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing">
+                                <p>Annealing</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/wire-rod-pickling.svg" alt="Pickling">
+                                <p>Pickling</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing">
+                                <p>Cold Drawing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Hydrogen Annealing">
+                                <p>Hydrogen Annealing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing">
+                                <p>Cold Drawing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing">
+                                <p>Polishing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/wire.svg" alt="Wire">
+                                <p>Wire</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <p>Inspection</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <p>Analytic</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking">
+                                <p>Marking</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping">
+                                <p>Packing & Shipping</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="drawingandformula">
+                    <h2>Drawing & Formula</h2>
+                    <img class="drawing" src="exomet/image/products/roddrawing.svg" alt="drawing of nickel alloy seamless pipe & tube">
+                    <p class="formula"><b>Formula</b>: m = D (mm) × D (mm) × L (m) × ρ (g/cm³) × π ÷ 4000<br>D = Diameter, L = Length, ρ = Density, π = 3.1415926...</p>
+                </div>
+            </section>
+            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+                <h2><span>Technical Sheet</span></h2>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <caption>Tolerance</caption>
+                            <tr>
+                                <th rowspan="2">Specified Diameter, in. (mm)</th>
+                                <th colspan="2">Diameter Tolerance, in. (mm)</th>
+                            </tr>
+                            <tr>
+                                <th>Over</th>
+                                <th>Under</th>
+                            </tr>
+                            <tr>
+                                <td>0.5000(12.70)</td>
+                                <td>0.002(0.05)</td>
+                                <td>0.002(0.05)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.5000(12.70) to 0.3125(7.94), incl</td>
+                                <td>0.0015(0.04)</td>
+                                <td>0.0015(0.04)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.3125(7.94) to 0.0440(1.12), incl</td>
+                                <td>0.001(0.03)</td>
+                                <td>0.001(0.03)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0440(1.12) to 0.0330(0.84), incl</td>
+                                <td>0.0008(0.02)</td>
+                                <td>0.0008(0.02)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0330(0.84) to 0.0240(0.61), incl</td>
+                                <td>0.0005(0.013)</td>
+                                <td>0.0005(0.013)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0240(0.61) to 0.0120(0.30), incl</td>
+                                <td>0.0004(0.010)</td>
+                                <td>0.0004(0.010)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0120(0.30) to 0.0080(0.20), incl</td>
+                                <td>0.0003(0.008)</td>
+                                <td>0.0003(0.008)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0080(0.20) to 0.0048(0.12), incl</td>
+                                <td>0.0002(0.005)</td>
+                                <td>0.0002(0.005)</td>
+                            </tr>
+                            <tr>
+                                <td>Under 0.0048(0.12) to 0.0030(0.08), incl</td>
+                                <td>0.0001(0.003)</td>
+                                <td>0.0001(0.003)</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <caption>Delivery State</caption>
+                                <tr>
+                                    <th>Delivery State Choice</th>
+                                    <th>Surface Condition</th>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">Soft</td>
+                                    <td>Bright</td>
+                                </tr>
+                                <tr>
+                                    <td>Polished</td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">Half-Soft</td>
+                                    <td>Bright</td>
+                                </tr>
+                                <tr>
+                                    <td>Polished</td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">Hard</td>
+                                    <td>Bright</td>
+                                </tr>
+                                <tr>
+                                    <td>Polished</td>
+                                </tr>
+                                <tr id="dnote">
+                                    <td colspan="2">Note:<br>1.  If you require different deliver state than the above listed, kindly confirm with us.<br>2.  In case of any enquiry or order, please kindly let us know any extra requirement not indicated here.</td>
+                                </tr>
+                        </table>
+                    </div>
+                <div id="fold"><div>Unfold</div></div>
+                <div id="fold2"><div>Unfold</div></div>
+            </section>
+            <section id="package-faq-1">
+                <div id="packagelogistics">
+                    <div id="package">
+                        <h2>Package</h2>
+                        <div class="package-4">
+                            <div class="packageimg-4">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package-4">
+                            <div class="packageimg-4">
+                                <img src="exomet/image/products/package8.svg" alt="carton box">
+                            </div>
+                            <p class="packagep">Carton Box</p>
+                        </div>
+                        <div class="package-4">
+                            <div class="packageimg-4">
+                                <img src="exomet/image/products/package7.svg" alt="wood reel">
+                            </div>
+                            <p class="packagep">Wood Reel</p>
+                        </div>
+                        <div class="package-4">
+                            <div class="packageimg-4">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                        <p>At EXOMET ALLOYS, all our nickel alloy wires are packaged in accordance with international standards to prevent any possible damage or loss. By default, we will pack the rolled nickel alloy wire in plastic bag or wind it on a wood reel, and then put it in wooden case for further protection. For nickel alloy straightend wires, we will put it in carton box. Please be kindly noted that wooden case can incur extra cost by its own, and at times can increase the freight, which is especially remarkable for air transportation. In addition, in order to meet more needs, we can also customize the packaging according to your requirements.</p>
+                    </div>
+                    <div id="logistics">
+                        <h2>Logistics</h2>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>       
+                        <p>Sea transportation is the most popular for most orders, hence regarded as the default transportation mode. Accordingly, quotation is thus made as per FOB, CFR, CIF etc.. For urgent demand, we can also offer as per air transportation.</p>             
+                    </div>
+                </div>
+                <div id="faq">                
+                    <h2>FAQ</h2>
+                    <div>
+                        <div>
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What is the minimum order quantity for nickel alloy wire?</span></div>
+                            <p class="A long-text"><span class="A-text">Usually, our minimum order quantity of nickel alloy wire is 50KG. For specific grades and sizes, it is recommended to confirm with us.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What type of nickel alloy wire do you produce?</span></div>
+                            <p class="A short-text list-text"><span class="A-text">1. nickel alloy welding wire<br>2. nickel alloy spring wire<br>3. nickel alloy hydrogen wire<br>4. nickel alloy bright wire<br>5. nickel alloy soft wire<br>6. nickel alloy half-soft wire<br>7. nickel alloy hard wire<br>8. nickel alloy cold-forging wire<br>9. nickel alloy electrolytic wire<br>10. nickel alloy special-shaped wires</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What is the delivery state of nickel alloy wire?</span></div>
+                            <p class="A long-text"><span class="A-text">Soft, half-soft, hard. For specific applications, please inform us of the tensile strength requirements to ensure that the products we produce are what you want.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can I get samples?</span></div>
+                            <p class="A long-text"><span class="A-text">In order to follow our industry standard practice, we can provide free samples for you to check our quality, but the freight will be borne by you.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can I add our label or sticker on the packaging?</span></div>
+                            <p class="A long-text"><span class="A-text">As long as there is no copyright infringement involved, we support this service.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div id="FAQ-fold"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/products-all.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a740fc69b85f',t:'MTc3NjY5MzM5Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

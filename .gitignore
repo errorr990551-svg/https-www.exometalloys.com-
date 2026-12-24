@@ -1,0 +1,11 @@
+# Live data: admin login and customer inquiries
+/data/
+*.sqlite*
+*.db
+
+# Backups and secrets
+*.zip
+*.tar.gz
+*.sql
+.env*
+*.log

@@ -1,0 +1,1376 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+    
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Mumbai, India — Nickel Alloy Hexagon Bar Manufacturer (Monel, Inconel, Incoloy & Hatselloy)</title>
+    	<meta name="keywords" content="hexagon bar, Nickel Alloy">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces nickel alloy hexagon bars of various sizes.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Hexagon Bar Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/nickel-alloy-hexagon-bar.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces nickel alloy hexagon bars of various sizes.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-hexagon-bar.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <aside id="background-thing">
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+            <div class="background-logo"></div>
+        </aside>
+
+
+        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page">
+                <div id="main-text">
+                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Hexagon Bar</h1>
+                    <div class="grade-point">
+                        <a href="monel.php" class="monel-point">MONEL</a>
+                        <a href="inconel.php" class="inconel-point">INCONEL</a>
+                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
+                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                    </div>
+                    <div id="main-advantage">
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                            <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
+                        </div>
+                        <div>
+                            <img class="main-advantage-logo" src="exomet/image/products/finish.svg" alt="Different Finish">
+                            <p class="main-advantage-text">Different Finish <br>to be Customized</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="button-div">
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy hexagon bar by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div>
+                    <div id="learn-button">
+                        <div id="learn-button-1">You May Concern About ...</div>
+                        <div id="learn-button-2">
+                            <div>Catalog</div>
+                            <div>Specifications & Standards</div>
+                            <div>Grades Available</div>
+                            <div>Manufacturing Process</div>
+                            <div>Technical Sheet</div>
+                            <div>Package & Logistics</div>
+                        </div>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/hexagon-bar/img5.webp?v=2026" alt="Mumbai, India — Incoloy hexagon bar supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy hexagon bar manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.jpg?v=2026" alt="Monel sand blasted hexagon bar stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/hexagon-bar/main-photo-4.jpg?v=2026" alt="Inconel hexagon bar from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/hexagon-bar/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy hexagon bar manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/hexagon-bar/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy hexagon bar supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/hexagon-bar/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy hexagon bar manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/hexagon-bar/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted hexagon bar stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/hexagon-bar/main-photo-small-4.jpg?v=2026" alt="Inconel hexagon bar from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/hexagon-bar/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy hexagon bar manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="mouse"></div>
+                <ol id="breadol" itemprop="breadcrumb">
+                    <li>
+                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                    </li>
+                    <li>
+                        <a href="nickel-alloy-bars.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Bars</b></a>
+                    </li>
+                    <li>Hexagon Bar</li>
+                </ol>
+            </section>
+
+
+            <section id="description-catalogue-1">
+                <div id="description-catalogue-2">
+                    <h2>Overview</h2>
+                    <p itemprop="description">As a leading nickel alloy bars supplier in Mumbai, India, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> manufactures and produces <strong>nickel alloy hexagon bars</strong> of various sizes. Nickel alloy hexagon bar(hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. It has good corrosion resistance and high temperature resistance, as well as good workability. Since it can be used as the raw material for many nickel alloy fasteners (such as nickel alloy screws, nickel alloy nuts, etc.), it is also one of our most popular nickel alloy bar products. We can provide hot-rolled, cold-drawn or forged nickel alloy hexagon bars. The common finish of nickel alloy hexagon bar is polished finish. If you need nickel alloy hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>
+                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The diameter between two adjacent side width of our nickel alloy hexagon bar ranges from 3mm to 180mm. Customized size is also available.</p>
+                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                </div>
+                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                    <h2>Catalogue</h2>
+                    <a target="_blank" href="exomet/catalog/Alloy-Bars-Catalog-exomet.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Bars%26Rods.jpg?v=2026" alt="catalogue of nickel alloy bars" itemprop="image"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Bars-Catalog-exomet.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Bars Catalog</a>
+                </div> -->
+            </section>
+            <section id="specifications-features-1">
+                <div id="specifications-features-2"></div>
+                <div id="specifications-features-3">
+                    <div id="specifications">
+                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <ul>
+                            <li>• Dimension: 3mm - 180mm</li>
+                            <li>• Delivery State: Cold Drawn, Hot Rolled, Grinding, Forged, Centerless Grinding</li>
+                            <li>• Finish: Polished, Bright, Hairline, Grinded, Sandblast, Pickled, Mill Finish</li>
+                        </ul>
+                    </div>
+                    <div id="standards" itemprop="additionalProperty">
+                        <h2>Standards</h2>
+                        <ul>
+                            <li>ASTM A484, ASTM A484M</li>
+                            <li>ASTM A638, ASTM A638M</li>
+                            <li>ASTM B160, ASTM B164, ASTM B166</li>
+                            <li>ASTM B408, ASTM B425, ASTM B446, ASTM B472, ASTM B473</li>
+                            <li>ASTM B511, ASTM B512</li>
+                            <li>ASTM B649, ASTM B691</li>
+                            <li>ASTM B805</li>
+                        </ul>
+                    </div>
+                    <div id="features" itemprop="additionalProperty">
+                        <h2>Features</h2>
+                        <ul>
+                            <li>Outstanding high temperature resistance and corrosion resistance, bright surface, excellent straightness.</li>
+                        </ul>
+                    </div>
+                    <div id="applications" itemprop="additionalProperty">
+                        <h2>Applications</h2>
+                        <ul>
+                            <li>Food equipment, chemical equipment, nuclear energy industry equipment, construction engineering, equipment and parts that require good overall performance (corrosion resistance and formability).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <section id="grades-page">
+                <div id="grades-h">
+                    <h2>Grades Available</h2>
+                </div>
+                <div id="leftbutton1"></div>
+                <div id="rightbutton1"></div>
+                <div id="alloypage-out">
+                    <div id="alloypage">
+                        <div class="gradeframe1" id="gradeframe1">
+                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                                <h3>MONEL</h3>
+                            </a>
+                            <a class="gradebar" href="monel-400-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">400</p>
+                                <div class="chemical monel-chemical" id="G400">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="monel-K-500-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">K-500</p>
+                                <div class="chemical monel-chemical" id="GK-500">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-600-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">600</p>
+                                <div class="chemical inconel-chemical" id="G600">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-601-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">601</p>
+                                <div class="chemical inconel-chemical" id="G601">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-625-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">625</p>
+                                <div class="chemical inconel-chemical" id="G625">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-718-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">718</p>
+                                <div class="chemical inconel-chemical" id="G718">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"><p class="chemeicalp">Ta</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-825-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">825</p>
+                                <div class="chemical incoloy-chemical" id="G825">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-A-286-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">A-286</p>
+                                <div class="chemical incoloy-chemical" id="GA-286">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-3</p>
+                                <div class="chemical hastelloy-chemical" id="GB-3">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-276</p>
+                                <div class="chemical hastelloy-chemical" id="GC-276">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe11">
+                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                                <h3>MONEL</h3>
+                            </a>
+                            <a class="gradebar" href="monel-R-405-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">R-405</p>
+                                <div class="chemical monel-chemical" id="GR-405">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="monel-502-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">502</p>
+                                <div class="chemical monel-chemical" id="G502">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                                <h3>INCONEL</h3>
+                            </a>
+                            <a class="gradebar" href="inconel-602CA-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">602CA</p>
+                                <div class="chemical inconel-chemical" id="G602CA">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Zr"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Y"><p class="chemeicalp">Y</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-617-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">617</p>
+                                <div class="chemical inconel-chemical" id="G617">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-686-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">686</p>
+                                <div class="chemical inconel-chemical" id="G686">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-690-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">690</p>
+                                <div class="chemical inconel-chemical" id="G690">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-693-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">693</p>
+                                <div class="chemical inconel-chemical" id="G693">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-706-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">706</p>
+                                <div class="chemical inconel-chemical" id="G706">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-725-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">725</p>
+                                <div class="chemical inconel-chemical" id="G725">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-X-750-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">X-750</p>
+                                <div class="chemical inconel-chemical" id="GX-750">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="inconel-783-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">783</p>
+                                <div class="chemical inconel-chemical" id="G783">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <div class="gradebar"></div>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe22">
+                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                                <h3>INCOLOY</h3>
+                            </a>
+                            <a class="gradebar" href="incoloy-800-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">800</p>
+                                <div class="chemical incoloy-chemical" id="G800">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-800H-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">800H</p>
+                                <div class="chemical incoloy-chemical" id="G800H">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-800HT-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">800HT</p>
+                                <div class="chemical incoloy-chemical" id="G800HT">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-890-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">890</p>
+                                <div class="chemical incoloy-chemical" id="G890">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-903-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">903</p>
+                                <div class="chemical incoloy-chemical" id="G903">
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-909-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">909</p>
+                                <div class="chemical incoloy-chemical" id="G909">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-926-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">926</p>
+                                <div class="chemical incoloy-chemical" id="G926">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-020-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">020</p>
+                                <div class="chemical incoloy-chemical" id="G020">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-028-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">028</p>
+                                <div class="chemical incoloy-chemical" id="G028">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-DS-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">DS</p>
+                                <div class="chemical incoloy-chemical" id="GDS">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-330-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">330</p>
+                                <div class="chemical incoloy-chemical" id="G330">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-25-6HN-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">25-6HN</p>
+                                <div class="chemical incoloy-chemical" id="G25-6HN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="incoloy-27-7MO-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">27-7MO</p>
+                                <div class="chemical incoloy-chemical" id="G27-7MO">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="N"><p class="chemeicalp">N</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <div class="gradebar"></div>
+                        </div>
+                        <div class="gradeframe1" id="gradeframe33">
+                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                                <h3>HASTELLOY</h3>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">B</p>
+                                <div class="chemical hastelloy-chemical" id="GB">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">B-2</p>
+                                <div class="chemical hastelloy-chemical" id="GB-2">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C</p>
+                                <div class="chemical hastelloy-chemical" id="GC">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-4</p>
+                                <div class="chemical hastelloy-chemical" id="GC-4">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Ti"><p class="chemeicalp">Ti</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-22HS-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-22HS</p>
+                                <div class="chemical hastelloy-chemical" id="GC-22HS">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">C-2000</p>
+                                <div class="chemical hastelloy-chemical" id="GC-2000">
+                                    <div class="S"></div>
+                                    <div class="Si"></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-3</p>
+                                <div class="chemical hastelloy-chemical" id="GG-3">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-30</p>
+                                <div class="chemical hastelloy-chemical" id="GG-30">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Cu"><p class="chemeicalp">Cu</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"></div>
+                                    <div class="Ta"></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">G-35</p>
+                                <div class="chemical hastelloy-chemical" id="GG-35">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="P"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-N-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">N</p>
+                                <div class="chemical hastelloy-chemical" id="GN">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"></div>
+                                    <div class="Ti"></div>
+                                    <div class="Cu"></div>
+                                    <div class="Co"></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-S-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">S</p>
+                                <div class="chemical hastelloy-chemical" id="GS">
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"></div>
+                                    <div class="Mn"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="La"></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-W-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">W</p>
+                                <div class="chemical hastelloy-chemical" id="GW">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="V"><p class="chemeicalp">V</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                            <a class="gradebar" href="hastelloy-X-nickel-alloy-hexagon-bar.php" target="_blank">
+                                <p class="gradename" itemprop="model">X</p>
+                                <div class="chemical hastelloy-chemical" id="GX">
+                                    <div class="S"></div>
+                                    <div class="Si"><p class="chemeicalp">Si</p></div>
+                                    <div class="C"><p class="chemeicalp">C</p></div>
+                                    <div class="Mn"><p class="chemeicalp">Mn</p></div>
+                                    <div class="P"></div>
+                                    <div class="B"></div>
+                                    <div class="Al"><p class="chemeicalp">Al</p></div>
+                                    <div class="Ti"></div>
+                                    <div class="Co"><p class="chemeicalp">Co</p></div>
+                                    <div class="Nb"><p class="chemeicalp">Nb</p></div>
+                                    <div class="W"><p class="chemeicalp">W</p></div>
+                                    <div class="Fe"><p class="chemeicalp">Fe</p></div>
+                                    <div class="Mo"><p class="chemeicalp">Mo</p></div>
+                                    <div class="Cr"><p class="chemeicalp">Cr</p></div>
+                                    <div class="Ni"><p class="chemeicalp">Ni</p></div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="process-formula-1">
+                <div id="manufacturing-process">
+                    <h2>Manufacturing Process of Nickel Alloy Hexagon Bar</h2>
+                    <div id="process-button">
+                        <div class="process-button">Hexagon Bar</div>
+                    </div>
+                    <div class="process-choose">
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making">
+                                <p>Steel Making</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/ingot-casting.svg" alt="Ingot Casting">
+                                <p>Ingot Casting</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/ingot.svg" alt="Ingot">
+                                <p>Ingot</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Heating">
+                                <p>Heating</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/hot-continuous-rolling.svg" alt="Hot Continuous Rolling">
+                                <p>Continuous Hot Rolling</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/square-billet.svg" alt="Square Billet">
+                                <p>Square Billet</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/heating.svg" alt="Heating">
+                                <p>Heating</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/hot-rolling.svg" alt="Hot Rolling">
+                                <p>Hot Rolling</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/hexagon-bar.svg" alt="Hexagon Bar">
+                                <p>Hexagon Bar</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/cooling.svg" alt="Cooling">
+                                <p>Cooling</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing">
+                                <p>Cold Drawing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening">
+                                <p>Straightening</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing">
+                                <p>Polishing</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <p>Inspection</p>
+                            </div>
+                        </div>
+                        <div class="process-pointer-2"></div>
+                        <div class="process-bar">
+                            <div>
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <p>Analytic</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking">
+                                <p>Marking</p>
+                            </div>
+                            <div class="process-pointer"></div>
+                            <div>
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping">
+                                <p>Packing & Shipping</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="drawingandformula">
+                    <h2>Drawing & Formula</h2>
+                    <img class="drawing" src="exomet/image/products/hexagonbardrawing.svg" alt="drawing of nickel alloy hexagon bar">
+                    <p class="formula"><b>Formula</b>: m = D (mm) × D (mm) × L (m) × ρ (g/cm³) × 0.866 ÷ 1000<br>D = Diameter between two adjacent side width, L = Length, ρ = Density</p>
+                </div>
+            </section>
+            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+                <h2><span>Technical Sheet</span></h2>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <caption>Tolerance</caption>
+                            <tr>
+                                <th colspan="4">Cold Drawn</th>
+                            </tr>
+                            <tr>
+                                <th rowspan="2" colspan="2">Specified Dimension, in. (mm)</th>
+                                <th colspan="2">Permissible Variations from Specified Size, in. (mm)</th>
+                            </tr>
+                            <tr>
+                                <th>Over</th>
+                                <th>Under</th>
+                            </tr>
+                            <tr>
+                                <td colspan="2">Over 1/2(12.70) to 1(25.40), incl</td>
+                                <td>0</td>
+                                <td>0.004(0.10)</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">Over 1(25.40) to 2(50.80), incl</td>
+                                <td>0</td>
+                                <td>0.006(0.15)</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">Over 2(50.80) to 3(76.20), incl</td>
+                                <td>0</td>
+                                <td>0.008(0.20)</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">Over 3(76.20)</td>
+                                <td>0</td>
+                                <td>0.010(0.25)</td>
+                            </tr>
+                            <tr>
+                                <th colspan="4">Hot Rolled</th>
+                            </tr>
+                            <tr>
+                                <th rowspan="2">Specified Sizes Measured Between Opposite Sides, in. (mm)</th>
+                                <th colspan="2">Permissible Variations from Specified Size, in. (mm)</th>
+                                <th rowspan="2">Maximum Difference in 3 Measurements for Hexagons, in. (mm)</th>
+                            </tr>
+                            <tr>
+                                <th>Over</th>
+                                <th>Under</th>
+                            </tr>
+                            <tr>
+                                <td>1/4(6.35) to 1/2(12.70), incl</td>
+                                <td>0.007(0.18)</td>
+                                <td>0.007(0.18)</td>
+                                <td>0.011(0.28)</td>
+                            </tr>
+                            <tr>
+                                <td>Over 1/2(12.70) to 1(25.40), incl</td>
+                                <td>0.010(0.25)</td>
+                                <td>0.010(0.25)</td>
+                                <td>0.015(0.38)</td>
+                            </tr>
+                            <tr>
+                                <td>Over 1(25.40) to 1 1/2(38.10), incl</td>
+                                <td>0.021(0.53)</td>
+                                <td>0.021(0.53)</td>
+                                <td>0.025(0.64)</td>
+                            </tr>
+                            <tr>
+                                <td>Over 1 1/2(38.10) to 2(50.80), incl</td>
+                                <td>1/32(0.79)</td>
+                                <td>1/32(0.79)</td>
+                                <td>1/32(0.79)</td>
+                            </tr>
+                            <tr>
+                                <td>Over 2(50.80) to 2 1/2(63.50), incl</td>
+                                <td>3/64(1.19)</td>
+                                <td>3/64(1.19)</td>
+                                <td>3/64(1.19)</td>
+                            </tr>
+                            <tr>
+                                <td>Over 2 1/2(63.50) to 3 1/2(88.90), incl</td>
+                                <td>1/16(1.59)</td>
+                                <td>1/16(1.59)</td>
+                                <td>1/16(1.59)</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="table-container2">
+                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <caption>Delivery State</caption>
+                            <tr>
+                                <th>Delivery State Choice</th>
+                                <th>Surface Condition</th>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Hot Rolled</td>
+                                <td>Pickled</td>
+                            </tr>
+                            <tr>
+                                <td>Sand Blasted</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="2">Cold Drawn</td>
+                                <td>Polished</td>
+                            </tr>
+                            <tr>
+                                <td>Bright</td>
+                            </tr>
+                            <tr id="dnote">
+                                <td colspan="2">Note:<br>1.  If you require different deliver state than the above listed, kindly confirm with us.<br>2.  In case of any enquiry or order, please kindly let us know any extra requirement not indicated here.</td>
+                            </tr>
+                        </table>
+                    </div>
+                <div id="fold"><div>Unfold</div></div>
+                <div id="fold2"><div>Unfold</div></div>
+            </section>
+            <section id="package-faq-1">
+                <div id="packagelogistics">
+                    <div id="package">
+                        <h2>Package</h2>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                        <p>At EXOMET ALLOYS, our nickel alloy hexagon bar are packed tightly as per international standard to prevent any possible damage. By default we will use thick woven plastic bags to bundle several pieces together (always one bundle ≤1500KGs). However, for those tube pipes that are susceptible to dirt pollution, scraping, stress or man-handling damages, we suggest wooden case for protection. Please be kindly noted that wooden case can incur extra cost by its own, and at times can increase the freight, which is especially remarkable for air transportation. For enhanced user experience, we will pack as per your diverged requirements.</p>
+                    </div>
+                    <div id="logistics">
+                        <h2>Logistics</h2>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>       
+                        <p>Sea transportation is the most popular for most orders, hence regarded as the default transportation mode. Accordingly, quotation is thus made as per FOB, CFR, CIF etc.. For urgent demand, we can also offer as per air transportation.</p>             
+                    </div>
+                </div>
+                <div id="faq">                
+                    <h2>FAQ</h2>
+                    <div>
+                        <div>
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can you provide nickel alloy hexagon bar in round edge?</span></div>
+                            <p class="A long-text"><span class="A-text">Yes, we can produce round-edge nickel alloy hexagon bars according to your requirements.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">What is your minimum order quantity?</span></div>
+                            <p class="A short-text"><span class="A-text">Our minimum order quantity is 500kg. Larger quantity, lower price.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">How long is your delivery time?</span></div>
+                            <p class="A long-text"><span class="A-text">It is usually 45 days, but it is also affected by your specific requirements or order quantity.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can you provide samples?</span></div>
+                            <p class="A long-text"><span class="A-text">For small parts, we can provide free samples of regular sizes, but the shipping costs must be borne by you. For large samples, we will include it in the order amount. Please confirm with our sales department according to your specific requirements.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">Can I send an engineer to Mumbai, India?</span></div>
+                            <p class="A short-text"><span class="A-text">Of course. Welcome to our factory for on-site inspection.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div class="FAQ-fold-1">
+                            <div class="Q"><span class="Q-span">Q</span><span class="Q-text">How do you control product quality?</span></div>
+                            <p class="A long-text"><span class="A-text">From the selection of raw materials to packaging for transportation, each production process will be tested and evaluated. Only products that have passed all tests can be delivered for export.</span><span class="A-span">A</span></p>
+                        </div>
+                        <div id="FAQ-fold"></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/products-all.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a7284ba5b85f',t:'MTc3NjY5MzM5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

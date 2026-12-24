@@ -1,0 +1,360 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+        
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Inconel Alloy 617 Plate Manufacturer / Supplier in Mumbai, India</title>
+    	<meta name="keywords" content="plate, Inconel Alloy 617">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel617 plate for your choice.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Inconel Alloy 617 Plate in Mumbai, India">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-617-nickel-alloy-plate.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel617 plate for your choice.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-plate.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <style type="text/css">
+            :root{
+                --drawing1: url("exomet/image/products/drawing/platedrawing1.svg");
+                --drawing2: url("exomet/image/products/drawing/platedrawing2.svg");
+                --process1: url("exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("exomet/image/products/process2/plateprocesssolution2.svg");            }
+        </style>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+        <main class="process-page" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page" class="drawing-page">
+                <div id="main-text">
+                    <h1 itemprop="name" class="Inconel-color"><span id="big-h">Inconel Alloy 617</span> <span id="small-h">(UNS N06617 / W.Nr. 2.4663a)</span><span id="normal-h">Plate</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
+                        <li>
+                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        </li>
+                        <li>
+                            <a href="inconel-617-nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Inconel Alloy 617 Sheets</b></a>
+                        </li>
+                        <li>Plate</li>
+                    </ol>
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 617 plate by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div> 
+                </div>
+                <div id="main-advantage">                    
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                        <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                        <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <p class="main-advantage-text">Complete <br>Solution Treatment</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/laser.svg" alt="Laser Cutting">
+                        <p class="main-advantage-text">Laser / Water Jet <br>Cutting Available</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 617 Plate">
+                        <p class="main-advantage-text">Resistance to Various <br>Corrosive Environments</p>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/index/Nickel-Alloy-Sheets.png?v=2026" alt="Mumbai, India — Inconel 617 plate supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/plate/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 617 plate manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/plate/main-photo-3.jpg?v=2026" alt="Inconel 617 plate stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/plate/main-photo-4.jpg?v=2026" alt="Inconel 617 plate from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/ai/sheets_plate.jpg?v=2026" alt="Get factory price for sale from Inconel 617 plate manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/plate/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 617 plate supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 617 plate manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/plate/main-photo-small-3.jpg?v=2026" alt="Inconel 617 plate stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/plate/main-photo-small-4.jpg?v=2026" alt="Inconel 617 plate from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/plate/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 617 plate manufacturer EXOMET ALLOYS">
+                </div>
+            </section>
+            <section id="intro-page" class="drawing-page">
+                <h2 class="spec-h"><span>Inconel 617 Plate Supplier</span></h2>
+                <p>Inconel 617 is a superalloy. It has excellent corrosion resistance and high temperature stability. It is an alloy composed of nickel, chromium, cobalt, molybdenum and other elements. Inconel 617 plate is a form of this alloy. It is often used in the manufacture of components and equipment at high temperatures, such as furnace shells, catalyst reactors, gas turbine impellers, etc.<br>As a professional nickel alloy supplier, our Inconel 617 plate meets various requirements specified in the ASTM B168 standard. This includes chemical composition, mechanical properties, straightness, flatness, etc. In addition, the material meets other requirements such as non-destructive testing and chemical analysis testing. At EXOMET ALLOYS, you can be 100% assured of the quality of the materials.</p>            </section>
+            <section id="drawing-page"></section>
+            <section id="grades-page" class="drawing-page">
+                <h2 class="spec-h"><span>Chemical Composition of Inconel 617</span></h2>
+                <div class="chemicalc" id="G617">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+                <p class="detail-ps">*Chemical Composition According to ASTM B168</p><p class="middle-text detail-ex Inconel-color">According to ASTM B168 standard, Inconel 617 plate should meet strict chemical composition. These elements provide excellent oxidation and corrosion resistance. At the same time, with the help of cobalt and molybdenum, Inconel 617 can maintain its strength and ductility at high temperatures.</p>            </section>
+            <section id="dimension-page" class="drawing-page">
+                <h2 class="spec-h"><span>Customized Dimensions</span></h2>
+                <div id="dimension-page-2" class="Inconel-color">
+                    <div>
+                        <div class="dimension-name">Thickness (THK)</div>
+                        <div class="dimension-number">2.5<span>~</span>100</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Width (A)</div>
+                        <div class="dimension-number">0.05<span>~</span>2.0</div>
+                        <div class="dimension-unit">m</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Length (L)</div>
+                        <div class="dimension-number">0.1<span>~</span>6.0</div>
+                        <div class="dimension-unit">m</div>
+                    </div>
+                    <p class="detail-ex Inconel-color">Tolerance according to ASTM B906</p>
+                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                </div>
+            </section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 617 Plate</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B168</div><div>ASME SB 168</div><div>SAE AMS 5888</div><div>SAE AMS 5889</div><div>VdTÜV 485</div><div>ISO 6208</div><div>DIN 17750</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 617 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+                <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
+                <div id="gallery-page-2">
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/1.jpg?v=2026" alt="Inconel 617 disk">
+                        <img src="exomet/image/products/plate/gallery/2.jpg?v=2026" alt="Inconel 617 plate cut">
+                        <img src="exomet/image/products/plate/gallery/3.jpg?v=2026" alt="Inconel 617 plate flattening">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/4.jpg?v=2026" alt="Inconel 617 plate surface">
+                        <img src="exomet/image/products/plate/gallery/5.jpg?v=2026" alt="Inconel 617 plate sand blasting">
+                        <img src="exomet/image/products/plate/gallery/6.jpg?v=2026" alt="Inconel 617 plate package">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/7.jpg?v=2026" alt="Inconel 617 plate size inspection">
+                        <img src="exomet/image/products/plate/gallery/8.jpg?v=2026" alt="Inconel 617 plate cut">
+                        <img src="exomet/image/products/plate/gallery/9.jpg?v=2026" alt="Inconel 617 plate edge">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/10.jpg?v=2026" alt="Inconel 617 plate inspection">
+                        <img src="exomet/image/products/plate/gallery/11.jpg?v=2026" alt="Inconel 617 plate pickled">
+                        <img src="exomet/image/products/plate/gallery/12.jpg?v=2026" alt="Inconel 617 plate pickled">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/13.jpg?v=2026" alt="Inconel 617 plate shipping">
+                        <img src="exomet/image/products/plate/gallery/14.jpg?v=2026" alt="Inconel 617 plate in stock">
+                        <img src="exomet/image/products/plate/gallery/15.jpg?v=2026" alt="Inconel 617 plate packed on the pallet">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/16.jpg?v=2026" alt="Inconel 617 plate packed">
+                        <img src="exomet/image/products/plate/gallery/17.jpg?v=2026" alt="Inconel 617 plate thickness inspection">
+                        <img src="exomet/image/products/plate/gallery/18.jpg?v=2026" alt="Inconel 617 plate surface">
+                    </div>
+                    <div class="gallery-1">
+                        <img src="exomet/image/products/plate/gallery/19.jpg?v=2026" alt="Inconel 617 plate cut">
+                        <img src="exomet/image/products/plate/gallery/20.jpg?v=2026" alt="Inconel 617 plate in stock">
+                        <img src="exomet/image/products/plate/gallery/21.jpg?v=2026" alt="Inconel 617 plate processing">
+                    </div>
+                </div>
+            </section>
+            <section id="process-page"></section>
+            <section id="surface-page" class="process-page">
+                <h2 class="spec-h"><span>Surface</span></h2>
+                <div id="surface-page-2" class="Inconel-color">
+                    <div>
+                        <img src="exomet/image/products/surface/platesno1.jpg?v=2026" alt="Photo of Plate with No.1 Surface">
+                        <div>No.1 Surface</div>
+                    </div>
+                </div>
+            </section>
+            <section id="data-sheet" class="process-page">
+                <h2 class="spec-h"><span>Data Sheet</span></h2>
+                <div id="p-p">
+                    <h3>Physical Properties</h3>
+                    <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                                                <tr>
+                            <th rowspan="2" colspan="2">Density</th>
+                            <td>g/cm<span class="up-word">3</span></td>
+                            <td>8.36</td>
+                        </tr>
+                        <tr>
+                            <td>lb/in.<span class="up-word">3</span></td>
+                            <td>0.302</td>
+                        </tr>
+                        <tr><th rowspan="2" colspan="2">Melting Range</th><td>°F</td><td>2430 - 2510</td></tr><tr><td>°C</td><td>1332 - 1380</td></tr>                    </table>
+                </div>
+                <div id="m-p"><h3>Mechanical Properties</h3><table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table"><tr><th rowspan="2" class="condition-size">Condition & Size</th><th>Tensile Strength</th><th>Yield Strength<br>(0.2% Offset)</th><th>Elongation</th><th>Reduction of Area</th><th>Hardness</th></tr><tr><th>MPa, min</th><th>MPa, min</th><th>%, min</th><th>%, min</th><th>Rockwell B</th></tr><tr><td>Annealed</td><td>655</td><td>240</td><td>35</td><td>...</td><td>...</td></tr></table></div><p class="detail-ps">*Mechanical Properties According to ASTM B168</p>            </section>
+            <section id="other-page" class="process-page">
+                <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
+                <div id="other-container">
+                    <div id="package-div">
+                        <h3>Package</h3>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper">
+                            </div>
+                            <p class="packagep">Brown Paper</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet">
+                            </div>
+                            <p class="packagep">Wooden Pallet</p>
+                        </div>
+                    </div>
+                    <div id="logistics-div">
+                        <h3>Logistics</h3>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>
+                    </div>
+                    <div id="price-term-div">
+                        <h3>Price Term</h3>
+                        <div>
+                            <div>FOB</div>
+                            <div>FCA</div>
+                            <div>FAS</div>                            
+                        </div>
+                        <div>
+                            <div>CFR</div>
+                            <div>CIF</div>
+                            <div>CPT</div>
+                            <div>CIP</div>                            
+                        </div>
+                        <div>                            
+                            <div>DDU</div>
+                            <div>DDP</div>
+                            <div>DAF</div>
+                            <div>DES</div>
+                            <div>DEQ</div>
+                        </div>
+                        <div>
+                            <div>EXW</div>                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contactbutton-2">
+                <div class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 617 plate by press the button">
+                    <p>Request Technical Quote</p>
+                </div>                
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/detail/products-detail.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b5cdd9980b23',t:'MTc3NjY5Mzk5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>

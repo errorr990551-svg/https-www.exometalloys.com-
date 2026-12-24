@@ -1,0 +1,321 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE HTML>
+<HTML lang="en">
+        
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Monel Alloy K-500 Sqaure Bar Manufacturer / Supplier in Mumbai, India</title>
+    	<meta name="keywords" content="square bar, Monel Alloy K-500">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective MonelK-500 square bar.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Monel Alloy K-500 Sqaure Bar in Mumbai, India">
+        <meta property="og:type" content="Products">
+        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/monel-K-500-nickel-alloy-square-bar.html">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective MonelK-500 square bar.">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link rel="Bookmark" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-square-bar.css"/>
+        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <style type="text/css">
+            :root{
+                --drawing1: url("exomet/image/products/drawing/squarebardrawing1.svg");
+                --drawing2: url("exomet/image/products/drawing/squarebardrawing2.svg");
+                --process1: url("exomet/image/products/process2/squarebarprocessaging1.svg");--process2: url("exomet/image/products/process2/squarebarprocessaging2.svg");            }
+        </style>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+        <main class="process-page" itemscope itemtype="https://schema.org/Product">
+
+
+
+            <section id="main-page" class="drawing-page">
+                <div id="main-text">
+                    <h1 itemprop="name" class="Monel-color"><span id="big-h">Monel Alloy K-500</span> <span id="small-h">(UNS N05500 / W.Nr. 2.4375)</span><span id="normal-h">Square Bar</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
+                        <li>
+                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        </li>
+                        <li>
+                            <a href="monel-K-500-nickel-alloy-bars.php" itemprop="brand" itemprop="manufacturer"><b>Monel Alloy K-500 Bars</b></a>
+                        </li>
+                        <li>Square Bar</li>
+                    </ol>
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Monel alloy K-500 square bar by press the button">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div> 
+                </div>
+                <div id="main-advantage">
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                        <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                        <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <p class="main-advantage-text">Complete <br>Aging Treatment</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/finish.svg" alt="Different Finish">
+                        <p class="main-advantage-text">Different Finish <br>to be Customized</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Monel K-500 Round Bar & Rod">
+                        <p class="main-advantage-text">Corrosion Resistance & <br>High Strength</p>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/square-bar/img4.webp?v=2026" alt="Mumbai, India — Monel K-500 square bar supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/square-bar/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Monel K-500 square bar manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/square-bar/img8.jpg?v=2026" alt="Monel K-500 square bar stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/square-bar/img7.jpg?v=2026" alt="Monel K-500 square bar from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/square-bar/img6.webp?v=2026" alt="Get factory price for sale from Monel K-500 square bar manufacturer EXOMET ALLOYS">
+                </div>
+                <div id="main-photo-2">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/square-bar/img4.webp?v=2026" alt="Mumbai, India — Monel K-500 square bar supplier">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/square-bar/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Monel K-500 square bar manufacturer">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/square-bar/main-photo-small-3.jpg?v=2026" alt="Monel K-500 square bar stock in Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/square-bar/main-photo-small-4.jpg?v=2026" alt="Monel K-500 square bar from big mill Mumbai, India">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/square-bar/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Monel K-500 square bar manufacturer EXOMET ALLOYS">
+                </div>
+            </section>
+            <section id="intro-page" class="drawing-page">
+                <h2 class="spec-h"><span>Monel K-500 Square Bar Supplier</span></h2>
+                <p itemprop="description">As a EXOMET ALLOYS leading <span itemprop="material">Monel</span> materials supplier, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures Cost-effective Monel K-500 square bar.</p><p itemprop="description">MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p itemprop="description">Monel K-500 square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Monel K-500 square bars can be hot-rolled from Monel K-500 billet or cold-drawn from Monel K-500 round bar & rod. We provide Monel K-500 square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
+            <section id="drawing-page"></section>
+            <section id="grades-page" class="drawing-page">
+                <h2 class="spec-h"><span>Chemical Composition of Monel K-500</span></h2>
+                <div class="chemicalc" id="GK-500">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+                <p class="detail-ps">*Chemical Composition According to ASTM B865</p>            </section>
+            <section id="dimension-page" class="drawing-page">
+                <h2 class="spec-h"><span>Customized Dimensions</span></h2>
+                <div id="dimension-page-3" class="Monel-color">
+                    <div>
+                        <div class="dimension-name">Side Width (A)</div>
+                        <div class="dimension-number-2">2<span> ~ </span>200</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <div>
+                        <div class="dimension-name">Length (L)</div>
+                        <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
+                        <div class="dimension-unit">m</div>
+                    </div>
+                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                </div>
+            </section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Square Bar</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B865</div><div>BS3075NA18</div><div>BS3076NA18</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>QQ-N-286</div><div>SAE AMS 4676</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><p class="detail-ps">*As a professional manufacturer, our default standard for Monel K-500 square bar is ASTM B865. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="surface-page" class="process-page">
+                <h2 class="spec-h"><span>Surface to be Customized</span></h2>
+                <div id="surface-page-2" class="Monel-color">
+                    <div>
+                        <img src="exomet/image/products/surface/squarebarpolished.jpg?v=2026" alt="Photo of polished square bar">
+                        <div>Polished Surface</div>
+                    </div>
+                    <div>
+                        <img src="exomet/image/products/surface/squarebarpickled.jpg?v=2026" alt="Photo of pickled square bar">
+                        <div>Pickled Surface</div>
+                    </div>
+                </div>
+            </section>
+            <section id="data-sheet" class="process-page">
+                <h2 class="spec-h"><span>Data Sheet</span></h2>
+                <div id="p-p">
+                    <h3>Physical Properties</h3>
+                    <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                                                <tr>
+                            <th rowspan="2" colspan="2">Density</th>
+                            <td>g/cm<span class="up-word">3</span></td>
+                            <td>8.44</td>
+                        </tr>
+                        <tr>
+                            <td>lb/in.<span class="up-word">3</span></td>
+                            <td>0.305</td>
+                        </tr>
+                        <tr><th rowspan="2" colspan="2">Melting Range</th><td>°F</td><td>2400 - 2460</td></tr><tr><td>°C</td><td>1315 - 1350</td></tr>                    </table>
+                </div>
+                <div id="m-p"><h3>Mechanical Properties</h3><table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table"><tr><th rowspan="2" class="condition-size">Condition & Size</th><th>Tensile Strength</th><th>Yield Strength<br>(0.2% Offset)</th><th>Elongation</th><th>Reduction of Area</th><th>Hardness</th></tr><tr><th>MPa, min</th><th>MPa, min</th><th>%, min</th><th>%, min</th><th>Rockwell C, min</th></tr><tr><td>Hot-worked and age-hardened / <br>All sizes</td><td>140 (965)</td><td>100 (690)</td><td>20.0</td><td>...</td><td>27</td></tr><tr><td>Annealed and age-hardened / <br>Up to 1 (25.4)</td><td>130 (895)</td><td>90 (620)</td><td>20.0</td><td>...</td><td>24</td></tr><tr><td>Annealed and age-hardened / <br>1 (25.4) and over</td><td>130 (895)</td><td>85 (585)</td><td>20.0</td><td>...</td><td>24</td></tr></table></div><p class="detail-ps">*Mechanical Properties According to ASTM B865</p>            </section>
+            <section id="solution-page" class="process-page">
+                <h2 class="spec-h"><span>Monel K-500 Applications</span></h2>
+                <div id="solution-container">                    
+                    <a href="marine.php"><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg"><h3>Marine</h3></a><a href="oil-gas.php"><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="welding-products.php"><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg"><h3>Welding Products</h3></a>                </div>
+            </section>
+            <section id="other-page" class="process-page">
+                <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
+                <div id="other-container">
+                    <div id="package-div">
+                        <h3>Package</h3>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                    </div>
+                    <div id="logistics-div">
+                        <h3>Logistics</h3>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>
+                    </div>
+                    <div id="price-term-div">
+                        <h3>Price Term</h3>
+                        <div>
+                            <div>FOB</div>
+                            <div>FCA</div>
+                            <div>FAS</div>                            
+                        </div>
+                        <div>
+                            <div>CFR</div>
+                            <div>CIF</div>
+                            <div>CPT</div>
+                            <div>CIP</div>                            
+                        </div>
+                        <div>                            
+                            <div>DDU</div>
+                            <div>DDP</div>
+                            <div>DAF</div>
+                            <div>DES</div>
+                            <div>DEQ</div>
+                        </div>
+                        <div>
+                            <div>EXW</div>                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contactbutton-2">
+                <div class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Monel alloy K-500 square bar by press the button">
+                    <p>Request Technical Quote</p>
+                </div>                
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com">
+</aside>
+
+
+
+
+
+
+
+        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <script src="exomet/products/detail/products-detail.js"></script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b32e2e820b23',t:'MTc3NjY5Mzg4NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+</HTML>
