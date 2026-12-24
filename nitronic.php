@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Nitronic, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nitronic Alloy Products.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nitronic -- Technical Overview & Data Sheet">
         <meta property="og:type" content="website">
@@ -21,15 +21,15 @@
         <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nitronic Alloy Products.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=752224e6"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --color: #948989;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Nitronic", "item": "https://www.exometalloys.com/nitronic.php"}]}</script>
     </head>
 
@@ -119,8 +119,8 @@
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-pipes.php">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="nickel alloy seamless pipe & tube">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026">
+                                    <img src="exomet/image/gallery/gallery-1.webp?v=2026" alt="nickel alloy seamless pipe & tube">
                                 </picture>
                                 <p><span>Nitronic</span> <br>Pipes</p>
                                 <div>Learn More</div>
@@ -132,23 +132,23 @@
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-seamless-pipe-tube.php">
-                                    <img alt="nitronic seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg">
+                                    <img alt="nitronic seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg" loading="lazy">
                                     <p>Seamless Pipe & Tube</p>
                                 </a>
                                 <a href="nickel-alloy-welded-pipe-tube.php">
-                                    <img alt="nitronic welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg">
+                                    <img alt="nitronic welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg" loading="lazy">
                                     <p>Welded Pipe & Tube</p>
                                 </a>
                                 <a href="nickel-alloy-capillary-tube.php">
-                                    <img alt="nitronic capillary tube" src="exomet/image/logos/capillarytubelogo.svg">
+                                    <img alt="nitronic capillary tube" src="exomet/image/logos/capillarytubelogo.svg" loading="lazy">
                                     <p>Capillary Tube</p>
                                 </a>
                                 <a href="nickel-alloy-coil-tube.php">
-                                    <img alt="nitronic coil tube" src="exomet/image/logos/coiltubelogo.svg">
+                                    <img alt="nitronic coil tube" src="exomet/image/logos/coiltubelogo.svg" loading="lazy">
                                     <p>Coil Tube</p>
                                 </a>
                                 <a href="nickel-alloy-thick-walled-pipe.php">
-                                    <img alt="nitronic thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg">
+                                    <img alt="nitronic thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg" loading="lazy">
                                     <p>Thick-walled Pipe</p>
                                 </a>
                             </div>
@@ -156,24 +156,24 @@
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-fittings.php">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="nickel alloy elbow">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026">
+                                    <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="nickel alloy elbow" loading="lazy">
                                 </picture>
                                 <p><span>Nitronic</span> <br>Fittings</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by press the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by press the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-elbow.php">
-                                    <img alt="nitronic elbow" src="exomet/image/logos/elbowlogo.svg">
+                                    <img alt="nitronic elbow" src="exomet/image/logos/elbowlogo.svg" loading="lazy">
                                     <p>Elbow</p>
                                 </a>
                                 <a href="nickel-alloy-flange.php">
-                                    <img alt="nitronic flange" src="exomet/image/logos/flangelogo.svg">
+                                    <img alt="nitronic flange" src="exomet/image/logos/flangelogo.svg" loading="lazy">
                                     <p>Flange</p>
                                 </a>
                                 <a href="nickel-alloy-reducer.php">
@@ -193,8 +193,8 @@
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-bars.php">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026">
+                                    <img src="exomet/image/gallery/gallery-3.webp?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                                 </picture>
                                 <p><span>Nitronic</span> <br>Bars</p>
                                 <div>Learn More</div>
@@ -226,8 +226,8 @@
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-sheets.php">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026">
+                                    <img src="exomet/image/gallery/gallery-4.webp?v=2026" alt="nickel alloy sheet" loading="lazy">
                                 </picture>
                                 <p><span>Nitronic</span> <br>Sheets</p>
                                 <div>Learn More</div>
@@ -259,8 +259,8 @@
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-wires.php">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026">
+                                    <img src="exomet/image/gallery/gallery-5.webp?v=2026" alt="nickel alloy wire" loading="lazy">
                                 </picture>
                                 <p><span>Nitronic</span> <br>Wires</p>
                                 <div>Learn More</div>
@@ -339,8 +339,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js?v=19aa057b"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

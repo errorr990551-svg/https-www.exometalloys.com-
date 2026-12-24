@@ -12,8 +12,8 @@ $exSettings = ExometDB::getSettings();
         <link rel="canonical" href="https://www.exometalloys.com/about-us.php">
   <meta name="description" content="Learn about EXOMET ALLOYS, an independent nickel superalloy manufacturer and global exporter based in Mumbai, India." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=2026" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=01fc71ee" />
 </head>
 <body>
   <?php include __DIR__ . '/header.php'; ?>
@@ -31,7 +31,7 @@ $exSettings = ExometDB::getSettings();
   <section class="section">
     <div class="container split-feature">
       <div class="feature-visual">
-        <img src="exomet/image/ai/hero.jpg?v=2026" alt="EXOMET ALLOYS Superalloy Manufacturing" />
+        <img src="exomet/image/ai/hero.webp?v=2026" alt="EXOMET ALLOYS Superalloy Manufacturing" />
         <div class="feature-visual-caption">
           <div>
             <strong>Mumbai, India Export Hub</strong>

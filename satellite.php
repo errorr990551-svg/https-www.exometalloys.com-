@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Stellite, Cobalt Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Stellite Alloy Products.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Stellite Cobalt Alloy -- Technical Overview & Data Sheet">
         <meta property="og:type" content="website">
@@ -21,15 +21,15 @@
         <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Stellite Alloy Products.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css"/>
-        <link rel="stylesheet" href="exomet/chemical-stellite.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=752224e6"/>
+        <link rel="stylesheet" href="exomet/chemical-stellite.css?v=ba65b845"/>
         <style type="text/css">
             :root{
                 --color: #909570;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Satellite", "item": "https://www.exometalloys.com/satellite.php"}]}</script>
     </head>
 
@@ -264,8 +264,8 @@
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-1.jpg?v=2026">
-                                    <img src="exomet/image/grades/stellite-1.jpg?v=2026" alt="Stellite Raw Materials">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-1.webp?v=2026">
+                                    <img src="exomet/image/grades/stellite-1.webp?v=2026" alt="Stellite Raw Materials">
                                 </picture>
                                 <p><span>Satellite</span> <br>Raw Materials</p>
                                 <ul>
@@ -283,8 +283,8 @@
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-2.jpg?v=2026">
-                                    <img src="exomet/image/grades/stellite-2.jpg?v=2026" alt="Stellite Customized Products">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-2.webp?v=2026">
+                                    <img src="exomet/image/grades/stellite-2.webp?v=2026" alt="Stellite Customized Products" loading="lazy">
                                 </picture>
                                 <p><span>Satellite</span> <br>Customized Products</p>
                                 <ul>
@@ -295,15 +295,15 @@
                                 </ul>
                             </div>
                             <div class="contactbutton click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button" loading="lazy">
                                 <p>Get a Free Quote Now</p>
                             </div>
                         </div>
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
                                 <picture itemprop="image">
-                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-3.jpg?v=2026">
-                                    <img src="exomet/image/grades/stellite-3.jpg?v=2026" alt="Stellite Welding Products">
+                                    <source media="(max-width: 600px)" srcset="exomet/image/grades/stellite-small-3.webp?v=2026">
+                                    <img src="exomet/image/grades/stellite-3.webp?v=2026" alt="Stellite Welding Products" loading="lazy">
                                 </picture>
                                 <p><span>Satellite</span> <br>Welding Products</p>
                                 <ul>
@@ -314,7 +314,7 @@
                                 </ul>
                             </div>
                             <div class="contactbutton click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button" loading="lazy">
                                 <p>Get a Free Quote Now</p>
                             </div>
                         </div>
@@ -327,7 +327,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -350,9 +350,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -368,8 +368,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js?v=19aa057b"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

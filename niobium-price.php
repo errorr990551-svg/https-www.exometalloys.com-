@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Niobium Price">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here you can see the latest niobium prices and trends in niobium prices, the comparison of niobium prices and the distribution of niobium prices.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Niobium Price--EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <meta property="og:description" content="Here you can see the latest niobium prices and trends in niobium prices, the comparison of niobium prices and the distribution of niobium prices.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/niobium-price.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/niobium-price.css?v=42e000a4"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
     </head>
 
 
@@ -112,7 +112,7 @@
         <ul id="floatinformation">
             <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
             <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -128,8 +128,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/niobium-price.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/niobium-price.js?v=92da5427"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

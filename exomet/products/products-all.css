@@ -922,7 +922,7 @@
 	    padding: 4vw 0;
 		position: relative;
 		background-color: #333;
-		background-image: url(../image/products/process.jpg);
+		background-image: url(../image/products/process.webp);
 	    background-size: cover;
 	    background-attachment: fixed;
 		overflow: hidden;
@@ -1131,7 +1131,7 @@
 	}
 	#technical-sheet-1{
 		background-color: #333;
-		background-image: url(../image/products/technical-sheet.jpg);
+		background-image: url(../image/products/technical-sheet.webp);
 		background-size: cover;
 		background-repeat: no-repeat;
 		background-attachment: fixed;
@@ -2250,7 +2250,7 @@
 		width: 100vw;
 		overflow: hidden;
 	    transition: all 1s;
-		background-image: url(../image/products/process-mobile.jpg);
+		background-image: url(../image/products/process-mobile.webp);
 	    background-size: cover;
 	    background-color: #333;
 	}
@@ -2480,7 +2480,7 @@
 		left: 0;
 		bottom: 0;
 		background-color: #333;
-		background-image: url(../image/products/technical-sheet-mobile.jpg);
+		background-image: url(../image/products/technical-sheet-mobile.webp);
 	    background-size: cover;
 	}
 	#technical-sheet-1 > h2{

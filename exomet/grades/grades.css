@@ -140,14 +140,14 @@
 		background-size: 38vh;
 	}
 	body::before{
-		background-image: url(../image/grades/grades.jpg);
+		background-image: url(../image/grades/grades.webp);
 		left: 0;
 		background-position: center left;
 		animation: move-left 1s backwards;
 		animation-delay: .1s;
 	}
 	body::after{
-		background-image: url(../image/grades/grades2.jpg);
+		background-image: url(../image/grades/grades2.webp);
 		right: 0;
 		background-position: center right;
 		animation: move-right 1s backwards;
@@ -876,7 +876,7 @@
 	}
 	#data-sheet{
 		background-color: white;
-		background-image: url(../image/products/technical-sheet.jpg);
+		background-image: url(../image/products/technical-sheet.webp);
 		background-size: cover;
 		background-repeat: no-repeat;
 		background-attachment: fixed;
@@ -2034,7 +2034,7 @@
 		content: "";
 		width: 100vw;
 		height: 100vh;
-		background-image: url(../image/products/technical-sheet.jpg);
+		background-image: url(../image/products/technical-sheet.webp);
 		background-size: cover;
 		background-repeat: no-repeat;
 		position: fixed;
@@ -2059,7 +2059,7 @@
 		background-size: 50vw;
 	}
 	#main-page::before{
-		background-image: url(../image/grades/grades-mobile.jpg);
+		background-image: url(../image/grades/grades-mobile.webp);
 		left: 0;
 		width: 35vw;
 		height: 90vw;
@@ -2070,7 +2070,7 @@
 		z-index: 1;
 	}
 	#main-page::after{
-		background-image: url(../image/grades/grades2-mobile.jpg);
+		background-image: url(../image/grades/grades2-mobile.webp);
 		right: 0;
 		width: 35vw;
 		height: 90vw;

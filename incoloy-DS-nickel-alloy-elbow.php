@@ -11,7 +11,7 @@
     	<meta name="keywords" content="elbow, Incoloy Alloy DS">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures IncoloyDS elbow to match the pipes & tubes.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy DS Elbow in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,16 +21,16 @@
         <meta property="og:description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures IncoloyDS elbow to match the pipes & tubes.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/elbowdrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/elbowdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/elbowprocess1.svg");--process2: url("/exomet/image/products/process2/elbowprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy Alloy DS Fittings", "item": "https://www.exometalloys.com/incoloy-DS-nickel-alloy-fittings.php"}, {"@type": "ListItem", "position": 3, "name": "Elbow", "item": "https://www.exometalloys.com/incoloy-DS-nickel-alloy-elbow.php"}]}</script>
     </head>
 
@@ -87,35 +87,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/drawing.svg" alt="Drawings for Free">
+                        <img class="main-advantage-logo" src="exomet/image/products/drawing.svg" alt="Drawings for Free" loading="lazy">
                         <p class="main-advantage-text">Design / Modify <br>Drawings for Free</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy DS Elbow">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy DS Elbow" loading="lazy">
                         <p class="main-advantage-text">Good High-temp <br>Corrosion Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="Mumbai, India — Incoloy DS elbow supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/elbow/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy DS elbow manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/elbow/main-photo-3.jpg?v=2026" alt="Incoloy DS sand blasted elbow stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/elbow/main-photo-4.jpg?v=2026" alt="Incoloy DS elbow from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/elbow/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy DS elbow manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="Mumbai, India — Incoloy DS elbow supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/elbow/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Incoloy DS elbow manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/elbow/main-photo-3.webp?v=2026" alt="Incoloy DS sand blasted elbow stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/elbow/main-photo-4.webp?v=2026" alt="Incoloy DS elbow from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/elbow/main-photo-5.webp?v=2026" alt="Get factory price for sale from Incoloy DS elbow manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/elbow/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy DS elbow supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/elbow/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy DS elbow manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/elbow/main-photo-small-3.jpg?v=2026" alt="Incoloy DS sand blasted elbow stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/elbow/main-photo-small-4.jpg?v=2026" alt="Incoloy DS elbow from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/elbow/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy DS elbow manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy DS elbow supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/elbow/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Incoloy DS elbow manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/elbow/main-photo-small-3.webp?v=2026" alt="Incoloy DS sand blasted elbow stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/elbow/main-photo-small-4.webp?v=2026" alt="Incoloy DS elbow from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/elbow/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy DS elbow manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -174,39 +174,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/1.jpg?v=2026" alt="Incoloy DS elbow forming machine" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/2.jpg?v=2026" alt="Incoloy DS elbow mold" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/3.jpg?v=2026" alt="Incoloy DS elbow forming" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/1.webp?v=2026" alt="Incoloy DS elbow forming machine" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/2.webp?v=2026" alt="Incoloy DS elbow mold" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/3.webp?v=2026" alt="Incoloy DS elbow forming" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/4.jpg?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/5.jpg?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/6.jpg?v=2026" alt="Incoloy DS flanged elbow" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/4.webp?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/5.webp?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/6.webp?v=2026" alt="Incoloy DS flanged elbow" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/7.jpg?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/8.jpg?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/9.jpg?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/7.webp?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/8.webp?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/9.webp?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/10.jpg?v=2026" alt="Incoloy DS elbows" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/11.jpg?v=2026" alt="Incoloy DS elbow polished" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/12.jpg?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/10.webp?v=2026" alt="Incoloy DS elbows" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/11.webp?v=2026" alt="Incoloy DS elbow polished" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/12.webp?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/13.jpg?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/14.jpg?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/15.jpg?v=2026" alt="Incoloy DS elbow polished" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/13.webp?v=2026" alt="Incoloy DS elbow pickled" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/14.webp?v=2026" alt="Incoloy DS elbow sandblasted" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/15.webp?v=2026" alt="Incoloy DS elbow polished" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/16.jpg?v=2026" alt="Incoloy DS elbow packaging" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/17.jpg?v=2026" alt="Incoloy DS elbow packaging" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/18.jpg?v=2026" alt="Incoloy DS elbow in stock" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/16.webp?v=2026" alt="Incoloy DS elbow packaging" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/17.webp?v=2026" alt="Incoloy DS elbow packaging" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/18.webp?v=2026" alt="Incoloy DS elbow in stock" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/elbow/gallery/19.jpg?v=2026" alt="Incoloy DS elbow sand blasting" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/20.jpg?v=2026" alt="Incoloy DS elbow raw materials" loading="lazy">
-                        <img src="exomet/image/products/elbow/gallery/21.jpg?v=2026" alt="Incoloy DS elbow sand blasting" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/19.webp?v=2026" alt="Incoloy DS elbow sand blasting" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/20.webp?v=2026" alt="Incoloy DS elbow raw materials" loading="lazy">
+                        <img src="exomet/image/products/elbow/gallery/21.webp?v=2026" alt="Incoloy DS elbow sand blasting" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -215,11 +215,11 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/elbowpickled.jpg?v=2026" alt="Photo of Elbow with Pickled Surface" loading="lazy">
+                        <img src="exomet/image/products/surface/elbowpickled.webp?v=2026" alt="Photo of Elbow with Pickled Surface" loading="lazy">
                         <div>Pickled Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/elbowpolished.jpg?v=2026" alt="Photo of Elbow with Polished Surface" loading="lazy">
+                        <img src="exomet/image/products/surface/elbowpolished.webp?v=2026" alt="Photo of Elbow with Polished Surface" loading="lazy">
                         <div>Polished Surface</div>
                     </div>
                     <p class="detail-ps">*Custom satin sandblasting, bright annealing, and electropolishing finishes available on request</p>
@@ -365,8 +365,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

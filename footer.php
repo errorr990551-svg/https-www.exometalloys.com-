@@ -11,7 +11,7 @@ if (!isset($exSettings)) {
     <div class="ex-footer-grid">
       <div class="ex-footer-brand">
         <div style="display:inline-flex; align-items:center; background:#FFFFFF; padding:8px 14px; border-radius:10px;">
-          <img src="exomet/logo-full.png?v=2026" alt="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" style="height:36px; width:auto; display:block;" />
+          <img src="exomet/logo-full.webp" width="310" height="101" alt="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" style="height:36px; width:auto; display:block;" />
         </div>
         <p><?= ex_h($exSettings['footer_about'] ?? 'A global supplier of high-performance nickel, stainless, and specialty alloys for critical industrial applications.') ?></p>
       </div>
@@ -103,6 +103,8 @@ if (!isset($exSettings)) {
     </p>
   </div>
 </footer>
+
+<?php include __DIR__ . '/quote-popup.php'; ?>
 
 <!-- FLOATING WHATSAPP BUTTON (REPLACES LEGACY #float-form) -->
 <style>

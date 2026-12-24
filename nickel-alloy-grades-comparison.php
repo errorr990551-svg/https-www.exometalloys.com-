@@ -11,7 +11,7 @@
     	<meta name="keywords" content="EXOMET ALLOYS, Grades Comparison">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nickel Alloy Grades Comparison -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,10 +21,10 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/tools/nav.css"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="navcss" rel="stylesheet" href="exomet/chemical.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=be837c9a"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
     </head>
 
 
@@ -464,7 +464,7 @@
         <ul id="floatinformation">
             <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
             <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -480,8 +480,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/tools/comparison.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/tools/comparison.js?v=ff8eb153"></script>
 </body>
 
 </HTML>

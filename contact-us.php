@@ -12,8 +12,8 @@ $exSettings = ExometDB::getSettings();
         <link rel="canonical" href="https://www.exometalloys.com/contact-us.php">
   <meta name="description" content="Contact EXOMET ALLOYS in Mumbai, India for nickel superalloy quotes, technical data sheets, and global export inquiries." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=2026" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=01fc71ee" />
 </head>
 <body>
   <?php include __DIR__ . '/header.php'; ?>

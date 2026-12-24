@@ -11,7 +11,7 @@
     	<meta name="keywords" content="wire rod, Hastelloy Alloy C-22">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective HastelloyC-22 wire rod.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-22 Wire Rod in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,16 +21,16 @@
         <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective HastelloyC-22 wire rod.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/wireroddrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/wireroddrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wirerod1.svg");--process2: url("/exomet/image/products/process2/wirerod2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy Alloy C-22 Wires", "item": "https://www.exometalloys.com/hastelloy-C-22-nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Wire Rod", "item": "https://www.exometalloys.com/hastelloy-C-22-nickel-alloy-wire-rod.php"}]}</script>
     </head>
 
@@ -87,35 +87,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength">
+                        <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength" loading="lazy">
                         <p class="main-advantage-text">Customized Tensile <br>Strength as Required</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy C-22 Round Bar & Rod">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy C-22 Round Bar & Rod" loading="lazy">
                         <p class="main-advantage-text">Excellent Comprehensive <br>Corrosion Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/wire-rod/main-photo-1.jpg?v=2026" alt="Mumbai, India — Hastelloy C-22 wire rod supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/wire-rod/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy C-22 wire rod manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/wire-rod/main-photo-3.jpg?v=2026" alt="Hastelloy C-22 wire rod stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/wire-rod/main-photo-4.jpg?v=2026" alt="Hastelloy C-22 wire rod from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/wire-rod/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy C-22 wire rod manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" alt="Mumbai, India — Hastelloy C-22 wire rod supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/wire-rod/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy C-22 wire rod manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/wire-rod/main-photo-3.webp?v=2026" alt="Hastelloy C-22 wire rod stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/wire-rod/main-photo-4.webp?v=2026" alt="Hastelloy C-22 wire rod from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/wire-rod/main-photo-5.webp?v=2026" alt="Get factory price for sale from Hastelloy C-22 wire rod manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire-rod/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Hastelloy C-22 wire rod supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire-rod/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy C-22 wire rod manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire-rod/main-photo-small-3.jpg?v=2026" alt="Hastelloy C-22 wire rod stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire-rod/main-photo-small-4.jpg?v=2026" alt="Hastelloy C-22 wire rod from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire-rod/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy C-22 wire rod manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Hastelloy C-22 wire rod supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire-rod/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy C-22 wire rod manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire-rod/main-photo-small-3.webp?v=2026" alt="Hastelloy C-22 wire rod stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire-rod/main-photo-small-4.webp?v=2026" alt="Hastelloy C-22 wire rod from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire-rod/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Hastelloy C-22 wire rod manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -171,11 +171,11 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Hastelloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/wirerodpickled.jpg?v=2026" alt="Photo of pickled wire rod" loading="lazy">
+                        <img src="exomet/image/products/surface/wirerodpickled.webp?v=2026" alt="Photo of pickled wire rod" loading="lazy">
                         <div>Pickled Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/wirerodbright.jpg?v=2026" alt="Photo of bright wire rod" loading="lazy">
+                        <img src="exomet/image/products/surface/wirerodbright.webp?v=2026" alt="Photo of bright wire rod" loading="lazy">
                         <div>Bright Surface</div>
                     </div>
                 </div>
@@ -320,8 +320,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

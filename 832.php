@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Incoloy 832, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Incoloy 832 Products. INCOLOY® alloy 832 is a low cost stainless steel developed specifically for domestic and industrial sheathed heater applications.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 832 -- Technical Overview & Trustable Supplier / Manufacturer in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <meta property="og:description" content="INCOLOY® alloy 832 is a low cost stainless steel developed specifically for domestic and industrial sheathed heater applications.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=831390e3"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --width1: 65vw;
@@ -42,7 +42,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 832", "item": "https://www.exometalloys.com/832.php"}]}</script>
     </head>
 
@@ -110,8 +110,8 @@
                     <div class="products-detail-small">
                         <a href="incoloy-832-nickel-alloy-strip.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="nickel alloy strip">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.webp?v=2026" alt="nickel alloy strip">
                             </picture>
                             <p><span>Incoloy 832</span> <br>Strip</p>
                             <img class="logo-small" alt="incoloy 832 strip" src="exomet/image/logos/stripslogo.svg">
@@ -125,7 +125,7 @@
                     <h2 class="grade-h2"><span>Incoloy 832 Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
-                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy">
+                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy" loading="lazy">
                             <p class="type-text">Solid Solution <br>Strengthened Alloy</p>
                         </div>
                         <div class="matrix">
@@ -181,39 +181,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 832 pipe cap"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 832 welded pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 832 square bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Incoloy 832 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Incoloy 832 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Incoloy 832 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 832 coil tube"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 832 filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 832 thick-walled pipe"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Incoloy 832 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Incoloy 832 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Incoloy 832 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 832 welding electrode"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 832 flange"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 832 capillary tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Incoloy 832 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Incoloy 832 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Incoloy 832 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 832 seamless pipe" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 832 sheet" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 832 round bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Incoloy 832 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Incoloy 832 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Incoloy 832 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 832 elbow" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 832 wire" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 832 flat bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Incoloy 832 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Incoloy 832 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Incoloy 832 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 832 strip" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 832 plate" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 832 coil" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Incoloy 832 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Incoloy 832 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Incoloy 832 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 832 reducer" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 832 hexagon bar" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 832 tee" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Incoloy 832 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Incoloy 832 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Incoloy 832 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -241,7 +241,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Incoloy 832 Applications</span></h2>
                 <div id="solution-container-2">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="electrical-resistance.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy"><h3>Electrical Resistance</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="electrical-resistance.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.webp?v=2026"><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy"><h3>Electrical Resistance</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
@@ -685,8 +685,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=3f67dc34"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

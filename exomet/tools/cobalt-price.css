@@ -349,7 +349,7 @@
 		position: relative;
 		height: auto;
 		padding: 8vw 0;
-		background-image: url(../image/newsletter-4.jpg);
+		background-image: url(../image/newsletter-4.webp);
 		background-size: cover;
 		background-attachment: fixed;
 	}
@@ -968,7 +968,7 @@
 		position: relative;
 		height: auto;
 		padding: 20vw 0;
-		background-image: url(../image/newsletter-4.jpg);
+		background-image: url(../image/newsletter-4.webp);
 		background-size: cover;
 		background-position: center;
 		background-attachment: fixed;

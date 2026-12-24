@@ -1,7 +1,6 @@
 /* ==========================================================================
    EXOMET ALLOYS — Modern Homepage Stylesheet (2026 Redesign)
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap');
 
 :root {
   --bg-dark: #0B1120;
@@ -398,7 +397,7 @@ img {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('image/ai/hero.jpg') center/cover no-repeat;
+  background: url('image/ai/hero.webp') center/cover no-repeat;
   opacity: 0.42;
   transform: scale(1.02);
 }

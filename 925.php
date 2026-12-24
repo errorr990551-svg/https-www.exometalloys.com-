@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Incoloy 925, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Incoloy 925 Products. INCOLOY® alloy 925 (UNS N09925) is an agehardenable nickel-iron-chromium alloy with additions of molybdenum, copper, titanium and aluminum.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 925 (UNS N09925) -- Technical Overview & Trustable Supplier / Manufacturer in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <meta property="og:description" content="INCOLOY® alloy 925 (UNS N09925) is an agehardenable nickel-iron-chromium alloy with additions of molybdenum, copper, titanium and aluminum.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=831390e3"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --width1: 81vw;
@@ -38,7 +38,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 925", "item": "https://www.exometalloys.com/925.php"}]}</script>
     </head>
 
@@ -109,8 +109,8 @@
                     <div class="products-detail-small">
                         <a href="incoloy-925-nickel-alloy-seamless-pipe-tube.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="nickel alloy seamless pipe & tube">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/gallery/gallery-1.webp?v=2026" alt="nickel alloy seamless pipe & tube">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Seamless <br>Pipe & Tube</p>
                             <img class="logo-small" alt="incoloy 925 seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg">
@@ -118,44 +118,44 @@
                         </a>
                         <a href="incoloy-925-nickel-alloy-thick-walled-pipe.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/thick-walled-pipe/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="nickel alloy thick-walled pipe">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/thick-walled-pipe/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="nickel alloy thick-walled pipe" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Thick-walled <br>Pipe</p>
-                            <img class="logo-small" alt="incoloy 925 thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg">
+                            <img class="logo-small" alt="incoloy 925 thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-925-nickel-alloy-round-bar-rod.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/gallery/gallery-3.webp?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Round <br>Bar & Rod</p>
-                            <img class="logo-small" alt="incoloy 925 round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                            <img class="logo-small" alt="incoloy 925 round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-925-nickel-alloy-flat-bar.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/flat-bar/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/flat-bar/main-photo-1.jpg?v=2026" alt="nickel alloy flat bar">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" alt="nickel alloy flat bar" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Flat Bar</p>
-                            <img class="logo-small" alt="incoloy 925 flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                            <img class="logo-small" alt="incoloy 925 flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-925-nickel-alloy-sheet.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/gallery/gallery-4.webp?v=2026" alt="nickel alloy sheet" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Sheet</p>
-                            <img class="logo-small" alt="incoloy 925 sheet" src="exomet/image/logos/sheetslogo.svg">
+                            <img class="logo-small" alt="incoloy 925 sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-925-nickel-alloy-plate.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Plate</p>
                             <img class="logo-small" alt="incoloy 925 plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
@@ -163,8 +163,8 @@
                         </a>
                         <a href="incoloy-925-nickel-alloy-coil.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/coil/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/coil/main-photo-1.jpg?v=2026" alt="nickel alloy coil" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/coil/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/products/coil/main-photo-1.webp?v=2026" alt="nickel alloy coil" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Coil</p>
                             <img class="logo-small" alt="incoloy 925 coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
@@ -172,8 +172,8 @@
                         </a>
                         <a href="incoloy-925-nickel-alloy-strip.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="nickel alloy strip" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.webp?v=2026">
+                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.webp?v=2026" alt="nickel alloy strip" loading="lazy">
                             </picture>
                             <p><span>Incoloy 925</span> <br>Strip</p>
                             <img class="logo-small" alt="incoloy 925 strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
@@ -248,39 +248,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 925 pipe cap" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 925 welded pipe" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 925 square bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Incoloy 925 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Incoloy 925 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Incoloy 925 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 925 coil tube" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 925 filler metal" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 925 thick-walled pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Incoloy 925 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Incoloy 925 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Incoloy 925 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 925 welding electrode" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 925 flange" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 925 capillary tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Incoloy 925 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Incoloy 925 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Incoloy 925 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 925 seamless pipe" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 925 sheet" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 925 round bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Incoloy 925 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Incoloy 925 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Incoloy 925 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 925 elbow" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 925 wire" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 925 flat bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Incoloy 925 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Incoloy 925 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Incoloy 925 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 925 strip" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 925 plate" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 925 coil" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Incoloy 925 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Incoloy 925 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Incoloy 925 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 925 reducer" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 925 hexagon bar" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 925 tee" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Incoloy 925 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Incoloy 925 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Incoloy 925 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -401,7 +401,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Incoloy 925 Applications</span></h2>
                 <div id="solution-container-2">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
@@ -845,8 +845,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=3f67dc34"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

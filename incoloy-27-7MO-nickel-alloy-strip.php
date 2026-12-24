@@ -11,7 +11,7 @@
     	<meta name="keywords" content="strip, Incoloy Alloy 27-7MO">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of Incoloy27-7MO strip for your choice.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 27-7MO Strip in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,17 +21,17 @@
         <meta property="og:description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of Incoloy27-7MO strip for your choice.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-strip.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-strip.css?v=663eb027"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/stripdrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/stripdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/stripprocesssolution1.svg");--process2: url("/exomet/image/products/process2/stripprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy Alloy 27-7MO Sheets", "item": "https://www.exometalloys.com/incoloy-27-7MO-nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Strip", "item": "https://www.exometalloys.com/incoloy-27-7MO-nickel-alloy-strip.php"}]}</script>
     </head>
 
@@ -86,35 +86,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength">
+                        <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength" loading="lazy">
                         <p class="main-advantage-text">Customized Hardness <br>as Required</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy 27-7MO Seamless Pipe & Tube">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy 27-7MO Seamless Pipe & Tube" loading="lazy">
                         <p class="main-advantage-text">Good Strength & <br>Corrosion Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="Mumbai, India — Incoloy 27-7MO strip supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/strip/nickel-alloy-strip.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 27-7MO strip manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/strip/main-photo-3.jpg?v=2026" alt="Incoloy 27-7MO strip stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/strip/main-photo-4.jpg?v=2026" alt="Incoloy 27-7MO strip from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/strip/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 27-7MO strip manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/strip/main-photo-1.webp?v=2026" alt="Mumbai, India — Incoloy 27-7MO strip supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/strip/nickel-alloy-strip.webp?v=2026" alt="EXOMET ALLOYS Incoloy 27-7MO strip manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/strip/main-photo-3.webp?v=2026" alt="Incoloy 27-7MO strip stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/strip/main-photo-4.webp?v=2026" alt="Incoloy 27-7MO strip from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/strip/main-photo-5.webp?v=2026" alt="Get factory price for sale from Incoloy 27-7MO strip manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/strip/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy 27-7MO strip supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/strip/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 27-7MO strip manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/strip/main-photo-small-3.jpg?v=2026" alt="Incoloy 27-7MO strip stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/strip/main-photo-small-4.jpg?v=2026" alt="Incoloy 27-7MO strip from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/strip/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 27-7MO strip manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/strip/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy 27-7MO strip supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/strip/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Incoloy 27-7MO strip manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/strip/main-photo-small-3.webp?v=2026" alt="Incoloy 27-7MO strip stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/strip/main-photo-small-4.webp?v=2026" alt="Incoloy 27-7MO strip from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/strip/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy 27-7MO strip manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -174,39 +174,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/1.jpg?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/2.jpg?v=2026" alt="cold drawing for Incoloy 27-7MO strip package" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/3.jpg?v=2026" alt="Incoloy 27-7MO strip inner coil diameter inspection" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/1.webp?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/2.webp?v=2026" alt="cold drawing for Incoloy 27-7MO strip package" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/3.webp?v=2026" alt="Incoloy 27-7MO strip inner coil diameter inspection" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/4.jpg?v=2026" alt="Incoloy 27-7MO strip surface" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/5.jpg?v=2026" alt="Incoloy 27-7MO strip edge" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/6.jpg?v=2026" alt="Incoloy 27-7MO strip size inspection" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/4.webp?v=2026" alt="Incoloy 27-7MO strip surface" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/5.webp?v=2026" alt="Incoloy 27-7MO strip edge" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/6.webp?v=2026" alt="Incoloy 27-7MO strip size inspection" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/7.jpg?v=2026" alt="Incoloy 27-7MO strip on the machine" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/8.jpg?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/9.jpg?v=2026" alt="Incoloy 27-7MO strip bright" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/7.webp?v=2026" alt="Incoloy 27-7MO strip on the machine" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/8.webp?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/9.webp?v=2026" alt="Incoloy 27-7MO strip bright" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/10.jpg?v=2026" alt="Incoloy 27-7MO strip packing" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/11.jpg?v=2026" alt="Incoloy 27-7MO strip packed" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/12.jpg?v=2026" alt="Incoloy 27-7MO strip chemical analysis" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/10.webp?v=2026" alt="Incoloy 27-7MO strip packing" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/11.webp?v=2026" alt="Incoloy 27-7MO strip packed" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/12.webp?v=2026" alt="Incoloy 27-7MO strip chemical analysis" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/13.jpg?v=2026" alt="Incoloy 27-7MO strip surface" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/14.jpg?v=2026" alt="Incoloy 27-7MO strip in wooden case" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/15.jpg?v=2026" alt="Incoloy 27-7MO strip thickness inspection" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/13.webp?v=2026" alt="Incoloy 27-7MO strip surface" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/14.webp?v=2026" alt="Incoloy 27-7MO strip in wooden case" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/15.webp?v=2026" alt="Incoloy 27-7MO strip thickness inspection" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/16.jpg?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/17.jpg?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/18.jpg?v=2026" alt="Incoloy 27-7MO strip packed on the pallet" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/16.webp?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/17.webp?v=2026" alt="Incoloy 27-7MO strip" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/18.webp?v=2026" alt="Incoloy 27-7MO strip packed on the pallet" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/strip/gallery/19.jpg?v=2026" alt="Incoloy 27-7MO strip splitting" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/20.jpg?v=2026" alt="Incoloy 27-7MO strip splitting" loading="lazy">
-                        <img src="exomet/image/products/strip/gallery/21.jpg?v=2026" alt="Incoloy 27-7MO strip width inspection" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/19.webp?v=2026" alt="Incoloy 27-7MO strip splitting" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/20.webp?v=2026" alt="Incoloy 27-7MO strip splitting" loading="lazy">
+                        <img src="exomet/image/products/strip/gallery/21.webp?v=2026" alt="Incoloy 27-7MO strip width inspection" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -215,11 +215,11 @@
                 <h2 class="spec-h"><span>Edge to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/stripssquareedge.jpg?v=2026" alt="Photo of square edged strip" loading="lazy">
+                        <img src="exomet/image/products/surface/stripssquareedge.webp?v=2026" alt="Photo of square edged strip" loading="lazy">
                         <div>Square Edge</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/stripsroundedge.jpg?v=2026" alt="Photo of round edged strip" loading="lazy">
+                        <img src="exomet/image/products/surface/stripsroundedge.webp?v=2026" alt="Photo of round edged strip" loading="lazy">
                         <div>Round Edge</div>
                     </div>
                 </div>
@@ -365,8 +365,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

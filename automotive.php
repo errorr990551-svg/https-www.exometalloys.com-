@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Automotive, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="With the development of the automobile industry, more and more automobile production uses nickel alloys to improve the performance of automobiles. EXOMET ALLOYS produces high-performance nickel alloys to meet these needs.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hatselloy) Applications for Automotive">
         <meta property="og:type" content="website">
@@ -21,22 +21,22 @@
         <meta property="og:description" content="With the development of the automobile industry, more and more automobile production uses nickel alloys to improve the performance of automobiles. EXOMET ALLOYS produces high-performance nickel alloys to meet these needs.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/solutions/solutions-all.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/solutions/solutions-all.css?v=205f8292"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">    
             @media screen and (min-width: 600px) {
                 #main-div{
-                    background-image: url(/exomet/image/solutions/automotive.jpg?v=2026);
+                    background-image: url(/exomet/image/solutions/automotive.webp?v=2026);
                 }
             }
             @media screen and (max-width: 600px) {
                 #main-div{
-                    background-image: url(/exomet/image/solutions/automotive-mobile.jpg?v=2026);
+                    background-image: url(/exomet/image/solutions/automotive-mobile.webp?v=2026);
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "SOLUTIONS", "item": "https://www.exometalloys.com/solutions.php"}, {"@type": "ListItem", "position": 3, "name": "Automotive", "item": "https://www.exometalloys.com/automotive.php"}]}</script>
     </head>
 
@@ -66,16 +66,16 @@
                         <img src="exomet/image/logos/roundbarlogo.svg" alt="nickel alloy bars">
                     </div>
                     <div data-pro="Sheets">
-                        <img src="exomet/image/logos/sheetslogo.svg" alt="nickel alloy sheets">
+                        <img src="exomet/image/logos/sheetslogo.svg" alt="nickel alloy sheets" loading="lazy">
                     </div>
                     <div data-pro="Wires">
-                        <img src="exomet/image/logos/wireslogo.svg" alt="nickel alloy wires">
+                        <img src="exomet/image/logos/wireslogo.svg" alt="nickel alloy wires" loading="lazy">
                     </div>
                 </div>
                 <div id="title-page">
                     <h1>Nickel Alloy Applications for <br><span>Automotive</span></h1>
                     <div class="contactbutton click-event">
-                        <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" loading="lazy">
                         <p>Request Technical Quote</p>
                     </div>
                 </div>
@@ -86,7 +86,7 @@
                     <div id="hastelloy-btn">HASTELLOY</div>
                 </div>
                 <div id="title-more">
-                    <img src="exomet/image/solutions/automotive.svg" alt="click to learn more">
+                    <img src="exomet/image/solutions/automotive.svg" alt="click to learn more" loading="lazy">
                     <div>Learn More</div>
                 </div>
             </section>
@@ -108,7 +108,7 @@
                     <div class="grade-div-1">
                         <h2>MONEL Alloy for <br><span>Automotive</span></h2>
                         <div class="contactbutton click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" loading="lazy">
                             <p>Request Technical Quote</p>
                         </div>                        
                     </div>
@@ -131,7 +131,7 @@
                     <div class="grade-div-1">
                         <h2>INCONEL Alloy for <br><span>Automotive</span></h2>
                         <div class="contactbutton click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" loading="lazy">
                             <p>Request Technical Quote</p>
                         </div>                        
                     </div>
@@ -287,7 +287,7 @@
                     <div class="grade-div-1">
                         <h2>INCOLOY Alloy for <br><span>Automotive</span></h2>
                         <div class="contactbutton click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" loading="lazy">
                             <p>Request Technical Quote</p>
                         </div>                        
                     </div>
@@ -363,7 +363,7 @@
                     <div class="grade-div-1">
                         <h2>HASTELLOY Alloy for <br><span>Automotive</span></h2>
                         <div class="contactbutton click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" loading="lazy">
                             <p>Request Technical Quote</p>
                         </div>                        
                     </div>
@@ -436,7 +436,7 @@
                     <div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-pipes.php">
-                                <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="photo of nickel alloy pipes">
+                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" alt="photo of nickel alloy pipes" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Pipes</p>
                                 <div>Learn More</div>
                             </a>
@@ -470,7 +470,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-fittings.php">
-                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="photo of nickel alloy fittings" loading="lazy">
+                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="photo of nickel alloy fittings" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Fittings</p>
                                 <div>Learn More</div>
                             </a>
@@ -504,7 +504,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-bars.php">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="photo of nickel alloy bars" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" alt="photo of nickel alloy bars" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Bars</p>
                                 <div>Learn More</div>
                             </a>
@@ -534,7 +534,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-sheets.php">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Sheets</p>
                                 <div>Learn More</div>
                             </a>
@@ -564,7 +564,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-wires.php">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="photo of nickel alloy wires" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" alt="photo of nickel alloy wires" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Wires</p>
                                 <div>Learn More</div>
                             </a>
@@ -601,96 +601,96 @@
                     <div>
                         <a href="aerospace.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy">
                             <h3>Aerospace</h3>
                         </a>
                         <a href="automotive.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy">
                             <h3>Automotive</h3>
                         </a>
                         <a href="chemical-processing.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy">
                             <h3>Chemical Processing</h3>
                         </a>
                         <a href="electrical-resistance.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy">
                             <h3>Electrical Resistance</h3>
                         </a>
                         <a href="electric-telecom.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/electric-telecom-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/solutions/electric-telecom-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/electric-telecom-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/solutions/electric-telecom-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="electric-telecom logo" src="exomet/image/solutions/electric-telecom.svg" loading="lazy">
                             <h3>Electric & Telecom</h3>
                         </a>
                         <a href="marine.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy">
                             <h3>Marine</h3>
                         </a>
                         <a href="oil-gas.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy">
                             <h3>Oil & Gas</h3>
                         </a>
                         <a href="petro-processing.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy">
                             <h3>Petro Processing</h3>
                         </a>
                         <a href="pollution-waste.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy">
                             <h3>Pollution & Waste</h3>
                         </a>
                         <a href="power-generation.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy">
                             <h3>Power Generation</h3>
                         </a>
                         <a href="thermal-processing.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy">
                             <h3>Thermal Processing</h3>
                         </a>
                         <a href="welding-products.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026">
-                                <img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.webp?v=2026">
+                                <img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.webp?v=2026" loading="lazy">
                             </picture>
                             <img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy">
                             <h3>Welding Products</h3>
@@ -744,8 +744,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/solutions/solutions-all.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/solutions/solutions-all.js?v=cdfd40d6"></script>
 </body>
 
 </HTML>

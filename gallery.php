@@ -11,7 +11,7 @@
     	<meta name="keywords" content="EXOMET ALLOYS, Gallery">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here you can see the photos of nickel alloy materials.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Gallery -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,10 +21,10 @@
         <meta property="og:description" content="Here you can see the photos of nickel alloy materials.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/nav.css"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/gallery.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <!--<link rel="stylesheet" href="exomet/nav.css?v=3337212b"/-->
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/gallery.css?v=34e13161"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Gallery", "item": "https://www.exometalloys.com/gallery.php"}]}</script>
     </head>
 
@@ -62,36 +62,36 @@
             <section id="g-choose">
                 <a class="g-choose" href="pipe-tube.php">
                     <picture class="g-img" itemprop="image">
-                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-5.jpeg?v=2026">
-                        <img src="exomet/image/gallery/new-img-5.jpeg?v=2026" alt="Nickel Alloy Pipes">
+                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-5.webp?v=2026">
+                        <img src="exomet/image/gallery/new-img-5.webp?v=2026" alt="Nickel Alloy Pipes">
                     </picture>
                     <h2>Pipes</h2>
                 </a>
                 <a class="g-choose" href="pipe-fitting.php">
                     <picture class="g-img" itemprop="image">
-                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-4.jpeg?v=2026">
-                        <img src="exomet/image/gallery/new-img-4.jpeg?v=2026" alt="Nickel Alloy Fittings">
+                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-4.webp?v=2026">
+                        <img src="exomet/image/gallery/new-img-4.webp?v=2026" alt="Nickel Alloy Fittings">
                     </picture>
                     <h2>Fittings</h2>
                 </a>
                 <a class="g-choose" href="bar-rod.php">
                     <picture class="g-img" itemprop="image">
-                        <source media="(max-width: 600px)" srcset="exomet/image/ai/bars_round.jpg?v=2026">
-                        <img src="exomet/image/ai/bars_round.jpg?v=2026" alt="Nickel Alloy Bars">
+                        <source media="(max-width: 600px)" srcset="exomet/image/ai/bars_round.webp?v=2026">
+                        <img src="exomet/image/ai/bars_round.webp?v=2026" alt="Nickel Alloy Bars">
                     </picture>
                     <h2>Bars</h2>
                 </a>
                 <a class="g-choose" href="sheet-coil.php">
                     <picture class="g-img" itemprop="image">
-                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-2.jpeg?v=2026">
-                        <img src="exomet/image/gallery/new-img-2.jpeg?v=2026" alt="Nickel Alloy Sheets">
+                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-2.webp?v=2026">
+                        <img src="exomet/image/gallery/new-img-2.webp?v=2026" alt="Nickel Alloy Sheets" loading="lazy">
                     </picture>
                     <h2>Sheets</h2>
                 </a>
                 <a class="g-choose" href="wire.php">
                     <picture class="g-img" itemprop="image">
-                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-3.jpeg?v=2026">
-                        <img src="exomet/image/gallery/new-img-3.jpeg?v=2026" alt="Nickel Alloy Wires">
+                        <source media="(max-width: 600px)" srcset="exomet/image/gallery/new-img-3.webp?v=2026">
+                        <img src="exomet/image/gallery/new-img-3.webp?v=2026" alt="Nickel Alloy Wires" loading="lazy">
                     </picture>
                     <h2>Wires</h2>
                 </a>
@@ -101,7 +101,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -124,9 +124,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg?v=2026" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg?v=2026" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -142,8 +142,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/media.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/media.js?v=6a2a556d"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

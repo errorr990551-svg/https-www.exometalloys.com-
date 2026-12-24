@@ -5,8 +5,12 @@ declare(strict_types=1);
  * EXOMET ALLOYS — PHP 8.2+ Core Database & Helper Layer (PDO SQLite)
  */
 
-if (session_status() === PHP_SESSION_NONE && !headers_sent()) {
-    session_start();
+// Only the admin panel needs a session. Starting one on public pages stops browsers caching them.
+function ex_start_session(): void
+{
+    if (session_status() === PHP_SESSION_NONE && !headers_sent()) {
+        session_start();
+    }
 }
 
 final class ExometDB
@@ -30,7 +34,12 @@ final class ExometDB
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
         ]);
 
-        self::initSchema($pdo);
+        // Create tables and defaults once, not on every page view
+        $ready = (int) $pdo->query('PRAGMA user_version')->fetchColumn() >= 1;
+        if (!$ready || getenv('EXOMET_ADMIN_PASSWORD') !== false) {
+            self::initSchema($pdo);
+            $pdo->exec('PRAGMA user_version = 1');
+        }
         self::$pdo = $pdo;
         return $pdo;
     }
@@ -190,4 +199,11 @@ function ex_csrf_token(): string
 function ex_verify_csrf(?string $token): bool
 {
     return is_string($token) && !empty($_SESSION['ex_csrf']) && hash_equals($_SESSION['ex_csrf'], $token);
+}
+
+/** Prefer the smaller WebP copy of an image when there is one. */
+function ex_webp(string $path): string
+{
+    $webp = preg_replace('/\.(jpe?g|png)$/i', '.webp', $path);
+    return is_string($webp) && is_file(dirname(__DIR__) . '/' . $webp) ? $webp : $path;
 }

@@ -26,3 +26,20 @@ ErrorDocument 404 /Error.php
   RewriteCond %{DOCUMENT_ROOT}/$2.php -f
   RewriteRule ^(exomet/(?:(?:grades|products|solutions|tools|gallery)/)?)?([A-Za-z0-9_.-]+)\.html$ /$2.php [L,R=301]
 </IfModule>
+
+# Let browsers keep static files. CSS and JS addresses change when the file changes.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript image/svg+xml application/json application/xml
+</IfModule>

@@ -15,8 +15,8 @@ $banners = ExometDB::getActiveBanners();
   <meta name="keywords" content="EXOMET ALLOYS, Nickel Alloy, Monel, Inconel, Incoloy, Hastelloy, Seamless Pipes, Fittings, Bars, Sheets" />
   <meta name="author" content="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />
-  <link rel="stylesheet" href="exomet/home-mockup.css?v=2026" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
+  <link rel="stylesheet" href="exomet/home-mockup.css?v=66dee568" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": "https://www.exometalloys.com/exomet/logo-full.png", "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}}</script>
 </head>
 <body>
@@ -27,7 +27,7 @@ $banners = ExometDB::getActiveBanners();
   <section class="m-hero" id="heroSlider">
     <?php foreach ($banners as $i => $b): ?>
       <div class="m-slide <?= $i === 0 ? 'active' : '' ?>">
-        <img class="m-slide-img" src="<?= ex_h($b['image_path']) ?>?v=2026" alt="<?= ex_h($b['title']) ?>" width="1920" height="700" />
+        <img class="m-slide-img" <?= $i === 0 ? 'src' : 'data-src' ?>="<?= ex_h(ex_webp($b['image_path'])) ?>" alt="<?= ex_h($b['title']) ?>" width="1920" height="700"<?= $i === 0 ? ' fetchpriority="high"' : '' ?> />
         <div class="m-slide-overlay"></div>
         <div class="m-container m-hero-inner">
           <div class="m-hero-left">
@@ -115,23 +115,23 @@ $banners = ExometDB::getActiveBanners();
 
       <div class="m-product-cards">
         <a href="nickel-alloy-pipes.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/pipes_seamless.jpg?v=2026" alt="Pipes & Tubes" loading="lazy" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/ai/pipes_seamless.webp?v=2026" alt="Pipes & Tubes" loading="lazy" /></div>
           <div class="m-pcard-foot"><span>Pipes &amp; Tubes</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="nickel-alloy-fittings.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/fittings_elbow.jpg?v=2026" alt="Fittings" loading="lazy" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/ai/fittings_elbow.webp?v=2026" alt="Fittings" loading="lazy" /></div>
           <div class="m-pcard-foot"><span>Fittings</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="nickel-alloy-bars.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/bars_round.jpg?v=2026" alt="Bars & Rods" loading="lazy" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/ai/bars_round.webp?v=2026" alt="Bars & Rods" loading="lazy" /></div>
           <div class="m-pcard-foot"><span>Bars &amp; Rods</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="nickel-alloy-sheets.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/sheets_plate.jpg?v=2026" alt="Sheets & Plates" loading="lazy" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/ai/sheets_plate.webp?v=2026" alt="Sheets & Plates" loading="lazy" /></div>
           <div class="m-pcard-foot"><span>Sheets &amp; Plates</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="nickel-alloy-wires.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/wires_spool.jpg?v=2026" alt="Wires & Coils" loading="lazy" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/ai/wires_spool.webp?v=2026" alt="Wires & Coils" loading="lazy" /></div>
           <div class="m-pcard-foot"><span>Wires &amp; Coils</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
       </div>
@@ -180,14 +180,14 @@ $banners = ExometDB::getActiveBanners();
       </div>
 
       <div class="m-ind-grid">
-        <a href="oil-gas.php" class="m-icard"><img src="exomet/image/industries/oil-gas.jpg?v=2026" alt="Oil & Gas" loading="lazy" /><span>Oil &amp; Gas</span></a>
-        <a href="petro-processing.php" class="m-icard"><img src="exomet/image/industries/petrochemical.jpg?v=2026" alt="Petrochemical" loading="lazy" /><span>Petrochemical</span></a>
-        <a href="power-generation.php" class="m-icard"><img src="exomet/image/industries/power-energy.jpg?v=2026" alt="Power & Energy" loading="lazy" /><span>Power &amp; Energy</span></a>
-        <a href="chemical-processing.php" class="m-icard"><img src="exomet/image/industries/chemical.jpg?v=2026" alt="Chemical Processing" loading="lazy" /><span>Chemical Processing</span></a>
-        <a href="marine.php" class="m-icard"><img src="exomet/image/industries/marine.jpg?v=2026" alt="Marine & Shipbuilding" loading="lazy" /><span>Marine &amp; Shipbuilding</span></a>
-        <a href="aerospace.php" class="m-icard"><img src="exomet/image/industries/aerospace.jpg?v=2026" alt="Aerospace & Defence" loading="lazy" /><span>Aerospace &amp; Defence</span></a>
-        <a href="solutions.php" class="m-icard"><img src="exomet/image/industries/pharmaceutical.jpg?v=2026" alt="Pharmaceutical" loading="lazy" /><span>Pharmaceutical</span></a>
-        <a href="pollution-waste.php" class="m-icard"><img src="exomet/image/industries/water-treatment.jpg?v=2026" alt="Water Treatment" loading="lazy" /><span>Water Treatment</span></a>
+        <a href="oil-gas.php" class="m-icard"><img src="exomet/image/industries/oil-gas.webp?v=2026" alt="Oil & Gas" loading="lazy" /><span>Oil &amp; Gas</span></a>
+        <a href="petro-processing.php" class="m-icard"><img src="exomet/image/industries/petrochemical.webp?v=2026" alt="Petrochemical" loading="lazy" /><span>Petrochemical</span></a>
+        <a href="power-generation.php" class="m-icard"><img src="exomet/image/industries/power-energy.webp?v=2026" alt="Power & Energy" loading="lazy" /><span>Power &amp; Energy</span></a>
+        <a href="chemical-processing.php" class="m-icard"><img src="exomet/image/industries/chemical.webp?v=2026" alt="Chemical Processing" loading="lazy" /><span>Chemical Processing</span></a>
+        <a href="marine.php" class="m-icard"><img src="exomet/image/industries/marine.webp?v=2026" alt="Marine & Shipbuilding" loading="lazy" /><span>Marine &amp; Shipbuilding</span></a>
+        <a href="aerospace.php" class="m-icard"><img src="exomet/image/industries/aerospace.webp?v=2026" alt="Aerospace & Defence" loading="lazy" /><span>Aerospace &amp; Defence</span></a>
+        <a href="solutions.php" class="m-icard"><img src="exomet/image/industries/pharmaceutical.webp?v=2026" alt="Pharmaceutical" loading="lazy" /><span>Pharmaceutical</span></a>
+        <a href="pollution-waste.php" class="m-icard"><img src="exomet/image/industries/water-treatment.webp?v=2026" alt="Water Treatment" loading="lazy" /><span>Water Treatment</span></a>
       </div>
     </div>
   </section>
@@ -197,7 +197,7 @@ $banners = ExometDB::getActiveBanners();
     <div class="m-container m-qw-grid">
       <div class="m-quality-card">
         <div class="m-quality-img">
-          <img src="exomet/image/industries/quality-inspector.jpg?v=2026" alt="EXOMET Quality & Compliance Inspector" loading="lazy" />
+          <img src="exomet/image/industries/quality-inspector.webp?v=2026" alt="EXOMET Quality & Compliance Inspector" loading="lazy" />
         </div>
         <div class="m-quality-body">
           <div class="m-eyebrow">Quality &amp; Compliance</div>
@@ -276,43 +276,13 @@ $banners = ExometDB::getActiveBanners();
     </div>
   </section>
 
-  <!-- QUOTE REQUEST MODAL (SAVES TO PHP 8.2 SQLITE ADMIN PANEL) -->
-  <div class="m-modal-backdrop" id="quoteModal">
-    <div class="m-modal">
-      <button type="button" class="m-modal-close" id="closeQuoteModal" aria-label="Close">&times;</button>
-      <h3>Request a Custom Quote</h3>
-      <p>Share your alloy grade, product form, and dimensions. Our sales engineers reply within 24 hours.</p>
-      <form id="modalQuoteForm">
-        <div class="mf-row">
-          <div class="mfg"><label>Full Name *</label><input type="text" name="name" required placeholder="Your name" /></div>
-          <div class="mfg"><label>Business Email *</label><input type="email" name="email" required placeholder="name@company.com" /></div>
-        </div>
-        <div class="mf-row">
-          <div class="mfg"><label>Alloy Grade</label><input type="text" name="grade" placeholder="e.g. Inconel 625, Monel 400" /></div>
-          <div class="mfg">
-            <label>Product Form</label>
-            <select name="product">
-              <option>Seamless Pipe &amp; Tube</option>
-              <option>Welded Pipe &amp; Tube</option>
-              <option>Pipe Fittings &amp; Flanges</option>
-              <option>Bars &amp; Rods</option>
-              <option>Sheets, Plates &amp; Coils</option>
-              <option>Wires &amp; Coils</option>
-            </select>
-          </div>
-        </div>
-        <div class="mfg"><label>Specifications &amp; Quantity *</label><textarea name="message" rows="3" required placeholder="OD, Wall Thickness, ASTM Standard, Quantity..."></textarea></div>
-        <button type="submit" class="m-btn-orange" id="mqBtn" style="width:100%;">Submit Quote Request &rarr;</button>
-        <div id="mqStatus" style="margin-top:10px; font-size:13.5px; font-weight:600; display:none;"></div>
-      </form>
-    </div>
-  </div>
-
   <?php include __DIR__ . '/footer.php'; ?>
 
   <script>
     // Auto-Scroll 3 Hero Banners
     (function(){
+      // Load the other banners after the page itself
+      window.addEventListener('load', () => setTimeout(() => document.querySelectorAll('.m-slide-img[data-src]').forEach(i => { i.src = i.dataset.src; }), 1500));
       const slides = document.querySelectorAll('.m-slide');
       const dots = document.querySelectorAll('.m-dot');
       const slider = document.getElementById('heroSlider');
@@ -330,40 +300,6 @@ $banners = ExometDB::getActiveBanners();
       dots.forEach(d => d.addEventListener('click', () => { go(Number(d.dataset.slide)); start(); }));
       if (slider) { slider.addEventListener('mouseenter', stop); slider.addEventListener('mouseleave', start); }
       start();
-    })();
-
-    // Quote Modal Controls + PHP Backend Submission
-    (function(){
-      const modal = document.getElementById('quoteModal');
-      const closeBtn = document.getElementById('closeQuoteModal');
-      const openBtns = document.querySelectorAll('.js-open-quote');
-      const form = document.getElementById('modalQuoteForm');
-      const status = document.getElementById('mqStatus');
-      const btn = document.getElementById('mqBtn');
-
-      openBtns.forEach(b => b.addEventListener('click', () => modal.classList.add('open')));
-      if (closeBtn) closeBtn.addEventListener('click', () => modal.classList.remove('open'));
-      if (modal) modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.remove('open'); });
-
-      if (form) {
-        form.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          btn.disabled = true; btn.textContent = 'Submitting...'; status.style.display = 'none';
-          try {
-            const res = await fetch('submit-quote.php', { method: 'POST', body: new FormData(form) });
-            const data = await res.json();
-            status.style.display = 'block';
-            status.style.color = data.ok ? '#059669' : '#DC2626';
-            status.textContent = data.ok ? data.message : (data.error || 'Error submitting.');
-            if (data.ok) form.reset();
-          } catch (err) {
-            status.style.display = 'block'; status.style.color = '#DC2626';
-            status.textContent = 'Network error. Please email info@exometalloys.com.';
-          } finally {
-            btn.disabled = false; btn.textContent = 'Submit Quote Request →';
-          }
-        });
-      }
     })();
   </script>
 </body>

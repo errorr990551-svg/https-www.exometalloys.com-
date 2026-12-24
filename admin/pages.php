@@ -15,7 +15,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ex_verify_csrf($_POST['csrf'] ?? nu
     $desc  = trim((string) ($_POST['meta_desc'] ?? ''));
     $target = $rootDir . DIRECTORY_SEPARATOR . $file;
 
-    if (str_ends_with($file, '.php') && is_file($target) && !in_array($file, ['header.php', 'footer.php', 'submit-quote.php'], true)) {
+    if (str_ends_with($file, '.php') && is_file($target) && !in_array($file, ['header.php', 'footer.php', 'submit-quote.php', 'quote-popup.php'], true)) {
         $content = file_get_contents($target);
         if ($content !== false) {
             if ($title !== '') {
@@ -36,7 +36,7 @@ $q = trim((string) ($_GET['q'] ?? ''));
 $editFile = basename((string) ($_GET['edit'] ?? ''));
 
 $allFiles = array_map('basename', glob($rootDir . DIRECTORY_SEPARATOR . '*.php') ?: []);
-$exclude = ['header.php', 'footer.php', 'submit-quote.php'];
+$exclude = ['header.php', 'footer.php', 'submit-quote.php', 'quote-popup.php'];
 $allFiles = array_values(array_filter($allFiles, static fn(string $f): bool => !in_array($f, $exclude, true)));
 sort($allFiles);
 

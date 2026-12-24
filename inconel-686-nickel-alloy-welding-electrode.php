@@ -11,7 +11,7 @@
     	<meta name="keywords" content="welding electrode, Inconel Alloy 686, ENiCrMo-14">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of Inconel686 (ENiCrMo-14) welding electrodes.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 686 Welding Electrode in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,16 +21,16 @@
         <meta property="og:description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of Inconel686 welding electrodes.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/chemical-3.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/chemical-3.css?v=7fb12d01"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/weldingelectrodedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/weldingelectrodedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/weldingelectrode1.svg");--process2: url("/exomet/image/products/process2/weldingelectrode2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel Alloy 686 Wires", "item": "https://www.exometalloys.com/inconel-686-nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Welding Electrode", "item": "https://www.exometalloys.com/inconel-686-nickel-alloy-welding-electrode.php"}]}</script>
     </head>
 
@@ -85,35 +85,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands">
+                        <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands" loading="lazy">
                         <p class="main-advantage-text">Multiple Worldwide <br>Brands Available</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 686 Round Bar & Rod">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 686 Round Bar & Rod" loading="lazy">
                         <p class="main-advantage-text">Comprehensive <br>Corrosion Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.jpg?v=2026" alt="Mumbai, India — Inconel 686 wire supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.jpg?v=2026" alt="EXOMET ALLOYS Inconel 686 wire manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.jpg?v=2026" alt="Inconel 686 wire stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.jpg?v=2026" alt="Inconel 686 wire from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" alt="Get factory price for sale from Inconel 686 wire manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.webp?v=2026" alt="Mumbai, India — Inconel 686 wire supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.webp?v=2026" alt="EXOMET ALLOYS Inconel 686 wire manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.webp?v=2026" alt="Inconel 686 wire stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.webp?v=2026" alt="Inconel 686 wire from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" alt="Get factory price for sale from Inconel 686 wire manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/welding-electrode/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 686 wire supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/welding-electrode/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 686 wire manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/welding-electrode/main-photo-small-3.jpg?v=2026" alt="Inconel 686 wire stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/welding-electrode/main-photo-small-4.jpg?v=2026" alt="Inconel 686 wire from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/welding-electrode/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 686 wire manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 686 wire supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/welding-electrode/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Inconel 686 wire manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/welding-electrode/main-photo-small-3.webp?v=2026" alt="Inconel 686 wire stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/welding-electrode/main-photo-small-4.webp?v=2026" alt="Inconel 686 wire from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/welding-electrode/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Inconel 686 wire manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -319,8 +319,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

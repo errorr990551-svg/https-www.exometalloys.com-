@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Elbow, Flange, Tee, Reducer, Pipe Cap, Incoloy Alloy A-286">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Incoloy alloy A-286 fittings. Here you can find any pipe fitting dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Incoloy Alloy A-286 Fittings Supplier & Manufacturer -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,10 +21,10 @@
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of Incoloy alloy A-286 fittings. Here you can find any pipe fitting dimensions and any grades you are looking for.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=0f3876ec"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "PRODUCTS", "item": "https://www.exometalloys.com/nickel-alloy.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy Alloy A-286 Fittings", "item": "https://www.exometalloys.com/incoloy-A-286-nickel-alloy-fittings.php"}]}</script>
     </head>
 
@@ -83,8 +83,8 @@
                     <div class="products-frame">
                         <a href="incoloy-A-286-nickel-alloy-elbow.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="nickel alloy elbow">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="nickel alloy elbow">
                             </picture>
                             <img class="choose-logo-1" src="exomet/image/logos/elbowlogo.svg" alt="nickel alloy elbow">
                             <h2><span>Incoloy Alloy A-286</span> <br>Elbow</h2>
@@ -102,10 +102,10 @@
                     <div class="products-frame">
                         <a href="incoloy-A-286-nickel-alloy-flange.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/flange/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/flange/main-photo-1.jpg?v=2026" alt="nickel alloy flange">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/flange/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/flange/main-photo-1.webp?v=2026" alt="nickel alloy flange" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/flangelogo.svg" alt="nickel alloy flange">
+                            <img class="choose-logo-1" src="exomet/image/logos/flangelogo.svg" alt="nickel alloy flange" loading="lazy">
                             <h2><span>Incoloy Alloy A-286</span> <br>Flange</h2>
                             <ul>
                                 <li>• NPS: ½ ~ 48"</li>
@@ -121,10 +121,10 @@
                     <div class="products-frame">
                         <a href="incoloy-A-286-nickel-alloy-reducer.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/reducer/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/reducer/main-photo-1.jpg?v=2026" alt="nickel alloy reducer">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/reducer/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/reducer/main-photo-1.webp?v=2026" alt="nickel alloy reducer" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/reducerlogo.svg" alt="nickel alloy reducer">
+                            <img class="choose-logo-1" src="exomet/image/logos/reducerlogo.svg" alt="nickel alloy reducer" loading="lazy">
                             <h2><span>Incoloy Alloy A-286</span> <br>Reducer</h2>
                             <ul>
                                 <li>• NPS: ½ ~ 48"</li>
@@ -140,10 +140,10 @@
                     <div class="products-frame">
                         <a href="incoloy-A-286-nickel-alloy-tee.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/tee/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/tee/main-photo-1.jpg?v=2026" alt="nickel alloy tee">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/tee/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/tee/main-photo-1.webp?v=2026" alt="nickel alloy tee" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/teelogo.svg" alt="nickel alloy tee">
+                            <img class="choose-logo-1" src="exomet/image/logos/teelogo.svg" alt="nickel alloy tee" loading="lazy">
                             <h2><span>Incoloy Alloy A-286</span> <br>Tee</h2>
                             <ul>
                                 <li>• NPS: ½ ~ 48"</li>
@@ -159,10 +159,10 @@
                     <div class="products-frame">
                         <a href="incoloy-A-286-nickel-alloy-pipe-cap.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/pipe-cap/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/pipe-cap/main-photo-1.jpg?v=2026" alt="nickel alloy pipe-cap">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/pipe-cap/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/pipe-cap/main-photo-1.webp?v=2026" alt="nickel alloy pipe-cap" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/pipecaplogo.svg" alt="nickel alloy pipe cap">
+                            <img class="choose-logo-1" src="exomet/image/logos/pipecaplogo.svg" alt="nickel alloy pipe cap" loading="lazy">
                             <h2><span>Incoloy Alloy A-286</span> <br>Pipe Cap</h2>
                             <ul>
                                 <li>• NPS: ½ ~ 48"</li>
@@ -212,7 +212,7 @@
             <section id="gallery-page">
                 <h2><span>Gallery</span></h2>
                 <div id="gallery-page-2">
-                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p31.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p31.jpg?v=2026" alt="Nickel alloy pipe fittings"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p8.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p8.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p6.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p6.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p38.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p38.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p1.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p1.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p44.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p44.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p39.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p39.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p46.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p46.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p13.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p13.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p2.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p2.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p25.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p5.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p5.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p26.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p26.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p19.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p19.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p23.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p23.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p20.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p20.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p10.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p10.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p9.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p9.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p47.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p47.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p48.jpg?v=2026"><img src="exomet/image/gallery/pipe-fitting/p48.jpg?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div>                </div>
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p31.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p31.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p8.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p8.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p6.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p6.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p38.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p38.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p1.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p1.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p44.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p44.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p39.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p39.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p46.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p46.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p13.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p13.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p2.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p2.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p25.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p25.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p5.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p5.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p26.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p26.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p19.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p19.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p23.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p23.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p20.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p20.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p10.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p10.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p9.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p9.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p47.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p47.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-fitting-mobile/p48.webp?v=2026"><img src="exomet/image/gallery/pipe-fitting/p48.webp?v=2026" alt="Nickel alloy pipe fittings" loading="lazy"></picture></div>                </div>
             </section>
         </main>
 
@@ -255,8 +255,8 @@
 
 
         <?php include __DIR__ . '/footer.php'; ?>
-        <script src="exomet/products/detail/products.js"></script>
-        <script src="exomet/nav.js"></script>
+        <script src="exomet/products/detail/products.js?v=1ca33a8c"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

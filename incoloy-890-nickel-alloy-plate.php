@@ -11,7 +11,7 @@
     	<meta name="keywords" content="plate, Incoloy Alloy 890">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Incoloy890 plate for your choice.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 890 Plate in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,17 +21,17 @@
         <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Incoloy890 plate for your choice.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-plate.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-plate.css?v=457015ce"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/platedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("/exomet/image/products/process2/plateprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy Alloy 890 Sheets", "item": "https://www.exometalloys.com/incoloy-890-nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Plate", "item": "https://www.exometalloys.com/incoloy-890-nickel-alloy-plate.php"}]}</script>
     </head>
 
@@ -87,35 +87,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/laser.svg" alt="Laser Cutting">
+                        <img class="main-advantage-logo" src="exomet/image/products/laser.svg" alt="Laser Cutting" loading="lazy">
                         <p class="main-advantage-text">Laser / Water Jet <br>Cutting Available</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy 890 Plate">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Incoloy 890 Plate" loading="lazy">
                         <p class="main-advantage-text">Oxidation & Carburization & <br>Sulfidation Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="Mumbai, India — Incoloy 890 plate supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/plate/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 890 plate manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/plate/main-photo-3.jpg?v=2026" alt="Incoloy 890 plate stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/plate/main-photo-4.jpg?v=2026" alt="Incoloy 890 plate from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/ai/sheets_plate.jpg?v=2026" alt="Get factory price for sale from Incoloy 890 plate manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="Mumbai, India — Incoloy 890 plate supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/plate/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Incoloy 890 plate manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/plate/main-photo-3.webp?v=2026" alt="Incoloy 890 plate stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/plate/main-photo-4.webp?v=2026" alt="Incoloy 890 plate from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/ai/sheets_plate.webp?v=2026" alt="Get factory price for sale from Incoloy 890 plate manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/plate/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy 890 plate supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 890 plate manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/plate/main-photo-small-3.jpg?v=2026" alt="Incoloy 890 plate stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/plate/main-photo-small-4.jpg?v=2026" alt="Incoloy 890 plate from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/plate/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 890 plate manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/plate/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy 890 plate supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/plate/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Incoloy 890 plate manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/plate/main-photo-small-3.webp?v=2026" alt="Incoloy 890 plate stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/plate/main-photo-small-4.webp?v=2026" alt="Incoloy 890 plate from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/plate/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy 890 plate manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -180,39 +180,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/1.jpg?v=2026" alt="Incoloy 890 disk" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/2.jpg?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/3.jpg?v=2026" alt="Incoloy 890 plate flattening" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/1.webp?v=2026" alt="Incoloy 890 disk" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/2.webp?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/3.webp?v=2026" alt="Incoloy 890 plate flattening" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/4.jpg?v=2026" alt="Incoloy 890 plate surface" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/5.jpg?v=2026" alt="Incoloy 890 plate sand blasting" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/6.jpg?v=2026" alt="Incoloy 890 plate package" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/4.webp?v=2026" alt="Incoloy 890 plate surface" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/5.webp?v=2026" alt="Incoloy 890 plate sand blasting" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/6.webp?v=2026" alt="Incoloy 890 plate package" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/7.jpg?v=2026" alt="Incoloy 890 plate size inspection" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/8.jpg?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/9.jpg?v=2026" alt="Incoloy 890 plate edge" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/7.webp?v=2026" alt="Incoloy 890 plate size inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/8.webp?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/9.webp?v=2026" alt="Incoloy 890 plate edge" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/10.jpg?v=2026" alt="Incoloy 890 plate inspection" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/11.jpg?v=2026" alt="Incoloy 890 plate pickled" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/12.jpg?v=2026" alt="Incoloy 890 plate pickled" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/10.webp?v=2026" alt="Incoloy 890 plate inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/11.webp?v=2026" alt="Incoloy 890 plate pickled" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/12.webp?v=2026" alt="Incoloy 890 plate pickled" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/13.jpg?v=2026" alt="Incoloy 890 plate shipping" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/14.jpg?v=2026" alt="Incoloy 890 plate in stock" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/15.jpg?v=2026" alt="Incoloy 890 plate packed on the pallet" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/13.webp?v=2026" alt="Incoloy 890 plate shipping" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/14.webp?v=2026" alt="Incoloy 890 plate in stock" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/15.webp?v=2026" alt="Incoloy 890 plate packed on the pallet" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/16.jpg?v=2026" alt="Incoloy 890 plate packed" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/17.jpg?v=2026" alt="Incoloy 890 plate thickness inspection" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/18.jpg?v=2026" alt="Incoloy 890 plate surface" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/16.webp?v=2026" alt="Incoloy 890 plate packed" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/17.webp?v=2026" alt="Incoloy 890 plate thickness inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/18.webp?v=2026" alt="Incoloy 890 plate surface" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/19.jpg?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/20.jpg?v=2026" alt="Incoloy 890 plate in stock" loading="lazy">
-                        <img src="exomet/image/products/plate/gallery/21.jpg?v=2026" alt="Incoloy 890 plate processing" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/19.webp?v=2026" alt="Incoloy 890 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/20.webp?v=2026" alt="Incoloy 890 plate in stock" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/21.webp?v=2026" alt="Incoloy 890 plate processing" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -221,7 +221,7 @@
                 <h2 class="spec-h"><span>Surface</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/platesno1.jpg?v=2026" alt="Photo of Plate with No.1 Surface" loading="lazy">
+                        <img src="exomet/image/products/surface/platesno1.webp?v=2026" alt="Photo of Plate with No.1 Surface" loading="lazy">
                         <div>No.1 Surface</div>
                     </div>
                 </div>
@@ -355,8 +355,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

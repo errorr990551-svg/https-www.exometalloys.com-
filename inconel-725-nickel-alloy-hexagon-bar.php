@@ -11,7 +11,7 @@
     	<meta name="keywords" content="hexagon bar, Inconel Alloy 725">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Inconel725 hexagon bars of various sizes.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 725 Hexagon Bar in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,17 +21,17 @@
         <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Inconel725 hexagon bars of various sizes.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-hexagon-bar.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-hexagon-bar.css?v=723e4bec"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/hexagonbardrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/hexagonbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/hexagonbarprocessaging1.svg");--process2: url("/exomet/image/products/process2/hexagonbarprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel Alloy 725 Bars", "item": "https://www.exometalloys.com/inconel-725-nickel-alloy-bars.php"}, {"@type": "ListItem", "position": 3, "name": "Hexagon Bar", "item": "https://www.exometalloys.com/inconel-725-nickel-alloy-hexagon-bar.php"}]}</script>
     </head>
 
@@ -87,35 +87,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Aging Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/finish.svg" alt="Different Finish">
+                        <img class="main-advantage-logo" src="exomet/image/products/finish.svg" alt="Different Finish" loading="lazy">
                         <p class="main-advantage-text">Different Finish <br>to be Customized</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 725 Round Bar & Rod">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 725 Round Bar & Rod" loading="lazy">
                         <p class="main-advantage-text">Excellent Strength & <br>Corrosion Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/hexagon-bar/img5.webp?v=2026" alt="Mumbai, India — Inconel 725 hexagon bar supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.jpg?v=2026" alt="EXOMET ALLOYS Inconel 725 hexagon bar manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.jpg?v=2026" alt="Inconel 725 hexagon bar stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/hexagon-bar/main-photo-4.jpg?v=2026" alt="Inconel 725 hexagon bar from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/hexagon-bar/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Inconel 725 hexagon bar manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/hexagon-bar/img5.webp?v=2026" alt="Mumbai, India — Inconel 725 hexagon bar supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.webp?v=2026" alt="EXOMET ALLOYS Inconel 725 hexagon bar manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.webp?v=2026" alt="Inconel 725 hexagon bar stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/hexagon-bar/main-photo-4.webp?v=2026" alt="Inconel 725 hexagon bar from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/hexagon-bar/main-photo-5.webp?v=2026" alt="Get factory price for sale from Inconel 725 hexagon bar manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/hexagon-bar/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 725 hexagon bar supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/hexagon-bar/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 725 hexagon bar manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/hexagon-bar/main-photo-small-3.jpg?v=2026" alt="Inconel 725 hexagon bar stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/hexagon-bar/main-photo-small-4.jpg?v=2026" alt="Inconel 725 hexagon bar from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/hexagon-bar/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 725 hexagon bar manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 725 hexagon bar supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/hexagon-bar/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Inconel 725 hexagon bar manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/hexagon-bar/main-photo-small-3.webp?v=2026" alt="Inconel 725 hexagon bar stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/hexagon-bar/main-photo-small-4.webp?v=2026" alt="Inconel 725 hexagon bar from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/hexagon-bar/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Inconel 725 hexagon bar manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -175,11 +175,11 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">
                     <div>
-                        <img src="exomet/image/products/surface/hexagonbarpolished.jpg?v=2026" alt="Photo of polished hexagon bar" loading="lazy">
+                        <img src="exomet/image/products/surface/hexagonbarpolished.webp?v=2026" alt="Photo of polished hexagon bar" loading="lazy">
                         <div>Polished Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/hexagonbarpickled.jpg?v=2026" alt="Photo of pickled hexagon bar" loading="lazy">
+                        <img src="exomet/image/products/surface/hexagonbarpickled.webp?v=2026" alt="Photo of pickled hexagon bar" loading="lazy">
                         <div>Pickled Surface</div>
                     </div>
                 </div>
@@ -318,8 +318,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

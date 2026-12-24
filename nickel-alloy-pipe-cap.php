@@ -11,7 +11,7 @@
     	<meta name="keywords" content="pipe cap, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of nickel alloy pipe caps for your choice.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Pipe Cap Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
         <meta property="og:type" content="website">
@@ -21,11 +21,11 @@
         <meta property="og:description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of nickel alloy pipe caps for your choice.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-pipe-cap.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=edd74522"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-pipe-cap.css?v=fbb99b17"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Nickel Alloy Fittings", "item": "https://www.exometalloys.com/nickel-alloy-fittings.php"}, {"@type": "ListItem", "position": 3, "name": "Pipe Cap", "item": "https://www.exometalloys.com/nickel-alloy-pipe-cap.php"}]}</script>
     </head>
 
@@ -84,18 +84,18 @@
                             <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                             <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/drawing.svg" alt="Drawings for Free">
+                            <img class="main-advantage-logo" src="exomet/image/products/drawing.svg" alt="Drawings for Free" loading="lazy">
                             <p class="main-advantage-text">Design / Modify <br>Drawings for Free</p>
                         </div>
                     </div>
                 </div>
                 <div id="button-div">
                     <div id="contactbutton" class="click-event">
-                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy pipe cap by press the button">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy pipe cap by press the button" loading="lazy">
                         <p>Request Technical Quote</p>
                         <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
                     </div>
@@ -112,18 +112,18 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/pipe-cap/main-photo-1.jpg?v=2026" alt="Mumbai, India — Incoloy pipe cap supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/pipe-cap/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy pipe cap manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/pipe-cap/main-photo-3.jpg?v=2026" alt="Monel sand blasted pipe cap stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/pipe-cap/main-photo-4.jpg?v=2026" alt="Inconel pipe cap from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/pipe-cap/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy pipe cap manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/pipe-cap/main-photo-1.webp?v=2026" alt="Mumbai, India — Incoloy pipe cap supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/pipe-cap/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy pipe cap manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/pipe-cap/main-photo-3.webp?v=2026" alt="Monel sand blasted pipe cap stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/pipe-cap/main-photo-4.webp?v=2026" alt="Inconel pipe cap from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/pipe-cap/main-photo-5.webp?v=2026" alt="Get factory price for sale from Incoloy pipe cap manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/pipe-cap/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy pipe cap supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/pipe-cap/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy pipe cap manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/pipe-cap/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted pipe cap stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/pipe-cap/main-photo-small-4.jpg?v=2026" alt="Inconel pipe cap from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/pipe-cap/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy pipe cap manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/pipe-cap/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy pipe cap supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/pipe-cap/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy pipe cap manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/pipe-cap/main-photo-small-3.webp?v=2026" alt="Monel sand blasted pipe cap stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/pipe-cap/main-photo-small-4.webp?v=2026" alt="Inconel pipe cap from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/pipe-cap/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy pipe cap manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="mouse"></div>
                 <ol id="breadol" itemprop="breadcrumb">
@@ -147,7 +147,7 @@
                 </div>
                 <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
                     <h2>Catalogue</h2>
-                    <a target="_blank" href="exomet/catalog/Alloy-Fittings-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipe-Fittings.jpg?v=2026" alt="catalogue of nickel alloy fittings" itemprop="image" loading="lazy"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Fittings-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipe-Fittings.webp?v=2026" alt="catalogue of nickel alloy fittings" itemprop="image" loading="lazy"></a>
                     <a target="_blank" href="exomet/catalog/Alloy-Fittings-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Fittings Catalog</a>
                 </div> -->
             </section>
@@ -1356,8 +1356,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/products-all.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/products-all.js?v=ea9b7f81"></script>
 </body>
 
 </HTML>

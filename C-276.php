@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Hastelloy C-276, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Hastelloy C-276 Products. HASTELLOY® C-276 alloy (UNS N10276) was the first wrought, nickel-chromium-molybdenum material to alleviate concerns over welding (by virtue of extremely low carbon and silicon contents).">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-276 (UNS N10276) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <meta property="og:description" content="HASTELLOY® C-276 alloy (UNS N10276) was the first wrought, nickel-chromium-molybdenum material to alleviate concerns over welding (by virtue of extremely low carbon and silicon contents).">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=831390e3"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --width1: 88vw;
@@ -41,7 +41,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy C-276", "item": "https://www.exometalloys.com/C-276.php"}]}</script>
     </head>
 
@@ -112,8 +112,8 @@
                     <div class="products-card">
                         <a class="products-main" href="hastelloy-C-276-nickel-alloy-pipes.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="nickel alloy seamless pipe & tube">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" alt="nickel alloy seamless pipe & tube">
                             </picture>
                             <p><span>Hastelloy C-276</span> <br>Pipes</p>
                             <div>Learn More</div>
@@ -125,23 +125,23 @@
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="hastelloy-C-276-nickel-alloy-seamless-pipe-tube.php">
-                                <img alt="hastelloy C-276 seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg">
+                                <img alt="hastelloy C-276 seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg" loading="lazy">
                                 <p>Seamless Pipe & Tube</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-welded-pipe-tube.php">
-                                <img alt="hastelloy C-276 welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg">
+                                <img alt="hastelloy C-276 welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg" loading="lazy">
                                 <p>Welded Pipe & Tube</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-capillary-tube.php">
-                                <img alt="hastelloy C-276 capillary tube" src="exomet/image/logos/capillarytubelogo.svg">
+                                <img alt="hastelloy C-276 capillary tube" src="exomet/image/logos/capillarytubelogo.svg" loading="lazy">
                                 <p>Capillary Tube</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-coil-tube.php">
-                                <img alt="hastelloy C-276 coil tube" src="exomet/image/logos/coiltubelogo.svg">
+                                <img alt="hastelloy C-276 coil tube" src="exomet/image/logos/coiltubelogo.svg" loading="lazy">
                                 <p>Coil Tube</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-thick-walled-pipe.php">
-                                <img alt="hastelloy C-276 thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg">
+                                <img alt="hastelloy C-276 thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg" loading="lazy">
                                 <p>Thick-walled Pipe</p>
                             </a>
                         </div>
@@ -149,24 +149,24 @@
                     <div class="products-card">
                         <a class="products-main" href="hastelloy-C-276-nickel-alloy-fittings.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="nickel alloy elbow">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="nickel alloy elbow" loading="lazy">
                             </picture>
                             <p><span>Hastelloy C-276</span> <br>Fittings</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="hastelloy-C-276-nickel-alloy-elbow.php">
-                                <img alt="hastelloy C-276 elbow" src="exomet/image/logos/elbowlogo.svg">
+                                <img alt="hastelloy C-276 elbow" src="exomet/image/logos/elbowlogo.svg" loading="lazy">
                                 <p>Elbow</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-flange.php">
-                                <img alt="hastelloy C-276 flange" src="exomet/image/logos/flangelogo.svg">
+                                <img alt="hastelloy C-276 flange" src="exomet/image/logos/flangelogo.svg" loading="lazy">
                                 <p>Flange</p>
                             </a>
                             <a href="hastelloy-C-276-nickel-alloy-reducer.php">
@@ -186,8 +186,8 @@
                     <div class="products-card">
                         <a class="products-main" href="hastelloy-C-276-nickel-alloy-bars.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                             </picture>
                             <p><span>Hastelloy C-276</span> <br>Bars</p>
                             <div>Learn More</div>
@@ -219,8 +219,8 @@
                     <div class="products-card">
                         <a class="products-main" href="hastelloy-C-276-nickel-alloy-sheets.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" alt="nickel alloy sheet" loading="lazy">
                             </picture>
                             <p><span>Hastelloy C-276</span> <br>Sheets</p>
                             <div>Learn More</div>
@@ -252,8 +252,8 @@
                     <div class="products-card">
                         <a class="products-main" href="hastelloy-C-276-nickel-alloy-wires.php">
                             <picture itemprop="image">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" alt="nickel alloy wire" loading="lazy">
                             </picture>
                             <p><span>Hastelloy C-276</span> <br>Wires</p>
                             <div>Learn More</div>
@@ -391,39 +391,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Hastelloy C-276 pipe cap" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Hastelloy C-276 welded pipe" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Hastelloy C-276 square bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Hastelloy C-276 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Hastelloy C-276 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Hastelloy C-276 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Hastelloy C-276 coil tube" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Hastelloy C-276 filler metal" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Hastelloy C-276 thick-walled pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Hastelloy C-276 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Hastelloy C-276 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Hastelloy C-276 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Hastelloy C-276 welding electrode" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Hastelloy C-276 flange" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Hastelloy C-276 capillary tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Hastelloy C-276 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Hastelloy C-276 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Hastelloy C-276 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Hastelloy C-276 seamless pipe" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Hastelloy C-276 sheet" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Hastelloy C-276 round bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Hastelloy C-276 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Hastelloy C-276 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Hastelloy C-276 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Hastelloy C-276 elbow" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Hastelloy C-276 wire" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Hastelloy C-276 flat bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Hastelloy C-276 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Hastelloy C-276 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Hastelloy C-276 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Hastelloy C-276 strip" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Hastelloy C-276 plate" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Hastelloy C-276 coil" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Hastelloy C-276 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Hastelloy C-276 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Hastelloy C-276 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Hastelloy C-276 reducer" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Hastelloy C-276 hexagon bar" loading="lazy"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Hastelloy C-276 tee" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Hastelloy C-276 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Hastelloy C-276 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Hastelloy C-276 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -769,7 +769,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Hastelloy C-276 Applications</span></h2>
                 <div id="solution-container">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="automotive.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy"><h3>Automotive</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy"><h3>Pollution & Waste</h3></a><a href="thermal-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy"><h3>Thermal Processing</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="automotive.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.webp?v=2026"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy"><h3>Automotive</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.webp?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.webp?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.webp?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy"><h3>Pollution & Waste</h3></a><a href="thermal-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.webp?v=2026"><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy"><h3>Thermal Processing</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.webp?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.webp?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
@@ -1116,8 +1116,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=3f67dc34"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

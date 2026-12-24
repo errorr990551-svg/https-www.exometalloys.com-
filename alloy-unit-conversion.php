@@ -11,7 +11,7 @@
     	<meta name="keywords" content="EXOMET ALLOYS, Unit Conversion">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="In this page, you can perform unit conversions related to steel & alloys. (Tensile & Yield Strength, Hardness, Dimensions and Weight)">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Alloy & Steel Unit Conversion for Tensile & Yield Strength, Hardness, Dimensions and Weight -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/tools/nav.css"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/alloy-unit-conversion.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/alloy-unit-conversion.css?v=f9ca55ce"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
     </head>
 
 
@@ -243,7 +243,7 @@
                         <label>psi</label>
                         <input type="text" maxlength="12" placeholder="Input psi Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>ksi</label>
                         <input type="text" maxlength="12" placeholder="Input ksi Value" class="input form-input">
@@ -255,20 +255,20 @@
                 <h2>Hardness for Nickel Alloy</h2>
                 <div class="calc-form-2">
                     <div class="HRC-1 button">HRC</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HRB-1 button">HRB</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HV-1 button">HV</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HBS-1 button">HBS</div>
                 </div>
                 <div class="calc-form-2">
                     <div class="HRC-1 button">HRC</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HRB-1 button">HRB</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HV-1 button">HV</div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div class="HBS-1 button">HBS</div>
                 </div>
             </div>
@@ -280,12 +280,12 @@
                         <label>mm</label>
                         <input type="text" maxlength="12" placeholder="Input mm Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>inch</label>
                         <input type="text" maxlength="12" placeholder="Input inch Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg" alt="">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>feet</label>
                         <input type="text" maxlength="12" placeholder="Input feet Value" class="input form-input">
@@ -413,8 +413,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/tools/alloy-unit-conversion.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/tools/alloy-unit-conversion.js?v=6678bc9a"></script>
 </body>
 
 </HTML>

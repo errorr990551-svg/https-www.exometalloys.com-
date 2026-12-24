@@ -25,7 +25,7 @@ $exSettings = ExometDB::getSettings();
 <header class="ex-site-header">
   <div class="ex-container ex-nav-inner">
     <a href="/" class="ex-brand" aria-label="EXOMET ALLOYS Home">
-      <img src="exomet/logo-full.png?v=2026" alt="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" style="height:46px; width:auto; display:block;" />
+      <img src="exomet/logo-full.webp" width="310" height="101" alt="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" style="height:46px; width:auto; display:block;" />
     </a>
 
     <ul class="ex-nav-links" id="exNavLinks">
@@ -214,7 +214,7 @@ $exSettings = ExometDB::getSettings();
 
     <div class="ex-nav-cta-group">
       <a href="grades.php" class="ex-search-icon-btn" title="Search Alloy Grades" aria-label="Search Alloy Grades">&#128269;</a>
-      <a href="/#quote-section" class="ex-btn-quote">Request a Quote &rarr;</a>
+      <a href="contact-us.php" class="ex-btn-quote">Request a Quote &rarr;</a>
     </div>
 
     <button class="ex-mobile-toggle" id="exMobileToggle" aria-label="Toggle menu">&#9776;</button>

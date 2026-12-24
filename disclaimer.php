@@ -12,8 +12,8 @@ $exSettings = ExometDB::getSettings();
         <link rel="canonical" href="https://www.exometalloys.com/disclaimer.php">
   <meta name="description" content="Intellectual property, trademark ownership, and technical data disclaimer for EXOMET ALLOYS." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=2026" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=01fc71ee" />
 </head>
 <body>
   <?php include __DIR__ . '/header.php'; ?>

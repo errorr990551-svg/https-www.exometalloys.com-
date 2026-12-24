@@ -39,13 +39,13 @@
 		transition: all .2s;
 	}
 	#media-bg > div:nth-child(3){
-		background-image: url("image/media/gallery.jpg");		
+		background-image: url("image/media/gallery.webp");		
 	}
 	#media-bg > div:nth-child(2){
-		background-image: url("image/media/tools.jpg");		
+		background-image: url("image/media/tools.webp");		
 	}
 	#media-bg > div:nth-child(1){
-		background-image: url("image/media/blog.jpg");		
+		background-image: url("image/media/blog.webp");		
 	}
 	#pagepicture{
 		width: 100vw;

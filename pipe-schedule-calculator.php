@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Nominal Pipe Size Schedule">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Quickly Calculate the Nominal Pipe Size Schedule in Batches without Finding in the Chart or Table.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Conversion / Calculator for Nominal Pipe Size Schedule -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/tools/nav.css"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/pipe-schedule-calculator.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/pipe-schedule-calculator.css?v=0c49a836"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
     </head>
 
 
@@ -625,7 +625,7 @@
         <ul id="floatinformation">
             <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
             <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -647,7 +647,7 @@
             <div id="calc-contact-cross"></div>
             <div id="calc-contact-text">Need Nickel Alloy Products?</div>
             <div id="calc-contact-button" class="click-event">
-                <img src="exomet/image/emaillogo.svg" alt="you can contact us to get a free quote for nickel alloy products">
+                <img src="exomet/image/emaillogo.svg" alt="you can contact us to get a free quote for nickel alloy products" loading="lazy">
                 <p>Request Technical Quote</p>
             </div>
         </aside>
@@ -656,8 +656,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/tools/pipe-schedule-calculator.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/tools/pipe-schedule-calculator.js?v=0354a08e"></script>
 </body>
 
 </HTML>

@@ -16,12 +16,21 @@ $phone   = trim((string) ($_POST['phone'] ?? ''));
 $grade   = trim((string) ($_POST['grade'] ?? ''));
 $product = trim((string) ($_POST['product'] ?? ''));
 $message = trim((string) ($_POST['message'] ?? ''));
+// Hidden field that only bots fill in
+if (trim((string) ($_POST['website'] ?? '')) !== '') {
+    echo json_encode(['ok' => true, 'message' => 'Thank you! Your inquiry has been received.']);
+    exit;
+}
 $pageUrl = trim((string) ($_POST['page_url'] ?? ($_SERVER['HTTP_REFERER'] ?? '')));
 
 if ($name === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || $message === '') {
     http_response_code(422);
     echo json_encode(['ok' => false, 'error' => 'Please enter a valid name, email address, and specification message.']);
     exit;
+}
+
+foreach (['name' => 190, 'email' => 190, 'phone' => 60, 'grade' => 190, 'product' => 190, 'message' => 5000, 'pageUrl' => 500] as $field => $max) {
+    $$field = preg_match('/^.{0,' . $max . '}/us', $$field, $m) ? $m[0] : '';
 }
 
 try {

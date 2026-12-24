@@ -11,7 +11,7 @@
     	<meta name="keywords" content="filler metal, Hastelloy Alloy B-2, ERNiMo-7">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance HastelloyB-2 (ERNiMo-7) filler metal.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy B-2 Filler Metal in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,16 +21,16 @@
         <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance HastelloyB-2 filler metal.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/chemical-2.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/chemical-2.css?v=4d15ecad"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/fillermetaldrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/fillermetaldrawing2.svg");
                 --process1: url("/exomet/image/products/process2/fillermetal1.svg");--process2: url("/exomet/image/products/process2/fillermetal2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy Alloy B-2 Wires", "item": "https://www.exometalloys.com/hastelloy-B-2-nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Filler Metal", "item": "https://www.exometalloys.com/hastelloy-B-2-nickel-alloy-filler-metal.php"}]}</script>
     </head>
 
@@ -83,35 +83,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands">
+                        <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands" loading="lazy">
                         <p class="main-advantage-text">Multiple Worldwide <br>Brands Available</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy B-2 Round Bar & Rod">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy B-2 Round Bar & Rod" loading="lazy">
                         <p class="main-advantage-text">Top Excellent <br>Reduction Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.jpg?v=2026" alt="Mumbai, India — Hastelloy B-2 filler metal supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/filler-metal/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy B-2 filler metal manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/filler-metal/main-photo-3.jpg?v=2026" alt="Hastelloy B-2 filler metal stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/filler-metal/main-photo-4.jpg?v=2026" alt="Hastelloy B-2 filler metal from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/filler-metal/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy B-2 filler metal manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp?v=2026" alt="Mumbai, India — Hastelloy B-2 filler metal supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/filler-metal/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy B-2 filler metal manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/filler-metal/main-photo-3.webp?v=2026" alt="Hastelloy B-2 filler metal stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/filler-metal/main-photo-4.webp?v=2026" alt="Hastelloy B-2 filler metal from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/filler-metal/main-photo-5.webp?v=2026" alt="Get factory price for sale from Hastelloy B-2 filler metal manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/filler-metal/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Hastelloy B-2 filler metal supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/filler-metal/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy B-2 filler metal manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/filler-metal/main-photo-small-3.jpg?v=2026" alt="Hastelloy B-2 filler metal stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/filler-metal/main-photo-small-4.jpg?v=2026" alt="Hastelloy B-2 filler metal from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/filler-metal/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy B-2 filler metal manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/filler-metal/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Hastelloy B-2 filler metal supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/filler-metal/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy B-2 filler metal manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/filler-metal/main-photo-small-3.webp?v=2026" alt="Hastelloy B-2 filler metal stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/filler-metal/main-photo-small-4.webp?v=2026" alt="Hastelloy B-2 filler metal from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/filler-metal/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Hastelloy B-2 filler metal manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -209,11 +209,11 @@
                 <h2 class="spec-h"><span>Two Forms</span></h2>
                 <div id="surface-page-2" class="Hastelloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/weldingwire.jpg?v=2026" alt="Photo of Welding Wire" loading="lazy">
+                        <img src="exomet/image/products/surface/weldingwire.webp?v=2026" alt="Photo of Welding Wire" loading="lazy">
                         <div>Welding Wire</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/weldingrod.jpg?v=2026" alt="Photo of Welding Rod" loading="lazy">
+                        <img src="exomet/image/products/surface/weldingrod.webp?v=2026" alt="Photo of Welding Rod" loading="lazy">
                         <div>Welding Rod</div>
                     </div>
                 </div>
@@ -364,8 +364,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>

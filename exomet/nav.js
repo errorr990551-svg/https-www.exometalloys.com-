@@ -59,7 +59,7 @@ for (var i = 0; i < floatButton.length; i++) {
   floatButton[i].addEventListener("click", (e) => {
     if (e.currentTarget.id !== "floatbutton") {
       e.preventDefault();
-      window.location.href = "contact-us.php";
+      if (window.exOpenQuote) { window.exOpenQuote(); } else { window.location.href = "contact-us.php"; }
     }
   });
 }

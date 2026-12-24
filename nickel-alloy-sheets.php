@@ -11,7 +11,7 @@
     	<meta name="keywords" content="Sheet, Plate, Coil, Strip, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of nickel alloy sheets. Here you can find any sheet dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Nickel Alloy Sheets Supplier & Manufacturer -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
@@ -21,10 +21,10 @@
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of nickel alloy sheets. Here you can find any sheet dimensions and any grades you are looking for.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products.css?v=f325f8f2"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "PRODUCTS", "item": "https://www.exometalloys.com/nickel-alloy.php"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets.php"}]}</script>
     </head>
 
@@ -88,8 +88,8 @@
                     <div class="products-frame">
                         <a href="nickel-alloy-sheet.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" alt="nickel alloy sheet">
                             </picture>
                             <img class="choose-logo-1" src="exomet/image/logos/sheetslogo.svg" alt="nickel alloy sheet">
                             <h2><span>Nickel Alloy</span> <span class="pr-gr">(Monel, Inconel, Incoloy, Hastelloy & etc.)</span> <br>Sheet</h2>
@@ -107,10 +107,10 @@
                     <div class="products-frame">
                         <a href="nickel-alloy-plate.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/plateslogo.svg" alt="nickel alloy plate">
+                            <img class="choose-logo-1" src="exomet/image/logos/plateslogo.svg" alt="nickel alloy plate" loading="lazy">
                             <h2><span>Nickel Alloy</span> <span class="pr-gr">(Monel, Inconel, Incoloy, Hastelloy & etc.)</span> <br>Plate</h2>
                             <ul>
                                 <li>• Thickness: 2.5 - 50mm</li>
@@ -126,10 +126,10 @@
                     <div class="products-frame">
                         <a href="nickel-alloy-coil.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/coil/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/coil/main-photo-1.jpg?v=2026" alt="nickel alloy coil">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/coil/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/coil/main-photo-1.webp?v=2026" alt="nickel alloy coil" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/coilslogo.svg" alt="nickel alloy coil">
+                            <img class="choose-logo-1" src="exomet/image/logos/coilslogo.svg" alt="nickel alloy coil" loading="lazy">
                             <h2><span>Nickel Alloy</span> <span class="pr-gr">(Monel, Inconel, Incoloy, Hastelloy & etc.)</span> <br>Coil</h2>
                             <ul>
                                 <li>• Thickness: 0.5 - 50mm</li>
@@ -145,10 +145,10 @@
                     <div class="products-frame">
                         <a href="nickel-alloy-strip.php">
                             <picture itemprop="image" class="choose-img">
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="nickel alloy strip">
+                                <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.webp?v=2026">
+                                <img src="exomet/image/products/strip/main-photo-1.webp?v=2026" alt="nickel alloy strip" loading="lazy">
                             </picture>
-                            <img class="choose-logo-1" src="exomet/image/logos/stripslogo.svg" alt="nickel alloy strip">
+                            <img class="choose-logo-1" src="exomet/image/logos/stripslogo.svg" alt="nickel alloy strip" loading="lazy">
                             <h2><span>Nickel Alloy</span> <span class="pr-gr">(Monel, Inconel, Incoloy, Hastelloy & etc.)</span> <br>Strip</h2>
                             <ul>
                                 <li>• Thickness: 0.05mm - 3mm</li>
@@ -1644,7 +1644,7 @@
             <section id="gallery-page">
                 <h2><span>Gallery</span></h2>
                 <div id="gallery-page-2">
-                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p43.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p99.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p99.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p76.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p76.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p9.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p9.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p34.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p34.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p77.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p77.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p8.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p8.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p111.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p111.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p40.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p40.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p73.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p73.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p86.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p86.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p85.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p85.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p87.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p87.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p39.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p39.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p63.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p63.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p44.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p44.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p104.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p104.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p5.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p5.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p102.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p102.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p84.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p84.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div>                </div>
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p43.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p43.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p99.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p99.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p76.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p76.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p9.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p9.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p34.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p34.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p77.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p77.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p8.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p8.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p111.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p111.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p40.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p40.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p73.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p73.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p86.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p86.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p85.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p85.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p87.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p87.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p39.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p39.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p63.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p63.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p44.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p44.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p104.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p104.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p5.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p5.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p102.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p102.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p84.webp?v=2026"><img src="exomet/image/gallery/sheet-coil/p84.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div>                </div>
             </section>
             <section id="products-page" class="products-page-1">
                 <h2 class="products-h2"><span>More Products +</span></h2>
@@ -1652,7 +1652,7 @@
                     <div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-pipes.php">
-                                <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="photo of nickel alloy pipes" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" alt="photo of nickel alloy pipes" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Pipes</p>
                                 <div>Learn More</div>
                             </a>
@@ -1686,7 +1686,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-fittings.php">
-                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="photo of nickel alloy fittings" loading="lazy">
+                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" alt="photo of nickel alloy fittings" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Fittings</p>
                                 <div>Learn More</div>
                             </a>
@@ -1720,7 +1720,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-bars.php">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="photo of nickel alloy bars" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" alt="photo of nickel alloy bars" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Bars</p>
                                 <div>Learn More</div>
                             </a>
@@ -1750,7 +1750,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-sheets.php">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" alt="photo of nickel alloy sheets" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Sheets</p>
                                 <div>Learn More</div>
                             </a>
@@ -1780,7 +1780,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-wires.php">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="photo of nickel alloy wires" loading="lazy">
+                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" alt="photo of nickel alloy wires" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Wires</p>
                                 <div>Learn More</div>
                             </a>
@@ -1857,8 +1857,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products.js"></script>
-        <script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products.js?v=b9413b0d"></script>
+        <script src="exomet/nav.js?v=f09c9c2e"></script>
 </body>
 
 </HTML>

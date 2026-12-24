@@ -731,11 +731,11 @@
 		margin: 3vw 0;
 	}
 	#factory{
-		background-image: url("image/about-us/factory.jpg");
+		background-image: url("image/about-us/factory.webp");
 		border-radius: 6vw 6vw 0 0;
 	}
 	#office{
-		background-image: url("image/about-us/office.jpg");
+		background-image: url("image/about-us/office.webp");
 		border-radius: 0 0 6vw 6vw;
 	}
 

@@ -11,7 +11,7 @@
     	<meta name="keywords" content="coil tube, Hastelloy Alloy X">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyX coil tube.">
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy X Coil Tube in Mumbai, India">
         <meta property="og:type" content="website">
@@ -21,17 +21,17 @@
         <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyX coil tube.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-coil-tube.css"/>
-        <link rel="stylesheet" href="exomet/chemical.css"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=0bc8a6b2"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-coil-tube.css?v=c385bfff"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/coiltubedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/coiltubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coiltubeprocess1.svg");--process2: url("/exomet/image/products/process2/coiltubeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy Alloy X Pipes", "item": "https://www.exometalloys.com/hastelloy-X-nickel-alloy-pipes.php"}, {"@type": "ListItem", "position": 3, "name": "Coil Tube", "item": "https://www.exometalloys.com/hastelloy-X-nickel-alloy-coil-tube.php"}]}</script>
     </head>
 
@@ -86,35 +86,35 @@
                         <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy">
                         <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment">
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
                         <p class="main-advantage-text">Complete <br>Solution Treatment</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test">
+                        <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test" loading="lazy">
                         <p class="main-advantage-text">100% Tested by <br>Hydrostatic Pressure</p>
                     </div>
                     <div>
-                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy X Welded Pipe & Tube">
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Hastelloy X Welded Pipe & Tube" loading="lazy">
                         <p class="main-advantage-text">Excellent High-temp <br>Oxidation Resistance</p>
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/coil-tube/img2.webp?v=2026" alt="Mumbai, India — Hastelloy X coil tube supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy X coil tube manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/coil-tube/main-photo-3.jpg?v=2026" alt="Hastelloy X sand blasted coil tube stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/coil-tube/main-photo-4.jpg?v=2026" alt="Hastelloy X coil tube from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil-tube/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy X coil tube manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/coil-tube/img2.webp?v=2026" alt="Mumbai, India — Hastelloy X coil tube supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy X coil tube manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/coil-tube/main-photo-3.webp?v=2026" alt="Hastelloy X sand blasted coil tube stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/coil-tube/main-photo-4.webp?v=2026" alt="Hastelloy X coil tube from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil-tube/main-photo-5.webp?v=2026" alt="Get factory price for sale from Hastelloy X coil tube manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/coil-tube/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Hastelloy X coil tube supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/coil-tube/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy X coil tube manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/coil-tube/main-photo-small-3.jpg?v=2026" alt="Hastelloy X sand blasted coil tube stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/coil-tube/main-photo-small-4.jpg?v=2026" alt="Hastelloy X coil tube from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/coil-tube/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy X coil tube manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Hastelloy X coil tube supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/coil-tube/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy X coil tube manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/coil-tube/main-photo-small-3.webp?v=2026" alt="Hastelloy X sand blasted coil tube stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/coil-tube/main-photo-small-4.webp?v=2026" alt="Hastelloy X coil tube from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/coil-tube/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Hastelloy X coil tube manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -179,39 +179,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/1.jpg?v=2026" alt="Hastelloy X coil tube bright finish" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/2.jpg?v=2026" alt="Hastelloy X coil tube diameter inspection" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/3.jpg?v=2026" alt="Hastelloy X coil tube coiling" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/1.webp?v=2026" alt="Hastelloy X coil tube bright finish" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/2.webp?v=2026" alt="Hastelloy X coil tube diameter inspection" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/3.webp?v=2026" alt="Hastelloy X coil tube coiling" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/4.jpg?v=2026" alt="Hastelloy X coil tube package" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/5.jpg?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/6.jpg?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/4.webp?v=2026" alt="Hastelloy X coil tube package" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/5.webp?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/6.webp?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/7.jpg?v=2026" alt="Hastelloy X coil tube coiling" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/8.jpg?v=2026" alt="Hastelloy X coil tube packaging" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/9.jpg?v=2026" alt="Hastelloy X coil tube PMI test" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/7.webp?v=2026" alt="Hastelloy X coil tube coiling" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/8.webp?v=2026" alt="Hastelloy X coil tube packaging" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/9.webp?v=2026" alt="Hastelloy X coil tube PMI test" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/10.jpg?v=2026" alt="Hastelloy X coil tube wall thickness inspection" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/11.jpg?v=2026" alt="Hastelloy X coil tube processing" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/12.jpg?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/10.webp?v=2026" alt="Hastelloy X coil tube wall thickness inspection" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/11.webp?v=2026" alt="Hastelloy X coil tube processing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/12.webp?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/13.jpg?v=2026" alt="Hastelloy X coil tube in stock" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/14.jpg?v=2026" alt="Hastelloy X coil tube surface" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/15.jpg?v=2026" alt="Hastelloy X coil tube shipping" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/13.webp?v=2026" alt="Hastelloy X coil tube in stock" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/14.webp?v=2026" alt="Hastelloy X coil tube surface" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/15.webp?v=2026" alt="Hastelloy X coil tube shipping" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/16.jpg?v=2026" alt="Hastelloy X coil tube packaging" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/17.jpg?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/18.jpg?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/16.webp?v=2026" alt="Hastelloy X coil tube packaging" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/17.webp?v=2026" alt="Hastelloy X coil tube cold drawing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/18.webp?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/coil-tube/gallery/19.jpg?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/20.jpg?v=2026" alt="Hastelloy X coil tube in wooden case" loading="lazy">
-                        <img src="exomet/image/products/coil-tube/gallery/21.jpg?v=2026" alt="Hastelloy X coil tube welding" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/19.webp?v=2026" alt="Hastelloy X coil tube bright annealing" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/20.webp?v=2026" alt="Hastelloy X coil tube in wooden case" loading="lazy">
+                        <img src="exomet/image/products/coil-tube/gallery/21.webp?v=2026" alt="Hastelloy X coil tube welding" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -350,8 +350,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
-        <script src="exomet/products/detail/products-detail.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
 </body>
 
 </HTML>
