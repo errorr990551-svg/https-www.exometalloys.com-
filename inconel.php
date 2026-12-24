@@ -7,15 +7,16 @@
        
     	<meta charset="utf-8">
     	<title>Inconel Nickel Alloy -- Grades & Products</title>
+        <link rel="canonical" href="https://www.exometalloys.com/inconel.php">
     	<meta name="keywords" content="Inconel, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Inconel Alloy Products.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Nickel Alloy -- Technical Overview & Data Sheet">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/monel.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/grades-mobile.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/inconel.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Inconel Alloy Products.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -29,6 +30,7 @@
             }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Inconel", "item": "https://www.exometalloys.com/inconel.php"}]}</script>
     </head>
 
 
@@ -60,7 +62,7 @@
                         <h1>INCONEL</h1>
                         <ol id="breadol" itemprop="breadcrumb">
                             <li>
-                                <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                                <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                             </li>
                             <li>
                                 <a href="grades.php"><b>GRADES</b></a>
@@ -504,15 +506,15 @@
                                     <p>Flange</p>
                                 </a>
                                 <a href="nickel-alloy-reducer.php">
-                                    <img alt="inconel reducer" src="exomet/image/logos/reducerlogo.svg">
+                                    <img alt="inconel reducer" src="exomet/image/logos/reducerlogo.svg" loading="lazy">
                                     <p>Reducer</p>
                                 </a>
                                 <a href="nickel-alloy-tee.php">
-                                    <img alt="inconel tee" src="exomet/image/logos/teelogo.svg">
+                                    <img alt="inconel tee" src="exomet/image/logos/teelogo.svg" loading="lazy">
                                     <p>Tee</p>
                                 </a>
                                 <a href="nickel-alloy-pipe-cap.php">
-                                    <img alt="inconel pipe cap" src="exomet/image/logos/pipecaplogo.svg">
+                                    <img alt="inconel pipe cap" src="exomet/image/logos/pipecaplogo.svg" loading="lazy">
                                     <p>Pipe Cap</p>
                                 </a>
                             </div>
@@ -521,31 +523,31 @@
                             <a class="products-main" href="nickel-alloy-bars.php">
                                 <picture itemprop="image">
                                     <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod">
+                                    <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                                 </picture>
                                 <p><span>Inconel</span> <br>Bars</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-round-bar-rod.php">
-                                    <img alt="inconel round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                                    <img alt="inconel round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                                     <p>Round Bar & Rod</p>
                                 </a>
                                 <a href="nickel-alloy-flat-bar.php">
-                                    <img alt="inconel flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                                    <img alt="inconel flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                                     <p>Flat Bar</p>
                                 </a>
                                 <a href="nickel-alloy-square-bar.php">
-                                    <img alt="inconel square bar" src="exomet/image/logos/squarebarlogo.svg">
+                                    <img alt="inconel square bar" src="exomet/image/logos/squarebarlogo.svg" loading="lazy">
                                     <p>Square Bar</p>
                                 </a>
                                 <a href="nickel-alloy-hexagon-bar.php">
-                                    <img alt="inconel hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg">
+                                    <img alt="inconel hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg" loading="lazy">
                                     <p>Hexagon Bar</p>
                                 </a>
                             </div>
@@ -554,31 +556,31 @@
                             <a class="products-main" href="nickel-alloy-sheets.php">
                                 <picture itemprop="image">
                                     <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                    <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
                                 </picture>
                                 <p><span>Inconel</span> <br>Sheets</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-sheet.php">
-                                    <img alt="inconel sheet" src="exomet/image/logos/sheetslogo.svg">
+                                    <img alt="inconel sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                                     <p>Sheet</p>
                                 </a>
                                 <a href="nickel-alloy-plate.php">
-                                    <img alt="inconel plate" src="exomet/image/logos/plateslogo.svg">
+                                    <img alt="inconel plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                                     <p>Plate</p>
                                 </a>
                                 <a href="nickel-alloy-coil.php">
-                                    <img alt="inconel coil" src="exomet/image/logos/coilslogo.svg">
+                                    <img alt="inconel coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                                     <p>Coil</p>
                                 </a>
                                 <a href="nickel-alloy-strip.php">
-                                    <img alt="inconel strip" src="exomet/image/logos/stripslogo.svg">
+                                    <img alt="inconel strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                                     <p>Strip</p>
                                 </a>
                             </div>
@@ -587,31 +589,31 @@
                             <a class="products-main" href="nickel-alloy-wires.php">
                                 <picture itemprop="image">
                                     <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                    <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire">
+                                    <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
                                 </picture>
                                 <p><span>Inconel</span> <br>Wires</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-wire.php">
-                                    <img alt="inconel wire" src="exomet/image/logos/wireslogo.svg">
+                                    <img alt="inconel wire" src="exomet/image/logos/wireslogo.svg" loading="lazy">
                                     <p>Wire</p>
                                 </a>
                                 <a href="nickel-alloy-wire-rod.php">
-                                    <img alt="inconel wire rod" src="exomet/image/logos/wirerodlogo.svg">
+                                    <img alt="inconel wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy">
                                     <p>Wire Rod</p>
                                 </a>
                                 <a href="nickel-alloy-filler-metal.php">
-                                    <img alt="inconel filler metal" src="exomet/image/logos/fillermetallogo.svg">
+                                    <img alt="inconel filler metal" src="exomet/image/logos/fillermetallogo.svg" loading="lazy">
                                     <p>Filler Metal</p>
                                 </a>
                                 <a href="nickel-alloy-welding-electrode.php">
-                                    <img alt="inconel welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg">
+                                    <img alt="inconel welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg" loading="lazy">
                                     <p>Welding Electrode</p>
                                 </a>
                             </div>
@@ -625,7 +627,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -648,9 +650,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -666,8 +668,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades-class-all.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a6ddfeb10028',t:'MTc3NjY5MzM4MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

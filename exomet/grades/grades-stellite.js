@@ -143,4 +143,4 @@ if (smallContactBtn !== null) {
 }
 
 let footerSubject = document.querySelector("#footer-subject");
-footerSubject.value = tagDel(mainTitle).replace("Stellite", "Satellite");
+if (footerSubject) footerSubject.value = tagDel(mainTitle).replace("Stellite", "Satellite");

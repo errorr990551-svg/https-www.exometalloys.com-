@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Alloy & Steel Unit Conversion for Tensile & Yield Strength, Hardness, Dimensions and Weight -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/alloy-unit-conversion.php">
     	<meta name="keywords" content="EXOMET ALLOYS, Unit Conversion">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="In this page, you can perform unit conversions related to steel & alloys. (Tensile & Yield Strength, Hardness, Dimensions and Weight)">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Alloy & Steel Unit Conversion for Tensile & Yield Strength, Hardness, Dimensions and Weight -- EXOMET ALLOYS">
-        <meta property="og:type" content="Tools">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/tools/alloy-unit-conversion.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/alloy-unit-conversion.php">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="In this page, you can perform unit conversions related to steel & alloys. (Tensile & Yield Strength, Hardness, Dimensions and Weight)">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -221,12 +222,12 @@
                         <label>MPa</label>
                         <input type="text" maxlength="12" placeholder="Input MPa Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>psi</label>
                         <input type="text" maxlength="12" placeholder="Input psi Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>ksi</label>
                         <input type="text" maxlength="12" placeholder="Input ksi Value" class="input form-input">
@@ -237,12 +238,12 @@
                         <label>MPa</label>
                         <input type="text" maxlength="12" placeholder="Input MPa Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>psi</label>
                         <input type="text" maxlength="12" placeholder="Input psi Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>ksi</label>
                         <input type="text" maxlength="12" placeholder="Input ksi Value" class="input form-input">
@@ -254,20 +255,20 @@
                 <h2>Hardness for Nickel Alloy</h2>
                 <div class="calc-form-2">
                     <div class="HRC-1 button">HRC</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HRB-1 button">HRB</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HV-1 button">HV</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HBS-1 button">HBS</div>
                 </div>
                 <div class="calc-form-2">
                     <div class="HRC-1 button">HRC</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HRB-1 button">HRB</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HV-1 button">HV</div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div class="HBS-1 button">HBS</div>
                 </div>
             </div>
@@ -279,12 +280,12 @@
                         <label>mm</label>
                         <input type="text" maxlength="12" placeholder="Input mm Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>inch</label>
                         <input type="text" maxlength="12" placeholder="Input inch Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="">
                     <div>
                         <label>feet</label>
                         <input type="text" maxlength="12" placeholder="Input feet Value" class="input form-input">
@@ -295,12 +296,12 @@
                         <label>mm</label>
                         <input type="text" maxlength="12" placeholder="Input mm Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>inch</label>
                         <input type="text" maxlength="12" placeholder="Input inch Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>feet</label>
                         <input type="text" maxlength="12" placeholder="Input feet Value" class="input form-input">
@@ -311,12 +312,12 @@
                         <label>mm</label>
                         <input type="text" maxlength="12" placeholder="Input mm Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>inch</label>
                         <input type="text" maxlength="12" placeholder="Input inch Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>feet</label>
                         <input type="text" maxlength="12" placeholder="Input feet Value" class="input form-input">
@@ -331,12 +332,12 @@
                         <label>kg</label>
                         <input type="text" maxlength="12" placeholder="Input kg Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>t</label>
                         <input type="text" maxlength="12" placeholder="Input t Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>lb</label>
                         <input type="text" maxlength="12" placeholder="Input lb Value" class="input form-input">
@@ -347,12 +348,12 @@
                         <label>kg</label>
                         <input type="text" maxlength="12" placeholder="Input kg Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>t</label>
                         <input type="text" maxlength="12" placeholder="Input t Value" class="input form-input">
                     </div>
-                    <img src="exomet/image/double-arrow.svg">
+                    <img src="exomet/image/double-arrow.svg" alt="" loading="lazy">
                     <div>
                         <label>lb</label>
                         <input type="text" maxlength="12" placeholder="Input lb Value" class="input form-input">
@@ -364,7 +365,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -387,9 +388,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -412,8 +413,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/tools/alloy-unit-conversion.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a85daf150028',t:'MTc3NjY5MzQ0Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

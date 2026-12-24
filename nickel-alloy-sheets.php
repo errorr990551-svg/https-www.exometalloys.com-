@@ -7,14 +7,15 @@
       
     	<meta charset="utf-8">
     	<title>Mumbai, India — Nickel Alloy Sheets Supplier & Manufacturer -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-sheets.php">
     	<meta name="keywords" content="Sheet, Plate, Coil, Strip, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of nickel alloy sheets. Here you can find any sheet dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Nickel Alloy Sheets Supplier & Manufacturer -- EXOMET ALLOYS">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/nickel-alloy-sheets.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-sheets.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of nickel alloy sheets. Here you can find any sheet dimensions and any grades you are looking for.">
@@ -24,6 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products.css"/>
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "PRODUCTS", "item": "https://www.exometalloys.com/nickel-alloy.php"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets.php"}]}</script>
     </head>
 
 
@@ -53,7 +55,7 @@
                     <h1 itemprop="name"><span>Nickel Alloy</span> <br>Sheets</h1>
                     <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="nickel-alloy.php"><b>PRODUCTS</b></a>
@@ -106,7 +108,7 @@
                         <a href="nickel-alloy-plate.php">
                             <picture itemprop="image" class="choose-img">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/index/Nickel-Alloy-Sheets.png?v=2026" alt="nickel alloy plate">
+                                <img src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate">
                             </picture>
                             <img class="choose-logo-1" src="exomet/image/logos/plateslogo.svg" alt="nickel alloy plate">
                             <h2><span>Nickel Alloy</span> <span class="pr-gr">(Monel, Inconel, Incoloy, Hastelloy & etc.)</span> <br>Plate</h2>
@@ -1642,7 +1644,7 @@
             <section id="gallery-page">
                 <h2><span>Gallery</span></h2>
                 <div id="gallery-page-2">
-                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p43.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p99.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p99.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p76.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p76.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p9.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p9.jpg?v=2026" alt="photo of nickel alloy sheets"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p34.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p34.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p77.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p77.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p8.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p8.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p111.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p111.jpg?v=2026" alt="photo of nickel alloy sheets"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p40.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p40.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p73.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p73.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p86.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p86.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p85.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p85.jpg?v=2026" alt="photo of nickel alloy sheets"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p87.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p87.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p39.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p39.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p63.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p63.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p44.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p44.jpg?v=2026" alt="photo of nickel alloy sheets"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p104.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p104.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p5.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p5.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p102.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p102.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p84.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p84.jpg?v=2026" alt="photo of nickel alloy sheets"></picture></div>                </div>
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p43.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p99.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p99.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p76.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p76.jpg?v=2026" alt="photo of nickel alloy sheets"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p9.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p9.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p34.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p34.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p77.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p77.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p8.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p8.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p111.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p111.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p40.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p40.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p73.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p73.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p86.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p86.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p85.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p85.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p87.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p87.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p39.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p39.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p63.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p63.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p44.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p44.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p104.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p104.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p5.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p5.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p102.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p102.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/sheet-coil-mobile/p84.jpg?v=2026"><img src="exomet/image/gallery/sheet-coil/p84.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy"></picture></div>                </div>
             </section>
             <section id="products-page" class="products-page-1">
                 <h2 class="products-h2"><span>More Products +</span></h2>
@@ -1650,158 +1652,158 @@
                     <div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-pipes.php">
-                                <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="photo of nickel alloy pipes">
+                                <img src="exomet/image/gallery/gallery-1.jpg?v=2026" alt="photo of nickel alloy pipes" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Pipes</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy pipes by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy pipes by click the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-seamless-pipe-tube.php">
-                                    <img alt="nickel alloy seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg">
+                                    <img alt="nickel alloy seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg" loading="lazy">
                                     <p>Seamless Pipe & Tube</p>
                                 </a>
                                 <a href="nickel-alloy-welded-pipe-tube.php">
-                                    <img alt="nickel alloy welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg">
+                                    <img alt="nickel alloy welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg" loading="lazy">
                                     <p>Welded Pipe & Tube</p>
                                 </a>
                                 <a href="nickel-alloy-capillary-tube.php">
-                                    <img alt="nickel alloy capillary tube" src="exomet/image/logos/capillarytubelogo.svg">
+                                    <img alt="nickel alloy capillary tube" src="exomet/image/logos/capillarytubelogo.svg" loading="lazy">
                                     <p>Capillary Tube</p>
                                 </a>
                                 <a href="nickel-alloy-coil-tube.php">
-                                    <img alt="nickel alloy coil tube" src="exomet/image/logos/coiltubelogo.svg">
+                                    <img alt="nickel alloy coil tube" src="exomet/image/logos/coiltubelogo.svg" loading="lazy">
                                     <p>Coil Tube</p>
                                 </a>
                                 <a href="nickel-alloy-thick-walled-pipe.php">
-                                    <img alt="nickel alloy thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg">
+                                    <img alt="nickel alloy thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg" loading="lazy">
                                     <p>Thick-walled Pipe</p>
                                 </a>
                             </div>
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-fittings.php">
-                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="photo of nickel alloy fittings">
+                                <img src="exomet/image/products/elbow/main-photo-1.jpg?v=2026" alt="photo of nickel alloy fittings" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Fittings</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy fittings by click the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-elbow.php">
-                                    <img alt="nickel alloy elbow" src="exomet/image/logos/elbowlogo.svg">
+                                    <img alt="nickel alloy elbow" src="exomet/image/logos/elbowlogo.svg" loading="lazy">
                                     <p>Elbow</p>
                                 </a>
                                 <a href="nickel-alloy-flange.php">
-                                    <img alt="nickel alloy flange" src="exomet/image/logos/flangelogo.svg">
+                                    <img alt="nickel alloy flange" src="exomet/image/logos/flangelogo.svg" loading="lazy">
                                     <p>Flange</p>
                                 </a>
                                 <a href="nickel-alloy-reducer.php">
-                                    <img alt="nickel alloy reducer" src="exomet/image/logos/reducerlogo.svg">
+                                    <img alt="nickel alloy reducer" src="exomet/image/logos/reducerlogo.svg" loading="lazy">
                                     <p>Reducer</p>
                                 </a>
                                 <a href="nickel-alloy-tee.php">
-                                    <img alt="nickel alloy tee" src="exomet/image/logos/teelogo.svg">
+                                    <img alt="nickel alloy tee" src="exomet/image/logos/teelogo.svg" loading="lazy">
                                     <p>Tee</p>
                                 </a>
                                 <a href="nickel-alloy-pipe-cap.php">
-                                    <img alt="nickel alloy pipe cap" src="exomet/image/logos/pipecaplogo.svg">
+                                    <img alt="nickel alloy pipe cap" src="exomet/image/logos/pipecaplogo.svg" loading="lazy">
                                     <p>Pipe Cap</p>
                                 </a>
                             </div>
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-bars.php">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="photo of nickel alloy bars">
+                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="photo of nickel alloy bars" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Bars</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by click the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-round-bar-rod.php">
-                                    <img alt="nickel alloy round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                                    <img alt="nickel alloy round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                                     <p>Round Bar & Rod</p>
                                 </a>
                                 <a href="nickel-alloy-flat-bar.php">
-                                    <img alt="nickel alloy flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                                    <img alt="nickel alloy flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                                     <p>Flat Bar</p>
                                 </a>
                                 <a href="nickel-alloy-square-bar.php">
-                                    <img alt="nickel alloy square bar" src="exomet/image/logos/squarebarlogo.svg">
+                                    <img alt="nickel alloy square bar" src="exomet/image/logos/squarebarlogo.svg" loading="lazy">
                                     <p>Square Bar</p>
                                 </a>
                                 <a href="nickel-alloy-hexagon-bar.php">
-                                    <img alt="nickel alloy hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg">
+                                    <img alt="nickel alloy hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg" loading="lazy">
                                     <p>Hexagon Bar</p>
                                 </a>
                             </div>
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-sheets.php">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="photo of nickel alloy sheets">
+                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="photo of nickel alloy sheets" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Sheets</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by click the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-sheet.php">
-                                    <img alt="nickel alloy sheet" src="exomet/image/logos/sheetslogo.svg">
+                                    <img alt="nickel alloy sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                                     <p>Sheet</p>
                                 </a>
                                 <a href="nickel-alloy-plate.php">
-                                    <img alt="nickel alloy plate" src="exomet/image/logos/plateslogo.svg">
+                                    <img alt="nickel alloy plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                                     <p>Plate</p>
                                 </a>
                                 <a href="nickel-alloy-coil.php">
-                                    <img alt="nickel alloy coil" src="exomet/image/logos/coilslogo.svg">
+                                    <img alt="nickel alloy coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                                     <p>Coil</p>
                                 </a>
                                 <a href="nickel-alloy-strip.php">
-                                    <img alt="nickel alloy strip" src="exomet/image/logos/stripslogo.svg">
+                                    <img alt="nickel alloy strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                                     <p>Strip</p>
                                 </a>
                             </div>
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="nickel-alloy-wires.php">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="photo of nickel alloy wires">
+                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="photo of nickel alloy wires" loading="lazy">
                                 <p><span>Nickel Alloy</span> <br>Wires</p>
                                 <div>Learn More</div>
                             </a>
                             <div class="contactbutton-2 click-event">
-                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by click the button">
+                                <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by click the button" loading="lazy">
                                 <p>Contact Now</p>
                             </div>
                             <div class="point point-2"></div>
                             <div class="products-detail">
                                 <a href="nickel-alloy-wire.php">
-                                    <img alt="nickel alloy wire" src="exomet/image/logos/wireslogo.svg">
+                                    <img alt="nickel alloy wire" src="exomet/image/logos/wireslogo.svg" loading="lazy">
                                     <p>Wire</p>
                                 </a>
                                 <a href="nickel-alloy-wire-rod.php">
-                                    <img alt="nickel alloy wire rod" src="exomet/image/logos/wirerodlogo.svg">
+                                    <img alt="nickel alloy wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy">
                                     <p>Wire Rod</p>
                                 </a>
                                 <a href="nickel-alloy-filler-metal.php">
-                                    <img alt="nickel alloy filler metal" src="exomet/image/logos/fillermetallogo.svg">
+                                    <img alt="nickel alloy filler metal" src="exomet/image/logos/fillermetallogo.svg" loading="lazy">
                                     <p>Filler Metal</p>
                                 </a>
                                 <a href="nickel-alloy-welding-electrode.php">
-                                    <img alt="nickel alloy welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg">
+                                    <img alt="nickel alloy welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg" loading="lazy">
                                     <p>Welding Electrode</p>
                                 </a>
                             </div>
@@ -1814,7 +1816,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -1837,9 +1839,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.png?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.png?v=2026" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg?v=2026" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -1855,8 +1857,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/products.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a72b9963b85f',t:'MTc3NjY5MzM5My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

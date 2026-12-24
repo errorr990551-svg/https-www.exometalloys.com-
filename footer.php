@@ -19,7 +19,7 @@ if (!isset($exSettings)) {
       <div class="ex-footer-col">
         <h4>Quick Links</h4>
         <ul>
-          <li><a href="index.php">&rsaquo; Home</a></li>
+          <li><a href="/">&rsaquo; Home</a></li>
           <li><a href="about-us.php">&rsaquo; About Us</a></li>
           <li><a href="nickel-alloy.php">&rsaquo; Products</a></li>
           <li><a href="grades.php">&rsaquo; Alloy Grades</a></li>
@@ -61,7 +61,7 @@ if (!isset($exSettings)) {
           <li><a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; <?= ex_h($exSettings['phone'] ?? '+91 7666666522') ?> (WhatsApp)</a></li>
           <li><a href="tel:02266394468">&#9742; 022 66394468</a></li>
           <li><a href="mailto:<?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?>">&#9993; <?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?></a></li>
-          <li><a href="index.php">&#127760; www.exometalloys.com</a></li>
+          <li><a href="/">&#127760; www.exometalloys.com</a></li>
         </ul>
       </div>
 

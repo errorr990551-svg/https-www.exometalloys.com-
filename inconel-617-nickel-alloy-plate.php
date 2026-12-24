@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Inconel Alloy 617 Plate Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/inconel-617-nickel-alloy-plate.php">
     	<meta name="keywords" content="plate, Inconel Alloy 617">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel617 plate for your choice.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 617 Plate in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-617-nickel-alloy-plate.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/inconel-617-nickel-alloy-plate.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel617 plate for your choice.">
@@ -26,11 +27,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/platedrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/platedrawing2.svg");
-                --process1: url("exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("exomet/image/products/process2/plateprocesssolution2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/platedrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
+                --process1: url("/exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("/exomet/image/products/process2/plateprocesssolution2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel Alloy 617 Sheets", "item": "https://www.exometalloys.com/inconel-617-nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Plate", "item": "https://www.exometalloys.com/inconel-617-nickel-alloy-plate.php"}]}</script>
     </head>
 
 
@@ -62,7 +64,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Inconel-color"><span id="big-h">Inconel Alloy 617</span> <span id="small-h">(UNS N06617 / W.Nr. 2.4663a)</span><span id="normal-h">Plate</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="inconel-617-nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Inconel Alloy 617 Sheets</b></a>
@@ -102,18 +104,18 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/index/Nickel-Alloy-Sheets.png?v=2026" alt="Mumbai, India — Inconel 617 plate supplier">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="Mumbai, India — Inconel 617 plate supplier">
                     <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/plate/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 617 plate manufacturer">
                     <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/plate/main-photo-3.jpg?v=2026" alt="Inconel 617 plate stock in Mumbai, India">
                     <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/plate/main-photo-4.jpg?v=2026" alt="Inconel 617 plate from big mill Mumbai, India">
                     <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/ai/sheets_plate.jpg?v=2026" alt="Get factory price for sale from Inconel 617 plate manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/plate/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 617 plate supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 617 plate manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/plate/main-photo-small-3.jpg?v=2026" alt="Inconel 617 plate stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/plate/main-photo-small-4.jpg?v=2026" alt="Inconel 617 plate from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/plate/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 617 plate manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/plate/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 617 plate supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 617 plate manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/plate/main-photo-small-3.jpg?v=2026" alt="Inconel 617 plate stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/plate/main-photo-small-4.jpg?v=2026" alt="Inconel 617 plate from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/plate/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 617 plate manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -178,39 +180,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/1.jpg?v=2026" alt="Inconel 617 disk">
-                        <img src="exomet/image/products/plate/gallery/2.jpg?v=2026" alt="Inconel 617 plate cut">
-                        <img src="exomet/image/products/plate/gallery/3.jpg?v=2026" alt="Inconel 617 plate flattening">
+                        <img src="exomet/image/products/plate/gallery/1.jpg?v=2026" alt="Inconel 617 disk" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/2.jpg?v=2026" alt="Inconel 617 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/3.jpg?v=2026" alt="Inconel 617 plate flattening" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/4.jpg?v=2026" alt="Inconel 617 plate surface">
-                        <img src="exomet/image/products/plate/gallery/5.jpg?v=2026" alt="Inconel 617 plate sand blasting">
-                        <img src="exomet/image/products/plate/gallery/6.jpg?v=2026" alt="Inconel 617 plate package">
+                        <img src="exomet/image/products/plate/gallery/4.jpg?v=2026" alt="Inconel 617 plate surface" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/5.jpg?v=2026" alt="Inconel 617 plate sand blasting" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/6.jpg?v=2026" alt="Inconel 617 plate package" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/7.jpg?v=2026" alt="Inconel 617 plate size inspection">
-                        <img src="exomet/image/products/plate/gallery/8.jpg?v=2026" alt="Inconel 617 plate cut">
-                        <img src="exomet/image/products/plate/gallery/9.jpg?v=2026" alt="Inconel 617 plate edge">
+                        <img src="exomet/image/products/plate/gallery/7.jpg?v=2026" alt="Inconel 617 plate size inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/8.jpg?v=2026" alt="Inconel 617 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/9.jpg?v=2026" alt="Inconel 617 plate edge" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/10.jpg?v=2026" alt="Inconel 617 plate inspection">
-                        <img src="exomet/image/products/plate/gallery/11.jpg?v=2026" alt="Inconel 617 plate pickled">
-                        <img src="exomet/image/products/plate/gallery/12.jpg?v=2026" alt="Inconel 617 plate pickled">
+                        <img src="exomet/image/products/plate/gallery/10.jpg?v=2026" alt="Inconel 617 plate inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/11.jpg?v=2026" alt="Inconel 617 plate pickled" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/12.jpg?v=2026" alt="Inconel 617 plate pickled" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/13.jpg?v=2026" alt="Inconel 617 plate shipping">
-                        <img src="exomet/image/products/plate/gallery/14.jpg?v=2026" alt="Inconel 617 plate in stock">
-                        <img src="exomet/image/products/plate/gallery/15.jpg?v=2026" alt="Inconel 617 plate packed on the pallet">
+                        <img src="exomet/image/products/plate/gallery/13.jpg?v=2026" alt="Inconel 617 plate shipping" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/14.jpg?v=2026" alt="Inconel 617 plate in stock" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/15.jpg?v=2026" alt="Inconel 617 plate packed on the pallet" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/16.jpg?v=2026" alt="Inconel 617 plate packed">
-                        <img src="exomet/image/products/plate/gallery/17.jpg?v=2026" alt="Inconel 617 plate thickness inspection">
-                        <img src="exomet/image/products/plate/gallery/18.jpg?v=2026" alt="Inconel 617 plate surface">
+                        <img src="exomet/image/products/plate/gallery/16.jpg?v=2026" alt="Inconel 617 plate packed" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/17.jpg?v=2026" alt="Inconel 617 plate thickness inspection" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/18.jpg?v=2026" alt="Inconel 617 plate surface" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/plate/gallery/19.jpg?v=2026" alt="Inconel 617 plate cut">
-                        <img src="exomet/image/products/plate/gallery/20.jpg?v=2026" alt="Inconel 617 plate in stock">
-                        <img src="exomet/image/products/plate/gallery/21.jpg?v=2026" alt="Inconel 617 plate processing">
+                        <img src="exomet/image/products/plate/gallery/19.jpg?v=2026" alt="Inconel 617 plate cut" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/20.jpg?v=2026" alt="Inconel 617 plate in stock" loading="lazy">
+                        <img src="exomet/image/products/plate/gallery/21.jpg?v=2026" alt="Inconel 617 plate processing" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -219,7 +221,7 @@
                 <h2 class="spec-h"><span>Surface</span></h2>
                 <div id="surface-page-2" class="Inconel-color">
                     <div>
-                        <img src="exomet/image/products/surface/platesno1.jpg?v=2026" alt="Photo of Plate with No.1 Surface">
+                        <img src="exomet/image/products/surface/platesno1.jpg?v=2026" alt="Photo of Plate with No.1 Surface" loading="lazy">
                         <div>No.1 Surface</div>
                     </div>
                 </div>
@@ -248,13 +250,13 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package3.svg" alt="brown paper">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper" loading="lazy">
                             </div>
                             <p class="packagep">Brown Paper</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package4.svg" alt="wooden pallet">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Pallet</p>
                         </div>
@@ -263,13 +265,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -302,7 +304,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 617 plate by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 617 plate by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -312,7 +314,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -335,9 +337,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -353,8 +355,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b5cdd9980b23',t:'MTc3NjY5Mzk5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

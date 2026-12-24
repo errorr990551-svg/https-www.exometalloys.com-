@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Hastelloy Alloy S Round Bar & Rod Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/hastelloy-S-nickel-alloy-round-bar-rod.php">
     	<meta name="keywords" content="round bar, rod, Hastelloy Alloy S">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyS round bar & rod.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy S Round Bar & Rod in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/hastelloy-S-nickel-alloy-round-bar-rod.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/hastelloy-S-nickel-alloy-round-bar-rod.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyS round bar & rod.">
@@ -25,11 +26,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/roundbardrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/roundbardrawing2.svg");
-                --process1: url("exomet/image/products/process2/roundbarrodprocesssolution1.svg");--process2: url("exomet/image/products/process2/roundbarrodprocesssolution2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/roundbardrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/roundbardrawing2.svg");
+                --process1: url("/exomet/image/products/process2/roundbarrodprocesssolution1.svg");--process2: url("/exomet/image/products/process2/roundbarrodprocesssolution2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy Alloy S Bars", "item": "https://www.exometalloys.com/hastelloy-S-nickel-alloy-bars.php"}, {"@type": "ListItem", "position": 3, "name": "Round Bar & Rod", "item": "https://www.exometalloys.com/hastelloy-S-nickel-alloy-round-bar-rod.php"}]}</script>
     </head>
 
 
@@ -62,7 +64,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Hastelloy-color"><span id="big-h">Hastelloy Alloy S</span> <span id="small-h">(UNS N06635)</span><span id="normal-h">Round Bar & Rod</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="hastelloy-S-nickel-alloy-bars.php" itemprop="brand" itemprop="manufacturer"><b>Hastelloy Alloy S Bars</b></a>
@@ -109,11 +111,11 @@
                     <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/square-bar/img4.webp?v=2026" alt="Get factory price for sale from Hastelloy S round bar & rod manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Hastelloy S round bar & rod supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/round-bar-rod/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy S round bar & rod manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/round-bar-rod/main-photo-small-3.jpg?v=2026" alt="Hastelloy S round bar & rod stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/round-bar-rod/main-photo-small-4.jpg?v=2026" alt="Hastelloy S round bar & rod from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/round-bar-rod/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy S round bar & rod manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Hastelloy S round bar & rod supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/round-bar-rod/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy S round bar & rod manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/round-bar-rod/main-photo-small-3.jpg?v=2026" alt="Hastelloy S round bar & rod stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/round-bar-rod/main-photo-small-4.jpg?v=2026" alt="Hastelloy S round bar & rod from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/round-bar-rod/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Hastelloy S round bar & rod manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -173,39 +175,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/1.jpg?v=2026" alt="Hastelloy S round bar black">
-                        <img src="exomet/image/products/round-bar-rod/gallery/2.jpg?v=2026" alt="cold drawing for Hastelloy S round bar length inspection">
-                        <img src="exomet/image/products/round-bar-rod/gallery/3.jpg?v=2026" alt="Hastelloy S round bar black">
+                        <img src="exomet/image/products/round-bar-rod/gallery/1.jpg?v=2026" alt="Hastelloy S round bar black" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/2.jpg?v=2026" alt="cold drawing for Hastelloy S round bar length inspection" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/3.jpg?v=2026" alt="Hastelloy S round bar black" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/4.jpg?v=2026" alt="Hastelloy S rods">
-                        <img src="exomet/image/products/round-bar-rod/gallery/5.jpg?v=2026" alt="Hastelloy S rods packed">
-                        <img src="exomet/image/products/round-bar-rod/gallery/6.jpg?v=2026" alt="Hastelloy S round bar diameter inspection">
+                        <img src="exomet/image/products/round-bar-rod/gallery/4.jpg?v=2026" alt="Hastelloy S rods" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/5.jpg?v=2026" alt="Hastelloy S rods packed" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/6.jpg?v=2026" alt="Hastelloy S round bar diameter inspection" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/7.jpg?v=2026" alt="Hastelloy S round bar bright">
-                        <img src="exomet/image/products/round-bar-rod/gallery/8.jpg?v=2026" alt="Hastelloy S round bar PMI test">
-                        <img src="exomet/image/products/round-bar-rod/gallery/9.jpg?v=2026" alt="Hastelloy S round bar bright">
+                        <img src="exomet/image/products/round-bar-rod/gallery/7.jpg?v=2026" alt="Hastelloy S round bar bright" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/8.jpg?v=2026" alt="Hastelloy S round bar PMI test" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/9.jpg?v=2026" alt="Hastelloy S round bar bright" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/10.jpg?v=2026" alt="Hastelloy S round bar bright surface">
-                        <img src="exomet/image/products/round-bar-rod/gallery/11.jpg?v=2026" alt="Hastelloy S rod">
-                        <img src="exomet/image/products/round-bar-rod/gallery/12.jpg?v=2026" alt="Hastelloy S round bar">
+                        <img src="exomet/image/products/round-bar-rod/gallery/10.jpg?v=2026" alt="Hastelloy S round bar bright surface" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/11.jpg?v=2026" alt="Hastelloy S rod" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/12.jpg?v=2026" alt="Hastelloy S round bar" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/13.jpg?v=2026" alt="Hastelloy S round bar in wooden case">
-                        <img src="exomet/image/products/round-bar-rod/gallery/14.jpg?v=2026" alt="Hastelloy S round bar length inspection">
-                        <img src="exomet/image/products/round-bar-rod/gallery/15.jpg?v=2026" alt="Hastelloy S round bar forged">
+                        <img src="exomet/image/products/round-bar-rod/gallery/13.jpg?v=2026" alt="Hastelloy S round bar in wooden case" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/14.jpg?v=2026" alt="Hastelloy S round bar length inspection" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/15.jpg?v=2026" alt="Hastelloy S round bar forged" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/16.jpg?v=2026" alt="Hastelloy S round bar packed">
-                        <img src="exomet/image/products/round-bar-rod/gallery/17.jpg?v=2026" alt="Hastelloy S round bar surface">
-                        <img src="exomet/image/products/round-bar-rod/gallery/18.jpg?v=2026" alt="Hastelloy S round bar in batch">
+                        <img src="exomet/image/products/round-bar-rod/gallery/16.jpg?v=2026" alt="Hastelloy S round bar packed" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/17.jpg?v=2026" alt="Hastelloy S round bar surface" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/18.jpg?v=2026" alt="Hastelloy S round bar in batch" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/round-bar-rod/gallery/19.jpg?v=2026" alt="Hastelloy S round bar black surface">
-                        <img src="exomet/image/products/round-bar-rod/gallery/20.jpg?v=2026" alt="Hastelloy S round bar in wooden case">
-                        <img src="exomet/image/products/round-bar-rod/gallery/21.jpg?v=2026" alt="Hastelloy S rod">
+                        <img src="exomet/image/products/round-bar-rod/gallery/19.jpg?v=2026" alt="Hastelloy S round bar black surface" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/20.jpg?v=2026" alt="Hastelloy S round bar in wooden case" loading="lazy">
+                        <img src="exomet/image/products/round-bar-rod/gallery/21.jpg?v=2026" alt="Hastelloy S rod" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -214,11 +216,11 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Hastelloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/roundbarblack.jpg?v=2026" alt="Photo of black round bar rod">
+                        <img src="exomet/image/products/surface/roundbarblack.jpg?v=2026" alt="Photo of black round bar rod" loading="lazy">
                         <div>Black Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/roundbarpolished.jpg?v=2026" alt="Photo of polished round bar rod">
+                        <img src="exomet/image/products/surface/roundbarpolished.jpg?v=2026" alt="Photo of polished round bar rod" loading="lazy">
                         <div>Bright / Polished Surface</div>
                     </div>
                 </div>
@@ -243,7 +245,7 @@
             <section id="solution-page" class="process-page">
                 <h2 class="spec-h"><span>Hastelloy S Applications</span></h2>
                 <div id="solution-container">                    
-                    <a href="aerospace.php"><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg"><h3>Aerospace</h3></a>                </div>
+                    <a href="aerospace.php"><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy"><h3>Aerospace</h3></a>                </div>
             </section>
             <section id="other-page" class="process-page">
                 <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
@@ -252,13 +254,13 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy">
                             </div>
                             <p class="packagep">Plastic Bag</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -267,13 +269,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -306,7 +308,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Hastelloy alloy S round bar & rod by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Hastelloy alloy S round bar & rod by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -316,7 +318,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -339,9 +341,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -357,8 +359,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b2533e370b23',t:'MTc3NjY5Mzg1MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

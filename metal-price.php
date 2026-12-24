@@ -7,14 +7,15 @@
        
         <meta charset="utf-8">
         <title>Mumbai, India — Metal Price -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/metal-price.php">
         <meta name="keywords" content="Metal Price">
         <meta name="author" content="EXOMET ALLOYS">
         <meta name="description" content="Here you can see the latest metal prices and trends in metal prices, the comparison of metal prices and the distribution of metal prices.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Metal Price--EXOMET ALLOYS">
-        <meta property="og:type" content="Tools">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/tools/metal-price.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/metal-price.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/newsletter.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here you can see the latest metal prices and trends in metal prices, the comparison of metal prices and the distribution of metal prices.">
@@ -23,6 +24,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/metal-price.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price.php"}]}</script>
     </head>
 
 
@@ -52,7 +54,7 @@
                 <h1>Metal Price</h1>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>Metal Price</li>
                 </ol>
@@ -153,8 +155,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/tools/niobium-price.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/niobium-price.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a85f8d0ab85f',t:'MTc3NjY5MzQ0Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

@@ -7,15 +7,16 @@
     
     	<meta charset="utf-8">
     	<title>Nickel Alloy Applications (Monel, Inconel, Incoloy & Hastelloy) -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/solutions.php">
     	<meta name="keywords" content="Applications, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a professional nickel alloy supplier in Mumbai, India, EXOMET ALLOYS provides high-performance nickel alloys for all 12 applications">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nickel Alloy Applications (Monel, Inconel, Incoloy & Hastelloy) -- EXOMET ALLOYS">
-        <meta property="og:type" content="Applications">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/solutions.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/grades-mobile.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/solutions.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a professional nickel alloy supplier in Mumbai, India, EXOMET ALLOYS provides high-performance nickel alloys for all walks of life.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -24,6 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/solutions.css"/>
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "SOLUTIONS", "item": "https://www.exometalloys.com/solutions.php"}]}</script>
     </head>
 
 
@@ -57,7 +59,7 @@
                     </h1>
                     <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>SOLUTIONS</li>
                     </ol>
@@ -167,9 +169,9 @@
                 <a href="oil-gas.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg">
+                    <img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy">
                     <div>
                         <h2>Oil & Gas</h2>
                         <div class="grade-point">
@@ -184,9 +186,9 @@
                 <a href="petro-processing.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg">
+                    <img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy">
                     <div>
                         <h2>Petro Processing</h2>
                         <div class="grade-point">
@@ -200,9 +202,9 @@
                 <a href="pollution-waste.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg">
+                    <img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy">
                     <div>
                         <h2>Pollution & Waste</h2>
                         <div class="grade-point">
@@ -216,9 +218,9 @@
                 <a href="power-generation.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg">
+                    <img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy">
                     <div>
                         <h2>Power Generation</h2>
                         <div class="grade-point">
@@ -232,9 +234,9 @@
                 <a href="thermal-processing.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg">
+                    <img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy">
                     <div>
                         <h2>Thermal Processing</h2>
                         <div class="grade-point">
@@ -248,9 +250,9 @@
                 <a href="welding-products.php">
                     <picture itemprop="image">
                         <source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026">
-                        <img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026">
+                        <img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy">
                     </picture>
-                    <img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg">
+                    <img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy">
                     <div>
                         <h2>Welding Products</h2>
                         <div class="grade-point">
@@ -268,7 +270,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -291,9 +293,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.png?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.png?v=2026" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg?v=2026" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg?v=2026" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -309,8 +311,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="Error.php"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="Error.php"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a81698d6b85f',t:'MTc3NjY5MzQzMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

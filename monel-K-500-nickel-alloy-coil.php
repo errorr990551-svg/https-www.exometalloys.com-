@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Monel Alloy K-500 Coil Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/monel-K-500-nickel-alloy-coil.php">
     	<meta name="keywords" content="coil, Monel Alloy K-500">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price MonelK-500 coil.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy K-500 Coil in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/monel-K-500-nickel-alloy-coil.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/monel-K-500-nickel-alloy-coil.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price MonelK-500 coil.">
@@ -26,11 +27,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/coildrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/coildrawing2.svg");
-                --process1: url("exomet/image/products/process2/coilprocessaging1.svg");--process2: url("exomet/image/products/process2/coilprocessaging2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/coildrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/coildrawing2.svg");
+                --process1: url("/exomet/image/products/process2/coilprocessaging1.svg");--process2: url("/exomet/image/products/process2/coilprocessaging2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel Alloy K-500 Sheets", "item": "https://www.exometalloys.com/monel-K-500-nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Coil", "item": "https://www.exometalloys.com/monel-K-500-nickel-alloy-coil.php"}]}</script>
     </head>
 
 
@@ -62,7 +64,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Monel-color"><span id="big-h">Monel Alloy K-500</span> <span id="small-h">(UNS N05500 / W.Nr. 2.4375)</span><span id="normal-h">Coil</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="monel-K-500-nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Monel Alloy K-500 Sheets</b></a>
@@ -106,14 +108,14 @@
                     <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil/main-photo-2.jpg?v=2026" alt="EXOMET ALLOYS Monel K-500 coil manufacturer">
                     <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/coil/main-photo-3.jpg?v=2026" alt="Monel K-500 coil stock in Mumbai, India">
                     <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/coil/main-photo-4.jpg?v=2026" alt="Monel K-500 coil from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil/img9.png?v=2026" alt="Get factory price for sale from Monel K-500 coil manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/coil/img9.webp?v=2026" alt="Get factory price for sale from Monel K-500 coil manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/coil/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Monel K-500 coil supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/coil/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Monel K-500 coil manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/coil/main-photo-small-3.jpg?v=2026" alt="Monel K-500 coil stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/coil/main-photo-small-4.jpg?v=2026" alt="Monel K-500 coil from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/coil/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Monel K-500 coil manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/coil/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Monel K-500 coil supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/coil/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Monel K-500 coil manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/coil/main-photo-small-3.jpg?v=2026" alt="Monel K-500 coil stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/coil/main-photo-small-4.jpg?v=2026" alt="Monel K-500 coil from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/coil/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Monel K-500 coil manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -174,15 +176,15 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Monel-color">
                     <div>
-                        <img src="exomet/image/products/surface/coilsba.jpg?v=2026" alt="Photo of Coil with BA Surface">
+                        <img src="exomet/image/products/surface/coilsba.jpg?v=2026" alt="Photo of Coil with BA Surface" loading="lazy">
                         <div>BA Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/coils2b.jpg?v=2026" alt="Photo of Coil with No.2B Surface">
+                        <img src="exomet/image/products/surface/coils2b.jpg?v=2026" alt="Photo of Coil with No.2B Surface" loading="lazy">
                         <div>No.2B Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/coilsno1.jpg?v=2026" alt="Photo of Coil with No.1 Surface">
+                        <img src="exomet/image/products/surface/coilsno1.jpg?v=2026" alt="Photo of Coil with No.1 Surface" loading="lazy">
                         <div>No.1 Surface</div>
                     </div>
                 </div>
@@ -211,19 +213,19 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package9.svg" alt="film">
+                                <img src="exomet/image/products/package9.svg" alt="film" loading="lazy">
                             </div>
                             <p class="packagep">Film</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package4.svg" alt="wooden pallet">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Pallet</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package3.svg" alt="brown paper">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper" loading="lazy">
                             </div>
                             <p class="packagep">Brown Paper</p>
                         </div>
@@ -232,13 +234,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -271,7 +273,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Monel alloy K-500 coil by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Monel alloy K-500 coil by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -281,7 +283,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -304,9 +306,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -322,8 +324,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b64dceda0b23',t:'MTc3NjY5NDAxMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

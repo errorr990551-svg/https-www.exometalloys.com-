@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Inconel Alloy 601 Wire Rod Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/inconel-601-nickel-alloy-wire-rod.php">
     	<meta name="keywords" content="wire rod, Inconel Alloy 601">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Inconel601 wire rod.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 601 Wire Rod in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-601-nickel-alloy-wire-rod.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/inconel-601-nickel-alloy-wire-rod.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Inconel601 wire rod.">
@@ -25,11 +26,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/wireroddrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/wireroddrawing2.svg");
-                --process1: url("exomet/image/products/process2/wirerod1.svg");--process2: url("exomet/image/products/process2/wirerod2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/wireroddrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/wireroddrawing2.svg");
+                --process1: url("/exomet/image/products/process2/wirerod1.svg");--process2: url("/exomet/image/products/process2/wirerod2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel Alloy 601 Wires", "item": "https://www.exometalloys.com/inconel-601-nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Wire Rod", "item": "https://www.exometalloys.com/inconel-601-nickel-alloy-wire-rod.php"}]}</script>
     </head>
 
 
@@ -62,7 +64,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Inconel-color"><span id="big-h">Inconel Alloy 601</span> <span id="small-h">(UNS N06601 / W.Nr. 2.4851)</span><span id="normal-h">Wire Rod</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="inconel-601-nickel-alloy-wires.php" itemprop="brand" itemprop="manufacturer"><b>Inconel Alloy 601 Wires</b></a>
@@ -109,11 +111,11 @@
                     <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/wire-rod/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Inconel 601 wire rod manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire-rod/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 601 wire rod supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire-rod/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 601 wire rod manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire-rod/main-photo-small-3.jpg?v=2026" alt="Inconel 601 wire rod stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire-rod/main-photo-small-4.jpg?v=2026" alt="Inconel 601 wire rod from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire-rod/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 601 wire rod manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire-rod/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Inconel 601 wire rod supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire-rod/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Inconel 601 wire rod manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire-rod/main-photo-small-3.jpg?v=2026" alt="Inconel 601 wire rod stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire-rod/main-photo-small-4.jpg?v=2026" alt="Inconel 601 wire rod from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire-rod/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Inconel 601 wire rod manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -169,11 +171,11 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">
                     <div>
-                        <img src="exomet/image/products/surface/wirerodpickled.jpg?v=2026" alt="Photo of pickled wire rod">
+                        <img src="exomet/image/products/surface/wirerodpickled.jpg?v=2026" alt="Photo of pickled wire rod" loading="lazy">
                         <div>Pickled Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/wirerodbright.jpg?v=2026" alt="Photo of bright wire rod">
+                        <img src="exomet/image/products/surface/wirerodbright.jpg?v=2026" alt="Photo of bright wire rod" loading="lazy">
                         <div>Bright Surface</div>
                     </div>
                 </div>
@@ -198,7 +200,7 @@
             <section id="solution-page" class="process-page">
                 <h2 class="spec-h"><span>Inconel 601 Applications</span></h2>
                 <div id="solution-container">                    
-                    <a href="automotive.php"><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg"><h3>Automotive</h3></a><a href="chemical-processing.php"><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg"><h3>Chemical Processing</h3></a><a href="electrical-resistance.php"><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg"><h3>Electrical Resistance</h3></a><a href="thermal-processing.php"><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg"><h3>Thermal Processing</h3></a><a href="welding-products.php"><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg"><h3>Welding Products</h3></a>                </div>
+                    <a href="automotive.php"><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy"><h3>Automotive</h3></a><a href="chemical-processing.php"><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="electrical-resistance.php"><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy"><h3>Electrical Resistance</h3></a><a href="thermal-processing.php"><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy"><h3>Thermal Processing</h3></a><a href="welding-products.php"><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a>                </div>
             </section>
             <section id="other-page" class="process-page">
                 <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
@@ -207,19 +209,19 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy">
                             </div>
                             <p class="packagep">Plastic Bag</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package7.svg" alt="wood reel">
+                                <img src="exomet/image/products/package7.svg" alt="wood reel" loading="lazy">
                             </div>
                             <p class="packagep">Wood Reel</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -228,13 +230,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -267,7 +269,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 601 wire rod by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 601 wire rod by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -277,7 +279,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -300,9 +302,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -318,8 +320,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b87f19bac03d',t:'MTc3NjY5NDEwNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

@@ -7,15 +7,16 @@
        
     	<meta charset="utf-8">
     	<title>Incoloy Alloy 903 (UNS N19903) -- Technical Overview & Supplier / Manufacturer in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/903.php">
     	<meta name="keywords" content="Incoloy 903, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Incoloy 903 Products. INCOLOY® alloy 903 (UNS N19903) is an agehardenable nickel-iron-cobalt alloy whose outstanding characteristics are a constant low coefficient of thermal expansion, a constant modulus of elasticity, and high strength.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 903 (UNS N19903) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/903.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/cover/grades/incoloy-903.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/903.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="INCOLOY® alloy 903 (UNS N19903) is an agehardenable nickel-iron-cobalt alloy whose outstanding characteristics are a constant low coefficient of thermal expansion, a constant modulus of elasticity, and high strength.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -38,6 +39,7 @@
             }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 903", "item": "https://www.exometalloys.com/903.php"}]}</script>
     </head>
 
 
@@ -74,7 +76,7 @@
                 </div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="grades.php"><b>GRADES</b></a>
@@ -152,28 +154,28 @@
                         <a href="incoloy-903-nickel-alloy-plate.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/plate/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/index/Nickel-Alloy-Sheets.png?v=2026" alt="nickel alloy plate">
+                                <img class="img-small" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate">
                             </picture>
                             <p><span>Incoloy 903</span> <br>Plate</p>
-                            <img class="logo-small" alt="incoloy 903 plate" src="exomet/image/logos/plateslogo.svg">
+                            <img class="logo-small" alt="incoloy 903 plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-903-nickel-alloy-coil.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/coil/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/coil/main-photo-1.jpg?v=2026" alt="nickel alloy coil">
+                                <img class="img-small" src="exomet/image/products/coil/main-photo-1.jpg?v=2026" alt="nickel alloy coil" loading="lazy">
                             </picture>
                             <p><span>Incoloy 903</span> <br>Coil</p>
-                            <img class="logo-small" alt="incoloy 903 coil" src="exomet/image/logos/coilslogo.svg">
+                            <img class="logo-small" alt="incoloy 903 coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                         <a href="incoloy-903-nickel-alloy-strip.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/strip/main-photo-small-1.jpg?v=2026">
-                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="nickel alloy strip">
+                                <img class="img-small" src="exomet/image/products/strip/main-photo-1.jpg?v=2026" alt="nickel alloy strip" loading="lazy">
                             </picture>
                             <p><span>Incoloy 903</span> <br>Strip</p>
-                            <img class="logo-small" alt="incoloy 903 strip" src="exomet/image/logos/stripslogo.svg">
+                            <img class="logo-small" alt="incoloy 903 strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                             <div>Learn More</div>
                         </a>
                     </div>
@@ -184,7 +186,7 @@
                     <h2 class="grade-h2"><span>Incoloy 903 Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
-                            <img class="type-svg" src="exomet/image/media/precipitation-strengthened-alloy.svg" alt="logo of precipitation strengthened alloy">
+                            <img class="type-svg" src="exomet/image/media/precipitation-strengthened-alloy.svg" alt="logo of precipitation strengthened alloy" loading="lazy">
                             <p class="type-text">Precipitation  <br>Strengthened Alloy</p>
                         </div>
                         <div class="matrix">
@@ -239,43 +241,43 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 903 pipe cap"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 903 welded pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 903 square bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 903 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 903 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 903 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 903 coil tube"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 903 filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 903 thick-walled pipe"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 903 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 903 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 903 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 903 welding electrode"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 903 flange"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 903 capillary tube"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 903 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 903 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 903 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 903 seamless pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 903 sheet"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 903 round bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 903 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 903 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 903 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 903 elbow"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 903 wire"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 903 flat bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 903 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 903 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 903 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 903 strip"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 903 plate"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 903 coil"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 903 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 903 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 903 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 903 reducer"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 903 hexagon bar"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 903 tee"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 903 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 903 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 903 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 903 by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 903 by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>
             </section>
@@ -392,15 +394,9 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Incoloy 903 Applications</span></h2>
                 <div id="solution-container-2">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="aerospace.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.jpg?v=2026"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg"><h3>Aerospace</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="aerospace.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy"><h3>Aerospace</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
-            <section id="media-page" class="fold3" itemscope itemtype="https://schema.org/Blog" >
-                <h2 class="grade-h2"><span>Related Article</span></h2>
-                <div id="media-latest">
-                    <div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-10.php"><img src="exomet/media/media-10/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Quickly Understand What are the Main Incoloy Types.</span></h4><p class="media-p">Incoloy alloys are mostly nickel-chromium-iron alloys or nickel-iron-chromium alloys. Incoloy has good high temperature corrosion resistance. In this article, we will introduce the different types of Incoloy alloys one by one.</p><time class="media-time">2022.11.08</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-51.php"><img src="exomet/media/media-51/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Relationships among Incoloy 903, 907 and 909</span></h4><p class="media-p">Incoloy 903, Incoloy 907 and Incoloy 909 are all low expansion superalloys. This article will fully explain the origin of these three alloys and their similarities and differences.</p><time class="media-time">2022.05.09</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-37.php"><img src="exomet/media/media-37/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>The Role of Cobalt in Superalloys</span></h4><p class="media-p">Cobalt is added to some superalloys. This article will explain the role of cobalt in superalloys from several aspects.</p><time class="media-time">2021.12.12</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-32.php"><img src="exomet/media/media-32/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Clearly Understand Superalloys through 3 Classification ...</span></h4><p class="media-p">Up to hundreds of alloy grades may make you feel confused. In this article, we will classify superalloys from three aspects. From then on, you will have a clearer understanding of superalloys.</p><time class="media-time">2021.11.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-5.php"><img src="exomet/media/media-5/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>The Outlook of Nickel Alloy Application in Aviation ...</span></h4><p class="media-p">Thanks to the advancement of new technology, an increasing amount of newly developed nickel alloys materials now become accessible, bringing benefits to aviation industry. Nickel-based super alloy is developed to increase the operation temperature ...</p><time class="media-time">2018.08.22</time><div class="media-div">Learn More</div></a></div>                </div>
-                <div id="fold3"><div>More +</div></div>
-                <div id="fold4"><div>More +</div></div>
-            </section>
+            <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
                     <h2 class="grade-h2"><span>More Incoloy Grades +</span></h2>
@@ -801,7 +797,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -824,9 +820,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -842,8 +838,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a7a45a340028',t:'MTc3NjY5MzQxMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

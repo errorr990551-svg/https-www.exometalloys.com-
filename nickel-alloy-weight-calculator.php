@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Weight Calculator for Nickel Alloys / Superalloys -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-weight-calculator.php">
     	<meta name="keywords" content="EXOMET ALLOYS, Calculator">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Weight Calculator for Nickel Alloy / Superalloy -- EXOMET ALLOYS">
-        <meta property="og:type" content="Tools">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/tools/nickel-alloy-weight-calculator.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-weight-calculator.php">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -47,7 +48,6 @@
         
         <main>
             <h1>Nickel Alloy Weight Calculator <br><span>(Monel, Inconel, Incoloy, Hastelloy)</span></h1>
-            <a id="guide" target="_blank" href="exomet/catalog/User-Guide-Alloy-Weight-Calculator.pdf">How to Use?</a>
             <div id="mat">
                 <div id="mat-input">
                     <div id="mat-title" class="input-text">Material</div>
@@ -676,8 +676,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/tools/calc.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a8582810b85f',t:'MTc3NjY5MzQ0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

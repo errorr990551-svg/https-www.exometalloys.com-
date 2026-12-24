@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Incoloy Alloy A-286 Wire Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/incoloy-A-286-nickel-alloy-wire.php">
     	<meta name="keywords" content="wire, Incoloy Alloy A-286">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of IncoloyA-286 wires.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy A-286 Wire in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/incoloy-A-286-nickel-alloy-wire.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/incoloy-A-286-nickel-alloy-wire.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of IncoloyA-286 wires.">
@@ -25,11 +26,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/wiredrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/wiredrawing2.svg");
-                --process1: url("exomet/image/products/process2/wire1.svg");--process2: url("exomet/image/products/process2/wire2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/wiredrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/wiredrawing2.svg");
+                --process1: url("/exomet/image/products/process2/wire1.svg");--process2: url("/exomet/image/products/process2/wire2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy Alloy A-286 Wires", "item": "https://www.exometalloys.com/incoloy-A-286-nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Wire", "item": "https://www.exometalloys.com/incoloy-A-286-nickel-alloy-wire.php"}]}</script>
     </head>
 
 
@@ -63,7 +65,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Incoloy-color"><span id="big-h">Incoloy Alloy A-286</span> <span id="small-h">(UNS S66286 / W.Nr. 1.4980)</span><span id="normal-h">Wire</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="incoloy-A-286-nickel-alloy-wires.php" itemprop="brand" itemprop="manufacturer"><b>Incoloy Alloy A-286 Wires</b></a>
@@ -110,11 +112,11 @@
                     <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/wire/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy A-286 wire manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy A-286 wire supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy A-286 wire manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire/main-photo-small-3.jpg?v=2026" alt="Incoloy A-286 wire stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire/main-photo-small-4.jpg?v=2026" alt="Incoloy A-286 wire from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy A-286 wire manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/wire/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy A-286 wire supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/wire/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy A-286 wire manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/wire/main-photo-small-3.jpg?v=2026" alt="Incoloy A-286 wire stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/wire/main-photo-small-4.jpg?v=2026" alt="Incoloy A-286 wire from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/wire/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy A-286 wire manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -169,39 +171,39 @@
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/1.jpg?v=2026" alt="Incoloy A-286 wire water cooling">
-                        <img src="exomet/image/products/wire/gallery/2.jpg?v=2026" alt="cold drawing for Incoloy A-286 wire package">
-                        <img src="exomet/image/products/wire/gallery/3.jpg?v=2026" alt="Incoloy A-286 wire diameter inspection">
+                        <img src="exomet/image/products/wire/gallery/1.jpg?v=2026" alt="Incoloy A-286 wire water cooling" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/2.jpg?v=2026" alt="cold drawing for Incoloy A-286 wire package" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/3.jpg?v=2026" alt="Incoloy A-286 wire diameter inspection" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/4.jpg?v=2026" alt="Incoloy A-286 wire surface">
-                        <img src="exomet/image/products/wire/gallery/5.jpg?v=2026" alt="Incoloy A-286 wire processing">
-                        <img src="exomet/image/products/wire/gallery/6.jpg?v=2026" alt="Incoloy A-286 wire shipping">
+                        <img src="exomet/image/products/wire/gallery/4.jpg?v=2026" alt="Incoloy A-286 wire surface" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/5.jpg?v=2026" alt="Incoloy A-286 wire processing" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/6.jpg?v=2026" alt="Incoloy A-286 wire shipping" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/7.jpg?v=2026" alt="Incoloy A-286 wire in coils">
-                        <img src="exomet/image/products/wire/gallery/8.jpg?v=2026" alt="Incoloy A-286 wire in spools">
-                        <img src="exomet/image/products/wire/gallery/9.jpg?v=2026" alt="Incoloy A-286 wire bright">
+                        <img src="exomet/image/products/wire/gallery/7.jpg?v=2026" alt="Incoloy A-286 wire in coils" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/8.jpg?v=2026" alt="Incoloy A-286 wire in spools" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/9.jpg?v=2026" alt="Incoloy A-286 wire bright" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/10.jpg?v=2026" alt="Incoloy A-286 wire in spool">
-                        <img src="exomet/image/products/wire/gallery/11.jpg?v=2026" alt="Incoloy A-286 wire chemical composition analysis">
-                        <img src="exomet/image/products/wire/gallery/12.jpg?v=2026" alt="Incoloy A-286 wire in coil">
+                        <img src="exomet/image/products/wire/gallery/10.jpg?v=2026" alt="Incoloy A-286 wire in spool" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/11.jpg?v=2026" alt="Incoloy A-286 wire chemical composition analysis" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/12.jpg?v=2026" alt="Incoloy A-286 wire in coil" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/13.jpg?v=2026" alt="Incoloy A-286 wire processing">
-                        <img src="exomet/image/products/wire/gallery/14.jpg?v=2026" alt="Incoloy A-286 wire in spools">
-                        <img src="exomet/image/products/wire/gallery/15.jpg?v=2026" alt="Incoloy A-286 wire shipping">
+                        <img src="exomet/image/products/wire/gallery/13.jpg?v=2026" alt="Incoloy A-286 wire processing" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/14.jpg?v=2026" alt="Incoloy A-286 wire in spools" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/15.jpg?v=2026" alt="Incoloy A-286 wire shipping" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/16.jpg?v=2026" alt="Incoloy A-286 wire in coils">
-                        <img src="exomet/image/products/wire/gallery/17.jpg?v=2026" alt="Incoloy A-286 wire surface">
-                        <img src="exomet/image/products/wire/gallery/18.jpg?v=2026" alt="Incoloy A-286 wire plant">
+                        <img src="exomet/image/products/wire/gallery/16.jpg?v=2026" alt="Incoloy A-286 wire in coils" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/17.jpg?v=2026" alt="Incoloy A-286 wire surface" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/18.jpg?v=2026" alt="Incoloy A-286 wire plant" loading="lazy">
                     </div>
                     <div class="gallery-1">
-                        <img src="exomet/image/products/wire/gallery/19.jpg?v=2026" alt="Incoloy A-286 wire PMI inspection">
-                        <img src="exomet/image/products/wire/gallery/20.jpg?v=2026" alt="Incoloy A-286 wire size inspection">
-                        <img src="exomet/image/products/wire/gallery/21.jpg?v=2026" alt="Incoloy A-286 wire in stock">
+                        <img src="exomet/image/products/wire/gallery/19.jpg?v=2026" alt="Incoloy A-286 wire PMI inspection" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/20.jpg?v=2026" alt="Incoloy A-286 wire size inspection" loading="lazy">
+                        <img src="exomet/image/products/wire/gallery/21.jpg?v=2026" alt="Incoloy A-286 wire in stock" loading="lazy">
                     </div>
                 </div>
             </section>
@@ -210,11 +212,11 @@
                 <h2 class="spec-h"><span>Two Forms to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/weldingwire.jpg?v=2026" alt="Photo of wire with spool">
+                        <img src="exomet/image/products/surface/weldingwire.jpg?v=2026" alt="Photo of wire with spool" loading="lazy">
                         <div>With Spool</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/wire.jpg?v=2026" alt="Photo of wire without spool">
+                        <img src="exomet/image/products/surface/wire.jpg?v=2026" alt="Photo of wire without spool" loading="lazy">
                         <div>Without Spool</div>
                     </div>
                 </div>
@@ -239,7 +241,7 @@
             <section id="solution-page" class="process-page">
                 <h2 class="spec-h"><span>Incoloy A-286 Applications</span></h2>
                 <div id="solution-container">                    
-                    <a href="aerospace.php"><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg"><h3>Aerospace</h3></a><a href="automotive.php"><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg"><h3>Automotive</h3></a><a href="oil-gas.php"><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a>                </div>
+                    <a href="aerospace.php"><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy"><h3>Aerospace</h3></a><a href="automotive.php"><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy"><h3>Automotive</h3></a><a href="oil-gas.php"><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a>                </div>
             </section>
             <section id="other-page" class="process-page">
                 <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
@@ -248,25 +250,25 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package7.svg" alt="Plastic Spool">
+                                <img src="exomet/image/products/package7.svg" alt="Plastic Spool" loading="lazy">
                             </div>
                             <p class="packagep">Plastic Spool</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy">
                             </div>
                             <p class="packagep">Plastic Bag</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package8.svg" alt="carton box">
+                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy">
                             </div>
                             <p class="packagep">Carton Box</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -275,13 +277,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -314,7 +316,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy A-286 wire by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy A-286 wire by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -324,7 +326,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -347,9 +349,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -365,8 +367,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b7f77abe0b23',t:'MTc3NjY5NDA4MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

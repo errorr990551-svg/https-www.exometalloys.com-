@@ -7,16 +7,16 @@
      
     	<meta charset="utf-8">
     	<title>SITEMAP -- EXOMET ALLOYS</title>
-        <meta name="robots" content="nofollow">
+        <link rel="canonical" href="https://www.exometalloys.com/sitemap.php">
     	<meta name="keywords" content="EXOMET ALLOYS, Sitemap">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here you can see all the pages in EXOMET ALLOYS website.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="SITEMAP -- EXOMET ALLOYS">
-        <meta property="og:type" content="Sitemap">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/sitemap.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/sitemap.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/sitemap.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here you can see all the pages in EXOMET ALLOYS website.">
         <link rel="shortcut icon" href="https://www.exometalloys.com/exomet/favicon.ico"/>
@@ -25,6 +25,7 @@
         <link id="navcss" rel="stylesheet" href="https://www.exometalloys.com/exomet/nav.css"/>
         <link id="maincss" rel="stylesheet" href="https://www.exometalloys.com/exomet/sitemap.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "EXOMET ALLOYS", "item": "https://www.exometalloys.com/index.php"}, {"@type": "ListItem", "position": 2, "name": "SITEMAP", "item": "https://www.exometalloys.com/sitemap.php"}]}</script>
     </head>
 
 
@@ -52,7 +53,7 @@
                 <h1><span>SITEMAP</span></h1>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="https://www.exometalloys.com/exomet/index.html" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>SITEMAP</li>
                 </ol>
@@ -60,201 +61,201 @@
             <section id="main-sitemap">
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/about-us.html">ABOUT US</a>
+                        <a href="about-us.php">ABOUT US</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy.html">PRODUCTS</a>
+                        <a href="nickel-alloy.php">PRODUCTS</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy-pipes.html">Nickel Alloy Pipes</a>
+                        <a href="nickel-alloy-pipes.php">Nickel Alloy Pipes</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-seamless-pipe-tube.html">Nickel Alloy Seamless Pipe & Tube</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-welded-pipe-tube.html">Nickel Alloy Welded Pipe & Tube</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-capillary-tube.html">Nickel Alloy Capillary Tube</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-coil-tube.html">Nickel Alloy Coil Tube</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-thick-walled-pipe.html">Nickel Alloy Thick-walled Pipe</a>
+                        <a href="nickel-alloy-seamless-pipe-tube.php">Nickel Alloy Seamless Pipe & Tube</a>
+                        <a href="nickel-alloy-welded-pipe-tube.php">Nickel Alloy Welded Pipe & Tube</a>
+                        <a href="nickel-alloy-capillary-tube.php">Nickel Alloy Capillary Tube</a>
+                        <a href="nickel-alloy-coil-tube.php">Nickel Alloy Coil Tube</a>
+                        <a href="nickel-alloy-thick-walled-pipe.php">Nickel Alloy Thick-walled Pipe</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy-pipes.html">Nickel Alloy Fittings</a>
+                        <a href="nickel-alloy-pipes.php">Nickel Alloy Fittings</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-elbow.html">Nickel Alloy Elbow</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-flange.html">Nickel Alloy Flange</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-reducer.html">Nickel Alloy Reducer</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-tee.html">Nickel Alloy Tee</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-pipe-cap.html">Nickel Alloy Pipe Cap</a>
+                        <a href="nickel-alloy-elbow.php">Nickel Alloy Elbow</a>
+                        <a href="nickel-alloy-flange.php">Nickel Alloy Flange</a>
+                        <a href="nickel-alloy-reducer.php">Nickel Alloy Reducer</a>
+                        <a href="nickel-alloy-tee.php">Nickel Alloy Tee</a>
+                        <a href="nickel-alloy-pipe-cap.php">Nickel Alloy Pipe Cap</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy-bars.html">Nickel Alloy Bars</a>
+                        <a href="nickel-alloy-bars.php">Nickel Alloy Bars</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-round-bar-rod.html">Nickel Alloy Round Bar & Rod</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-flat-bar.html">Nickel Alloy Flat Bar</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-hexagon-bar.html">Nickel Alloy Hexagon Bar</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-square-bar.html">Nickel Alloy Square Bar</a>
+                        <a href="nickel-alloy-round-bar-rod.php">Nickel Alloy Round Bar & Rod</a>
+                        <a href="nickel-alloy-flat-bar.php">Nickel Alloy Flat Bar</a>
+                        <a href="nickel-alloy-hexagon-bar.php">Nickel Alloy Hexagon Bar</a>
+                        <a href="nickel-alloy-square-bar.php">Nickel Alloy Square Bar</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy-sheets.html">Nickel Alloy Sheets</a>
+                        <a href="nickel-alloy-sheets.php">Nickel Alloy Sheets</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-sheet.html">Nickel Alloy Sheet</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-plate.html">Nickel Alloy Plate</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-coil.html">Nickel Alloy Coil</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-strip.html">Nickel Alloy Strip</a>
+                        <a href="nickel-alloy-sheet.php">Nickel Alloy Sheet</a>
+                        <a href="nickel-alloy-plate.php">Nickel Alloy Plate</a>
+                        <a href="nickel-alloy-coil.php">Nickel Alloy Coil</a>
+                        <a href="nickel-alloy-strip.php">Nickel Alloy Strip</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/nickel-alloy-wires.html">Nickel Alloy Wires</a>
+                        <a href="nickel-alloy-wires.php">Nickel Alloy Wires</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-wire.html">Nickel Alloy Wire</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-wire-rod.html">Nickel Alloy Wire Rod</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-filler-metal.html">Nickel Alloy Filler Metal</a>
-                        <a href="https://www.exometalloys.com/exomet/products/nickel-alloy-welding-electrode.html">Nickel Alloy Welding Electrode</a>
+                        <a href="nickel-alloy-wire.php">Nickel Alloy Wire</a>
+                        <a href="nickel-alloy-wire-rod.php">Nickel Alloy Wire Rod</a>
+                        <a href="nickel-alloy-filler-metal.php">Nickel Alloy Filler Metal</a>
+                        <a href="nickel-alloy-welding-electrode.php">Nickel Alloy Welding Electrode</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/grades.html">GRADES</a>
+                        <a href="grades.php">GRADES</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/monel.html">MONEL</a>
+                        <a href="monel.php">MONEL</a>
                     </div>
                     <div class="s3 s-gr">
-                        <a href="https://www.exometalloys.com/exomet/grades/400.html">Monel 400</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/401.html">Monel 401</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/404.html">Monel 404</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/R-405.html">Monel R-405</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/K-500.html">Monel K-500</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/502.html">Monel 502</a>
+                        <a href="400.php">Monel 400</a>
+                        <a href="401.php">Monel 401</a>
+                        <a href="404.php">Monel 404</a>
+                        <a href="R-405.php">Monel R-405</a>
+                        <a href="K-500.php">Monel K-500</a>
+                        <a href="502.php">Monel 502</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/inconel.html">INCONEL</a>
+                        <a href="inconel.php">INCONEL</a>
                     </div>
                     <div class="s3 s-gr">
-                        <a href="https://www.exometalloys.com/exomet/grades/600.html">Inconel 600</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/601.html">Inconel 601</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/601GC.html">Inconel 601GC</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/602CA.html">Inconel 602CA</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/603XL.html">Inconel 603XL</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/617.html">Inconel 617</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/625.html">Inconel 625</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/625LCF.html">Inconel 625LCF</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/686.html">Inconel 686</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/690.html">Inconel 690</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/693.html">Inconel 693</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/706.html">Inconel 706</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/718.html">Inconel 718</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/718SPF.html">Inconel 718SPF</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/725.html">Inconel 725</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/740H.html">Inconel 740H</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/X-750.html">Inconel X-750</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/751.html">Inconel 751</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/MA754.html">Inconel MA754</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/MA758.html">Inconel MA758</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/783.html">Inconel 783</a>
+                        <a href="600.php">Inconel 600</a>
+                        <a href="601.php">Inconel 601</a>
+                        <a href="601GC.php">Inconel 601GC</a>
+                        <a href="602CA.php">Inconel 602CA</a>
+                        <a href="603XL.php">Inconel 603XL</a>
+                        <a href="617.php">Inconel 617</a>
+                        <a href="625.php">Inconel 625</a>
+                        <a href="625LCF.php">Inconel 625LCF</a>
+                        <a href="686.php">Inconel 686</a>
+                        <a href="690.php">Inconel 690</a>
+                        <a href="693.php">Inconel 693</a>
+                        <a href="706.php">Inconel 706</a>
+                        <a href="718.php">Inconel 718</a>
+                        <a href="718SPF.php">Inconel 718SPF</a>
+                        <a href="725.php">Inconel 725</a>
+                        <a href="740H.php">Inconel 740H</a>
+                        <a href="X-750.php">Inconel X-750</a>
+                        <a href="751.php">Inconel 751</a>
+                        <a href="MA754.php">Inconel MA754</a>
+                        <a href="MA758.php">Inconel MA758</a>
+                        <a href="783.php">Inconel 783</a>
                         <a></a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/incoloy.html">INCOLOY</a>
+                        <a href="incoloy.php">INCOLOY</a>
                     </div>
                     <div class="s3 s-gr">
-                        <a href="https://www.exometalloys.com/exomet/grades/800.html">Incoloy 800</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/800H.html">Incoloy 800H</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/800HT.html">Incoloy 800HT</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/803.html">Incoloy 803</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/825.html">Incoloy 825</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/832.html">Incoloy 832</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/864.html">Incoloy 864</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/890.html">Incoloy 890</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/903.html">Incoloy 903</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/907.html">Incoloy 907</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/908.html">Incoloy 908</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/909.html">Incoloy 909</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/925.html">Incoloy 925</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/926.html">Incoloy 926</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/945.html">Incoloy 945</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/945X.html">Incoloy 945X</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/MA956.html">Incoloy MA956</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/A-286.html">Incoloy A-286</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/020.html">Incoloy 020</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/028.html">Incoloy 028</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/DS.html">Incoloy DS</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/330.html">Incoloy 330</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/25-6HN.html">Incoloy 25-6HN</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/27-7MO.html">Incoloy 27-7MO</a>
+                        <a href="800.php">Incoloy 800</a>
+                        <a href="800H.php">Incoloy 800H</a>
+                        <a href="800HT.php">Incoloy 800HT</a>
+                        <a href="803.php">Incoloy 803</a>
+                        <a href="825.php">Incoloy 825</a>
+                        <a href="832.php">Incoloy 832</a>
+                        <a href="864.php">Incoloy 864</a>
+                        <a href="890.php">Incoloy 890</a>
+                        <a href="903.php">Incoloy 903</a>
+                        <a href="907.php">Incoloy 907</a>
+                        <a href="908.php">Incoloy 908</a>
+                        <a href="909.php">Incoloy 909</a>
+                        <a href="925.php">Incoloy 925</a>
+                        <a href="926.php">Incoloy 926</a>
+                        <a href="945.php">Incoloy 945</a>
+                        <a href="945X.php">Incoloy 945X</a>
+                        <a href="MA956.php">Incoloy MA956</a>
+                        <a href="A-286.php">Incoloy A-286</a>
+                        <a href="020.php">Incoloy 020</a>
+                        <a href="028.php">Incoloy 028</a>
+                        <a href="DS.php">Incoloy DS</a>
+                        <a href="330.php">Incoloy 330</a>
+                        <a href="25-6HN.php">Incoloy 25-6HN</a>
+                        <a href="27-7MO.php">Incoloy 27-7MO</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/hastelloy.html">HASTELLOY</a>
+                        <a href="hastelloy.php">HASTELLOY</a>
                     </div>
                     <div class="s3 s-gr">
-                        <a href="https://www.exometalloys.com/exomet/grades/B.html">Hastelloy B</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/B-2.html">Hastelloy B-2</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/B-3.html">Hastelloy B-3</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C.html">Hastelloy C</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C-4.html">Hastelloy C-4</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C-22.html">Hastelloy C-22</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C-22HS.html">Hastelloy C-22HS</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C-276.html">Hastelloy C-276</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/C-2000.html">Hastelloy C-2000</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/G-3.html">Hastelloy G-3</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/G-30.html">Hastelloy G-30</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/G-35.html">Hastelloy G-35</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/N.html">Hastelloy N</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/S.html">Hastelloy S</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/W.html">Hastelloy W</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/X.html">Hastelloy X</a>
+                        <a href="B.php">Hastelloy B</a>
+                        <a href="B-2.php">Hastelloy B-2</a>
+                        <a href="B-3.php">Hastelloy B-3</a>
+                        <a href="C.php">Hastelloy C</a>
+                        <a href="C-4.php">Hastelloy C-4</a>
+                        <a href="C-22.php">Hastelloy C-22</a>
+                        <a href="C-22HS.php">Hastelloy C-22HS</a>
+                        <a href="C-276.php">Hastelloy C-276</a>
+                        <a href="C-2000.php">Hastelloy C-2000</a>
+                        <a href="G-3.php">Hastelloy G-3</a>
+                        <a href="G-30.php">Hastelloy G-30</a>
+                        <a href="G-35.php">Hastelloy G-35</a>
+                        <a href="N.php">Hastelloy N</a>
+                        <a href="S.php">Hastelloy S</a>
+                        <a href="W.php">Hastelloy W</a>
+                        <a href="X.php">Hastelloy X</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/pure-nickel.html">NICKEL</a>
+                        <a href="pure-nickel.php">NICKEL</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/nimonic.html">NIMONIC</a>
+                        <a href="nimonic.php">NIMONIC</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/nitronic.html">NITRONIC</a>
+                        <a href="nitronic.php">NITRONIC</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/precision.html">PRECISION</a>
+                        <a href="precision.php">PRECISION</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/grades/satellite.html">SATELLITE</a>
+                        <a href="satellite.php">SATELLITE</a>
                     </div>
                     <div class="s3 s-gr">
-                        <a href="https://www.exometalloys.com/exomet/grades/1.html">Satellite 1</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/3.html">Satellite 3</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/4.html">Satellite 4</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/6.html">Satellite 6</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/6B.html">Satellite 6B</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/6K.html">Satellite 6K</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/12.html">Satellite 12</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/19.html">Satellite 19</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/20.html">Satellite 20</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/21.html">Satellite 21</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/31.html">Satellite 31</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/190.html">Satellite 190</a>
-                        <a href="https://www.exometalloys.com/exomet/grades/694.html">Satellite 694</a>
+                        <a href="1.php">Satellite 1</a>
+                        <a href="3.php">Satellite 3</a>
+                        <a href="4.php">Satellite 4</a>
+                        <a href="6.php">Satellite 6</a>
+                        <a href="6B.php">Satellite 6B</a>
+                        <a href="6K.php">Satellite 6K</a>
+                        <a href="12.php">Satellite 12</a>
+                        <a href="19.php">Satellite 19</a>
+                        <a href="20.php">Satellite 20</a>
+                        <a href="21.php">Satellite 21</a>
+                        <a href="31.php">Satellite 31</a>
+                        <a href="190.php">Satellite 190</a>
+                        <a href="694.php">Satellite 694</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/solutions.html">SOLUTIONS</a>
+                        <a href="solutions.php">SOLUTIONS</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/solutions/aerospace.html">Aerospace</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/automotive.html">Automotive</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/chemical-processing.html">Chemical Processing</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/electrical-resistance.html">Electrical Resistance</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/electric-telecom.html">Electric & Telecom</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/marine.html">Marine</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/oil-gas.html">Oil & Gas</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/petro-processing.html">Petro Processing</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/pollution-waste.html">Pollution & Waste</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/power-generation.html">Power Generation</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/thermal-processing.html">Thermal Processing</a>
-                        <a href="https://www.exometalloys.com/exomet/solutions/welding-products.html">Welding Products</a>
+                        <a href="aerospace.php">Aerospace</a>
+                        <a href="automotive.php">Automotive</a>
+                        <a href="chemical-processing.php">Chemical Processing</a>
+                        <a href="electrical-resistance.php">Electrical Resistance</a>
+                        <a href="electric-telecom.php">Electric & Telecom</a>
+                        <a href="marine.php">Marine</a>
+                        <a href="oil-gas.php">Oil & Gas</a>
+                        <a href="petro-processing.php">Petro Processing</a>
+                        <a href="pollution-waste.php">Pollution & Waste</a>
+                        <a href="power-generation.php">Power Generation</a>
+                        <a href="thermal-processing.php">Thermal Processing</a>
+                        <a href="welding-products.php">Welding Products</a>
                     </div>
                 </div>
                 <div class="sitemap">
@@ -273,45 +274,45 @@
                         <a href="https://www.exometalloys.com/exomet/media/leads/index.html">LEADS</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/tools.html">Tools</a>
+                        <a href="tools.php">Tools</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/tools/nickel-alloy-weight-calculator.html">Weight Calculator</a>
-                        <a href="https://www.exometalloys.com/exomet/tools/nickel-alloy-grades-comparison.html">Grades Comparison</a>
-                        <a href="https://www.exometalloys.com/exomet/tools/pipe-schedule-calculator.html">Pipe Schedule Calculator</a>
-                        <a href="https://www.exometalloys.com/exomet/tools/alloy-unit-conversion.html">Unit Conversion</a>
-                        <a href="https://www.exometalloys.com/exomet/tools/metal-price.html">Metal Price</a>
+                        <a href="nickel-alloy-weight-calculator.php">Weight Calculator</a>
+                        <a href="nickel-alloy-grades-comparison.php">Grades Comparison</a>
+                        <a href="pipe-schedule-calculator.php">Pipe Schedule Calculator</a>
+                        <a href="alloy-unit-conversion.php">Unit Conversion</a>
+                        <a href="metal-price.php">Metal Price</a>
                     </div>
                     <div class="s2">
-                        <a href="https://www.exometalloys.com/exomet/gallery.html">Gallery</a>
+                        <a href="gallery.php">Gallery</a>
                     </div>
                     <div class="s3">
-                        <a href="https://www.exometalloys.com/exomet/gallery/pipe-tube.html">Pipes</a>
-                        <a href="https://www.exometalloys.com/exomet/gallery/pipe-fitting.html">Fittings</a>
-                        <a href="https://www.exometalloys.com/exomet/gallery/bar-rod.html">Bars</a>
-                        <a href="https://www.exometalloys.com/exomet/gallery/sheet-coil.html">Sheets</a>
-                        <a href="https://www.exometalloys.com/exomet/gallery/wire.html">Wires</a>
+                        <a href="pipe-tube.php">Pipes</a>
+                        <a href="pipe-fitting.php">Fittings</a>
+                        <a href="bar-rod.php">Bars</a>
+                        <a href="sheet-coil.php">Sheets</a>
+                        <a href="wire.php">Wires</a>
                         <a></a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/contact-us.html">CONTACT US</a>
+                        <a href="contact-us.php">CONTACT US</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/disclaimer.html">DISCLAIMER</a>
+                        <a href="disclaimer.php">DISCLAIMER</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/privacy-policy.html">PRIVACY POLICY</a>
+                        <a href="privacy-policy.php">PRIVACY POLICY</a>
                     </div>
                 </div>
                 <div class="sitemap">
                     <div class="s1">
-                        <a href="https://www.exometalloys.com/exomet/sitemap.html">SITEMAP</a>
+                        <a href="sitemap.php">SITEMAP</a>
                     </div>
                 </div>
             </section>
@@ -344,8 +345,8 @@
         </form>
         <ul id="floatinformation">
             <li id="email"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/tellogo.png" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/faxlogo.png" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -358,7 +359,7 @@
 
 <aside id="tariff">
     <div id="tariff-head">
-        <img src="https://www.exometalloys.com/exomet/image/countries/US.svg">
+        <img src="https://www.exometalloys.com/exomet/image/countries/US.svg" alt="">
         <p>To All U.S. Customers:</p>
     </div>
     <div id="tariff-body">
@@ -369,8 +370,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="https://www.exometalloys.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://www.exometalloys.com/exomet/sitemap.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="https://www.exometalloys.com/exomet/sitemap.js"></script>
         <script src="https://www.exometalloys.com/exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a988bb1ab85f',t:'MTc3NjY5MzQ5MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='https://www.EXOMET ALLOYS/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

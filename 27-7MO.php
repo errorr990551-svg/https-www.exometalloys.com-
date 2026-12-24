@@ -7,15 +7,16 @@
        
     	<meta charset="utf-8">
     	<title>Incoloy Alloy 27-7MO (UNS S31277) -- Technical Overview & Supplier / Manufacturer in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/27-7MO.php">
     	<meta name="keywords" content="Incoloy 27-7MO, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Incoloy 27-7MO Products. INCOLOY® alloy 27-7MO (UNS S31277; EP 1,263,999 B1) is an advanced 7% molybdenum super-austenitic stainless steel offering corrosion resistance in ...">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 27-7MO (UNS S31277) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/27-7MO.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/cover/grades/incoloy-27-7mo.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/27-7MO.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="INCOLOY® alloy 27-7MO (UNS S31277; EP 1,263,999 B1) is an advanced 7% molybdenum super-austenitic stainless steel offering corrosion resistance in ...">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -34,6 +35,7 @@
         </style>
 
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 27-7MO", "item": "https://www.exometalloys.com/27-7MO.php"}]}</script>
     </head>
 
 
@@ -70,7 +72,7 @@
                 </div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="grades.php"><b>GRADES</b></a>
@@ -161,15 +163,15 @@
                                 <p>Flange</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-reducer.php">
-                                <img alt="incoloy 27-7MO reducer" src="exomet/image/logos/reducerlogo.svg">
+                                <img alt="incoloy 27-7MO reducer" src="exomet/image/logos/reducerlogo.svg" loading="lazy">
                                 <p>Reducer</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-tee.php">
-                                <img alt="incoloy 27-7MO tee" src="exomet/image/logos/teelogo.svg">
+                                <img alt="incoloy 27-7MO tee" src="exomet/image/logos/teelogo.svg" loading="lazy">
                                 <p>Tee</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-pipe-cap.php">
-                                <img alt="incoloy 27-7MO pipe cap" src="exomet/image/logos/pipecaplogo.svg">
+                                <img alt="incoloy 27-7MO pipe cap" src="exomet/image/logos/pipecaplogo.svg" loading="lazy">
                                 <p>Pipe Cap</p>
                             </a>
                         </div>
@@ -178,31 +180,31 @@
                         <a class="products-main" href="incoloy-27-7MO-nickel-alloy-bars.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod">
+                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                             </picture>
                             <p><span>Incoloy 27-7MO</span> <br>Bars</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="incoloy-27-7MO-nickel-alloy-round-bar-rod.php">
-                                <img alt="incoloy 27-7MO round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                                <img alt="incoloy 27-7MO round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                                 <p>Round Bar & Rod</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-flat-bar.php">
-                                <img alt="incoloy 27-7MO flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                                <img alt="incoloy 27-7MO flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                                 <p>Flat Bar</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-square-bar.php">
-                                <img alt="incoloy 27-7MO square bar" src="exomet/image/logos/squarebarlogo.svg">
+                                <img alt="incoloy 27-7MO square bar" src="exomet/image/logos/squarebarlogo.svg" loading="lazy">
                                 <p>Square Bar</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-hexagon-bar.php">
-                                <img alt="incoloy 27-7MO hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg">
+                                <img alt="incoloy 27-7MO hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg" loading="lazy">
                                 <p>Hexagon Bar</p>
                             </a>
                         </div>
@@ -211,31 +213,31 @@
                         <a class="products-main" href="incoloy-27-7MO-nickel-alloy-sheets.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
                             </picture>
                             <p><span>Incoloy 27-7MO</span> <br>Sheets</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="incoloy-27-7MO-nickel-alloy-sheet.php">
-                                <img alt="incoloy 27-7MO sheet" src="exomet/image/logos/sheetslogo.svg">
+                                <img alt="incoloy 27-7MO sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                                 <p>Sheet</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-plate.php">
-                                <img alt="incoloy 27-7MO plate" src="exomet/image/logos/plateslogo.svg">
+                                <img alt="incoloy 27-7MO plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                                 <p>Plate</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-coil.php">
-                                <img alt="incoloy 27-7MO coil" src="exomet/image/logos/coilslogo.svg">
+                                <img alt="incoloy 27-7MO coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                                 <p>Coil</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-strip.php">
-                                <img alt="incoloy 27-7MO strip" src="exomet/image/logos/stripslogo.svg">
+                                <img alt="incoloy 27-7MO strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                                 <p>Strip</p>
                             </a>
                         </div>
@@ -244,23 +246,23 @@
                         <a class="products-main" href="incoloy-27-7MO-nickel-alloy-wires.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire">
+                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
                             </picture>
                             <p><span>Incoloy 27-7MO</span> <br>Wires</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="incoloy-27-7MO-nickel-alloy-wire.php">
-                                <img alt="incoloy 27-7MO wire" src="exomet/image/logos/wireslogo.svg">
+                                <img alt="incoloy 27-7MO wire" src="exomet/image/logos/wireslogo.svg" loading="lazy">
                                 <p>Wire</p>
                             </a>
                             <a href="incoloy-27-7MO-nickel-alloy-wire-rod.php">
-                                <img alt="incoloy 27-7MO wire rod" src="exomet/image/logos/wirerodlogo.svg">
+                                <img alt="incoloy 27-7MO wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy">
                                 <p>Wire Rod</p>
                             </a>
                         </div>
@@ -272,7 +274,7 @@
                     <h2 class="grade-h2"><span>Incoloy 27-7MO Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
-                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy">
+                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy" loading="lazy">
                             <p class="type-text">Solid Solution <br>Strengthened Alloy</p>
                         </div>
                         <div class="matrix">
@@ -331,43 +333,43 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 27-7MO pipe cap"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 27-7MO welded pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 27-7MO square bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Incoloy 27-7MO pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Incoloy 27-7MO welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Incoloy 27-7MO square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 27-7MO coil tube"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 27-7MO filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 27-7MO thick-walled pipe"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Incoloy 27-7MO coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Incoloy 27-7MO filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Incoloy 27-7MO thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 27-7MO welding electrode"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 27-7MO flange"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 27-7MO capillary tube"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Incoloy 27-7MO welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Incoloy 27-7MO flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Incoloy 27-7MO capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 27-7MO seamless pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 27-7MO sheet"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 27-7MO round bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Incoloy 27-7MO seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Incoloy 27-7MO sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Incoloy 27-7MO round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 27-7MO elbow"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 27-7MO wire"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 27-7MO flat bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Incoloy 27-7MO elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Incoloy 27-7MO wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Incoloy 27-7MO flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 27-7MO strip"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 27-7MO plate"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 27-7MO coil"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Incoloy 27-7MO strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Incoloy 27-7MO plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Incoloy 27-7MO coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 27-7MO reducer"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 27-7MO hexagon bar"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 27-7MO tee"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Incoloy 27-7MO reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Incoloy 27-7MO hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Incoloy 27-7MO tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 27-7MO by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 27-7MO by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>
             </section>
@@ -487,13 +489,9 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Incoloy 27-7MO Applications</span></h2>
                 <div id="solution-container">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg"><h3>Petro Processing</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg"><h3>Pollution & Waste</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy"><h3>Pollution & Waste</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
-            <section id="media-page" class="fold3" itemscope itemtype="https://schema.org/Blog" >
-                <h2 class="grade-h2"><span>Related Article</span></h2>
-                <div id="media-latest">
-                    <div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-10.php"><img src="exomet/media/media-10/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Quickly Understand What are the Main Incoloy Types.</span></h4><p class="media-p">Incoloy alloys are mostly nickel-chromium-iron alloys or nickel-iron-chromium alloys. Incoloy has good high temperature corrosion resistance. In this article, we will introduce the different types of Incoloy alloys one by one.</p><time class="media-time">2022.11.08</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-32.php"><img src="exomet/media/media-32/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Clearly Understand Superalloys through 3 Classification ...</span></h4><p class="media-p">Up to hundreds of alloy grades may make you feel confused. In this article, we will classify superalloys from three aspects. From then on, you will have a clearer understanding of superalloys.</p><time class="media-time">2021.11.11</time><div class="media-div">Learn More</div></a></div>                </div>
-            </section>
+            <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
                     <h2 class="grade-h2"><span>More Incoloy Grades +</span></h2>
@@ -894,7 +892,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -917,9 +915,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -935,8 +933,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a7cbc90bb85f',t:'MTc3NjY5MzQxOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

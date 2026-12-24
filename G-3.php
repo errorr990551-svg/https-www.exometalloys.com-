@@ -7,15 +7,16 @@
        
     	<meta charset="utf-8">
     	<title>Hastelloy Alloy G-3 (UNS N06985) -- Technical Overview & Supplier / Manufacturer in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/G-3.php">
     	<meta name="keywords" content="Hastelloy G-3, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Hastelloy G-3 Products. HASTELLOY alloy G-3 (UNS N06985 / W. Nr. 2.4619) is a nickel-chromium-iron alloy with additions of molybdenum and copper.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy G-3 (UNS N06985) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/G-3.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/cover/grades/hastelloy-g-3.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/G-3.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="HASTELLOY alloy G-3 (UNS N06985 / W. Nr. 2.4619) is a nickel-chromium-iron alloy with additions of molybdenum and copper.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -41,6 +42,7 @@
             }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy G-3", "item": "https://www.exometalloys.com/G-3.php"}]}</script>
     </head>
 
 
@@ -77,7 +79,7 @@
                 </div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="grades.php"><b>GRADES</b></a>
@@ -168,15 +170,15 @@
                                 <p>Flange</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-reducer.php">
-                                <img alt="hastelloy G-3 reducer" src="exomet/image/logos/reducerlogo.svg">
+                                <img alt="hastelloy G-3 reducer" src="exomet/image/logos/reducerlogo.svg" loading="lazy">
                                 <p>Reducer</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-tee.php">
-                                <img alt="hastelloy G-3 tee" src="exomet/image/logos/teelogo.svg">
+                                <img alt="hastelloy G-3 tee" src="exomet/image/logos/teelogo.svg" loading="lazy">
                                 <p>Tee</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-pipe-cap.php">
-                                <img alt="hastelloy G-3 pipe cap" src="exomet/image/logos/pipecaplogo.svg">
+                                <img alt="hastelloy G-3 pipe cap" src="exomet/image/logos/pipecaplogo.svg" loading="lazy">
                                 <p>Pipe Cap</p>
                             </a>
                         </div>
@@ -185,31 +187,31 @@
                         <a class="products-main" href="hastelloy-G-3-nickel-alloy-bars.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod">
+                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                             </picture>
                             <p><span>Hastelloy G-3</span> <br>Bars</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="hastelloy-G-3-nickel-alloy-round-bar-rod.php">
-                                <img alt="hastelloy G-3 round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                                <img alt="hastelloy G-3 round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                                 <p>Round Bar & Rod</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-flat-bar.php">
-                                <img alt="hastelloy G-3 flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                                <img alt="hastelloy G-3 flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                                 <p>Flat Bar</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-square-bar.php">
-                                <img alt="hastelloy G-3 square bar" src="exomet/image/logos/squarebarlogo.svg">
+                                <img alt="hastelloy G-3 square bar" src="exomet/image/logos/squarebarlogo.svg" loading="lazy">
                                 <p>Square Bar</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-hexagon-bar.php">
-                                <img alt="hastelloy G-3 hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg">
+                                <img alt="hastelloy G-3 hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg" loading="lazy">
                                 <p>Hexagon Bar</p>
                             </a>
                         </div>
@@ -218,31 +220,31 @@
                         <a class="products-main" href="hastelloy-G-3-nickel-alloy-sheets.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
                             </picture>
                             <p><span>Hastelloy G-3</span> <br>Sheets</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="hastelloy-G-3-nickel-alloy-sheet.php">
-                                <img alt="hastelloy G-3 sheet" src="exomet/image/logos/sheetslogo.svg">
+                                <img alt="hastelloy G-3 sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                                 <p>Sheet</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-plate.php">
-                                <img alt="hastelloy G-3 plate" src="exomet/image/logos/plateslogo.svg">
+                                <img alt="hastelloy G-3 plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                                 <p>Plate</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-coil.php">
-                                <img alt="hastelloy G-3 coil" src="exomet/image/logos/coilslogo.svg">
+                                <img alt="hastelloy G-3 coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                                 <p>Coil</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-strip.php">
-                                <img alt="hastelloy G-3 strip" src="exomet/image/logos/stripslogo.svg">
+                                <img alt="hastelloy G-3 strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                                 <p>Strip</p>
                             </a>
                         </div>
@@ -251,31 +253,31 @@
                         <a class="products-main" href="hastelloy-G-3-nickel-alloy-wires.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire">
+                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
                             </picture>
                             <p><span>Hastelloy G-3</span> <br>Wires</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="hastelloy-G-3-nickel-alloy-wire.php">
-                                <img alt="hastelloy G-3 wire" src="exomet/image/logos/wireslogo.svg">
+                                <img alt="hastelloy G-3 wire" src="exomet/image/logos/wireslogo.svg" loading="lazy">
                                 <p>Wire</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-wire-rod.php">
-                                <img alt="hastelloy G-3 wire rod" src="exomet/image/logos/wirerodlogo.svg">
+                                <img alt="hastelloy G-3 wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy">
                                 <p>Wire Rod</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-filler-metal.php">
-                                <img alt="hastelloy G-3 filler metal" src="exomet/image/logos/fillermetallogo.svg">
+                                <img alt="hastelloy G-3 filler metal" src="exomet/image/logos/fillermetallogo.svg" loading="lazy">
                                 <p>Filler Metal</p>
                             </a>
                             <a href="hastelloy-G-3-nickel-alloy-welding-electrode.php">
-                                <img alt="hastelloy G-3 welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg">
+                                <img alt="hastelloy G-3 welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg" loading="lazy">
                                 <p>Welding Electrode</p>
                             </a>
                         </div>
@@ -287,7 +289,7 @@
                     <h2 class="grade-h2"><span>Hastelloy G-3 Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
-                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy">
+                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy" loading="lazy">
                             <p class="type-text">Solid Solution <br>Strengthened Alloy</p>
                         </div>
                         <div class="matrix">
@@ -389,43 +391,43 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Hastelloy G-3 pipe cap"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Hastelloy G-3 welded pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Hastelloy G-3 square bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Hastelloy G-3 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Hastelloy G-3 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Hastelloy G-3 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Hastelloy G-3 coil tube"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Hastelloy G-3 filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Hastelloy G-3 thick-walled pipe"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Hastelloy G-3 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Hastelloy G-3 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Hastelloy G-3 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Hastelloy G-3 welding electrode"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Hastelloy G-3 flange"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Hastelloy G-3 capillary tube"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Hastelloy G-3 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Hastelloy G-3 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Hastelloy G-3 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Hastelloy G-3 seamless pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Hastelloy G-3 sheet"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Hastelloy G-3 round bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Hastelloy G-3 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Hastelloy G-3 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Hastelloy G-3 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Hastelloy G-3 elbow"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Hastelloy G-3 wire"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Hastelloy G-3 flat bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Hastelloy G-3 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Hastelloy G-3 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Hastelloy G-3 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Hastelloy G-3 strip"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Hastelloy G-3 plate"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Hastelloy G-3 coil"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Hastelloy G-3 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Hastelloy G-3 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Hastelloy G-3 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Hastelloy G-3 reducer"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Hastelloy G-3 hexagon bar"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Hastelloy G-3 tee"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Hastelloy G-3 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Hastelloy G-3 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Hastelloy G-3 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy G-3 by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy G-3 by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>
             </section>
@@ -506,15 +508,9 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Hastelloy G-3 Applications</span></h2>
                 <div id="solution-container-2">
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg"><h3>Chemical Processing</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg"><h3>Pollution & Waste</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="pollution-waste.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy"><h3>Pollution & Waste</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
-            <section id="media-page" class="fold3" itemscope itemtype="https://schema.org/Blog">
-                <h2 class="grade-h2"><span>Related Article</span></h2>
-                <div id="media-latest">
-                    <div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-78.php"><img src="exomet/media/media-78/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Everything You need to Know about ASTM B622</span></h4><p class="media-p">ASTM B622 is a standard mainly specifies the manufacturing standards for nickel alloy seamless pipes. In this article, we will explore some key aspects of ASTM B622 that you can use as a reference when selecting materials.</p><time class="media-time">2023.04.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-12.php"><img src="exomet/media/media-12/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Quickly Understand What are the Main Hastelloy Types.</span></h4><p class="media-p">Hastelloy are generally nickel-chromium-molybdenum alloys. Molybdenum element brings better reduction resistance to the alloy. In this article, we will introduce the different Hastelloy types one by one.</p><time class="media-time">2022.11.08</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-63.php"><img src="exomet/media/media-63/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Everything You need to Know about ASTM B575</span></h4><p class="media-p">The ASTM B575 standard mainly includes sheets of various alloys. In this article, we will explain in detail the key points that need to be paid attention to in the standard, so that you can avoid all kinds of troubles in the purchasing process more smoothly.</p><time class="media-time">2022.11.01</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-57.php"><img src="exomet/media/media-57/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>The Role of Tungsten in Superalloys</span></h4><p class="media-p">Tungsten plays a role in both solid solution strengthening and precipitation strengthening in superalloys. Among them, solid solution strengthening dominates.</p><time class="media-time">2022.06.27</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-32.php"><img src="exomet/media/media-32/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Clearly Understand Superalloys through 3 Classification ...</span></h4><p class="media-p">Up to hundreds of alloy grades may make you feel confused. In this article, we will classify superalloys from three aspects. From then on, you will have a clearer understanding of superalloys.</p><time class="media-time">2021.11.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-24.php"><img src="exomet/media/media-24/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Application of Nickel Alloy in Petroleum Drilling</span></h4><p class="media-p">Petroleum is a natural oil mixture. It is used as an important fuel in industry and transportation. In this article, we will introduce the principle of petroleum exploitation and the selection of nickel alloys in petroleum exploitation.</p><time class="media-time">2021.03.03</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-15.php"><img src="exomet/media/media-15/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Introduction of Hastelloys of the "B", "G" and ...</span></h4><p class="media-p">Hastelloys are currently divided into three families of B, C, G. These alloys are mainly used for strong corrosive applications where iron-based Cr-Ni, Cr-Ni-Mo nickel alloy and non-metallic materials cannot. In order to improve the corrosion ...</p><time class="media-time">2018.09.18</time><div class="media-div">Learn More</div></a></div>                </div>
-                <div id="fold3"><div>More +</div></div>
-                <div id="fold4"><div>More +</div></div>
-            </section>
+            <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
                     <h2 class="grade-h2"><span>More Hastelloy Grades +</span></h2>
@@ -818,7 +814,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -841,9 +837,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -859,8 +855,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a7ea3d72b85f',t:'MTc3NjY5MzQyNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

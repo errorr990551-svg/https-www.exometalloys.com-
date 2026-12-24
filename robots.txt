@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /submit-quote.php
+
+Sitemap: https://www.exometalloys.com/sitemap.xml

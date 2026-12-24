@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Top Incoloy Alloy 825 Sheet Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/incoloy-825-nickel-alloy-sheet.php">
     	<meta name="keywords" content="sheet, Incoloy Alloy 825">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective Incoloy825 sheet.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 825 Sheet in Mumbai, India">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/incoloy-825-nickel-alloy-sheet.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/incoloy-825-nickel-alloy-sheet.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective Incoloy825 sheet.">
@@ -26,11 +27,12 @@
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <style type="text/css">
             :root{
-                --drawing1: url("exomet/image/products/drawing/sheetdrawing1.svg");
-                --drawing2: url("exomet/image/products/drawing/sheetdrawing2.svg");
-                --process1: url("exomet/image/products/process2/sheetprocesssolution1.svg");--process2: url("exomet/image/products/process2/sheetprocesssolution2.svg");            }
+                --drawing1: url("/exomet/image/products/drawing/sheetdrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
+                --process1: url("/exomet/image/products/process2/sheetprocesssolution1.svg");--process2: url("/exomet/image/products/process2/sheetprocesssolution2.svg");            }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy Alloy 825 Sheets", "item": "https://www.exometalloys.com/incoloy-825-nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Sheet", "item": "https://www.exometalloys.com/incoloy-825-nickel-alloy-sheet.php"}]}</script>
     </head>
 
 
@@ -62,7 +64,7 @@
                 <div id="main-text">
                     <h1 itemprop="name" class="Incoloy-color"><span id="big-h">Incoloy Alloy 825</span> <span id="small-h">(UNS N08825 / W.Nr. 2.4858)</span><span id="normal-h">Sheet</span></h1>                    <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="incoloy-825-nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Incoloy Alloy 825 Sheets</b></a>
@@ -109,11 +111,11 @@
                     <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/sheet/main-photo-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 825 sheet manufacturer EXOMET ALLOYS">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy 825 sheet supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/sheet/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 825 sheet manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/sheet/main-photo-small-3.jpg?v=2026" alt="Incoloy 825 sheet stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/sheet/main-photo-small-4.jpg?v=2026" alt="Incoloy 825 sheet from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/sheet/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 825 sheet manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy 825 sheet supplier" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/sheet/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Incoloy 825 sheet manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/sheet/main-photo-small-3.jpg?v=2026" alt="Incoloy 825 sheet stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/sheet/main-photo-small-4.jpg?v=2026" alt="Incoloy 825 sheet from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/sheet/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy 825 sheet manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
             </section>
             <section id="intro-page" class="drawing-page">
@@ -179,15 +181,15 @@
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">
                     <div>
-                        <img src="exomet/image/products/surface/sheetsba.jpg?v=2026" alt="Photo of sheet with BA surface">
+                        <img src="exomet/image/products/surface/sheetsba.jpg?v=2026" alt="Photo of sheet with BA surface" loading="lazy">
                         <div>BA Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/sheets2b.jpg?v=2026" alt="Photo of sheet with No.2B surface">
+                        <img src="exomet/image/products/surface/sheets2b.jpg?v=2026" alt="Photo of sheet with No.2B surface" loading="lazy">
                         <div>No.2B Surface</div>
                     </div>
                     <div>
-                        <img src="exomet/image/products/surface/sheetsno4.jpg?v=2026" alt="Photo of sheet with No.4 surface">
+                        <img src="exomet/image/products/surface/sheetsno4.jpg?v=2026" alt="Photo of sheet with No.4 surface" loading="lazy">
                         <div>No.4 Surface</div>
                     </div>
                 </div>
@@ -216,13 +218,13 @@
                         <h3>Package</h3>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package3.svg" alt="brown paper">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper" loading="lazy">
                             </div>
                             <p class="packagep">Brown Paper</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package4.svg" alt="wooden pallet">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Pallet</p>
                         </div>
@@ -231,13 +233,13 @@
                         <h3>Logistics</h3>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>
@@ -270,7 +272,7 @@
             </section>
             <section id="contactbutton-2">
                 <div class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 825 sheet by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 825 sheet by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>                
             </section>
@@ -280,7 +282,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -303,9 +305,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -321,8 +323,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/detail/products-detail.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4b4fdfde0c03d',t:'MTc3NjY5Mzk1OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

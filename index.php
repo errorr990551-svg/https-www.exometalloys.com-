@@ -10,12 +10,14 @@ $banners = ExometDB::getActiveBanners();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title><?= ex_h($exSettings['seo_title'] ?? 'EXOMET ALLOYS — Global Supplier of High Performance Alloys') ?></title>
+        <link rel="canonical" href="https://www.exometalloys.com/">
   <meta name="description" content="<?= ex_h($exSettings['seo_description'] ?? '') ?>" />
   <meta name="keywords" content="EXOMET ALLOYS, Nickel Alloy, Monel, Inconel, Incoloy, Hastelloy, Seamless Pipes, Fittings, Bars, Sheets" />
   <meta name="author" content="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
   <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />
   <link rel="stylesheet" href="exomet/home-mockup.css?v=2026" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": "https://www.exometalloys.com/exomet/logo-full.png", "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}}</script>
 </head>
 <body>
 

@@ -9,6 +9,7 @@ $exSettings = ExometDB::getSettings();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us — <?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?></title>
+        <link rel="canonical" href="https://www.exometalloys.com/about-us.php">
   <meta name="description" content="Learn about EXOMET ALLOYS, an independent nickel superalloy manufacturer and global exporter based in Mumbai, India." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
   <link rel="stylesheet" href="exomet/shared-layout.css?v=2026" />

@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Mumbai, India — Inconel Alloy MA758 Pipes Supplier & Manufacturer -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/inconel-MA758-nickel-alloy-pipes.php">
     	<meta name="keywords" content="Pipe, Tube, Inconel Alloy MA758">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy MA758 pipes. Here you can find any pipe dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Inconel Alloy MA758 Pipes Supplier & Manufacturer -- EXOMET ALLOYS">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/inconel-MA758-nickel-alloy-pipes.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/inconel-MA758-nickel-alloy-pipes.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of Inconel alloy MA758 pipes. Here you can find any pipe dimensions and any grades you are looking for.">
@@ -24,6 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css"/>
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "PRODUCTS", "item": "https://www.exometalloys.com/nickel-alloy.php"}, {"@type": "ListItem", "position": 3, "name": "Inconel Alloy MA758 Pipes", "item": "https://www.exometalloys.com/inconel-MA758-nickel-alloy-pipes.php"}]}</script>
     </head>
 
 
@@ -48,7 +50,7 @@
                     <h1 itemprop="name"><span>Inconel Alloy MA758</span> <br>Pipes</h1>
                     <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="nickel-alloy.php"><b>PRODUCTS</b></a>
@@ -110,7 +112,7 @@
             <section id="gallery-page">
                 <h2><span>Gallery</span></h2>
                 <div id="gallery-page-2">
-                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p128.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p128.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p171.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p171.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p114.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p114.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p105.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p105.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p115.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p115.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p123.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p123.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p78.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p78.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p32.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p32.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p71.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p71.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p70.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p70.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p130.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p130.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p29.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p29.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p21.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p21.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p153.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p153.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p101.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p101.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p43.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/ai/pipes_seamless.jpg?v=2026"><img src="exomet/image/ai/pipes_seamless.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p113.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p113.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p66.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p66.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p25.jpg?v=2026"></picture></div>                </div>
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p128.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p128.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p171.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p171.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p114.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p114.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p105.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p105.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p115.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p115.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p123.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p123.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p78.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p78.jpg?v=2026" alt="Nickel alloy pipes and tubes"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p32.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p32.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p71.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p71.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p70.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p70.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p130.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p130.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p29.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p29.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p21.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p21.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p153.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p153.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p101.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p101.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p43.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/ai/pipes_seamless.jpg?v=2026"><img src="exomet/image/ai/pipes_seamless.jpg?v=2026" alt="Nickel alloy pipes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p113.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p113.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p66.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p66.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/pipe-tube-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/pipe-tube/p25.jpg?v=2026" alt="Nickel alloy pipes and tubes" loading="lazy"></picture></div>                </div>
             </section>
         </main>
 
@@ -118,7 +120,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -141,9 +143,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -159,8 +161,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/products/detail/products.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products/detail/products.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4ca1fc82546aa',t:'MTc3NjY5NDgyNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

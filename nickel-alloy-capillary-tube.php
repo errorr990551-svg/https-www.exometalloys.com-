@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hatselloy)</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-capillary-tube.php">
     	<meta name="keywords" content="capillary tube, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hatselloy)">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/nickel-alloy-capillary-tube.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-capillary-tube.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
@@ -25,6 +26,7 @@
         <link rel="stylesheet" href="exomet/products/nickel-alloy-capillary-tube.css"/>
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Nickel Alloy Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes.php"}, {"@type": "ListItem", "position": 3, "name": "Capillary Tube", "item": "https://www.exometalloys.com/nickel-alloy-capillary-tube.php"}]}</script>
     </head>
 
 
@@ -127,15 +129,15 @@
                 </div>
                 <div id="main-photo-2">
                     <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/capillary-tube/main-photo-small-1.jpg?v=2026" alt="Mumbai, India — Incoloy capillary tube supplier">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/capillary-tube/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/capillary-tube/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted capillary tube stock in Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/capillary-tube/main-photo-small-4.jpg?v=2026" alt="Inconel capillary tube from big mill Mumbai, India">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/capillary-tube/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS">
+                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/capillary-tube/main-photo-small-2.jpg?v=2026" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/capillary-tube/main-photo-small-3.jpg?v=2026" alt="Monel sand blasted capillary tube stock in Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/capillary-tube/main-photo-small-4.jpg?v=2026" alt="Inconel capillary tube from big mill Mumbai, India" loading="lazy">
+                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/capillary-tube/main-photo-small-5.jpg?v=2026" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS" loading="lazy">
                 </div>
                 <div id="mouse"></div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="nickel-alloy-pipes.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Pipes</b></a>
@@ -154,8 +156,8 @@
                 </div>
                 <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
                     <h2>Catalogue</h2>
-                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-exomet.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipes%26Tubes.jpg?v=2026" alt="catalogue of nickel alloy pipes" itemprop="image"></a>
-                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-exomet.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Pipes Catalog</a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipes%26Tubes.jpg?v=2026" alt="catalogue of nickel alloy pipes" itemprop="image" loading="lazy"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Pipes Catalog</a>
                 </div> -->
             </section>
             <section id="specifications-features-1">
@@ -925,106 +927,106 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/strip.svg" alt="hastelloy strip">
+                                <img src="exomet/image/products/process/strip.svg" alt="hastelloy strip" loading="lazy">
                                 <p>Strip</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/welding.svg" alt="Auto-welding">
+                                <img src="exomet/image/products/process/welding.svg" alt="Auto-welding" loading="lazy">
                                 <p>Auto-welding</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cleaning.svg" alt="Welding Cleaning">
+                                <img src="exomet/image/products/process/cleaning.svg" alt="Welding Cleaning" loading="lazy">
                                 <p>Welding Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/seam-grinding.svg" alt="Seam-grinding">
+                                <img src="exomet/image/products/process/seam-grinding.svg" alt="Seam-grinding" loading="lazy">
                                 <p>Seam-grinding</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Degreasing">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Degreasing" loading="lazy">
                                 <p>Degreasing</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/heating.svg" alt="Annealing">
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy">
                                 <p>Curing Heat Treatment</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/x-ray-test.svg" alt="Eddy Current Testing">
+                                <img src="exomet/image/products/process/x-ray-test.svg" alt="Eddy Current Testing" loading="lazy">
                                 <p>Eddy Current Testing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening">
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy">
                                 <p>Straightening</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cut-to-length.svg" alt="Cutting">
+                                <img src="exomet/image/products/process/cut-to-length.svg" alt="Cutting" loading="lazy">
                                 <p>Cutting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy">
                                 <p>Chemical Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube">
+                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy">
                                 <p>Capillary Tube</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy">
                                 <p>Passivating</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging">
+                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy">
                                 <p>DI Water & N2 Purging</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing">
+                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing" loading="lazy">
                                 <p>Polishing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
@@ -1032,101 +1034,101 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/seamless-pipe.svg" alt="Mother Pipe">
+                                <img src="exomet/image/products/process/seamless-pipe.svg" alt="Mother Pipe" loading="lazy">
                                 <p>Mother Pipe</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/pilger.svg" alt="Pilger">
+                                <img src="exomet/image/products/process/pilger.svg" alt="Pilger" loading="lazy">
                                 <p>Pilger</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cutting-cleaning.svg" alt="Cutting Cleaning">
+                                <img src="exomet/image/products/process/cutting-cleaning.svg" alt="Cutting Cleaning" loading="lazy">
                                 <p>Cutting Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy">
                                 <p>Bright Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening">
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy">
                                 <p>Straightening</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/flat-end.svg" alt="Pointing">
+                                <img src="exomet/image/products/process/flat-end.svg" alt="Pointing" loading="lazy">
                                 <p>Pointing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing">
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy">
                                 <p>Cold Drawing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cleaning.svg" alt="Cleaning">
+                                <img src="exomet/image/products/process/cleaning.svg" alt="Cleaning" loading="lazy">
                                 <p>Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy">
                                 <p>Bright Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy">
                                 <p>Chemical Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy">
                                 <p>Passivating</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging">
+                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy">
                                 <p>DI Water & N2 Purging</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube">
+                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy">
                                 <p>Capillary Tube</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
@@ -1134,7 +1136,7 @@
                 </div>
                 <div id="drawingandformula">
                     <h2>Drawing & Formula</h2>
-                    <img class="drawing" src="exomet/image/products/roundpipetubedrawing.svg" alt="drawing of nickel alloy seamless pipe & tube">
+                    <img class="drawing" src="exomet/image/products/roundpipetubedrawing.svg" alt="drawing of nickel alloy seamless pipe & tube" loading="lazy">
                     <p class="formula"><b>Formula</b>: m = (OD - THK) × THK (mm) × L (m) × ρ (g/cm³) × π ÷ 1000<br><span id="formula2">OD = Outside Diameter, THK = Wall Thickness, L = Length<br>ρ = Density, π = 3.1415926...</span></p>
                 </div>
             </section>
@@ -1915,19 +1917,19 @@
                         <h2>Package</h2>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy">
                             </div>
                             <p class="packagep">Plastic Bag</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package8.svg" alt="carton box">
+                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy">
                             </div>
                             <p class="packagep">Carton Box</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -1937,13 +1939,13 @@
                         <h2>Logistics</h2>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>       
@@ -1987,7 +1989,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -2010,9 +2012,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -2028,8 +2030,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/products/products-all.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a6fe1a4cb85f',t:'MTc3NjY5MzM4Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Nickel Alloy Grades Comparison -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-grades-comparison.php">
     	<meta name="keywords" content="EXOMET ALLOYS, Grades Comparison">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nickel Alloy Grades Comparison -- EXOMET ALLOYS">
-        <meta property="og:type" content="Tools">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/tools/nickel-alloy-grades-comparison.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-grades-comparison.php">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -426,7 +427,6 @@
                     <div class="arr">←</div>
                     <div class="arr">←</div>
                     <h1>Nickel Alloy Grades Comparison <br><span>(Monel, Inconel, Incoloy, Hastelloy)</span></h1>
-                    <a id="guide" target="_blank" href="exomet/catalog/User-Guide-Grades-Comparison.pdf">How to Use?</a>
                     <div id="tip">Click the Buttons to Choose the Grades</div>
                 </div>
             </div>
@@ -480,8 +480,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/tools/comparison.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a85a08360028',t:'MTc3NjY5MzQ0MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

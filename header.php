@@ -24,13 +24,13 @@ $exSettings = ExometDB::getSettings();
 
 <header class="ex-site-header">
   <div class="ex-container ex-nav-inner">
-    <a href="index.php" class="ex-brand" aria-label="EXOMET ALLOYS Home">
+    <a href="/" class="ex-brand" aria-label="EXOMET ALLOYS Home">
       <img src="exomet/logo-full.png?v=2026" alt="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" style="height:46px; width:auto; display:block;" />
     </a>
 
     <ul class="ex-nav-links" id="exNavLinks">
       <li class="ex-nav-item">
-        <a class="ex-nav-link" href="index.php">Home</a>
+        <a class="ex-nav-link" href="/">Home</a>
       </li>
       <li class="ex-nav-item">
         <a class="ex-nav-link" href="about-us.php">About Us</a>
@@ -214,7 +214,7 @@ $exSettings = ExometDB::getSettings();
 
     <div class="ex-nav-cta-group">
       <a href="grades.php" class="ex-search-icon-btn" title="Search Alloy Grades" aria-label="Search Alloy Grades">&#128269;</a>
-      <a href="index.php#quote-section" class="ex-btn-quote">Request a Quote &rarr;</a>
+      <a href="/#quote-section" class="ex-btn-quote">Request a Quote &rarr;</a>
     </div>
 
     <button class="ex-mobile-toggle" id="exMobileToggle" aria-label="Toggle menu">&#9776;</button>

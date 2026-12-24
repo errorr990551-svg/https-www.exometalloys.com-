@@ -7,15 +7,16 @@
         
     	<meta charset="utf-8">
     	<title>Monel Alloy 400 (UNS N04400) -- Technical Overview & Supplier / Manufacturer in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/400.php">
     	<meta name="keywords" content="Monel 400, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel 400 Products. MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy 400 (UNS N04400) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/400.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/cover/grades/monel-400.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/400.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working.">
         <link rel="preload" href="exomet/image/grades/grades-mobile.jpg?v=2026" as="image"/>
@@ -37,6 +38,7 @@
             }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "Monel 400", "item": "https://www.exometalloys.com/400.php"}]}</script>
     </head>
 
 
@@ -73,7 +75,7 @@
                 </div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="grades.php"><b>GRADES</b></a>
@@ -165,15 +167,15 @@
                                 <p>Flange</p>
                             </a>
                             <a href="monel-400-nickel-alloy-reducer.php">
-                                <img alt="monel 400 reducer" src="exomet/image/logos/reducerlogo.svg">
+                                <img alt="monel 400 reducer" src="exomet/image/logos/reducerlogo.svg" loading="lazy">
                                 <p>Reducer</p>
                             </a>
                             <a href="monel-400-nickel-alloy-tee.php">
-                                <img alt="monel 400 tee" src="exomet/image/logos/teelogo.svg">
+                                <img alt="monel 400 tee" src="exomet/image/logos/teelogo.svg" loading="lazy">
                                 <p>Tee</p>
                             </a>
                             <a href="monel-400-nickel-alloy-pipe-cap.php">
-                                <img alt="monel 400 pipe cap" src="exomet/image/logos/pipecaplogo.svg">
+                                <img alt="monel 400 pipe cap" src="exomet/image/logos/pipecaplogo.svg" loading="lazy">
                                 <p>Pipe Cap</p>
                             </a>
                         </div>
@@ -182,31 +184,31 @@
                         <a class="products-main" href="monel-400-nickel-alloy-bars.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod">
+                                <img src="exomet/image/gallery/gallery-3.jpg?v=2026" alt="nickel alloy round bar & rod" loading="lazy">
                             </picture>
                             <p><span>Monel 400</span> <br>Bars</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy bars by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="monel-400-nickel-alloy-round-bar-rod.php">
-                                <img alt="monel 400 round bar & rod" src="exomet/image/logos/roundbarlogo.svg">
+                                <img alt="monel 400 round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy">
                                 <p>Round Bar & Rod</p>
                             </a>
                             <a href="monel-400-nickel-alloy-flat-bar.php">
-                                <img alt="monel 400 flat bar" src="exomet/image/logos/flatbarlogo.svg">
+                                <img alt="monel 400 flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy">
                                 <p>Flat Bar</p>
                             </a>
                             <a href="monel-400-nickel-alloy-square-bar.php">
-                                <img alt="monel 400 square bar" src="exomet/image/logos/squarebarlogo.svg">
+                                <img alt="monel 400 square bar" src="exomet/image/logos/squarebarlogo.svg" loading="lazy">
                                 <p>Square Bar</p>
                             </a>
                             <a href="monel-400-nickel-alloy-hexagon-bar.php">
-                                <img alt="monel 400 hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg">
+                                <img alt="monel 400 hexagon bar" src="exomet/image/logos/hexagonbarlogo.svg" loading="lazy">
                                 <p>Hexagon Bar</p>
                             </a>
                         </div>
@@ -215,31 +217,31 @@
                         <a class="products-main" href="monel-400-nickel-alloy-sheets.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet">
+                                <img src="exomet/image/gallery/gallery-4.jpg?v=2026" alt="nickel alloy sheet" loading="lazy">
                             </picture>
                             <p><span>Monel 400</span> <br>Sheets</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheets by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="monel-400-nickel-alloy-sheet.php">
-                                <img alt="monel 400 sheet" src="exomet/image/logos/sheetslogo.svg">
+                                <img alt="monel 400 sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy">
                                 <p>Sheet</p>
                             </a>
                             <a href="monel-400-nickel-alloy-plate.php">
-                                <img alt="monel 400 plate" src="exomet/image/logos/plateslogo.svg">
+                                <img alt="monel 400 plate" src="exomet/image/logos/plateslogo.svg" loading="lazy">
                                 <p>Plate</p>
                             </a>
                             <a href="monel-400-nickel-alloy-coil.php">
-                                <img alt="monel 400 coil" src="exomet/image/logos/coilslogo.svg">
+                                <img alt="monel 400 coil" src="exomet/image/logos/coilslogo.svg" loading="lazy">
                                 <p>Coil</p>
                             </a>
                             <a href="monel-400-nickel-alloy-strip.php">
-                                <img alt="monel 400 strip" src="exomet/image/logos/stripslogo.svg">
+                                <img alt="monel 400 strip" src="exomet/image/logos/stripslogo.svg" loading="lazy">
                                 <p>Strip</p>
                             </a>
                         </div>
@@ -248,31 +250,31 @@
                         <a class="products-main" href="monel-400-nickel-alloy-wires.php">
                             <picture itemprop="image">
                                 <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.jpg?v=2026">
-                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire">
+                                <img src="exomet/image/gallery/gallery-5.jpg?v=2026" alt="nickel alloy wire" loading="lazy">
                             </picture>
                             <p><span>Monel 400</span> <br>Wires</p>
                             <div>Learn More</div>
                         </a>
                         <div class="contactbutton-2 click-event">
-                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button">
+                            <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy wires by press the button" loading="lazy">
                             <p>Contact Now</p>
                         </div>
                         <div class="point point-2"></div>
                         <div class="products-detail">
                             <a href="monel-400-nickel-alloy-wire.php">
-                                <img alt="monel 400 wire" src="exomet/image/logos/wireslogo.svg">
+                                <img alt="monel 400 wire" src="exomet/image/logos/wireslogo.svg" loading="lazy">
                                 <p>Wire</p>
                             </a>
                             <a href="monel-400-nickel-alloy-wire-rod.php">
-                                <img alt="monel 400 wire rod" src="exomet/image/logos/wirerodlogo.svg">
+                                <img alt="monel 400 wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy">
                                 <p>Wire Rod</p>
                             </a>
                             <a href="monel-400-nickel-alloy-filler-metal.php">
-                                <img alt="monel 400 filler metal" src="exomet/image/logos/fillermetallogo.svg">
+                                <img alt="monel 400 filler metal" src="exomet/image/logos/fillermetallogo.svg" loading="lazy">
                                 <p>Filler Metal</p>
                             </a>
                             <a href="monel-400-nickel-alloy-welding-electrode.php">
-                                <img alt="monel 400 welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg">
+                                <img alt="monel 400 welding electrode" src="exomet/image/logos/weldingelectrodelogo.svg" loading="lazy">
                                 <p>Welding Electrode</p>
                             </a>
                         </div>
@@ -284,7 +286,7 @@
                     <h2 class="grade-h2"><span>Monel 400 Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
-                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy">
+                            <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy" loading="lazy">
                             <p class="type-text">Solid Solution <br>Strengthened Alloy</p>
                         </div>
                         <div class="matrix">
@@ -375,43 +377,43 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Monel 400 pipe cap"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Monel 400 welded pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Monel 400 square bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.jpg?v=2026"><img src="exomet/image/grades/grades/p1s.jpg?v=2026" alt="Monel 400 pipe cap" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.jpg?v=2026"><img src="exomet/image/grades/grades/p2s.jpg?v=2026" alt="Monel 400 welded pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.jpg?v=2026"><img src="exomet/image/grades/grades/p3s.jpg?v=2026" alt="Monel 400 square bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Monel 400 coil tube"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Monel 400 filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Monel 400 thick-walled pipe"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.jpg?v=2026"><img src="exomet/image/grades/grades/p4s.jpg?v=2026" alt="Monel 400 coil tube" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.jpg?v=2026"><img src="exomet/image/grades/grades/p5s.jpg?v=2026" alt="Monel 400 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.jpg?v=2026"><img src="exomet/image/grades/grades/p6s.jpg?v=2026" alt="Monel 400 thick-walled pipe" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Monel 400 welding electrode"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Monel 400 flange"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Monel 400 capillary tube"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.jpg?v=2026"><img src="exomet/image/grades/grades/p7s.jpg?v=2026" alt="Monel 400 welding electrode" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.jpg?v=2026"><img src="exomet/image/grades/grades/p8s.jpg?v=2026" alt="Monel 400 flange" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.jpg?v=2026"><img src="exomet/image/grades/grades/p9s.jpg?v=2026" alt="Monel 400 capillary tube" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Monel 400 seamless pipe"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Monel 400 sheet"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Monel 400 round bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.jpg?v=2026"><img src="exomet/image/grades/grades/p10s.jpg?v=2026" alt="Monel 400 seamless pipe" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.jpg?v=2026"><img src="exomet/image/grades/grades/p11s.jpg?v=2026" alt="Monel 400 sheet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.jpg?v=2026"><img src="exomet/image/grades/grades/p12s.jpg?v=2026" alt="Monel 400 round bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Monel 400 elbow"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Monel 400 wire"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Monel 400 flat bar"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.jpg?v=2026"><img src="exomet/image/grades/grades/p13s.jpg?v=2026" alt="Monel 400 elbow" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.jpg?v=2026"><img src="exomet/image/grades/grades/p14s.jpg?v=2026" alt="Monel 400 wire" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.jpg?v=2026"><img src="exomet/image/grades/grades/p15s.jpg?v=2026" alt="Monel 400 flat bar" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Monel 400 strip"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Monel 400 plate"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Monel 400 coil"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.jpg?v=2026"><img src="exomet/image/grades/grades/p16s.jpg?v=2026" alt="Monel 400 strip" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.jpg?v=2026"><img src="exomet/image/grades/grades/p17s.jpg?v=2026" alt="Monel 400 plate" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.jpg?v=2026"><img src="exomet/image/grades/grades/p18s.jpg?v=2026" alt="Monel 400 coil" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Monel 400 reducer"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Monel 400 hexagon bar"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Monel 400 tee"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.jpg?v=2026"><img src="exomet/image/grades/grades/p19s.jpg?v=2026" alt="Monel 400 reducer" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.jpg?v=2026"><img src="exomet/image/grades/grades/p20s.jpg?v=2026" alt="Monel 400 hexagon bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.jpg?v=2026"><img src="exomet/image/grades/grades/p21s.jpg?v=2026" alt="Monel 400 tee" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 400 by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy 400 by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>
             </section>
@@ -812,7 +814,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Monel 400 Applications</span></h2>
                 <div id="solution-container">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="automotive.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.jpg?v=2026"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg"><h3>Automotive</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg"><h3>Chemical Processing</h3></a><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="automotive.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy"><h3>Automotive</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="marine.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/marine-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy"><h3>Marine</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="faq-page">
                 <h2 class="grade-h2"><span>FAQ</span></h2>
@@ -826,7 +828,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/seamless-pipe-tube/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/seamless-pipe-tube/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Monel 400 is an alloy made from a mixture of various elements (mainly nickel and copper), while pure nickel and pure copper contain no other elements. In terms of properties, pure copper and pure nickel are relatively soft, while Monel 400 not only achieves higher strength through alloying but also gains better corrosion resistance and certain high-temperature performance.</p>
                             </div>
                         </div>
@@ -838,7 +840,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/round-bar-rod/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/round-bar-rod/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Copper-nickel alloys are copper alloys, with copper as the main element. Nickel-copper alloys are nickel alloys, with nickel as the main element and copper as a minor element. Their properties are significantly different, so please carefully consider your needs before purchasing.</p>
                             </div>
                         </div>
@@ -850,7 +852,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/strip/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/strip/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Nickel contributes to a more stable structure in Monel 400, enabling it to withstand certain high temperatures while maintaining good ductility. Copper provides the alloy with better corrosion resistance and better electrical conductivity.</p>
                             </div>
                         </div>
@@ -862,7 +864,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/plate/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">You can send us your requirements directly via email: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a>, or fill out the form at the bottom of the page and submit it. Our sales team will send you a detailed quotation. If you are interested in our offer, you can send us a PO (Purchase Order). We will provide you with a PI (Proforma Invoice) for payment. We will begin material production upon receiving the prepayment. We will notify you as soon as the materials are complete.</p>
                             </div>
                         </div>
@@ -874,7 +876,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/wire/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/wire/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Different mechanical properties may depend on many factors: <br>1) Different product processes; <br>2) Different cold working and heat treatment methods; <br>3) Different dimensions.</p>
                             </div>
                         </div>
@@ -886,7 +888,7 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/coil-tube/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/coil-tube/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Although Monel 400 can withstand certain high temperatures, its high-temperature resistance is limited. Therefore, Monel 400 is generally used in some room-temperature applications, typically marine vessels.</p>
                             </div>
                         </div>
@@ -898,20 +900,14 @@
                             </div>
                             <div class="a-frame">
                                 <div class="a-t">A</div>
-                                <img src="exomet/image/products/welding-electrode/main-photo-small-2.jpg?v=2026" alt="core strengths">
+                                <img src="exomet/image/products/welding-electrode/main-photo-small-2.jpg?v=2026" alt="core strengths" loading="lazy">
                                 <p class="a-text">Purity is an indicator of the proportion of impurity or harmful elements in an alloy. The lower the proportion of impurity or harmful elements, the higher the purity, and thus the better the material's performance.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <section id="media-page" class="fold3" itemscope itemtype="https://schema.org/Blog" >
-                <h2 class="grade-h2"><span>Related Article</span></h2>
-                <div id="media-latest">
-                    <div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-104.php"><img src="exomet/media/media-104/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Monel Alloy 400 VS Hastelloy Alloy C-276</span></h4><p class="media-p">In this article we will compare Monel 400 and Hastelloy C-276 in detail from 11 aspects. I believe you will have a better understanding of the material selection of these two alloys in the future.</p><time class="media-time">2023.10.31</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-101.php"><img src="exomet/media/media-101/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Monel Alloy 400 VS Inconel Alloy 625</span></h4><p class="media-p">Monel 400 and Inconel 625 are both very commonly used nickel alloys. However, the properties of these two alloys are very different. In this article, we will compare the properties of these two alloys from multiple dimensions.</p><time class="media-time">2023.09.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-95.php"><img src="exomet/media/media-95/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>The Role of Copper in Nickel Alloys</span></h4><p class="media-p">The two main roles of copper in nickel alloys are corrosion resistance and electrical conductivity. In different alloys, copper occupies different proportions. Therefore, its specific role has also changed.</p><time class="media-time">2023.07.24</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-64.php"><img src="exomet/media/media-64/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Quickly Understand What are the Main Monel Types.</span></h4><p class="media-p">Monel are basically nickel-copper alloys. The copper element brings excellent room temperature corrosion resistance (especially in flowing seawater) to the alloy. In this article, we will introduce the different types of Monel alloys one by one.</p><time class="media-time">2022.11.08</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-59.php"><img src="exomet/media/media-59/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Everything You need to Know about ASTM B164</span></h4><p class="media-p">ASTM B164 is a very commonly used nickel alloy standard. It contains two materials, Monel 400 and Monel R-405. Product forms include rod, bar and wire. In this article, we will learn more about the most important parts of ASTM B164.</p><time class="media-time">2022.07.26</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-54.php"><img src="exomet/media/media-54/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Monel Alloy 400 VS Inconel Alloy 600</span></h4><p class="media-p">As the most commonly used nickel alloys, both Monel 400 and Inconel 600 have excellent corrosion resistance.In this article, we will compare the two alloys in detail from 10 aspects.</p><time class="media-time">2022.05.30</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-32.php"><img src="exomet/media/media-32/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Clearly Understand Superalloys through 3 Classification ...</span></h4><p class="media-p">Up to hundreds of alloy grades may make you feel confused. In this article, we will classify superalloys from three aspects. From then on, you will have a clearer understanding of superalloys.</p><time class="media-time">2021.11.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-29.php"><img src="exomet/media/media-29/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>What is Solid Solution? Why do Nickel Alloy / Superalloy ...</span></h4><p class="media-p">Almost all nickel alloys require solid solution treatment, because solid solution has an important role in strengthening the properties of the alloy. This article will introduce the principle and function of solid solution from various aspects.</p><time class="media-time">2021.10.19</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-26.php"><img src="exomet/media/media-26/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Monel Alloy 400 VS Monel Alloy K-500</span></h4><p class="media-p">This article will let you understand all the same and different between Monel 400 and Monel K-500. It will be your compass when selecting materials.</p><time class="media-time">2021.04.08</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-22.php"><img src="exomet/media/media-22/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Application of Monel Alloy in Ship Industries</span></h4><p class="media-p">Ships are the important maritime tools for people, and they need to move at sea, so maintaining the life of the ships in the flowing sea water is crucial. This article will discuss the application of Monel alloy in ship industries.</p><time class="media-time">2021.01.11</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-21.php"><img src="exomet/media/media-21/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>What is the Difference Between Monel, Inconel, ...?</span></h4><p class="media-p">Monel 400, Monel K-500, Inconel 600, Inconel 625, Inconel 718, ... and Hastelloy C-276 are the most common nickel alloy grades.  In this article, we will explore together the role and influence of different chemical elements in these grades.</p><time class="media-time">2021.01.05</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-17.php"><img src="exomet/media/media-17/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Application of Monel in Corrosion Resistant Valves</span></h4><p class="media-p">Monel belongs to Ni-Cu family of nickel-based corrosion-resistant alloy. With composition of 70% Ni and 30% Cu, Monel has the widest application among all nickel-based corrosion-resistant alloys. It was first developed by International Nickel Co., Ltd. ...</p><time class="media-time">2018.10.01</time><div class="media-div">Learn More</div></a></div><div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-3.php"><img src="exomet/media/media-3/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>LEADS: What is Nickel Alloy Monel 400</span></h4><p class="media-p">Monel 400 is a type of corrosion-resistant nickel-based alloy that boasts the largest market demand, the widest applications and very outstanding comprehensive performance. This alloy exhibits excellent corrosion resistance in hydrofluoric acid and ...</p><time class="media-time">2018.08.15</time><div class="media-div">Learn More</div></a></div>                </div>
-                <div id="fold3"><div>More +</div></div>
-                <div id="fold4"><div>More +</div></div>
-            </section>
+            <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
                     <h2 class="grade-h2"><span>More Monel Grades +</span></h2>
@@ -1003,7 +999,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -1026,9 +1022,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -1044,8 +1040,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a754bac6b85f',t:'MTc3NjY5MzQwMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

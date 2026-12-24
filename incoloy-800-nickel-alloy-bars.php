@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Mumbai, India — Incoloy Alloy 800 Bars Supplier & Manufacturer -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/incoloy-800-nickel-alloy-bars.php">
     	<meta name="keywords" content="Bar, Rod, Incoloy Alloy 800">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Incoloy alloy 800 bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Mumbai, India — Incoloy Alloy 800 Bars Supplier & Manufacturer -- EXOMET ALLOYS">
-        <meta property="og:type" content="Products">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/products/incoloy-800-nickel-alloy-bars.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/incoloy-800-nickel-alloy-bars.php">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of Incoloy alloy 800 bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
@@ -24,6 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css"/>
         <link rel="stylesheet" href="exomet/chemical.css"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "PRODUCTS", "item": "https://www.exometalloys.com/nickel-alloy.php"}, {"@type": "ListItem", "position": 3, "name": "Incoloy Alloy 800 Bars", "item": "https://www.exometalloys.com/incoloy-800-nickel-alloy-bars.php"}]}</script>
     </head>
 
 
@@ -53,7 +55,7 @@
                     <h1 itemprop="name"><span>Incoloy Alloy 800</span> <br>Bars</h1>
                     <ol id="breadol" itemprop="breadcrumb">
                         <li>
-                            <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                            <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                         </li>
                         <li>
                             <a href="nickel-alloy.php"><b>PRODUCTS</b></a>
@@ -114,7 +116,7 @@
             <section id="gallery-page">
                 <h2><span>Gallery</span></h2>
                 <div id="gallery-page-2">
-                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p24.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p24.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p64.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p64.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p10.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p10.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p43.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p81.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p31.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p31.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p75.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p75.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p86.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p86.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p47.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p47.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p52.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p52.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p57.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p57.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p72.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p72.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p37.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p37.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p77.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p77.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p29.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p29.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p33.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p33.jpg?v=2026"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p25.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p3.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p56.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p56.jpg?v=2026"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p11.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p11.jpg?v=2026"></picture></div>                </div>
+                <div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p24.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p24.jpg?v=2026" alt="Nickel alloy bars and rods"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p64.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p64.jpg?v=2026" alt="Nickel alloy bars and rods"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p10.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p10.jpg?v=2026" alt="Nickel alloy bars and rods"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p43.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p43.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p81.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p31.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p31.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p75.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p75.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p86.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p86.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p47.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p47.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p52.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p52.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p57.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p57.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p72.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p72.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p37.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p37.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p77.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p77.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p29.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p29.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p33.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p33.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture></div><div class="gallery-1"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p25.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p25.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p3.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p3.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p56.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p56.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/gallery/bar-rod-mobile/p11.jpg?v=2026"><img src="exomet/image/gallery/bar-rod/p11.jpg?v=2026" alt="Nickel alloy bars and rods" loading="lazy"></picture></div>                </div>
             </section>
         </main>
 
@@ -122,7 +124,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -145,9 +147,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -163,8 +165,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/products/detail/products.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products/detail/products.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4bc130bd6c03d',t:'MTc3NjY5NDI0OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

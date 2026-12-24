@@ -199,5 +199,5 @@ if (smallContactBtn !== null) {
 }
 
 let footerSubject = document.querySelector("#footer-subject");
-footerSubject.value = tagDel(mainTitle);
+if (footerSubject) footerSubject.value = tagDel(mainTitle);
 

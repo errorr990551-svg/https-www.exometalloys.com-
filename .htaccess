@@ -1,15 +1,28 @@
 DirectoryIndex index.php index.html
 Options -Indexes
+ErrorDocument 404 /Error.php
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Block direct web access to SQLite database & PHP includes
-  RewriteRule ^(data|includes)/ - [F,L]
+  # Block direct web access to SQLite database, PHP includes & Git files
+  RewriteRule ^(data|includes|\.git)(/|$) - [F,L]
+
+  # One main address: https://www.exometalloys.com
+  RewriteCond %{HTTP_HOST} ^exometalloys\.com$ [NC]
+  RewriteRule ^ https://www.exometalloys.com%{REQUEST_URI} [L,R=301]
 
   # Force HTTPS on live domain (skip localhost)
   RewriteCond %{HTTP_HOST} !^localhost [NC]
   RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
   RewriteCond %{HTTPS} !=on
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Home page has one address
+  RewriteCond %{THE_REQUEST} \s/+(exomet/)?index\.(php|html)[?\s] [NC]
+  RewriteRule ^(exomet/)?index\.(php|html)$ / [L,R=301]
+
+  # Old addresses such as /exomet/grades/625.html now live at /625.php
+  RewriteCond %{DOCUMENT_ROOT}/$2.php -f
+  RewriteRule ^(exomet/(?:(?:grades|products|solutions|tools|gallery)/)?)?([A-Za-z0-9_.-]+)\.html$ /$2.php [L,R=301]
 </IfModule>

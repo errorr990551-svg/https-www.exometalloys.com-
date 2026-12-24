@@ -7,14 +7,15 @@
        
     	<meta charset="utf-8">
     	<title>Conversion / Calculator for Nominal Pipe Size Schedule -- EXOMET ALLOYS</title>
+        <link rel="canonical" href="https://www.exometalloys.com/pipe-schedule-calculator.php">
     	<meta name="keywords" content="Nominal Pipe Size Schedule">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Quickly Calculate the Nominal Pipe Size Schedule in Batches without Finding in the Chart or Table.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Conversion / Calculator for Nominal Pipe Size Schedule -- EXOMET ALLOYS">
-        <meta property="og:type" content="Tools">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/tools/pipe-schedule-calculator.html">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/pipe-schedule-calculator.php">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Quickly Calculate the Nominal Pipe Size Schedule in Batches without Finding in the Chart or Table.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -49,7 +50,6 @@
         
         <main>
             <h1><span>Conversion / Calculator for </span><br>Nominal Pipe Size Schedule</h1>            
-            <a id="guide" target="_blank" href="exomet/catalog/User-Guide-Pipe-Schedule-Calculator.pdf">How to Use?</a>
             <section id="main-section">
                 <div class="calc-section">
                     <div class="NPS">
@@ -656,8 +656,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/nav.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js"></script>
         <script src="exomet/tools/pipe-schedule-calculator.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4a85bef22b85f',t:'MTc3NjY5MzQ0Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>

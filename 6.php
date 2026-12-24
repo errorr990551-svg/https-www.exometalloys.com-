@@ -7,15 +7,16 @@
         
     	<meta charset="utf-8">
     	<title>Stellite Alloy 6 (UNS R30006) -- Technical Overview & Supplier / Manufacturer in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/6.php">
     	<meta name="keywords" content="Stellite 6, Cobalt Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Stellite 6 Products.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, minimum-scale=1, user-scalable=no" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Stellite Alloy 6 (UNS R30006) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
-        <meta property="og:type" content="Grades">
-        <meta property="og:url" content="https://www.exometalloys.com/exomet/grades/6.html">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/cover/grades/stellite-6.jpg">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/6.php">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Stellite 6 Products.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -41,6 +42,7 @@
             }
         </style>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=2026"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "GRADES", "item": "https://www.exometalloys.com/grades.php"}, {"@type": "ListItem", "position": 3, "name": "S tellite 6", "item": "https://www.exometalloys.com/6.php"}]}</script>
     </head>
 
 
@@ -76,7 +78,7 @@
                 </div>
                 <ol id="breadol" itemprop="breadcrumb">
                     <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
+                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
                     </li>
                     <li>
                         <a href="grades.php"><b>GRADES</b></a>
@@ -200,15 +202,15 @@
                         </div>
                     </div>
                     <h3>Overview</h3>
-                    <p>EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite"><span>S</span>tellite</span> 6 Products.</p>
-                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite"><span>S</span>tellite</span> 6 is the most widely used of the wear resistant cobalt-based alloys and exhibits good all-round performance. It is regarded as the industry standard for general-purpose wear resistance applications, has excellent resistance to many forms of mechanical and chemical degradation over a wide temperature range, and retains a reasonable level of hardness up to 500°C (930°F). It also has good resistance to impact and cavitation erosion.</p>
-                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite"><span>S</span>tellite</span> 6 is ideally suited to a variety of hardfacing processes and can be turned with carbide tooling. Examples include valve seats and gates, pump shafts and bearings, erosion shields, and rolling couples. It is often used self-mated.</p>
+                    <p>EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 Products.</p>
+                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 is the most widely used of the wear resistant cobalt-based alloys and exhibits good all-round performance. It is regarded as the industry standard for general-purpose wear resistance applications, has excellent resistance to many forms of mechanical and chemical degradation over a wide temperature range, and retains a reasonable level of hardness up to 500°C (930°F). It also has good resistance to impact and cavitation erosion.</p>
+                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 is ideally suited to a variety of hardfacing processes and can be turned with carbide tooling. Examples include valve seats and gates, pump shafts and bearings, erosion shields, and rolling couples. It is often used self-mated.</p>
                     <h3>Corrosion Resistance</h3>
-                    <p>The typical electrode potential in sea water at room temperature is -0.25V (SCE). Like stainless steels, <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite"><span>S</span>tellite</span> 6 corrodes primarily by a pitting mechanism and not by general mass loss in seawater and chloride solutions. Its mass loss in sea water is below 0.05mm per year at 22°C.</p>
+                    <p>The typical electrode potential in sea water at room temperature is -0.25V (SCE). Like stainless steels, <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 corrodes primarily by a pitting mechanism and not by general mass loss in seawater and chloride solutions. Its mass loss in sea water is below 0.05mm per year at 22°C.</p>
                 </div>
             </section>
             <section id="chemical-composition">
-                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite"><span>S</span>tellite</span> 6 Chemical Composition</span></h2>
+                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 Chemical Composition</span></h2>
                 <div class="chemicalc" id="G6">
                     <div><div class="Si"></div></div>
                     <div><div class="C"></div></div>
@@ -225,48 +227,48 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p1.jpg?v=2026"><img src="exomet/image/grades/stellite/p1.jpg?v=2026" alt="stellite 6 filler metal"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p2.jpg?v=2026"><img src="exomet/image/grades/stellite/p2.jpg?v=2026" alt="stellite 6 pipes"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p3.jpg?v=2026"><img src="exomet/image/grades/stellite/p3.jpg?v=2026" alt="stellite 6 turning"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p1.jpg?v=2026"><img src="exomet/image/grades/stellite/p1.jpg?v=2026" alt="stellite 6 filler metal" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p2.jpg?v=2026"><img src="exomet/image/grades/stellite/p2.jpg?v=2026" alt="stellite 6 pipes" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p3.jpg?v=2026"><img src="exomet/image/grades/stellite/p3.jpg?v=2026" alt="stellite 6 turning" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p4.jpg?v=2026"><img src="exomet/image/grades/stellite/p4.jpg?v=2026" alt="stellite 6 round bar"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p5.jpg?v=2026"><img src="exomet/image/grades/stellite/p5.jpg?v=2026" alt="stellite 6 blade"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p6.jpg?v=2026"><img src="exomet/image/grades/stellite/p6.jpg?v=2026" alt="stellite 6 rod"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p4.jpg?v=2026"><img src="exomet/image/grades/stellite/p4.jpg?v=2026" alt="stellite 6 round bar" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p5.jpg?v=2026"><img src="exomet/image/grades/stellite/p5.jpg?v=2026" alt="stellite 6 blade" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p6.jpg?v=2026"><img src="exomet/image/grades/stellite/p6.jpg?v=2026" alt="stellite 6 rod" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p7.jpg?v=2026"><img src="exomet/image/grades/stellite/p7.jpg?v=2026" alt="stellite 6 product"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p8.jpg?v=2026"><img src="exomet/image/grades/stellite/p8.jpg?v=2026" alt="stellite 6 PMI test"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p9.jpg?v=2026"><img src="exomet/image/grades/stellite/p9.jpg?v=2026" alt="stellite 6 stock"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p7.jpg?v=2026"><img src="exomet/image/grades/stellite/p7.jpg?v=2026" alt="stellite 6 product" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p8.jpg?v=2026"><img src="exomet/image/grades/stellite/p8.jpg?v=2026" alt="stellite 6 PMI test" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p9.jpg?v=2026"><img src="exomet/image/grades/stellite/p9.jpg?v=2026" alt="stellite 6 stock" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p10.jpg?v=2026"><img src="exomet/image/grades/stellite/p10.jpg?v=2026" alt="stellite 6 sample"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p11.jpg?v=2026"><img src="exomet/image/grades/stellite/p11.jpg?v=2026" alt="stellite 6 ring"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p12.jpg?v=2026"><img src="exomet/image/grades/stellite/p12.jpg?v=2026" alt="stellite 6 filler metal"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p10.jpg?v=2026"><img src="exomet/image/grades/stellite/p10.jpg?v=2026" alt="stellite 6 sample" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p11.jpg?v=2026"><img src="exomet/image/grades/stellite/p11.jpg?v=2026" alt="stellite 6 ring" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p12.jpg?v=2026"><img src="exomet/image/grades/stellite/p12.jpg?v=2026" alt="stellite 6 filler metal" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p13.jpg?v=2026"><img src="exomet/image/grades/stellite/p13.jpg?v=2026" alt="stellite 6 knife"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p14.jpg?v=2026"><img src="exomet/image/grades/stellite/p14.jpg?v=2026" alt="stellite 6 block"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p15.jpg?v=2026"><img src="exomet/image/grades/stellite/p15.jpg?v=2026" alt="stellite 6 powder"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p13.jpg?v=2026"><img src="exomet/image/grades/stellite/p13.jpg?v=2026" alt="stellite 6 knife" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p14.jpg?v=2026"><img src="exomet/image/grades/stellite/p14.jpg?v=2026" alt="stellite 6 block" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p15.jpg?v=2026"><img src="exomet/image/grades/stellite/p15.jpg?v=2026" alt="stellite 6 powder" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p16.jpg?v=2026"><img src="exomet/image/grades/stellite/p16.jpg?v=2026" alt="stellite 6 disk size inspection"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p17.jpg?v=2026"><img src="exomet/image/grades/stellite/p17.jpg?v=2026" alt="stellite 6 customized product"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p18.jpg?v=2026"><img src="exomet/image/grades/stellite/p18.jpg?v=2026" alt="stellite 6 customized product"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p16.jpg?v=2026"><img src="exomet/image/grades/stellite/p16.jpg?v=2026" alt="stellite 6 disk size inspection" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p17.jpg?v=2026"><img src="exomet/image/grades/stellite/p17.jpg?v=2026" alt="stellite 6 customized product" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p18.jpg?v=2026"><img src="exomet/image/grades/stellite/p18.jpg?v=2026" alt="stellite 6 customized product" loading="lazy"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p19.jpg?v=2026"><img src="exomet/image/grades/stellite/p19.jpg?v=2026" alt="stellite 6 customized product"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p20.jpg?v=2026"><img src="exomet/image/grades/stellite/p20.jpg?v=2026" alt="stellite 6 billet"></picture>
-                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p21.jpg?v=2026"><img src="exomet/image/grades/stellite/p21.jpg?v=2026" alt="stellite 6 customized product"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p19.jpg?v=2026"><img src="exomet/image/grades/stellite/p19.jpg?v=2026" alt="stellite 6 customized product" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p20.jpg?v=2026"><img src="exomet/image/grades/stellite/p20.jpg?v=2026" alt="stellite 6 billet" loading="lazy"></picture>
+                        <picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/grades/stellite/p21.jpg?v=2026"><img src="exomet/image/grades/stellite/p21.jpg?v=2026" alt="stellite 6 customized product" loading="lazy"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy stellite 6 by press the button">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy stellite 6 by press the button" loading="lazy">
                     <p>Request Technical Quote</p>
                 </div>
             </section>
             <section id="ASTM-standards">
-                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite"><span>S</span>tellite</span> 6 Standards</span></h2>
+                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 Standards</span></h2>
                 <div id="standards-div-2">
                     <div>
                         <div class="standards-div-3">AWS A5.21 ERCoCr-A</div>
@@ -327,18 +329,14 @@
                 </div>
             </section>
             <section id="solution-page">
-                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite"><span>S</span>tellite</span> 6 Applications</span></h2>
+                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> 6 Applications</span></h2>
                 <div id="solution-container">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="aerospace.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.jpg?v=2026"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg"><h3>Aerospace</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg"><h3>Chemical Processing</h3></a><a href="electrical-resistance.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.jpg?v=2026"></picture><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg"><h3>Electrical Resistance</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg"><h3>Petro Processing</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg"><h3>Power Generation</h3></a><a href="thermal-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026"></picture><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg"><h3>Thermal Processing</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="aerospace.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy"><h3>Aerospace</h3></a><a href="chemical-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy"><h3>Chemical Processing</h3></a><a href="electrical-resistance.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy"><h3>Electrical Resistance</h3></a><a href="oil-gas.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy"><h3>Oil & Gas</h3></a><a href="petro-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy"><h3>Petro Processing</h3></a><a href="power-generation.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy"><h3>Power Generation</h3></a><a href="thermal-processing.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy"><h3>Thermal Processing</h3></a><a href="welding-products.php"><picture itemprop="image"><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.jpg?v=2026"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.jpg?v=2026" loading="lazy"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
-            <section id="media-page" itemscope itemtype="https://schema.org/Blog" >
-                <h2 class="grade-h2"><span>Related Article</span></h2>
-                <div id="media-latest">
-                    <div class="point"></div><div class="media-blog" itemprop="BlogPost"><a href="media-116.php"><img src="exomet/media/media-116/mediapic1.jpg?v=2026" alt="title image for related articles"><h4><span>Quickly Understand What are the Main Satellite Grades</span></h4><p class="media-p">In this article, we will introduce various Satellite alloy grades in the simplest language. I believe that by reading, you can have a more comprehensive understanding of this kind of alloy.</p><time class="media-time">2024.03.27</time><div class="media-div">Learn More</div></a></div>                </div>
-            </section>
+            <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
-                    <h2 class="grade-h2"><span>More <span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite"><span>S</span>tellite</span> Grades +</span></h2>
+                    <h2 class="grade-h2"><span>More <span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy"><span>S</span>tellite</span> Grades +</span></h2>
                     <div class="gradeframe1" id="gradeframe1">
                         <a class="gradebar" href="1.php" target="_blank">
                             <p class="gradename" itemprop="model">1</p>
@@ -524,7 +522,7 @@
 
         <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -547,9 +545,9 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
@@ -565,8 +563,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script data-cfasync="false" src="cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="exomet/grades/grades-stellite.js"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-stellite.js"></script>
         <script src="exomet/nav.js"></script>
-    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef4beebbc71d7d2',t:'MTc3NjY5NDM2Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='cdn-cgi/challenge-platform/h/g/scripts/jsd/b0a7532ac8ec/maind41d.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 
 </HTML>
