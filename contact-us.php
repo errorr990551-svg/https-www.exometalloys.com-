@@ -9,14 +9,16 @@ $exSettings = ExometDB::getSettings();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact Us — <?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?></title>
-        <link rel="canonical" href="https://www.exometalloys.com/contact-us.php">
+        <link rel="canonical" href="https://www.exometalloys.com/contact-us">
   <meta name="description" content="Contact EXOMET ALLOYS in Mumbai, India for nickel superalloy quotes, technical data sheets, and global export inquiries." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=01fc71ee" />
-</head>
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=940444b5" />
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ContactPage", "@id": "https://www.exometalloys.com/contact-us", "url": "https://www.exometalloys.com/contact-us", "name": "Contact Us", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/contact-us#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/contact-us#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://www.exometalloys.com/contact-us"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+    </head>
 <body>
   <?php include __DIR__ . '/header.php'; ?>
+  <main>
 
   <section class="section section-dark" style="padding: 64px 0;">
     <div class="container">
@@ -29,7 +31,7 @@ $exSettings = ExometDB::getSettings();
   <section class="section section-mist">
     <div class="container quote-grid" style="align-items:start;">
       <div class="panel-box">
-        <h3>Direct Contact Information</h3>
+        <h2>Direct Contact Information</h2>
         <p>Reach our export metallurgy desk directly for urgent project BOQs or custom machining specs.</p>
         <div class="tool-list">
           <div class="tool-row"><span>Company</span><span><?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?></span></div>
@@ -41,7 +43,7 @@ $exSettings = ExometDB::getSettings();
       </div>
 
       <form class="quote-form" id="contactQuoteForm">
-        <h3>Send an Inquiry</h3>
+        <h2>Send an Inquiry</h2>
         <div class="form-row">
           <div class="form-group">
             <label for="cName">Full Name *</label>
@@ -83,6 +85,7 @@ $exSettings = ExometDB::getSettings();
     </div>
   </section>
 
+  </main>
   <?php include __DIR__ . '/footer.php'; ?>
 
   <script>
@@ -95,7 +98,7 @@ $exSettings = ExometDB::getSettings();
         btn.disabled = true;
         btn.textContent = 'Sending...';
         try {
-          const res = await fetch('submit-quote.php', { method: 'POST', body: new FormData(f) });
+          const res = await fetch('/submit-quote.php', { method: 'POST', body: new FormData(f) });
           const data = await res.json();
           st.style.display = 'block';
           st.style.color = data.ok ? '#059669' : '#DC2626';

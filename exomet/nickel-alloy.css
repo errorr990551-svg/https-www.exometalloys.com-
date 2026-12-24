@@ -54,7 +54,6 @@
 		color: #fff;
 		line-height: 3.2vw;
 		transform: translate(0, 0);
-		animation: translate 1s;
 		animation-fill-mode: backwards;
 	}
 	#main-text > h1 > span{
@@ -64,7 +63,6 @@
 		width: 50vw;
 		display: flex;
 		margin: 1.5vw 1vw;
-		animation: translate 1s;
 		animation-delay: .2s;
 		animation-fill-mode: backwards;
 		position: relative;
@@ -108,7 +106,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 2vw 0;
-		animation: translate 1s;
 		animation-delay: .4s;
 		animation-fill-mode: backwards;
 	}
@@ -136,7 +133,6 @@
 	#main-photo{
 		position: relative;
 		height: 10vw;
-		animation: opacity 1.5s;
 		animation-delay: .6s;
 		animation-fill-mode: backwards;
 	}
@@ -1060,7 +1056,6 @@
 		color: #fff;
 		line-height: 12vw;
 		transform: translate(0, 0);
-		animation: translate 1s;
 		animation-fill-mode: backwards;
 		text-align: center;
 	}
@@ -1078,7 +1073,6 @@
 		justify-content: center;
 		margin: 8vw 0 5vw 0;
 		position: relative;
-		animation: translate 1s;
 		animation-delay: .2s;
 		animation-fill-mode: backwards;
 	}
@@ -1123,7 +1117,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 2vw 5vw;
-		animation: translate 1s;
 		animation-delay: .2s;
 		animation-fill-mode: backwards;
 	}
@@ -1159,7 +1152,6 @@
 	#main-photo{
 		position: relative;
 		height: 80vw;
-		animation: opacity 1.5s;
 		animation-delay: .6s;
 		animation-fill-mode: backwards;
 		overflow: hidden;

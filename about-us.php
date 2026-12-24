@@ -9,14 +9,16 @@ $exSettings = ExometDB::getSettings();
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us — <?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?></title>
-        <link rel="canonical" href="https://www.exometalloys.com/about-us.php">
+        <link rel="canonical" href="https://www.exometalloys.com/about-us">
   <meta name="description" content="Learn about EXOMET ALLOYS, an independent nickel superalloy manufacturer and global exporter based in Mumbai, India." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=01fc71ee" />
-</head>
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=940444b5" />
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "@id": "https://www.exometalloys.com/about-us", "url": "https://www.exometalloys.com/about-us", "name": "About Us", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/about-us#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/about-us#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.exometalloys.com/about-us"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+    </head>
 <body>
   <?php include __DIR__ . '/header.php'; ?>
+  <main>
 
   <section class="section section-dark" style="padding: 72px 0;">
     <div class="container">
@@ -31,7 +33,7 @@ $exSettings = ExometDB::getSettings();
   <section class="section">
     <div class="container split-feature">
       <div class="feature-visual">
-        <img src="exomet/image/ai/hero.webp?v=2026" alt="EXOMET ALLOYS Superalloy Manufacturing" />
+        <img src="exomet/image/ai/hero.webp?v=2026" srcset="exomet/image/ai/hero-500.webp?v=2026 500w, exomet/image/ai/hero.webp?v=2026 1200w" sizes="(max-width: 600px) 90vw, 45vw" alt="EXOMET ALLOYS Superalloy Manufacturing" width="1200" height="675" />
         <div class="feature-visual-caption">
           <div>
             <strong>Mumbai, India Export Hub</strong>
@@ -81,6 +83,7 @@ $exSettings = ExometDB::getSettings();
     </div>
   </section>
 
+  </main>
   <?php include __DIR__ . '/footer.php'; ?>
 </body>
 </html>

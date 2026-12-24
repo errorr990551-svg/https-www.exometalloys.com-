@@ -60,7 +60,6 @@
 	#pagepicture > h1{
 		font-size: 7vw;
 		line-height: 9vw;
-		animation: up 1s backwards;
 	}
 	#pagepicture > p{
 		width: 30vw;
@@ -68,7 +67,6 @@
 		font-size: 1.5vw;
 		line-height: 2.5vw;
 		margin: 3vh;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#breadol{
@@ -81,7 +79,6 @@
 	    padding: 0;
 	    margin: 0;
 	    z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .1s;
 	}
 	#breadol::before{
@@ -122,7 +119,6 @@
 		display: flex;
 		justify-content: center;
 		padding-bottom: 5vh;
-		animation: up 1s backwards;
 		animation-delay: .3s;
 	}
 	#media-btn > a{
@@ -219,7 +215,6 @@
 	#pagepicture > h1{
 		font-size: 21vw;
 		line-height: 27vw;
-		animation: up 1s backwards;
 	}
 	#pagepicture > p{
 		width: 70vw;
@@ -227,7 +222,6 @@
 		font-size: 4.5vw;
 		line-height: 7.5vw;
 		margin: 10vw;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#breadol{
@@ -240,7 +234,6 @@
 	    padding: 0;
 	    margin: 0;
 	    z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#breadol li{
@@ -267,7 +260,6 @@
 		right: -3.3vw;		
 	}
 	#media-btn{
-		animation: up 1s backwards;
 		animation-delay: .3s;
 	}
 	#media-btn > a{

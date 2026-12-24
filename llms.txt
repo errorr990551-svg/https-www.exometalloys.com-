@@ -1,0 +1,55 @@
+# EXOMET ALLOYS
+
+> EXOMET ALLOYS is a manufacturer and exporter of nickel alloy products in Mumbai, India. It supplies Monel, Inconel, Incoloy, Hastelloy and Stellite alloys as pipes, fittings, bars, sheets and wires.
+
+Each alloy page gives its composition, standards, physical and mechanical properties and uses. Product pages follow one address pattern: `https://www.exometalloys.com/{alloy}-{product}`, for example https://www.exometalloys.com/monel-400-seamless-pipe-tube. Prices are given on request.
+
+## Alloys
+
+- [Monel alloys](https://www.exometalloys.com/monel): [Monel 400](https://www.exometalloys.com/monel-400), [Monel 401](https://www.exometalloys.com/monel-401), [Monel 404](https://www.exometalloys.com/monel-404), [Monel 502](https://www.exometalloys.com/monel-502), [Monel K-500](https://www.exometalloys.com/monel-k-500), [Monel R-405](https://www.exometalloys.com/monel-r-405)
+- [Inconel alloys](https://www.exometalloys.com/inconel): [Inconel 600](https://www.exometalloys.com/inconel-600), [Inconel 601](https://www.exometalloys.com/inconel-601), [Inconel 601GC](https://www.exometalloys.com/inconel-601gc), [Inconel 602CA](https://www.exometalloys.com/inconel-602ca), [Inconel 603XL](https://www.exometalloys.com/inconel-603xl), [Inconel 617](https://www.exometalloys.com/inconel-617), [Inconel 625](https://www.exometalloys.com/inconel-625), [Inconel 625LCF](https://www.exometalloys.com/inconel-625lcf), [Inconel 686](https://www.exometalloys.com/inconel-686), [Inconel 690](https://www.exometalloys.com/inconel-690), [Inconel 693](https://www.exometalloys.com/inconel-693), [Inconel 706](https://www.exometalloys.com/inconel-706), [Inconel 718](https://www.exometalloys.com/inconel-718), [Inconel 718SPF](https://www.exometalloys.com/inconel-718spf), [Inconel 725](https://www.exometalloys.com/inconel-725), [Inconel 740H](https://www.exometalloys.com/inconel-740h), [Inconel 751](https://www.exometalloys.com/inconel-751), [Inconel 783](https://www.exometalloys.com/inconel-783), [Inconel MA754](https://www.exometalloys.com/inconel-ma754), [Inconel MA758](https://www.exometalloys.com/inconel-ma758), [Inconel X-750](https://www.exometalloys.com/inconel-x-750)
+- [Incoloy alloys](https://www.exometalloys.com/incoloy): [Incoloy 020](https://www.exometalloys.com/incoloy-020), [Incoloy 028](https://www.exometalloys.com/incoloy-028), [Incoloy 25-6HN](https://www.exometalloys.com/incoloy-25-6hn), [Incoloy 27-7MO](https://www.exometalloys.com/incoloy-27-7mo), [Incoloy 330](https://www.exometalloys.com/incoloy-330), [Incoloy 800](https://www.exometalloys.com/incoloy-800), [Incoloy 800H](https://www.exometalloys.com/incoloy-800h), [Incoloy 800HT](https://www.exometalloys.com/incoloy-800ht), [Incoloy 803](https://www.exometalloys.com/incoloy-803), [Incoloy 825](https://www.exometalloys.com/incoloy-825), [Incoloy 832](https://www.exometalloys.com/incoloy-832), [Incoloy 864](https://www.exometalloys.com/incoloy-864), [Incoloy 890](https://www.exometalloys.com/incoloy-890), [Incoloy 903](https://www.exometalloys.com/incoloy-903), [Incoloy 907](https://www.exometalloys.com/incoloy-907), [Incoloy 908](https://www.exometalloys.com/incoloy-908), [Incoloy 909](https://www.exometalloys.com/incoloy-909), [Incoloy 925](https://www.exometalloys.com/incoloy-925), [Incoloy 926](https://www.exometalloys.com/incoloy-926), [Incoloy 945](https://www.exometalloys.com/incoloy-945), [Incoloy 945X](https://www.exometalloys.com/incoloy-945x), [Incoloy A-286](https://www.exometalloys.com/incoloy-a-286), [Incoloy DS](https://www.exometalloys.com/incoloy-ds), [Incoloy MA956](https://www.exometalloys.com/incoloy-ma956)
+- [Hastelloy alloys](https://www.exometalloys.com/hastelloy): [Hastelloy B](https://www.exometalloys.com/hastelloy-b), [Hastelloy B-2](https://www.exometalloys.com/hastelloy-b-2), [Hastelloy B-3](https://www.exometalloys.com/hastelloy-b-3), [Hastelloy C](https://www.exometalloys.com/hastelloy-c), [Hastelloy C-4](https://www.exometalloys.com/hastelloy-c-4), [Hastelloy C-22](https://www.exometalloys.com/hastelloy-c-22), [Hastelloy C-22HS](https://www.exometalloys.com/hastelloy-c-22hs), [Hastelloy C-276](https://www.exometalloys.com/hastelloy-c-276), [Hastelloy C-2000](https://www.exometalloys.com/hastelloy-c-2000), [Hastelloy G-3](https://www.exometalloys.com/hastelloy-g-3), [Hastelloy G-30](https://www.exometalloys.com/hastelloy-g-30), [Hastelloy G-35](https://www.exometalloys.com/hastelloy-g-35), [Hastelloy N](https://www.exometalloys.com/hastelloy-n), [Hastelloy S](https://www.exometalloys.com/hastelloy-s), [Hastelloy W](https://www.exometalloys.com/hastelloy-w), [Hastelloy X](https://www.exometalloys.com/hastelloy-x)
+- [Stellite alloys](https://www.exometalloys.com/stellite): [Stellite 1](https://www.exometalloys.com/stellite-1), [Stellite 3](https://www.exometalloys.com/stellite-3), [Stellite 4](https://www.exometalloys.com/stellite-4), [Stellite 6](https://www.exometalloys.com/stellite-6), [Stellite 6B](https://www.exometalloys.com/stellite-6b), [Stellite 6K](https://www.exometalloys.com/stellite-6k), [Stellite 12](https://www.exometalloys.com/stellite-12), [Stellite 19](https://www.exometalloys.com/stellite-19), [Stellite 20](https://www.exometalloys.com/stellite-20), [Stellite 21](https://www.exometalloys.com/stellite-21), [Stellite 31](https://www.exometalloys.com/stellite-31), [Stellite 190](https://www.exometalloys.com/stellite-190), [Stellite 694](https://www.exometalloys.com/stellite-694)
+
+## Products
+
+- [Pipes](https://www.exometalloys.com/nickel-alloy-pipes): [Seamless Pipe & Tube](https://www.exometalloys.com/nickel-alloy-seamless-pipe-tube), [Welded Pipe & Tube](https://www.exometalloys.com/nickel-alloy-welded-pipe-tube), [Capillary Tube](https://www.exometalloys.com/nickel-alloy-capillary-tube), [Coil Tube](https://www.exometalloys.com/nickel-alloy-coil-tube), [Thick-Walled Pipe](https://www.exometalloys.com/nickel-alloy-thick-walled-pipe)
+- [Fittings](https://www.exometalloys.com/nickel-alloy-fittings): [Elbow](https://www.exometalloys.com/nickel-alloy-elbow), [Flange](https://www.exometalloys.com/nickel-alloy-flange), [Reducer](https://www.exometalloys.com/nickel-alloy-reducer), [Tee](https://www.exometalloys.com/nickel-alloy-tee), [Pipe Cap](https://www.exometalloys.com/nickel-alloy-pipe-cap)
+- [Bars](https://www.exometalloys.com/nickel-alloy-bars): [Round Bar & Rod](https://www.exometalloys.com/nickel-alloy-round-bar-rod), [Flat Bar](https://www.exometalloys.com/nickel-alloy-flat-bar), [Square Bar](https://www.exometalloys.com/nickel-alloy-square-bar), [Hexagon Bar](https://www.exometalloys.com/nickel-alloy-hexagon-bar)
+- [Sheets](https://www.exometalloys.com/nickel-alloy-sheets): [Sheet](https://www.exometalloys.com/nickel-alloy-sheet), [Plate](https://www.exometalloys.com/nickel-alloy-plate), [Coil](https://www.exometalloys.com/nickel-alloy-coil), [Strip](https://www.exometalloys.com/nickel-alloy-strip)
+- [Wires](https://www.exometalloys.com/nickel-alloy-wires): [Wire](https://www.exometalloys.com/nickel-alloy-wire), [Wire Rod](https://www.exometalloys.com/nickel-alloy-wire-rod), [Filler Metal](https://www.exometalloys.com/nickel-alloy-filler-metal), [Welding Electrode](https://www.exometalloys.com/nickel-alloy-welding-electrode)
+
+## Industries
+
+- [Aerospace](https://www.exometalloys.com/aerospace)
+- [Automotive](https://www.exometalloys.com/automotive)
+- [Marine](https://www.exometalloys.com/marine)
+- [Chemical Processing](https://www.exometalloys.com/chemical-processing)
+- [Electric & Telecom](https://www.exometalloys.com/electric-telecom)
+- [Electrical Resistance](https://www.exometalloys.com/electrical-resistance)
+- [Oil & Gas](https://www.exometalloys.com/oil-gas)
+- [Petro Processing](https://www.exometalloys.com/petro-processing)
+- [Pollution & Waste](https://www.exometalloys.com/pollution-waste)
+- [Power Generation](https://www.exometalloys.com/power-generation)
+- [Thermal Processing](https://www.exometalloys.com/thermal-processing)
+- [Welding Products](https://www.exometalloys.com/welding-products)
+
+## Tools and prices
+
+- [Alloy Unit Conversion](https://www.exometalloys.com/alloy-unit-conversion)
+- [Cobalt Price](https://www.exometalloys.com/cobalt-price)
+- [Metal Price](https://www.exometalloys.com/metal-price)
+- [Molybdenum Price](https://www.exometalloys.com/molybdenum-price)
+- [Nickel Alloy Grades Comparison](https://www.exometalloys.com/nickel-alloy-grades-comparison)
+- [Nickel Alloy Weight Calculator](https://www.exometalloys.com/nickel-alloy-weight-calculator)
+- [Nickel Price](https://www.exometalloys.com/nickel-price)
+- [Niobium Price](https://www.exometalloys.com/niobium-price)
+- [Pipe Schedule Calculator](https://www.exometalloys.com/pipe-schedule-calculator)
+
+## Company
+
+- [About EXOMET ALLOYS](https://www.exometalloys.com/about-us)
+- [Contact and quote requests](https://www.exometalloys.com/contact-us)
+- [Legal and trademark disclaimer](https://www.exometalloys.com/disclaimer)
+- [XML sitemap of every page](https://www.exometalloys.com/sitemap.xml)

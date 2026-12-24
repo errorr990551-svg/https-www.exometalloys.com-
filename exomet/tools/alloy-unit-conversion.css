@@ -13,7 +13,6 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		animation: opacity 2s backwards;
 		padding-bottom: 5vw;
 	}
 	main > h1{
@@ -296,7 +295,6 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		animation: opacity 2s backwards;
 		padding-bottom: 5vw;
 	}
 	main > h1{

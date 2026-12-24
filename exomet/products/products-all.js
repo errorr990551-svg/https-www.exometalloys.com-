@@ -3,28 +3,13 @@
 let floatLogo = document.querySelector("#floatlogo");
 
 
-let top6 = document.querySelector("#description-catalogue-3").offsetTop;
-document.addEventListener("scroll", function(){
-  let scrTop = html.scrollTop;
-  if(scrTop >= top6){
-    if (window.SIZE == 'Sm'){
-      floatButton.style.width = "10.5vw";
-      floatLogo.style.transform = "translate(0, 0)";
-    }else{
-      floatButton.style.width = "3.5vw";
-      floatLogo.style.transform = "translate(0, 0)";
-    }
-  }
-});
-
-
 let fold = document.querySelector("#fold");
 let fold2 = document.querySelector("#fold2");
 let technicalSheet = document.querySelector("#technical-sheet-1");
 let faqFold = document.querySelector("#FAQ-fold");
 let faqFold1 = document.querySelectorAll(".FAQ-fold-1");
 
-fold.addEventListener("click", function(){
+if (fold) fold.addEventListener("click", function(){
   technicalSheet.className = "fold2";
   fold.style.opacity = "0";
   fold.style.pointerEvents = "none";

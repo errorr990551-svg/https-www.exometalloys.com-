@@ -20,7 +20,6 @@
 		margin: 1.5vw;
 		transition: transform .2s;
 		transform: translate(0, 0);
-		animation: translate 1s backwards;
 	}
 	.index-product:nth-child(2){
 		animation-delay: .1s;
@@ -122,7 +121,6 @@
 		height: 6vw;
 		position: relative;
 		width: 30vw;
-		animation: translate3 1s backwards;
 	}
 	#logo > img{
 		width: 6.5vw;
@@ -140,7 +138,6 @@
 	#slogan{
 		font-size: 3vw;
 		font-weight: bold;
-		animation: translate3 1s backwards;
 		animation-delay: .1s;
 	}
 	#slogan-article{
@@ -148,7 +145,6 @@
 		line-height: 1.8vw;
 		text-align: right;
 		margin-top: 1vw;
-		animation: translate3 1s backwards;
 		animation-delay: .2s;
 	}
 
@@ -167,7 +163,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 5vh 0;
-		animation: translate3 1s backwards;
 		animation-delay: .3s;
 	}
 	#contactbutton:hover{
@@ -1478,7 +1473,6 @@
 		margin: 15vw 0 0 0;
 		transition: transform .2s;
 		transform: translate(0, 0);
-		animation: translate 1s backwards;
 	}
 	.index-product > a{
 		width: 85vw;
@@ -1565,7 +1559,6 @@
 		display: flex;
 		justify-content: center;
 		align-items: center;
-		animation: translate3 1s backwards;
 	}
 	#logo > img{
 		width: 20vw;
@@ -1580,7 +1573,6 @@
 		font-size: 8vw;
 		font-weight: bold;
 		text-align: center;
-		animation: translate3 1s backwards;
 		animation-delay: .1s;
 	}
 	#slogan-article{
@@ -1590,7 +1582,6 @@
 		margin-top: 3vw;
 		width: 85vw;
 		padding: 5vw 7.5vw;
-		animation: translate3 1s backwards;
 		animation-delay: .2s;
 	}
 	#contactbutton{
@@ -1608,7 +1599,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 2vw 2.5vw;
-		animation: translate3 1s backwards;
 		animation-delay: .3s;
 	}
 	#contactbutton:hover{

@@ -22,10 +22,25 @@ ErrorDocument 404 /Error.php
   RewriteCond %{THE_REQUEST} \s/+(exomet/)?index\.(php|html)[?\s] [NC]
   RewriteRule ^(exomet/)?index\.(php|html)$ / [L,R=301]
 
-  # Old addresses such as /exomet/grades/625.html now live at /625.php
-  RewriteCond %{DOCUMENT_ROOT}/$2.php -f
-  RewriteRule ^(exomet/(?:(?:grades|products|solutions|tools|gallery)/)?)?([A-Za-z0-9_.-]+)\.html$ /$2.php [L,R=301]
+  # Building blocks of pages are not pages themselves
+  RewriteRule ^(header|footer|quote-popup)(\.php)?$ Error.php [L]
+
+  # Clean addresses: /inconel-625 shows inconel-625.php
+  RewriteCond %{THE_REQUEST} \s/+[a-z0-9-]+\.php[?\s]
+  RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+  RewriteRule ^((?!submit-quote)[a-z0-9-]+)\.php$ /$1 [L,R=301]
+  RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+  RewriteRule ^([a-z0-9-]+)$ $1.php [L]
+
+  # Anything else that is missing: Error.php sends old addresses to the new page, or shows "Page not found"
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule !^exomet/.+\.(css|js|webp|jpe?g|png|svg|woff2|ico|pdf)$ Error.php [L]
 </IfModule>
+
+# Read llms.txt and Markdown files as UTF-8 text
+AddType "text/markdown; charset=utf-8" .md
+AddCharset utf-8 .txt
 
 # Let browsers keep static files. CSS and JS addresses change when the file changes.
 <IfModule mod_expires.c>

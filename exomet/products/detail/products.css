@@ -33,7 +33,6 @@
 		position: relative;
 		transform: translate(0, 0);
 		opacity: 1;
-		animation: trans1 1s backwards;
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
@@ -105,7 +104,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 2vh 27.5vw 0 27.5vw;
-		animation: scale 2s backwards;
 		animation-delay: .5s;
 	}
 	#contactbutton:hover{
@@ -1724,7 +1722,6 @@
 		position: relative;
 		transform: translate(0, 0);
 		opacity: 1;
-		animation: trans1 1s backwards;
 	}
 	#title-bread > h1{
 		color: #333333;
@@ -1837,7 +1834,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 2vw 2.5vw;
-		animation: scale 2s backwards;
 		animation-delay: 1s;
 	}
 	#contactbutton:hover{

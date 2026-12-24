@@ -42,7 +42,6 @@
 		top: -3vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#g-head > h1::after{
 		content: "";
@@ -55,7 +54,6 @@
 		bottom: -3vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -103,7 +101,6 @@
 		margin: 0 2vw;
 		transform: translate(0, 0);
 		position: relative;
-		animation: tc 1s backwards;
 		background-size: cover;
 		background-position: center;
 	}
@@ -216,7 +213,6 @@
 		top: -12vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#g-head > h1::after{
 		content: "";
@@ -229,7 +225,6 @@
 		bottom: -12vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -279,7 +274,6 @@
 		transform: translate(0, 0);
 		position: relative;
 		margin: 1.5vw;
-		animation: tc 1s backwards;
 		background-size: cover;
 		background-position: center;
 	}

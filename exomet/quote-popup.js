@@ -61,7 +61,7 @@
     submit.disabled = true;
     submit.textContent = 'Sending...';
     say('', true);
-    fetch('submit-quote.php', { method: 'POST', body: data })
+    fetch('/submit-quote.php', { method: 'POST', body: data })
       .then(function (r) { return r.json(); })
       .then(function (r) {
         say(r.ok ? r.message : (r.error || 'Something went wrong. Please try again.'), r.ok);

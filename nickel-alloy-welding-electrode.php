@@ -1,39 +1,39 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hatselloy)</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-welding-electrode.php">
+    	<title>Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-welding-electrode">
     	<meta name="keywords" content="welding electrode, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of nickel alloy welding electrodes.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-welding-electrode.php">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-welding-electrode">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of nickel alloy welding electrodes.">
+        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/img11.webp?v=2026" imagesrcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link rel="Bookmark" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=edd74522"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-welding-electrode.css?v=2c80e3f8"/>
         <link rel="stylesheet" href="exomet/chemical-3.css?v=7fb12d01"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Nickel Alloy Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires.php"}, {"@type": "ListItem", "position": 3, "name": "Welding Electrode", "item": "https://www.exometalloys.com/nickel-alloy-welding-electrode.php"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "name": "Nickel Alloy Welding Electrode", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply", "name": "Nickel Alloy Welding Electrode Supply", "serviceType": "Manufacture and supply of Nickel Alloy Welding Electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Welding Electrode", "item": "https://www.exometalloys.com/nickel-alloy-welding-electrode"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+    <body style="overflow: scroll; overflow-x: hidden;">
 
         
 
@@ -64,45 +64,45 @@
         </aside>
 
 
-        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+        <main class="blur1">
 
 
 
             <section id="main-page">
                 <div id="main-text">
-                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Welding Electrode</h1>
+                    <h1><span>Nickel Alloy from Mumbai, India</span>Welding Electrode</h1>
                     <div class="grade-point">
-                        <a href="monel.php" class="monel-point">MONEL</a>
-                        <a href="inconel.php" class="inconel-point">INCONEL</a>
-                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
-                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                        <a href="/monel" class="monel-point">MONEL</a>
+                        <a href="/inconel" class="inconel-point">INCONEL</a>
+                        <a href="/incoloy" class="incoloy-point">INCOLOY</a>
+                        <a href="/hastelloy" class="hastelloy-point">HASTELLOY</a>
                     </div>
                     <div id="main-advantage">
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet" width="425" height="425">
                             <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1" width="425" height="425">
                             <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" width="425" height="425">
                             <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/world.svg" alt="World Brands" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">Multiple Worldwide <br>Brands Available</p>
                         </div>
                     </div>
                 </div>
                 <div id="button-div">
                     <div id="contactbutton" class="click-event">
-                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy welding electrode by press the button" loading="lazy">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy welding electrode by press the button" loading="lazy" width="76" height="76">
                         <p>Request Technical Quote</p>
                         <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
                     </div>
@@ -119,27 +119,24 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.webp?v=2026" alt="Mumbai, India — Incoloy wire supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.webp?v=2026" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.webp?v=2026" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.webp?v=2026" alt="Inconel wire from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.webp?v=2026" srcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy wire supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.webp?v=2026" srcset="exomet/image/products/welding-electrode/img12-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img12.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.webp?v=2026" srcset="exomet/image/products/welding-electrode/main-photo-3-500.webp?v=2026 500w, exomet/image/products/welding-electrode/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.webp?v=2026" srcset="exomet/image/solutions/welding-products-500.webp?v=2026 500w, exomet/image/solutions/welding-products.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel wire from big mill Mumbai, India" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" srcset="exomet/image/products/welding-electrode/img10-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img10.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy wire supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/welding-electrode/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/welding-electrode/main-photo-small-3.webp?v=2026" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/welding-electrode/main-photo-small-4.webp?v=2026" alt="Inconel wire from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/welding-electrode/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy wire supplier" loading="lazy" width="500" height="333">
+                    <img class="main-photo" id="mainphoto22" src="exomet/image/products/welding-electrode/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto33" src="exomet/image/products/welding-electrode/main-photo-small-3.webp?v=2026" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto44" src="exomet/image/products/welding-electrode/main-photo-small-4.webp?v=2026" alt="Inconel wire from big mill Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto55" src="exomet/image/products/welding-electrode/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy" width="500" height="333">
                 </div>
                 <div id="mouse"></div>
-                <ol id="breadol" itemprop="breadcrumb">
-                    <li>
-                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
-                    </li>
-                    <li>
-                        <a href="nickel-alloy-wires.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Wires</b></a>
-                    </li>
+                <ol id="breadol" aria-label="Breadcrumb">
+                    <li><a href="/"><b>Home</b></a></li>
+                    <li><a href="/nickel-alloy"><b>Products</b></a></li>
+                    <li><a href="/nickel-alloy-wires"><b>Wires</b></a></li>
                     <li>Welding Electrode</li>
                 </ol>
             </section>
@@ -148,40 +145,40 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p itemprop="description">As a powerful nickel alloy wires supplier in Mumbai, India, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures various of <strong>nickel alloy welding electrodes</strong>. Nickel alloy welding electrode is mainly used for welding nickel or nickel alloys. According to the structure, the nickel alloy electrode can be divided into two parts: core wire and covering. Core wire is the metal core of nickel alloy welding electrode, which is straightened from <a class="link" target="_blank" href="nickel-alloy-wire.php">nickel alloy wire</a>. In order to ensure the quality and performance of the weld, we have strict regulations on the content of each metal element in the core wire. The covering of the nickel alloy welding electrode plays an extremely important role in the welding process. If the welding electrode without covering is used, the mechanical properties (strength, impact value, etc.) of the weld will be greatly reduced.</p>
-                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy welding electrode grades in AWS A5.11 such as ENi-1, ENiCu-7, ENiCrFe-12, ENiCrMo-3, ENiCrCoMo-1, etc. The diameter of our nickel alloy welding electrode ranges from 1.6mm to 8.0mm. Customized size is also available.</p>
-                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                    <p>As a powerful nickel alloy wires supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures various of <strong>nickel alloy welding electrodes</strong>. Nickel alloy welding electrode is mainly used for welding nickel or nickel alloys. According to the structure, the nickel alloy electrode can be divided into two parts: core wire and covering. Core wire is the metal core of nickel alloy welding electrode, which is straightened from <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wire</a>. In order to ensure the quality and performance of the weld, we have strict regulations on the content of each metal element in the core wire. The covering of the nickel alloy welding electrode plays an extremely important role in the welding process. If the welding electrode without covering is used, the mechanical properties (strength, impact value, etc.) of the weld will be greatly reduced.</p>
+                    <p>EXOMET ALLOYS supplies different nickel alloy welding electrode grades in AWS A5.11 such as ENi-1, ENiCu-7, ENiCrFe-12, ENiCrMo-3, ENiCrCoMo-1, etc. The diameter of our nickel alloy welding electrode ranges from 1.6mm to 8.0mm. Customized size is also available.</p>
+                    <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
-                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                <!-- <div id="description-catalogue-3">
                     <h2>Catalogue</h2>
-                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Wires%26Electrodes.jpg?v=2026" alt="catalogue of nickel alloy wires & electrodes" itemprop="image" loading="lazy"></a>
-                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Wires Catalog</a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Wires%26Electrodes.jpg?v=2026" alt="catalogue of nickel alloy wires & electrodes" loading="lazy" width="674" height="500"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Wires-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea">Download Nickel Alloy Wires Catalog</a>
                 </div> -->
             </section>
             <section id="specifications-features-1">
                 <div id="specifications-features-2"></div>
                 <div id="specifications-features-3">
                     <div id="specifications">
-                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <h2>Specifications</h2>
                         <ul>
                             <li>• Diameter: 2.0mm - 5.0mm<br>*Customized size needs to be confirmed with us</li>
                             <li>• Main Grades: <br>ENi-1, ENiCr-4, ENiCu-7, ENiCrFe-1/2/3/4/9/10, ENiCrFe-7/13/15, ENiCrFe-12, ENiCrFeSi-1, ENiMo-1/3/7/8/9/10, ENiMo-11, ENiMoCr-1, ENiCrMo-1/9/11, ENiCrMo-2, ENiCrMo-3, ENiCrMo-4/5/7/10/13/14/19/2, etc.</li>
                             <li>• Brand: <a class="link" target="_blank" href="/">EXOMET ALLOYS</a>, <a class="link" target="_blank" href="https://www.specialmetals.com/">Special Metals(SMC)</a>, <a class="link" target="_blank" href="https://www.haynesintl.com/">HAYNES International</a>, <a class="link" target="_blank" href="https://www.vdm-metals.com/en/">VDM Metals</a>, <a class="link" target="_blank" href="https://www.atimetals.com/">ATI</a>, etc.</li>
                         </ul>
                     </div>
-                    <div id="standards" itemprop="additionalProperty">
+                    <div id="standards">
                         <h2>Standards</h2>
                         <ul>
                             <li>AWS A5.02, AWS A5.11</li>
                         </ul>
                     </div>
-                    <div id="features" itemprop="additionalProperty">
+                    <div id="features">
                         <h2>Features</h2>
                         <ul>
                             <li>Excellent mechanical properties and heat resistance, corrosion resistance, fusion and crack resistance.</li>
                         </ul>
                     </div>
-                    <div id="applications" itemprop="additionalProperty">
+                    <div id="applications">
                         <h2>Applications</h2>
                         <ul>
                             <li>Welding of nickel alloys and bimetals in chemical equipment, food industry, medical equipment manufacturing, nuclear engineering, sulfuric acid, nitric acid and hydrogen fluoride manufacturing equipment, welding of evaporator tube plate joints, it can also be used for clad steel, dissimilar steel and the same type nickel alloy welding.</li>
@@ -198,11 +195,11 @@
                 <div id="alloypage-out">
                     <div id="alloypage">
                         <div class="gradeframe1" id="gradeframe1">
-                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                            <a class="grade-class monel-class" href="/monel" target="_blank">
                                 <h3>MONEL</h3>
                             </a>
-                            <a class="gradebar" href="monel-400-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">400</p>
+                            <a class="gradebar" href="/monel-400-welding-electrode" target="_blank">
+                                <p class="gradename">400</p>
                                 <div class="chemical monel-chemical" id="G400">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -217,11 +214,11 @@
                                 </div>
                             </a>
                             <div class="gradebar"></div>
-                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                            <a class="grade-class inconel-class" href="/inconel" target="_blank">
                                 <h3>INCONEL</h3>
                             </a>
-                            <a class="gradebar" href="inconel-600-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">600</p>
+                            <a class="gradebar" href="/inconel-600-welding-electrode" target="_blank">
+                                <p class="gradename">600</p>
                                 <div class="chemical inconel-chemical" id="G600">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -237,8 +234,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-602CA-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">602CA</p>
+                            <a class="gradebar" href="/inconel-602ca-welding-electrode" target="_blank">
+                                <p class="gradename">602CA</p>
                                 <div class="chemical inconel-chemical" id="G602CA">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -254,8 +251,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-617-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">617</p>
+                            <a class="gradebar" href="/inconel-617-welding-electrode" target="_blank">
+                                <p class="gradename">617</p>
                                 <div class="chemical inconel-chemical" id="G617">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -272,8 +269,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-625-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">625</p>
+                            <a class="gradebar" href="/inconel-625-welding-electrode" target="_blank">
+                                <p class="gradename">625</p>
                                 <div class="chemical inconel-chemical" id="G625">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -290,8 +287,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-686-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">686</p>
+                            <a class="gradebar" href="/inconel-686-welding-electrode" target="_blank">
+                                <p class="gradename">686</p>
                                 <div class="chemical inconel-chemical" id="G686">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -307,8 +304,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-690-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">690</p>
+                            <a class="gradebar" href="/inconel-690-welding-electrode" target="_blank">
+                                <p class="gradename">690</p>
                                 <div class="chemical inconel-chemical" id="G690">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -327,11 +324,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                            <a class="grade-class hastelloy-class" href="/hastelloy" target="_blank">
                                 <h3>HASTELLOY</h3>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">B</p>
+                            <a class="gradebar" href="/hastelloy-b-welding-electrode" target="_blank">
+                                <p class="gradename">B</p>
                                 <div class="chemical hastelloy-chemical" id="GB">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -348,8 +345,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-2</p>
+                            <a class="gradebar" href="/hastelloy-b-2-welding-electrode" target="_blank">
+                                <p class="gradename">B-2</p>
                                 <div class="chemical hastelloy-chemical" id="GB-2">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -365,8 +362,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-3</p>
+                            <a class="gradebar" href="/hastelloy-b-3-welding-electrode" target="_blank">
+                                <p class="gradename">B-3</p>
                                 <div class="chemical hastelloy-chemical" id="GB-3">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -382,8 +379,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-4</p>
+                            <a class="gradebar" href="/hastelloy-c-4-welding-electrode" target="_blank">
+                                <p class="gradename">C-4</p>
                                 <div class="chemical hastelloy-chemical" id="GC-4">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -400,8 +397,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-22</p>
+                            <a class="gradebar" href="/hastelloy-c-22-welding-electrode" target="_blank">
+                                <p class="gradename">C-22</p>
                                 <div class="chemical hastelloy-chemical" id="GC-22">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -418,8 +415,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-276</p>
+                            <a class="gradebar" href="/hastelloy-c-276-welding-electrode" target="_blank">
+                                <p class="gradename">C-276</p>
                                 <div class="chemical hastelloy-chemical" id="GC-276">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -436,8 +433,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-2000</p>
+                            <a class="gradebar" href="/hastelloy-c-2000-welding-electrode" target="_blank">
+                                <p class="gradename">C-2000</p>
                                 <div class="chemical hastelloy-chemical" id="GC-2000">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -452,8 +449,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-3</p>
+                            <a class="gradebar" href="/hastelloy-g-3-welding-electrode" target="_blank">
+                                <p class="gradename">G-3</p>
                                 <div class="chemical hastelloy-chemical" id="GG-3">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -471,8 +468,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-30</p>
+                            <a class="gradebar" href="/hastelloy-g-30-welding-electrode" target="_blank">
+                                <p class="gradename">G-30</p>
                                 <div class="chemical hastelloy-chemical" id="GG-30">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -490,8 +487,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-35</p>
+                            <a class="gradebar" href="/hastelloy-g-35-welding-electrode" target="_blank">
+                                <p class="gradename">G-35</p>
                                 <div class="chemical hastelloy-chemical" id="GG-35">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -512,8 +509,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-X-nickel-alloy-welding-electrode.php" target="_blank">
-                                <p class="gradename" itemprop="model">X</p>
+                            <a class="gradebar" href="/hastelloy-x-welding-electrode" target="_blank">
+                                <p class="gradename">X</p>
                                 <div class="chemical hastelloy-chemical" id="GX">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -543,121 +540,121 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making" loading="lazy">
+                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making" loading="lazy" width="142" height="142">
                                 <p>Steel Making</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/ingot-casting.svg" alt="Ingot Casting" loading="lazy">
+                                <img src="exomet/image/products/process/ingot-casting.svg" alt="Ingot Casting" loading="lazy" width="142" height="142">
                                 <p>Ingot Casting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/ingot.svg" alt="Ingot" loading="lazy">
+                                <img src="exomet/image/products/process/ingot.svg" alt="Ingot" loading="lazy" width="142" height="142">
                                 <p>Ingot</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/heating.svg" alt="Heating" loading="lazy">
+                                <img src="exomet/image/products/process/heating.svg" alt="Heating" loading="lazy" width="142" height="142">
                                 <p>Heating</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/hot-rolling.svg" alt="Hot Rolling" loading="lazy">
+                                <img src="exomet/image/products/process/hot-rolling.svg" alt="Hot Rolling" loading="lazy" width="142" height="142">
                                 <p>Hot Rolling</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/wire-rod.svg" alt="Hot Rolled Wire Rod" loading="lazy">
+                                <img src="exomet/image/products/process/wire-rod.svg" alt="Hot Rolled Wire Rod" loading="lazy" width="142" height="142">
                                 <p>Hot Rolled Wire Rod</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy" width="142" height="142">
                                 <p>Annealing</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/wire-rod-pickling.svg" alt="Pickling" loading="lazy">
+                                <img src="exomet/image/products/process/wire-rod-pickling.svg" alt="Pickling" loading="lazy" width="142" height="142">
                                 <p>Pickling</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy">
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy" width="142" height="142">
                                 <p>Cold Drawing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Hydrogen Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Hydrogen Annealing" loading="lazy" width="142" height="142">
                                 <p>Hydrogen Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy">
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy" width="142" height="142">
                                 <p>Cold Drawing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing" loading="lazy">
+                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing" loading="lazy" width="142" height="142">
                                 <p>Polishing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/wire.svg" alt="Wire" loading="lazy">
+                                <img src="exomet/image/products/process/wire.svg" alt="Wire" loading="lazy" width="142" height="142">
                                 <p>Wire</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy">
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy" width="142" height="142">
                                 <p>Straightening</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/cut.svg" alt="Cutting" loading="lazy">
+                                <img src="exomet/image/products/process/cut.svg" alt="Cutting" loading="lazy" width="142" height="142">
                                 <p>Cutting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/extrusion.svg" alt="Extrusion" loading="lazy">
+                                <img src="exomet/image/products/process/extrusion.svg" alt="Extrusion" loading="lazy" width="142" height="142">
                                 <p>Extrusion</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/welding-electrode.svg" alt="Welding Electrode" loading="lazy">
+                                <img src="exomet/image/products/process/welding-electrode.svg" alt="Welding Electrode" loading="lazy" width="142" height="142">
                                 <p>Welding Electrode</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy" width="142" height="142">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy" width="142" height="142">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+            <section id="technical-sheet-1" class="fold1">
                 <h2><span>Technical Sheet</span></h2>
                 <div class="table-container2">
-                    <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                    <table class="tolerence-table" border="4">
                         <caption>Standard Sizes and Lengths</caption>
                         <tr>
                             <th colspan="2">Standard Size</th>
@@ -752,19 +749,19 @@
                         <h2>Package</h2>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package10.svg" alt="thick woven plastic bag" loading="lazy">
+                                <img src="exomet/image/products/package10.svg" alt="thick woven plastic bag" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Plastic Box</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy">
+                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Carton Box</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -774,13 +771,13 @@
                         <h2>Logistics</h2>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>       
@@ -818,9 +815,9 @@
 
         
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -843,16 +840,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -861,8 +858,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
-        <script src="exomet/products/products-all.js?v=ea9b7f81"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/products/products-all.js?v=9102bcb5"></script>
 </body>
 
-</HTML>
+</html>

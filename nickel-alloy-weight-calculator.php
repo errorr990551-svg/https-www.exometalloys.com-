@@ -1,13 +1,12 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
        
     	<meta charset="utf-8">
     	<title>Weight Calculator for Nickel Alloys / Superalloys -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-weight-calculator.php">
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-weight-calculator">
     	<meta name="keywords" content="EXOMET ALLOYS, Calculator">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
@@ -15,22 +14,21 @@
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Weight Calculator for Nickel Alloy / Superalloy -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-weight-calculator.php">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-weight-calculator">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/tools/nav.css"/-->
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/calc.css?v=f099f181"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/calc.css?v=3d3defd1"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "url": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "name": "Nickel Alloy Weight Calculator", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Weight Calculator", "item": "https://www.exometalloys.com/nickel-alloy-weight-calculator"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/ContactPage">
+    <body style="overflow: scroll; overflow-x: hidden;">
 
         
 
@@ -347,57 +345,57 @@
                     </div>
                 </div>
                 <div>
-                    <h3 style="color: #909570;">SATELLITE</h3>
+                    <h3 style="color: #909570;">STELLITE</h3>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 1</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 1</div>
                         <div class="grade-density">8.70</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 3</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 3</div>
                         <div class="grade-density">8.70</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 4</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 4</div>
                         <div class="grade-density">8.80</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 6</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 6</div>
                         <div class="grade-density">8.44</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 6B</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 6B</div>
                         <div class="grade-density">8.39</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 6K</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 6K</div>
                         <div class="grade-density">8.39</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 12</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 12</div>
                         <div class="grade-density">8.50</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 19</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 19</div>
                         <div class="grade-density">8.36</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 20</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 20</div>
                         <div class="grade-density">8.77</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 21</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 21</div>
                         <div class="grade-density">8.33</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 31</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 31</div>
                         <div class="grade-density">8.61</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 190</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 190</div>
                         <div class="grade-density">8.66</div>
                     </div>
                     <div class="grade-button button">
-                        <div class="grade-name" data-cls="Satellite">Satellite 694</div>
+                        <div class="grade-name" data-cls="Stellite">Stellite 694</div>
                         <div class="grade-density">9.00</div>
                     </div>
                 </div>
@@ -618,9 +616,9 @@
         </main>
 
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" width="76" height="76">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -643,16 +641,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -667,7 +665,7 @@
             <div id="calc-contact-cross"></div>
             <div id="calc-contact-text">Need Nickel Alloy Products?</div>
             <div id="calc-contact-button" class="click-event">
-                <img src="exomet/image/emaillogo.svg" alt="you can contact us to get a free quote for nickel alloy products" loading="lazy">
+                <img src="exomet/image/emaillogo.svg" alt="you can contact us to get a free quote for nickel alloy products" loading="lazy" width="76" height="76">
                 <p>Request Technical Quote</p>
             </div>
         </aside>
@@ -676,8 +674,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
         <script src="exomet/tools/calc.js?v=af5d4389"></script>
 </body>
 
-</HTML>
+</html>

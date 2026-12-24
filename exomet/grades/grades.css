@@ -143,14 +143,12 @@
 		background-image: url(../image/grades/grades.webp);
 		left: 0;
 		background-position: center left;
-		animation: move-left 1s backwards;
 		animation-delay: .1s;
 	}
 	body::after{
 		background-image: url(../image/grades/grades2.webp);
 		right: 0;
 		background-position: center right;
-		animation: move-right 1s backwards;
 		animation-delay: .1s;
 	}
 	#main-title{
@@ -161,7 +159,6 @@
 		align-items: center;
 		padding: 5vh 0 0 0;
 		position: relative;
-		animation: move-top 1.5s backwards;
 	}
 	#main-title > h1{
 		text-align: center;
@@ -288,7 +285,6 @@
 		display: flex;
 		justify-content: center;
 		margin: 5vh 0 0 0;
-		animation: scale 2s backwards;
 		animation-delay: 1s;
 	}
 	#learn-button{
@@ -512,15 +508,12 @@
 		background-color: white;
 	}
 	.products-card:nth-of-type(1), .products-card:nth-of-type(5){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .4s;
 	}
 	.products-card:nth-of-type(2), .products-card:nth-of-type(4){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .6s;
 	}
 	.products-card:nth-of-type(3){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .8s;
 	}
 	.products-main{
@@ -667,7 +660,6 @@
 		box-shadow: .5vw .5vw 3vw #999;
 		position: relative;
 		background-color: #f6f6f6;		
-		animation: move-bottom 1s backwards;
 		animation-delay: .4s;
 		padding: 1vw;
 	}
@@ -2064,7 +2056,6 @@
 		width: 35vw;
 		height: 90vw;
 		background-position: bottom left;
-		animation: move-left 1s backwards;
 		animation-delay: .1s;
 		background-size: contain;
 		z-index: 1;
@@ -2075,7 +2066,6 @@
 		width: 35vw;
 		height: 90vw;
 		background-position: bottom right;
-		animation: move-right 1s backwards;
 		animation-delay: .1s;
 		background-size: contain;
 		z-index: 1;
@@ -2089,7 +2079,6 @@
 		align-items: center;
 		padding: 10vw 0 0 0;
 		position: relative;
-		animation: move-top 1.5s backwards;
 		z-index: 2;
 	}
 	#main-title > h1{
@@ -2219,7 +2208,6 @@
 	}
 	#button-div{	
 		position: relative;	
-		animation: scale 2s backwards;
 		animation-delay: 1s;
 		z-index: 2;
 	}
@@ -2312,15 +2300,12 @@
 		background-color: #f6f6f6;
 	}
 	.products-card:nth-of-type(1), .products-card:nth-of-type(5){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .4s;
 	}
 	.products-card:nth-of-type(2), .products-card:nth-of-type(4){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .6s;
 	}
 	.products-card:nth-of-type(3){		
-		animation: move-bottom 1s backwards;
 		animation-delay: .8s;
 	}
 	.products-main{
@@ -2379,7 +2364,6 @@
 	}
 	.products-card-small{
 		position: relative;
-		animation: move-bottom 1s backwards;
 		animation-delay: .4s;
 		padding: 0 5vw;
 	}

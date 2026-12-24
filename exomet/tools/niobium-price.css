@@ -32,7 +32,6 @@
 		font-weight: bold;
 		color: #aaaaaa;
 		z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .6s;
 	}
 	#current-price > span{
@@ -51,7 +50,6 @@
 		color: #333333;
 		padding-top: 4vw;
 		position: relative;
-		animation: right 1s backwards;
 		animation-delay: 0s;
 	}
 	#pricepage > h1::before{
@@ -94,7 +92,6 @@
 		color: #eee;
 		font-weight: bold;
 		pointer-events: none;
-		animation: up 1s backwards;
 	}
 
 	#price-table{
@@ -124,7 +121,6 @@
 		position: absolute;
 		top: 25vw;
 		left: -9vw;
-		animation: right 1s backwards;
 	}
 	.price{
 		position: relative;
@@ -198,7 +194,6 @@
 		cursor: pointer;
 		line-height: 2.5vw;
 		z-index: 1;
-		animation: up 1s backwards;
 	}
 	#date-button > div:nth-child(1){
 		animation-delay: 0.1s;
@@ -229,7 +224,6 @@
 		color: #333;
 		font-size: 1.5vw;
 		text-align: center;
-		animation: up 1s backwards;
 	}
 	#price-table > div > .price{
 		background-color: #B9314F;
@@ -387,7 +381,6 @@
 		display: flex;
 		height: 45vw;
 		padding-bottom: 3vw;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#price-table-1-2 > div{
@@ -694,7 +687,6 @@
 		color: #aaaaaa;
 		z-index: 1;
 		margin: 5vw 0;
-		animation: up 1s backwards;
 		animation-delay: 0.2s;
 	}
 	#current-price > span{
@@ -715,7 +707,6 @@
 		line-height: 12vw;
 		color: #333333;
 		position: relative;
-		animation: right 1s backwards;
 		animation-delay: 0s;
 	}	
 	#pricepage h1::before{
@@ -746,7 +737,6 @@
 		color: #eee;
 		font-weight: bold;
 		pointer-events: none;
-		animation: up 1s backwards;
 		animation-delay: 0.3s;
 	}
 	#price-table{
@@ -775,7 +765,6 @@
 		position: absolute;
 		top: 38vw;
 		left: -9vw;
-		animation: right 1s backwards;
 		animation-delay: 0.3s;
 	}
 	.price{
@@ -845,7 +834,6 @@
 		left: 10vw;
 		display: flex;
 		justify-content: flex-end;
-		animation: up 1s backwards;
 		animation-delay: 0.1s;
 	}
 	#date-button > div{
@@ -1006,7 +994,6 @@
 	#price-table-1-2{
 		display: flex;
 		flex-direction: column;
-		animation: up 1s backwards;
 		animation-delay: 0.2s;
 	}
 	#price-table-1-2 > div:nth-of-type(1){

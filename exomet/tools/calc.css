@@ -13,7 +13,6 @@
 		display: flex;
 		justify-content: center;
 		flex-wrap: wrap;
-		animation: opacity 2s backwards;
 	}
 	main > h1{
 		font-size: 3vw;

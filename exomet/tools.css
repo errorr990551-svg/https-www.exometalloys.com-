@@ -50,7 +50,6 @@
 		top: -3vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#g-head > h1::after{
 		content: "";
@@ -63,7 +62,6 @@
 		bottom: -3vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -114,7 +112,6 @@
 		overflow: hidden;
 		position: relative;
 		margin: 1vw;
-		animation: tc 2s backwards;
 		border-radius: 2vw;
 	}
 	.g-choose > div{
@@ -210,7 +207,6 @@
 		top: -12vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#g-head > h1::after{
 		content: "";
@@ -223,7 +219,6 @@
 		bottom: -12vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -271,7 +266,6 @@
 		overflow: hidden;
 		position: relative;
 		margin: 3vw;
-		animation: tc 2s backwards;
 		border-radius: 6vw;
 	}
 	.g-choose > div{

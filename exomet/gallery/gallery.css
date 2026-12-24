@@ -39,7 +39,6 @@
 		top: -3vw;
 		left: -3vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -91,7 +90,6 @@
 	}
 	.gallery-1{
 		position: relative;
-		animation: tb 1.5s backwards;
 		animation-delay: .1s;
 		transform: translate(0, 0) rotate(15deg);
 	}
@@ -172,7 +170,6 @@
 		top: 0vw;
 		left: 5vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#breadol{
 		width: 100vw;
@@ -226,7 +223,6 @@
 	}
 	.gallery-1{
 		position: relative;
-		animation: tb 1.5s backwards;
 		animation-delay: .1s;
 		transform: translate(0, -1vw) rotate(15deg);
 		transform-origin: right;

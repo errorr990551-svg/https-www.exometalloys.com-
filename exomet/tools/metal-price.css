@@ -36,7 +36,6 @@
         text-align: center;
         animation: down backwards 1s;
         padding: 6vw 0 0 0;
-		animation: up 1s backwards;
     }
 	#breadol{
 	    width: 100vw;
@@ -48,7 +47,6 @@
 	    padding: 2vw 0 0 0;
 	    margin: 0;
 	    z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .1s;
 	}
 	#breadol li{
@@ -82,7 +80,6 @@
 		flex-wrap: wrap;
 		justify-content: center;
 		padding: 2.5vw 0;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#newspage > a{
@@ -232,7 +229,6 @@
         text-align: center;
         animation: down backwards 1s;
         padding: 25vw 0 0 0;
-		animation: up 1s backwards;
     }
 	#breadol{
 	    width: 100vw;
@@ -244,7 +240,6 @@
 	    padding: 3vw 0 0 0;
 	    margin: 0;
 	    z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .1s;
 	}
 	#breadol li{
@@ -278,7 +273,6 @@
 		flex-wrap: wrap;
 		justify-content: center;
 		padding: 2.5vw 0;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#newspage > a{

@@ -5,7 +5,7 @@ if (basename((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === basename(__FILE__
     exit;
 }
 // Pages with their own form still get the popup on click, but it never opens by itself there.
-$exAutoPopup = !in_array(basename((string) $_SERVER['SCRIPT_NAME']), ['contact-us.php', 'Error.php', 'privacy-policy.php', 'disclaimer.php'], true);
+$exAutoPopup = !in_array(basename((string) $_SERVER['SCRIPT_FILENAME']), ['contact-us.php', 'Error.php', 'privacy-policy.php', 'disclaimer.php'], true);
 ?>
 <!-- QUOTE POPUP (saves to the admin panel through submit-quote.php) -->
 <dialog class="ex-popup" id="exQuotePopup" aria-labelledby="exQuoteTitle" data-auto="<?= $exAutoPopup ? '1' : '0' ?>">
@@ -40,4 +40,4 @@ $exAutoPopup = !in_array(basename((string) $_SERVER['SCRIPT_NAME']), ['contact-u
     </form>
   </div>
 </dialog>
-<script src="exomet/quote-popup.js?v=a01914e6" defer></script>
+<script src="exomet/quote-popup.js?v=23c53771" defer></script>

@@ -15,6 +15,6 @@ for (let i = 0; i < mediaButton.length; i++) {
     mainTag.style = "color: #333;";
   });
 }
-mediaButtonBig.addEventListener("mouseleave", function () {
+if (mediaButtonBig) mediaButtonBig.addEventListener("mouseleave", function () {
   mainTag.dataset.bg = "MEDIA";
 });

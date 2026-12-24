@@ -17,45 +17,45 @@ if (!isset($exSettings)) {
       </div>
 
       <div class="ex-footer-col">
-        <h4>Quick Links</h4>
+        <div class="ex-col-title">Quick Links</div>
         <ul>
           <li><a href="/">&rsaquo; Home</a></li>
-          <li><a href="about-us.php">&rsaquo; About Us</a></li>
-          <li><a href="nickel-alloy.php">&rsaquo; Products</a></li>
-          <li><a href="grades.php">&rsaquo; Alloy Grades</a></li>
-          <li><a href="solutions.php">&rsaquo; Industries</a></li>
-          <li><a href="tools.php">&rsaquo; Resources</a></li>
-          <li><a href="contact-us.php">&rsaquo; Contact</a></li>
+          <li><a href="/about-us">&rsaquo; About Us</a></li>
+          <li><a href="/nickel-alloy">&rsaquo; Products</a></li>
+          <li><a href="/grades">&rsaquo; Alloy Grades</a></li>
+          <li><a href="/solutions">&rsaquo; Industries</a></li>
+          <li><a href="/tools">&rsaquo; Resources</a></li>
+          <li><a href="/contact-us">&rsaquo; Contact</a></li>
         </ul>
       </div>
 
       <div class="ex-footer-col">
-        <h4>Our Products</h4>
+        <div class="ex-col-title">Our Products</div>
         <ul>
-          <li><a href="nickel-alloy-pipes.php">&rsaquo; Pipes &amp; Tubes</a></li>
-          <li><a href="nickel-alloy-fittings.php">&rsaquo; Fittings</a></li>
-          <li><a href="nickel-alloy-bars.php">&rsaquo; Bars &amp; Rods</a></li>
-          <li><a href="nickel-alloy-sheets.php">&rsaquo; Sheets &amp; Plates</a></li>
-          <li><a href="nickel-alloy-wires.php">&rsaquo; Wires &amp; Coils</a></li>
-          <li><a href="nickel-alloy-flange.php">&rsaquo; Flanges</a></li>
-          <li><a href="gallery.php">&rsaquo; Product Gallery</a></li>
+          <li><a href="/nickel-alloy-pipes">&rsaquo; Pipes &amp; Tubes</a></li>
+          <li><a href="/nickel-alloy-fittings">&rsaquo; Fittings</a></li>
+          <li><a href="/nickel-alloy-bars">&rsaquo; Bars &amp; Rods</a></li>
+          <li><a href="/nickel-alloy-sheets">&rsaquo; Sheets &amp; Plates</a></li>
+          <li><a href="/nickel-alloy-wires">&rsaquo; Wires &amp; Coils</a></li>
+          <li><a href="/nickel-alloy-flange">&rsaquo; Flanges</a></li>
+          <li><a href="/gallery">&rsaquo; Product Gallery</a></li>
         </ul>
       </div>
 
       <div class="ex-footer-col">
-        <h4>Industries</h4>
+        <div class="ex-col-title">Industries</div>
         <ul>
-          <li><a href="oil-gas.php">&rsaquo; Oil &amp; Gas</a></li>
-          <li><a href="petro-processing.php">&rsaquo; Petrochemical</a></li>
-          <li><a href="power-generation.php">&rsaquo; Power &amp; Energy</a></li>
-          <li><a href="chemical-processing.php">&rsaquo; Chemical Processing</a></li>
-          <li><a href="marine.php">&rsaquo; Marine &amp; Shipbuilding</a></li>
-          <li><a href="aerospace.php">&rsaquo; Aerospace &amp; Defence</a></li>
+          <li><a href="/oil-gas">&rsaquo; Oil &amp; Gas</a></li>
+          <li><a href="/petro-processing">&rsaquo; Petrochemical</a></li>
+          <li><a href="/power-generation">&rsaquo; Power &amp; Energy</a></li>
+          <li><a href="/chemical-processing">&rsaquo; Chemical Processing</a></li>
+          <li><a href="/marine">&rsaquo; Marine &amp; Shipbuilding</a></li>
+          <li><a href="/aerospace">&rsaquo; Aerospace &amp; Defence</a></li>
         </ul>
       </div>
 
       <div class="ex-footer-col">
-        <h4>Contact Us</h4>
+        <div class="ex-col-title">Contact Us</div>
         <ul style="gap:10px;">
           <li style="font-size:13px; color:#CBD5E1;">&#128205; Mumbai, Maharashtra, India</li>
           <li><a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; <?= ex_h($exSettings['phone'] ?? '+91 7666666522') ?> (WhatsApp)</a></li>
@@ -66,7 +66,7 @@ if (!isset($exSettings)) {
       </div>
 
       <div class="ex-footer-col">
-        <h4>Global Supply Network</h4>
+        <div class="ex-col-title">Global Supply Network</div>
         <svg viewBox="0 0 240 120" width="100%" style="max-width:230px; opacity:0.9;" aria-label="Global Export Network Map">
           <g fill="#334155">
             <!-- Americas -->
@@ -94,11 +94,12 @@ if (!isset($exSettings)) {
     <div class="ex-footer-bottom">
       <span><?= ex_h($exSettings['footer_copy'] ?? '© 2026 Exomet Alloys. All Rights Reserved.') ?></span>
       <div>
-        <a href="disclaimer.php" style="margin-right:18px;">Legal &amp; Trademark Disclaimer</a>
-        <a href="contact-us.php">Contact</a>
+        <a href="/privacy-policy" style="margin-right:18px;">Privacy Policy</a>
+        <a href="/disclaimer" style="margin-right:18px;">Legal &amp; Trademark Disclaimer</a>
+        <a href="/contact-us">Contact</a>
       </div>
     </div>
-    <p style="margin-top:12px; font-size:11.5px; color:#64748B; line-height:1.5;">
+    <p style="margin-top:12px; font-size:11.5px; color:#94A3B8; line-height:1.5;">
       Trademark Notice: EXOMET ALLOYS is an independent supplier. Monel&reg;, Inconel&reg;, Incoloy&reg; &amp; Nimonic&reg; are registered trademarks of Special Metals Corp.; Hastelloy&reg; is a registered trademark of Haynes International, Inc.; Stellite&reg; is a registered trademark of Kennametal Inc. Trade names are used solely for standard alloy identification.
     </p>
   </div>
@@ -171,12 +172,12 @@ if (!isset($exSettings)) {
   if (btn && nav) {
     btn.addEventListener('click', function(){ nav.classList.toggle('open'); });
   }
-  // Connect all "Contact Now" / "Request Technical Quote" (.click-event) buttons across all pages to contact-us.php
+  // Connect all "Contact Now" / "Request Technical Quote" (.click-event) buttons across all pages to the contact page
   document.addEventListener('click', function(e){
     var el = e.target && e.target.closest ? e.target.closest('.click-event') : null;
     if (el && el.id !== 'floatbutton') {
       e.preventDefault();
-      window.location.href = 'contact-us.php';
+      window.location.href = '/contact-us';
     }
   });
 })();

@@ -1,5 +1,14 @@
 <?php
 declare(strict_types=1);
+header('Link: </llms.txt>; rel="alternate"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"');
+header('Vary: Accept');
+// AI assistants can ask for a plain Markdown version of this page
+if (str_contains((string) ($_SERVER['HTTP_ACCEPT'] ?? ''), 'text/markdown')) {
+    header('Content-Type: text/markdown; charset=utf-8');
+    header('Cache-Control: private, no-store');
+    readfile(__DIR__ . '/index.md');
+    exit;
+}
 require_once __DIR__ . '/includes/db.php';
 $exSettings = ExometDB::getSettings();
 $banners = ExometDB::getActiveBanners();
@@ -15,19 +24,26 @@ $banners = ExometDB::getActiveBanners();
   <meta name="keywords" content="EXOMET ALLOYS, Nickel Alloy, Monel, Inconel, Incoloy, Hastelloy, Seamless Pipes, Fittings, Bars, Sheets" />
   <meta name="author" content="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b" />
   <link rel="stylesheet" href="exomet/home-mockup.css?v=66dee568" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": "https://www.exometalloys.com/exomet/logo-full.png", "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/", "url": "https://www.exometalloys.com/", "name": "EXOMET ALLOYS", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "about": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/logo-full.png"}, "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+91 7666666522", "email": "info@exometalloys.com"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Nickel alloy products", "url": "https://www.exometalloys.com/nickel-alloy", "itemListElement": [{"@type": "OfferCatalog", "name": "Nickel Alloy Pipes", "url": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Fittings", "url": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Bars", "url": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Sheets", "url": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Wires", "url": "https://www.exometalloys.com/nickel-alloy-wires"}]}}]}</script>
 </head>
 <body>
 
   <?php include __DIR__ . '/header.php'; ?>
+  <main>
 
   <!-- 1. HERO SECTION (3 AUTO-SCROLLING 1920x700 AI BANNERS + EXACT MOCKUP LAYOUT) -->
   <section class="m-hero" id="heroSlider">
     <?php foreach ($banners as $i => $b): ?>
       <div class="m-slide <?= $i === 0 ? 'active' : '' ?>">
-        <img class="m-slide-img" <?= $i === 0 ? 'src' : 'data-src' ?>="<?= ex_h(ex_webp($b['image_path'])) ?>" alt="<?= ex_h($b['title']) ?>" width="1920" height="700"<?= $i === 0 ? ' fetchpriority="high"' : '' ?> />
+        <?php $exImg = ex_webp($b['image_path']); $exPhone = preg_replace('/\.webp$/', '-phone.webp', $exImg); ?>
+        <picture>
+          <?php if ($exPhone !== $exImg && is_file(__DIR__ . '/' . $exPhone)): ?>
+          <source media="(max-width: 600px)" <?= $i === 0 ? 'srcset' : 'data-srcset' ?>="<?= ex_h($exPhone) ?>" />
+          <?php endif; ?>
+          <img class="m-slide-img" <?= $i === 0 ? 'src' : 'data-src' ?>="<?= ex_h(ex_webp($b['image_path'])) ?>" alt="<?= ex_h($b['title']) ?>" width="1920" height="700"<?= $i === 0 ? ' fetchpriority="high"' : '' ?> />
+        </picture>
         <div class="m-slide-overlay"></div>
         <div class="m-container m-hero-inner">
           <div class="m-hero-left">
@@ -40,7 +56,7 @@ $banners = ExometDB::getActiveBanners();
             <p><?= $i === 0 ? 'A global supplier of Nickel, Stainless, and Specialty Alloys for high-temperature, high-pressure, and corrosive environments.' : ex_h($b['subtitle']) ?></p>
             <div class="m-hero-btns">
               <button type="button" class="m-btn-orange js-open-quote">Get a Quote &rarr;</button>
-              <a href="nickel-alloy.php" class="m-btn-glass">Explore Products</a>
+              <a href="/nickel-alloy" class="m-btn-glass">Explore Products</a>
             </div>
             <div class="m-hero-badges">
               <span><i>&#10004;</i> Certified Quality</span>
@@ -110,28 +126,28 @@ $banners = ExometDB::getActiveBanners();
         <div class="m-eyebrow">Our Product Range</div>
         <h2>Comprehensive Alloy Product Portfolio</h2>
         <p>A complete range of pipes, tubes, fittings, bars, sheets and custom metal solutions in nickel, stainless and high-performance alloys.</p>
-        <a href="nickel-alloy.php" class="m-btn-outline-orange">View All Products &rarr;</a>
+        <a href="/nickel-alloy" class="m-btn-outline-orange">View All Products &rarr;</a>
       </div>
 
       <div class="m-product-cards">
-        <a href="nickel-alloy-pipes.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/pipes_seamless.webp?v=2026" alt="Pipes & Tubes" loading="lazy" /></div>
+        <a href="/nickel-alloy-pipes" class="m-pcard">
+          <div class="m-pcard-img"><img src="exomet/image/ai/pipes_seamless.webp?v=2026" srcset="exomet/image/ai/pipes_seamless-500.webp?v=2026 500w, exomet/image/ai/pipes_seamless.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Pipes & Tubes" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Pipes &amp; Tubes</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
-        <a href="nickel-alloy-fittings.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/fittings_elbow.webp?v=2026" alt="Fittings" loading="lazy" /></div>
+        <a href="/nickel-alloy-fittings" class="m-pcard">
+          <div class="m-pcard-img"><img src="exomet/image/ai/fittings_elbow.webp?v=2026" srcset="exomet/image/ai/fittings_elbow-500.webp?v=2026 500w, exomet/image/ai/fittings_elbow.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Fittings" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Fittings</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
-        <a href="nickel-alloy-bars.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/bars_round.webp?v=2026" alt="Bars & Rods" loading="lazy" /></div>
+        <a href="/nickel-alloy-bars" class="m-pcard">
+          <div class="m-pcard-img"><img src="exomet/image/ai/bars_round.webp?v=2026" srcset="exomet/image/ai/bars_round-500.webp?v=2026 500w, exomet/image/ai/bars_round.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Bars & Rods" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Bars &amp; Rods</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
-        <a href="nickel-alloy-sheets.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/sheets_plate.webp?v=2026" alt="Sheets & Plates" loading="lazy" /></div>
+        <a href="/nickel-alloy-sheets" class="m-pcard">
+          <div class="m-pcard-img"><img src="exomet/image/ai/sheets_plate.webp?v=2026" srcset="exomet/image/ai/sheets_plate-500.webp?v=2026 500w, exomet/image/ai/sheets_plate.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Sheets & Plates" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Sheets &amp; Plates</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
-        <a href="nickel-alloy-wires.php" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/wires_spool.webp?v=2026" alt="Wires & Coils" loading="lazy" /></div>
+        <a href="/nickel-alloy-wires" class="m-pcard">
+          <div class="m-pcard-img"><img src="exomet/image/ai/wires_spool.webp?v=2026" srcset="exomet/image/ai/wires_spool-500.webp?v=2026 500w, exomet/image/ai/wires_spool.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Wires & Coils" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Wires &amp; Coils</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
       </div>
@@ -145,20 +161,20 @@ $banners = ExometDB::getActiveBanners();
         <div class="m-eyebrow light">Alloy Grades</div>
         <h2>Specialty Alloys for Extreme Conditions</h2>
         <p>High-performance alloys designed for superior strength, corrosion resistance, and long service life in the most demanding environments.</p>
-        <a href="grades.php" class="m-btn-orange">Explore Alloy Grades &rarr;</a>
+        <a href="/grades" class="m-btn-orange">Explore Alloy Grades &rarr;</a>
       </div>
 
       <div class="m-hex-grid">
-        <a href="monel.php" class="m-hex-wrap hex-silver">
+        <a href="/monel" class="m-hex-wrap hex-silver">
           <div class="m-hex silver"><strong>Monel&reg;</strong><span>Alloys</span></div>
         </a>
-        <a href="inconel.php" class="m-hex-wrap">
+        <a href="/inconel" class="m-hex-wrap">
           <div class="m-hex blue"><strong>Inconel&reg;</strong><span>Alloys</span></div>
         </a>
-        <a href="incoloy.php" class="m-hex-wrap hex-silver">
+        <a href="/incoloy" class="m-hex-wrap hex-silver">
           <div class="m-hex steel"><strong>Incoloy&reg;</strong><span>Alloys</span></div>
         </a>
-        <a href="hastelloy.php" class="m-hex-wrap hex-gold">
+        <a href="/hastelloy" class="m-hex-wrap hex-gold">
           <div class="m-hex gold"><strong>Hastelloy&reg;</strong><span>Alloys</span></div>
         </a>
       </div>
@@ -175,19 +191,19 @@ $banners = ExometDB::getActiveBanners();
           <p>Our alloy solutions are trusted across a wide range of mission-critical global industries.</p>
         </div>
         <div class="m-ind-nav">
-          <a href="solutions.php" class="m-btn-outline-orange">All Industries &rarr;</a>
+          <a href="/solutions" class="m-btn-outline-orange">All Industries &rarr;</a>
         </div>
       </div>
 
       <div class="m-ind-grid">
-        <a href="oil-gas.php" class="m-icard"><img src="exomet/image/industries/oil-gas.webp?v=2026" alt="Oil & Gas" loading="lazy" /><span>Oil &amp; Gas</span></a>
-        <a href="petro-processing.php" class="m-icard"><img src="exomet/image/industries/petrochemical.webp?v=2026" alt="Petrochemical" loading="lazy" /><span>Petrochemical</span></a>
-        <a href="power-generation.php" class="m-icard"><img src="exomet/image/industries/power-energy.webp?v=2026" alt="Power & Energy" loading="lazy" /><span>Power &amp; Energy</span></a>
-        <a href="chemical-processing.php" class="m-icard"><img src="exomet/image/industries/chemical.webp?v=2026" alt="Chemical Processing" loading="lazy" /><span>Chemical Processing</span></a>
-        <a href="marine.php" class="m-icard"><img src="exomet/image/industries/marine.webp?v=2026" alt="Marine & Shipbuilding" loading="lazy" /><span>Marine &amp; Shipbuilding</span></a>
-        <a href="aerospace.php" class="m-icard"><img src="exomet/image/industries/aerospace.webp?v=2026" alt="Aerospace & Defence" loading="lazy" /><span>Aerospace &amp; Defence</span></a>
-        <a href="solutions.php" class="m-icard"><img src="exomet/image/industries/pharmaceutical.webp?v=2026" alt="Pharmaceutical" loading="lazy" /><span>Pharmaceutical</span></a>
-        <a href="pollution-waste.php" class="m-icard"><img src="exomet/image/industries/water-treatment.webp?v=2026" alt="Water Treatment" loading="lazy" /><span>Water Treatment</span></a>
+        <a href="/oil-gas" class="m-icard"><img src="exomet/image/industries/oil-gas.webp?v=2026" alt="Oil & Gas" loading="lazy" width="600" height="480" /><span>Oil &amp; Gas</span></a>
+        <a href="/petro-processing" class="m-icard"><img src="exomet/image/industries/petrochemical.webp?v=2026" alt="Petrochemical" loading="lazy" width="600" height="480" /><span>Petrochemical</span></a>
+        <a href="/power-generation" class="m-icard"><img src="exomet/image/industries/power-energy.webp?v=2026" alt="Power & Energy" loading="lazy" width="600" height="480" /><span>Power &amp; Energy</span></a>
+        <a href="/chemical-processing" class="m-icard"><img src="exomet/image/industries/chemical.webp?v=2026" alt="Chemical Processing" loading="lazy" width="600" height="480" /><span>Chemical Processing</span></a>
+        <a href="/marine" class="m-icard"><img src="exomet/image/industries/marine.webp?v=2026" alt="Marine & Shipbuilding" loading="lazy" width="600" height="480" /><span>Marine &amp; Shipbuilding</span></a>
+        <a href="/aerospace" class="m-icard"><img src="exomet/image/industries/aerospace.webp?v=2026" alt="Aerospace & Defence" loading="lazy" width="600" height="480" /><span>Aerospace &amp; Defence</span></a>
+        <a href="/solutions" class="m-icard"><img src="exomet/image/industries/pharmaceutical.webp?v=2026" alt="Pharmaceutical" loading="lazy" width="600" height="480" /><span>Pharmaceutical</span></a>
+        <a href="/pollution-waste" class="m-icard"><img src="exomet/image/industries/water-treatment.webp?v=2026" alt="Water Treatment" loading="lazy" width="600" height="480" /><span>Water Treatment</span></a>
       </div>
     </div>
   </section>
@@ -197,7 +213,7 @@ $banners = ExometDB::getActiveBanners();
     <div class="m-container m-qw-grid">
       <div class="m-quality-card">
         <div class="m-quality-img">
-          <img src="exomet/image/industries/quality-inspector.webp?v=2026" alt="EXOMET Quality & Compliance Inspector" loading="lazy" />
+          <img src="exomet/image/industries/quality-inspector.webp?v=2026" alt="EXOMET Quality & Compliance Inspector" loading="lazy" width="600" height="480" />
         </div>
         <div class="m-quality-body">
           <div class="m-eyebrow">Quality &amp; Compliance</div>
@@ -233,7 +249,7 @@ $banners = ExometDB::getActiveBanners();
         </div>
         <div class="m-cta-btns">
           <button type="button" class="m-btn-orange js-open-quote">Request a Quote &rarr;</button>
-          <a href="contact-us.php" class="m-btn-white">&#9742; Contact Our Experts &rarr;</a>
+          <a href="/contact-us" class="m-btn-white">&#9742; Contact Our Experts &rarr;</a>
         </div>
       </div>
     </div>
@@ -252,22 +268,22 @@ $banners = ExometDB::getActiveBanners();
           <strong>Datasheets</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
-        <a href="grades.php" class="m-rcard">
+        <a href="/grades" class="m-rcard">
           <div class="m-rcard-icon">&#128218;</div>
           <strong>Material Specs</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
-        <a href="about-us.php" class="m-rcard">
+        <a href="/about-us" class="m-rcard">
           <div class="m-rcard-icon">&#127941;</div>
           <strong>Certificates</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
-        <a href="nickel-alloy-weight-calculator.php" class="m-rcard">
+        <a href="/nickel-alloy-weight-calculator" class="m-rcard">
           <div class="m-rcard-icon">&#9878;</div>
           <strong>Weight Calculator</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
-        <a href="nickel-alloy-grades-comparison.php" class="m-rcard">
+        <a href="/nickel-alloy-grades-comparison" class="m-rcard">
           <div class="m-rcard-icon">&#128202;</div>
           <strong>Grade Comparison</strong>
           <span class="m-rcard-arrow">&rarr;</span>
@@ -276,13 +292,14 @@ $banners = ExometDB::getActiveBanners();
     </div>
   </section>
 
+  </main>
   <?php include __DIR__ . '/footer.php'; ?>
 
   <script>
     // Auto-Scroll 3 Hero Banners
     (function(){
       // Load the other banners after the page itself
-      window.addEventListener('load', () => setTimeout(() => document.querySelectorAll('.m-slide-img[data-src]').forEach(i => { i.src = i.dataset.src; }), 1500));
+      window.addEventListener('load', () => setTimeout(() => document.querySelectorAll('.m-slide-img[data-src]').forEach(i => { const s = i.parentNode.querySelector('source'); if (s) s.srcset = s.dataset.srcset; i.src = i.dataset.src; }), 1500));
       const slides = document.querySelectorAll('.m-slide');
       const dots = document.querySelectorAll('.m-dot');
       const slider = document.getElementById('heroSlider');

@@ -24,7 +24,6 @@
 		height: calc(100vh - 4.5vw);
 		position: sticky;
 		top: 8vw;
-		animation: line2 1s backwards;
 		display: flex;
 		flex-direction: column;
 		justify-content: center;
@@ -114,14 +113,11 @@
 		margin: 3vh 0;
 	}
 	#information-head > div:nth-of-type(1){
-		animation: line4 1s backwards;
 	}
 	#information-head > div:nth-of-type(2){
-		animation: line4 1s backwards;
 		animation-delay: .1s;
 	}
 	#information-head > div:nth-of-type(3){
-		animation: line4 1s backwards;
 		animation-delay: .2s;
 	}
 	#information-head h2{
@@ -335,7 +331,6 @@
 		top: 0vw;
 		padding-top: 12vw;
 		z-index: 5;
-		animation: line2 1s backwards;
 		overflow: hidden;
 	}
 	#contact-head h1{
@@ -402,14 +397,11 @@
 		margin: 2vw 0;
 	}
 	#information-head > div:nth-of-type(1){
-		animation: line4 1s backwards;
 	}
 	#information-head > div:nth-of-type(2){
-		animation: line4 1s backwards;
 		animation-delay: .1s;
 	}
 	#information-head > div:nth-of-type(3){
-		animation: line4 1s backwards;
 		animation-delay: .2s;
 	}
 	#information-head h2{
@@ -454,7 +446,6 @@
 
 	#contactform{
 		width: 80vw;
-		animation: line4 1s backwards;
 		animation-delay: .3s;
 	}
 	.contactform1{

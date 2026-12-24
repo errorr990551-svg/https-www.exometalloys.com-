@@ -1,39 +1,39 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hatselloy)</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-capillary-tube.php">
+    	<title>Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hastelloy)</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-capillary-tube">
     	<meta name="keywords" content="capillary tube, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:title" content="Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-capillary-tube.php">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
+        <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link rel="Bookmark" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=edd74522"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-capillary-tube.css?v=81848b3c"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Nickel Alloy Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes.php"}, {"@type": "ListItem", "position": 3, "name": "Capillary Tube", "item": "https://www.exometalloys.com/nickel-alloy-capillary-tube.php"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "url": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "name": "Nickel Alloy Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#supply", "name": "Nickel Alloy Capillary Tube Supply", "serviceType": "Manufacture and supply of Nickel Alloy Capillary Tube", "url": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Capillary Tube", "item": "https://www.exometalloys.com/nickel-alloy-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+    <body style="overflow: scroll; overflow-x: hidden;">
 
         
 
@@ -66,45 +66,45 @@
         </aside>
 
 
-        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+        <main class="blur1">
 
 
 
             <section id="main-page">
                 <div id="main-text">
-                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Capillary Tube</h1>
+                    <h1><span>Nickel Alloy from Mumbai, India</span>Capillary Tube</h1>
                     <div class="grade-point">
-                        <a href="monel.php" class="monel-point">MONEL</a>
-                        <a href="inconel.php" class="inconel-point">INCONEL</a>
-                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
-                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                        <a href="/monel" class="monel-point">MONEL</a>
+                        <a href="/inconel" class="inconel-point">INCONEL</a>
+                        <a href="/incoloy" class="incoloy-point">INCOLOY</a>
+                        <a href="/hastelloy" class="hastelloy-point">HASTELLOY</a>
                     </div>
                     <div id="main-advantage">
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet" width="425" height="425">
                             <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1" width="425" height="425">
                             <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" width="425" height="425">
                             <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/hydro.svg" alt="Hydrostatic Pressure Test" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">100% Tested by <br>Hydrostatic Pressure</p>
                         </div>
                     </div>
                 </div>
                 <div id="button-div">
                     <div id="contactbutton" class="click-event">
-                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy capillary tube by press the button" loading="lazy">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy capillary tube by press the button" loading="lazy" width="76" height="76">
                         <p>Request Technical Quote</p>
                         <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
                     </div>
@@ -121,27 +121,24 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/products/capillary-tube/img1.webp?v=2026" alt="Mumbai, India — Incoloy capillary tube supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/img2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/capillary-tube/main-photo-3.webp?v=2026" alt="Monel sand blasted capillary tube stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/capillary-tube/main-photo-4.webp?v=2026" alt="Inconel capillary tube from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/capillary-tube/img1.webp?v=2026" srcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy capillary tube supplier" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/img2.webp?v=2026" srcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/capillary-tube/main-photo-3.webp?v=2026" srcset="exomet/image/products/capillary-tube/main-photo-3-500.webp?v=2026 500w, exomet/image/products/capillary-tube/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted capillary tube stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/capillary-tube/main-photo-4.webp?v=2026" srcset="exomet/image/products/capillary-tube/main-photo-4-500.webp?v=2026 500w, exomet/image/products/capillary-tube/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel capillary tube from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" srcset="exomet/image/products/thick-walled-pipe/img3-500.webp?v=2026 500w, exomet/image/products/thick-walled-pipe/img3.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS" loading="lazy" width="1200" height="900">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy capillary tube supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/capillary-tube/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/capillary-tube/main-photo-small-3.webp?v=2026" alt="Monel sand blasted capillary tube stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/capillary-tube/main-photo-small-4.webp?v=2026" alt="Inconel capillary tube from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/capillary-tube/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy capillary tube supplier" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto22" src="exomet/image/products/capillary-tube/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy capillary tube manufacturer" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto33" src="exomet/image/products/capillary-tube/main-photo-small-3.webp?v=2026" alt="Monel sand blasted capillary tube stock in Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto44" src="exomet/image/products/capillary-tube/main-photo-small-4.webp?v=2026" alt="Inconel capillary tube from big mill Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto55" src="exomet/image/products/capillary-tube/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy capillary tube manufacturer EXOMET ALLOYS" loading="lazy" width="500" height="333">
                 </div>
                 <div id="mouse"></div>
-                <ol id="breadol" itemprop="breadcrumb">
-                    <li>
-                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
-                    </li>
-                    <li>
-                        <a href="nickel-alloy-pipes.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Pipes</b></a>
-                    </li>
+                <ol id="breadol" aria-label="Breadcrumb">
+                    <li><a href="/"><b>Home</b></a></li>
+                    <li><a href="/nickel-alloy"><b>Products</b></a></li>
+                    <li><a href="/nickel-alloy-pipes"><b>Pipes</b></a></li>
                     <li>Capillary Tube</li>
                 </ol>
             </section>
@@ -150,21 +147,21 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p itemprop="description">As a EXOMET ALLOYS leading nickel alloy supplier, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> produces and manufactures precise <strong>nickel alloy capillary tube</strong>. Nickel alloy capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of <a class="link" target="_blank" href="nickel-alloy-coil-tube.php">nickel alloy coil tube</a> straightened and polished. Nickel alloy capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless nickel alloy capillary tube and welded nickel alloy capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The nickel alloy capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>
-                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy capillary tube ranges from 0.4mm to 16mm. Customized size is also available.</p>
-                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                    <p>As a EXOMET ALLOYS leading nickel alloy supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>nickel alloy capillary tube</strong>. Nickel alloy capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of <a class="link" target="_blank" href="/nickel-alloy-coil-tube">nickel alloy coil tube</a> straightened and polished. Nickel alloy capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless nickel alloy capillary tube and welded nickel alloy capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The nickel alloy capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>
+                    <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy capillary tube ranges from 0.4mm to 16mm. Customized size is also available.</p>
+                    <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
-                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                <!-- <div id="description-catalogue-3">
                     <h2>Catalogue</h2>
-                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipes%26Tubes.jpg?v=2026" alt="catalogue of nickel alloy pipes" itemprop="image" loading="lazy"></a>
-                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Pipes Catalog</a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Pipes%26Tubes.jpg?v=2026" alt="catalogue of nickel alloy pipes" loading="lazy" width="674" height="500"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea">Download Nickel Alloy Pipes Catalog</a>
                 </div> -->
             </section>
             <section id="specifications-features-1">
                 <div id="specifications-features-2"></div>
                 <div id="specifications-features-3">
                     <div id="specifications">
-                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <h2>Specifications</h2>
                         <ul>
                             <li>• Outside Diameter: Φ0.4 - Φ16mm</li>
                             <li>• Wall Thickness: 0.1 - 3.0mm</li>
@@ -172,7 +169,7 @@
                             <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
                         </ul>
                     </div>
-                    <div id="standards" itemprop="additionalProperty">
+                    <div id="standards">
                         <h2>Standards</h2>
                         <ul>
                             <li>ASTM B161, ASTM B163, ASTM B165, ASTM B167</li>
@@ -184,13 +181,13 @@
                             <li>ASTM B983</li>
                         </ul>
                     </div>
-                    <div id="features" itemprop="additionalProperty">
+                    <div id="features">
                         <h2>Features</h2>
                         <ul>
                             <li>Excellent flexibility, corrosion resistance, heat resistance, durability, good tensile properties, water resistance and good electromagnetic shielding performance. precise size, strict tolerance range, flexible polishing process.</li>
                         </ul>
                     </div>
-                    <div id="applications" itemprop="additionalProperty">
+                    <div id="applications">
                         <h2>Applications</h2>
                         <ul>
                             <li>1. Pallets, frames and fixtures used in heat treatment plants</li>
@@ -214,11 +211,11 @@
                 <div id="alloypage-out">
                     <div id="alloypage">
                         <div class="gradeframe1" id="gradeframe1">
-                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                            <a class="grade-class monel-class" href="/monel" target="_blank">
                                 <h3>MONEL</h3>
                             </a>
-                            <a class="gradebar" href="monel-400-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">400</p>
+                            <a class="gradebar" href="/monel-400-capillary-tube" target="_blank">
+                                <p class="gradename">400</p>
                                 <div class="chemical monel-chemical" id="G400">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -229,8 +226,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="monel-K-500-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">K-500</p>
+                            <a class="gradebar" href="/monel-k-500-capillary-tube" target="_blank">
+                                <p class="gradename">K-500</p>
                                 <div class="chemical monel-chemical" id="GK-500">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -243,11 +240,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                            <a class="grade-class inconel-class" href="/inconel" target="_blank">
                                 <h3>INCONEL</h3>
                             </a>
-                            <a class="gradebar" href="inconel-600-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">600</p>
+                            <a class="gradebar" href="/inconel-600-capillary-tube" target="_blank">
+                                <p class="gradename">600</p>
                                 <div class="chemical inconel-chemical" id="G600">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -259,8 +256,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-601-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">601</p>
+                            <a class="gradebar" href="/inconel-601-capillary-tube" target="_blank">
+                                <p class="gradename">601</p>
                                 <div class="chemical inconel-chemical" id="G601">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -273,8 +270,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-625-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">625</p>
+                            <a class="gradebar" href="/inconel-625-capillary-tube" target="_blank">
+                                <p class="gradename">625</p>
                                 <div class="chemical inconel-chemical" id="G625">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -292,8 +289,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-718-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">718</p>
+                            <a class="gradebar" href="/inconel-718-capillary-tube" target="_blank">
+                                <p class="gradename">718</p>
                                 <div class="chemical inconel-chemical" id="G718">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -313,11 +310,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                            <a class="grade-class incoloy-class" href="/incoloy" target="_blank">
                                 <h3>INCOLOY</h3>
                             </a>
-                            <a class="gradebar" href="incoloy-800-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">800</p>
+                            <a class="gradebar" href="/incoloy-800-capillary-tube" target="_blank">
+                                <p class="gradename">800</p>
                                 <div class="chemical incoloy-chemical" id="G800">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -331,8 +328,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-800H-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">800H</p>
+                            <a class="gradebar" href="/incoloy-800h-capillary-tube" target="_blank">
+                                <p class="gradename">800H</p>
                                 <div class="chemical incoloy-chemical" id="G800H">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -346,8 +343,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-825-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">825</p>
+                            <a class="gradebar" href="/incoloy-825-capillary-tube" target="_blank">
+                                <p class="gradename">825</p>
                                 <div class="chemical incoloy-chemical" id="G825">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -362,8 +359,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-A-286-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">A-286</p>
+                            <a class="gradebar" href="/incoloy-a-286-capillary-tube" target="_blank">
+                                <p class="gradename">A-286</p>
                                 <div class="chemical incoloy-chemical" id="GA-286">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -380,11 +377,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                            <a class="grade-class hastelloy-class" href="/hastelloy" target="_blank">
                                 <h3>HASTELLOY</h3>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-3</p>
+                            <a class="gradebar" href="/hastelloy-b-3-capillary-tube" target="_blank">
+                                <p class="gradename">B-3</p>
                                 <div class="chemical hastelloy-chemical" id="GB-3">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -406,8 +403,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-276</p>
+                            <a class="gradebar" href="/hastelloy-c-276-capillary-tube" target="_blank">
+                                <p class="gradename">C-276</p>
                                 <div class="chemical hastelloy-chemical" id="GC-276">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -425,11 +422,11 @@
                             </a>
                         </div>
                         <div class="gradeframe1" id="gradeframe11">
-                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                            <a class="grade-class inconel-class" href="/inconel" target="_blank">
                                 <h3>INCONEL</h3>
                             </a>
-                            <a class="gradebar" href="inconel-602CA-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">602CA</p>
+                            <a class="gradebar" href="/inconel-602ca-capillary-tube" target="_blank">
+                                <p class="gradename">602CA</p>
                                 <div class="chemical inconel-chemical" id="G602CA">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -446,8 +443,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-617-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">617</p>
+                            <a class="gradebar" href="/inconel-617-capillary-tube" target="_blank">
+                                <p class="gradename">617</p>
                                 <div class="chemical inconel-chemical" id="G617">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -464,8 +461,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-686-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">686</p>
+                            <a class="gradebar" href="/inconel-686-capillary-tube" target="_blank">
+                                <p class="gradename">686</p>
                                 <div class="chemical inconel-chemical" id="G686">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -480,8 +477,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-690-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">690</p>
+                            <a class="gradebar" href="/inconel-690-capillary-tube" target="_blank">
+                                <p class="gradename">690</p>
                                 <div class="chemical inconel-chemical" id="G690">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -493,8 +490,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-693-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">693</p>
+                            <a class="gradebar" href="/inconel-693-capillary-tube" target="_blank">
+                                <p class="gradename">693</p>
                                 <div class="chemical inconel-chemical" id="G693">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -509,8 +506,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-X-750-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">X-750</p>
+                            <a class="gradebar" href="/inconel-x-750-capillary-tube" target="_blank">
+                                <p class="gradename">X-750</p>
                                 <div class="chemical inconel-chemical" id="GX-750">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -527,11 +524,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                            <a class="grade-class incoloy-class" href="/incoloy" target="_blank">
                                 <h3>INCOLOY</h3>
                             </a>
-                            <a class="gradebar" href="incoloy-800HT-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">800HT</p>
+                            <a class="gradebar" href="/incoloy-800ht-capillary-tube" target="_blank">
+                                <p class="gradename">800HT</p>
                                 <div class="chemical incoloy-chemical" id="G800HT">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -545,8 +542,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-890-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">890</p>
+                            <a class="gradebar" href="/incoloy-890-capillary-tube" target="_blank">
+                                <p class="gradename">890</p>
                                 <div class="chemical incoloy-chemical" id="G890">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -564,8 +561,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-926-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">926</p>
+                            <a class="gradebar" href="/incoloy-926-capillary-tube" target="_blank">
+                                <p class="gradename">926</p>
                                 <div class="chemical incoloy-chemical" id="G926">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -580,8 +577,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-020-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">020</p>
+                            <a class="gradebar" href="/incoloy-020-capillary-tube" target="_blank">
+                                <p class="gradename">020</p>
                                 <div class="chemical incoloy-chemical" id="G020">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -597,8 +594,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-028-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">028</p>
+                            <a class="gradebar" href="/incoloy-028-capillary-tube" target="_blank">
+                                <p class="gradename">028</p>
                                 <div class="chemical incoloy-chemical" id="G028">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -612,8 +609,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-DS-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">DS</p>
+                            <a class="gradebar" href="/incoloy-ds-capillary-tube" target="_blank">
+                                <p class="gradename">DS</p>
                                 <div class="chemical incoloy-chemical" id="GDS">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -627,8 +624,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-330-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">330</p>
+                            <a class="gradebar" href="/incoloy-330-capillary-tube" target="_blank">
+                                <p class="gradename">330</p>
                                 <div class="chemical incoloy-chemical" id="G330">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -641,8 +638,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-25-6HN-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">25-6HN</p>
+                            <a class="gradebar" href="/incoloy-25-6hn-capillary-tube" target="_blank">
+                                <p class="gradename">25-6HN</p>
                                 <div class="chemical incoloy-chemical" id="G25-6HN">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -657,8 +654,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-27-7MO-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">27-7MO</p>
+                            <a class="gradebar" href="/incoloy-27-7mo-capillary-tube" target="_blank">
+                                <p class="gradename">27-7MO</p>
                                 <div class="chemical incoloy-chemical" id="G27-7MO">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -676,11 +673,11 @@
                             <div class="gradebar"></div>
                         </div>
                         <div class="gradeframe1" id="gradeframe33">
-                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                            <a class="grade-class hastelloy-class" href="/hastelloy" target="_blank">
                                 <h3>HASTELLOY</h3>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">B</p>
+                            <a class="gradebar" href="/hastelloy-b-capillary-tube" target="_blank">
+                                <p class="gradename">B</p>
                                 <div class="chemical hastelloy-chemical" id="GB">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -695,8 +692,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-2</p>
+                            <a class="gradebar" href="/hastelloy-b-2-capillary-tube" target="_blank">
+                                <p class="gradename">B-2</p>
                                 <div class="chemical hastelloy-chemical" id="GB-2">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -710,8 +707,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C</p>
+                            <a class="gradebar" href="/hastelloy-c-capillary-tube" target="_blank">
+                                <p class="gradename">C</p>
                                 <div class="chemical hastelloy-chemical" id="GC">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -727,8 +724,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-4</p>
+                            <a class="gradebar" href="/hastelloy-c-4-capillary-tube" target="_blank">
+                                <p class="gradename">C-4</p>
                                 <div class="chemical hastelloy-chemical" id="GC-4">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -743,8 +740,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-22</p>
+                            <a class="gradebar" href="/hastelloy-c-22-capillary-tube" target="_blank">
+                                <p class="gradename">C-22</p>
                                 <div class="chemical hastelloy-chemical" id="GC-22">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -760,8 +757,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-22HS-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-22HS</p>
+                            <a class="gradebar" href="/hastelloy-c-22hs-capillary-tube" target="_blank">
+                                <p class="gradename">C-22HS</p>
                                 <div class="chemical hastelloy-chemical" id="GC-22HS">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -780,8 +777,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-2000</p>
+                            <a class="gradebar" href="/hastelloy-c-2000-capillary-tube" target="_blank">
+                                <p class="gradename">C-2000</p>
                                 <div class="chemical hastelloy-chemical" id="GC-2000">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -797,8 +794,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-3</p>
+                            <a class="gradebar" href="/hastelloy-g-3-capillary-tube" target="_blank">
+                                <p class="gradename">G-3</p>
                                 <div class="chemical hastelloy-chemical" id="GG-3">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -816,8 +813,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-30</p>
+                            <a class="gradebar" href="/hastelloy-g-30-capillary-tube" target="_blank">
+                                <p class="gradename">G-30</p>
                                 <div class="chemical hastelloy-chemical" id="GG-30">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -835,8 +832,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-35</p>
+                            <a class="gradebar" href="/hastelloy-g-35-capillary-tube" target="_blank">
+                                <p class="gradename">G-35</p>
                                 <div class="chemical hastelloy-chemical" id="GG-35">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -854,8 +851,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-N-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">N</p>
+                            <a class="gradebar" href="/hastelloy-n-capillary-tube" target="_blank">
+                                <p class="gradename">N</p>
                                 <div class="chemical hastelloy-chemical" id="GN">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -875,8 +872,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-S-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">S</p>
+                            <a class="gradebar" href="/hastelloy-s-capillary-tube" target="_blank">
+                                <p class="gradename">S</p>
                                 <div class="chemical hastelloy-chemical" id="GS">
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
                                     <div class="C"></div>
@@ -892,8 +889,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-X-nickel-alloy-capillary-tube.php" target="_blank">
-                                <p class="gradename" itemprop="model">X</p>
+                            <a class="gradebar" href="/hastelloy-x-capillary-tube" target="_blank">
+                                <p class="gradename">X</p>
                                 <div class="chemical hastelloy-chemical" id="GX">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -927,106 +924,106 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/strip.svg" alt="hastelloy strip" loading="lazy">
+                                <img src="exomet/image/products/process/strip.svg" alt="hastelloy strip" loading="lazy" width="142" height="142">
                                 <p>Strip</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/welding.svg" alt="Auto-welding" loading="lazy">
+                                <img src="exomet/image/products/process/welding.svg" alt="Auto-welding" loading="lazy" width="142" height="142">
                                 <p>Auto-welding</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cleaning.svg" alt="Welding Cleaning" loading="lazy">
+                                <img src="exomet/image/products/process/cleaning.svg" alt="Welding Cleaning" loading="lazy" width="142" height="142">
                                 <p>Welding Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/seam-grinding.svg" alt="Seam-grinding" loading="lazy">
+                                <img src="exomet/image/products/process/seam-grinding.svg" alt="Seam-grinding" loading="lazy" width="142" height="142">
                                 <p>Seam-grinding</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Degreasing" loading="lazy">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Degreasing" loading="lazy" width="142" height="142">
                                 <p>Degreasing</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy" width="142" height="142">
                                 <p>Curing Heat Treatment</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/x-ray-test.svg" alt="Eddy Current Testing" loading="lazy">
+                                <img src="exomet/image/products/process/x-ray-test.svg" alt="Eddy Current Testing" loading="lazy" width="142" height="142">
                                 <p>Eddy Current Testing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy">
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy" width="142" height="142">
                                 <p>Straightening</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cut-to-length.svg" alt="Cutting" loading="lazy">
+                                <img src="exomet/image/products/process/cut-to-length.svg" alt="Cutting" loading="lazy" width="142" height="142">
                                 <p>Cutting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy" width="142" height="142">
                                 <p>Chemical Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy">
+                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy" width="142" height="142">
                                 <p>Capillary Tube</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy" width="142" height="142">
                                 <p>Passivating</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy">
+                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy" width="142" height="142">
                                 <p>DI Water & N2 Purging</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing" loading="lazy">
+                                <img src="exomet/image/products/process/polishing.svg" alt="Polishing" loading="lazy" width="142" height="142">
                                 <p>Polishing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy" width="142" height="142">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy" width="142" height="142">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
@@ -1034,101 +1031,101 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/seamless-pipe.svg" alt="Mother Pipe" loading="lazy">
+                                <img src="exomet/image/products/process/seamless-pipe.svg" alt="Mother Pipe" loading="lazy" width="142" height="142">
                                 <p>Mother Pipe</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/pilger.svg" alt="Pilger" loading="lazy">
+                                <img src="exomet/image/products/process/pilger.svg" alt="Pilger" loading="lazy" width="142" height="142">
                                 <p>Pilger</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cutting-cleaning.svg" alt="Cutting Cleaning" loading="lazy">
+                                <img src="exomet/image/products/process/cutting-cleaning.svg" alt="Cutting Cleaning" loading="lazy" width="142" height="142">
                                 <p>Cutting Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy" width="142" height="142">
                                 <p>Bright Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy">
+                                <img src="exomet/image/products/process/straightening.svg" alt="Straightening" loading="lazy" width="142" height="142">
                                 <p>Straightening</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/flat-end.svg" alt="Pointing" loading="lazy">
+                                <img src="exomet/image/products/process/flat-end.svg" alt="Pointing" loading="lazy" width="142" height="142">
                                 <p>Pointing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy">
+                                <img src="exomet/image/products/process/cold-drawing.svg" alt="Cold Drawing" loading="lazy" width="142" height="142">
                                 <p>Cold Drawing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cleaning.svg" alt="Cleaning" loading="lazy">
+                                <img src="exomet/image/products/process/cleaning.svg" alt="Cleaning" loading="lazy" width="142" height="142">
                                 <p>Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy" width="142" height="142">
                                 <p>Bright Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Chemical Cleaning" loading="lazy" width="142" height="142">
                                 <p>Chemical Cleaning</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy">
+                                <img src="exomet/image/products/process/round-pipe-pickling.svg" alt="Passivating" loading="lazy" width="142" height="142">
                                 <p>Passivating</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy">
+                                <img src="exomet/image/products/process/water.svg" alt="DI Water Rinsing N2 Purging" loading="lazy" width="142" height="142">
                                 <p>DI Water & N2 Purging</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy">
+                                <img src="exomet/image/products/process/capillary-tube.svg" alt="Capillary Tube" loading="lazy" width="142" height="142">
                                 <p>Capillary Tube</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy" width="142" height="142">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy" width="142" height="142">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
@@ -1136,14 +1133,14 @@
                 </div>
                 <div id="drawingandformula">
                     <h2>Drawing & Formula</h2>
-                    <img class="drawing" src="exomet/image/products/roundpipetubedrawing.svg" alt="drawing of nickel alloy seamless pipe & tube" loading="lazy">
+                    <img class="drawing" src="exomet/image/products/roundpipetubedrawing.svg" alt="drawing of nickel alloy seamless pipe & tube" loading="lazy" width="620" height="241">
                     <p class="formula"><b>Formula</b>: m = (OD - THK) × THK (mm) × L (m) × ρ (g/cm³) × π ÷ 1000<br><span id="formula2">OD = Outside Diameter, THK = Wall Thickness, L = Length<br>ρ = Density, π = 3.1415926...</span></p>
                 </div>
             </section>
-            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+            <section id="technical-sheet-1" class="fold1">
                 <h2><span>Technical Sheet</span></h2>
                         <div class="table-container2">
-                            <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <table class="tolerence-table" border="4">
                                 <caption>Size Range</caption>
                                 <tr>
                                     <th>Size</th>
@@ -1433,7 +1430,7 @@
                             </table>
                         </div>
                         <div class="table-container2">
-                            <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <table class="tolerence-table" border="4">
                                 <caption>Tolerance</caption>
                                 <tr>
                                     <th colspan="6">Outside Diameter</th>
@@ -1803,7 +1800,7 @@
                             </table>
                         </div>
                         <div class="table-container2">
-                            <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <table class="tolerence-table" border="4">
                                 <caption>Delivery State</caption>
                                 <tr>
                                     <th>Delivery State Choice</th>
@@ -1831,7 +1828,7 @@
                             </table>
                         </div>
                         <div class="table-container2">
-                            <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <table class="tolerence-table" border="4">
                                 <caption>Inside Diameter Surface Finish Level</caption>
                                 <tr>
                                     <th>Inside Surface Level</th>
@@ -1876,7 +1873,7 @@
                             </table>
                         </div>
                         <div class="table-container2">
-                            <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                            <table class="tolerence-table" border="4">
                                 <caption>Particle Contribution Test</caption>
                                 <tr>
                                     <th rowspan="2">Inside Surface Level</th>
@@ -1917,19 +1914,19 @@
                         <h2>Package</h2>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Plastic Bag</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy">
+                                <img src="exomet/image/products/package8.svg" alt="carton box" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Carton Box</p>
                         </div>
                         <div class="package-3">
                             <div class="packageimg-3">
-                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Wooden Case</p>
                         </div>
@@ -1939,13 +1936,13 @@
                         <h2>Logistics</h2>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>       
@@ -1987,9 +1984,9 @@
 
         
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -2012,16 +2009,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -2030,8 +2027,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
-        <script src="exomet/products/products-all.js?v=ea9b7f81"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/products/products-all.js?v=9102bcb5"></script>
 </body>
 
-</HTML>
+</html>

@@ -1,13 +1,12 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
        
     	<meta charset="utf-8">
     	<title>Nickel Alloy Grades Comparison -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-grades-comparison.php">
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-grades-comparison">
     	<meta name="keywords" content="EXOMET ALLOYS, Grades Comparison">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
@@ -15,23 +14,22 @@
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Nickel Alloy Grades Comparison -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-grades-comparison.php">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-grades-comparison">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link rel="Bookmark" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/tools/nav.css"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=be837c9a"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=e02f7d3f"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "url": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "name": "Nickel Alloy Grades Comparison", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Grades Comparison", "item": "https://www.exometalloys.com/nickel-alloy-grades-comparison"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow-x: hidden;" itemscope itemtype="https://schema.org/ContactPage">
+    <body style="overflow-x: hidden;">
 
         
 
@@ -47,7 +45,7 @@
         <main>
             <div id="mat-select">
                 <div>
-                    <h2 style="color: #334155;">MONEL</h2>
+                    <div class="mat-title" style="color: #334155;">MONEL</div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Monel">400</div>
                     </div>
@@ -68,7 +66,7 @@
                     </div>
                 </div>
                 <div>
-                    <h2 style="color: #D97706;">INCONEL</h2>
+                    <div class="mat-title" style="color: #D97706;">INCONEL</div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Inconel">600</div>
                     </div>
@@ -134,7 +132,7 @@
                     </div>
                 </div>
                 <div>
-                    <h2 style="color: #1E293B;">INCOLOY</h2>
+                    <div class="mat-title" style="color: #1E293B;">INCOLOY</div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Incoloy">800</div>
                     </div>
@@ -207,7 +205,7 @@
                     </div>
                 </div>
                 <div>
-                    <h2 style="color: #475569;">HASTELLOY</h2>
+                    <div class="mat-title" style="color: #475569;">HASTELLOY</div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Hastelloy">B</div>
                     </div>
@@ -437,9 +435,9 @@
         </aside>
 
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" width="76" height="76">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -462,16 +460,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -480,8 +478,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
         <script src="exomet/tools/comparison.js?v=ff8eb153"></script>
 </body>
 
-</HTML>
+</html>

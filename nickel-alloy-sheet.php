@@ -1,39 +1,39 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hatselloy)</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-sheet.php">
+    	<title>Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-sheet">
     	<meta name="keywords" content="sheet, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective nickel alloy sheet.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hatselloy)">
+        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-sheet.php">
+        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective nickel alloy sheet.">
+        <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link rel="Bookmark" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=edd74522"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-sheet.css?v=224b2d4e"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Nickel Alloy Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets.php"}, {"@type": "ListItem", "position": 3, "name": "Sheet", "item": "https://www.exometalloys.com/nickel-alloy-sheet.php"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-sheet", "url": "https://www.exometalloys.com/nickel-alloy-sheet", "name": "Nickel Alloy Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-sheet#supply", "name": "Nickel Alloy Sheet Supply", "serviceType": "Manufacture and supply of Nickel Alloy Sheet", "url": "https://www.exometalloys.com/nickel-alloy-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Sheet", "item": "https://www.exometalloys.com/nickel-alloy-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/WebPage">
+    <body style="overflow: scroll; overflow-x: hidden;">
 
         
 
@@ -57,45 +57,45 @@
         </aside>
 
 
-        <main class="blur1" itemscope itemtype="https://schema.org/Product">
+        <main class="blur1">
 
 
 
             <section id="main-page">
                 <div id="main-text">
-                    <h1 itemprop="name"><span>Nickel Alloy from Mumbai, India</span>Sheet</h1>
+                    <h1><span>Nickel Alloy from Mumbai, India</span>Sheet</h1>
                     <div class="grade-point">
-                        <a href="monel.php" class="monel-point">MONEL</a>
-                        <a href="inconel.php" class="inconel-point">INCONEL</a>
-                        <a href="incoloy.php" class="incoloy-point">INCOLOY</a>
-                        <a href="hastelloy.php" class="hastelloy-point">HASTELLOY</a>
+                        <a href="/monel" class="monel-point">MONEL</a>
+                        <a href="/inconel" class="inconel-point">INCONEL</a>
+                        <a href="/incoloy" class="incoloy-point">INCOLOY</a>
+                        <a href="/hastelloy" class="hastelloy-point">HASTELLOY</a>
                     </div>
                     <div id="main-advantage">
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet">
+                            <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet" width="425" height="425">
                             <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1">
+                            <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1" width="425" height="425">
                             <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response">
+                            <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" width="425" height="425">
                             <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">Solution Treatment <br>/ Aging Treatment</p>
                         </div>
                         <div>
-                            <img class="main-advantage-logo" src="exomet/image/products/laser.svg" alt="Laser Cutting" loading="lazy">
+                            <img class="main-advantage-logo" src="exomet/image/products/laser.svg" alt="Laser Cutting" loading="lazy" width="425" height="425">
                             <p class="main-advantage-text">Laser / Water Jet <br>Cutting Available</p>
                         </div>
                     </div>
                 </div>
                 <div id="button-div">
                     <div id="contactbutton" class="click-event">
-                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheet by press the button" loading="lazy">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy nickel alloy sheet by press the button" loading="lazy" width="76" height="76">
                         <p>Request Technical Quote</p>
                         <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
                     </div>
@@ -112,27 +112,24 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto1" src="exomet/image/gallery/gallery-4.webp?v=2026" alt="Mumbai, India — Incoloy sheet supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto2" src="exomet/image/products/sheet/main-photo-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy sheet manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto3" src="exomet/image/products/sheet/main-photo-3.webp?v=2026" alt="Monel sand blasted sheet stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto4" src="exomet/image/products/sheet/main-photo-4.webp?v=2026" alt="Inconel sheet from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto5" src="exomet/image/products/sheet/main-photo-5.webp?v=2026" alt="Get factory price for sale from Incoloy sheet manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy sheet supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/sheet/main-photo-2.webp?v=2026" srcset="exomet/image/products/sheet/main-photo-2-500.webp?v=2026 500w, exomet/image/products/sheet/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy sheet manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/sheet/main-photo-3.webp?v=2026" srcset="exomet/image/products/sheet/main-photo-3-500.webp?v=2026 500w, exomet/image/products/sheet/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted sheet stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/sheet/main-photo-4.webp?v=2026" srcset="exomet/image/products/sheet/main-photo-4-500.webp?v=2026 500w, exomet/image/products/sheet/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel sheet from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/sheet/main-photo-5.webp?v=2026" srcset="exomet/image/products/sheet/main-photo-5-500.webp?v=2026 500w, exomet/image/products/sheet/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy sheet manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
-                    <img itemprop="image" itemprop="primaryImageOfPage" class="main-photo" id="mainphoto11" src="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy sheet supplier" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto22" src="exomet/image/products/sheet/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy sheet manufacturer" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto33" src="exomet/image/products/sheet/main-photo-small-3.webp?v=2026" alt="Monel sand blasted sheet stock in Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto44" src="exomet/image/products/sheet/main-photo-small-4.webp?v=2026" alt="Inconel sheet from big mill Mumbai, India" loading="lazy">
-                    <img itemprop="image" class="main-photo" id="mainphoto55" src="exomet/image/products/sheet/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy sheet manufacturer EXOMET ALLOYS" loading="lazy">
+                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy sheet supplier" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto22" src="exomet/image/products/sheet/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy sheet manufacturer" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto33" src="exomet/image/products/sheet/main-photo-small-3.webp?v=2026" alt="Monel sand blasted sheet stock in Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto44" src="exomet/image/products/sheet/main-photo-small-4.webp?v=2026" alt="Inconel sheet from big mill Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto55" src="exomet/image/products/sheet/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Incoloy sheet manufacturer EXOMET ALLOYS" loading="lazy" width="500" height="331">
                 </div>
                 <div id="mouse"></div>
-                <ol id="breadol" itemprop="breadcrumb">
-                    <li>
-                        <a href="/" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
-                    </li>
-                    <li>
-                        <a href="nickel-alloy-sheets.php" itemprop="brand" itemprop="manufacturer"><b>Nickel Alloy Sheets</b></a>
-                    </li>
+                <ol id="breadol" aria-label="Breadcrumb">
+                    <li><a href="/"><b>Home</b></a></li>
+                    <li><a href="/nickel-alloy"><b>Products</b></a></li>
+                    <li><a href="/nickel-alloy-sheets"><b>Sheets</b></a></li>
                     <li>Sheet</li>
                 </ol>
             </section>
@@ -141,29 +138,29 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p itemprop="description">As a leading nickel alloy materials supplier in Mumbai, India, <span itemprop="brand" itemprop="manufacturer">EXOMET ALLOYS</span> manufactures and produces cost-effective <strong>nickel alloy sheet</strong>. As a very common nickel alloy product, nickel alloy sheet is formed by flattening and shearing cold-rolled <a class="link" target="_blank" href="nickel-alloy-coil.php">nickel alloy coil</a>. The thickness of the nickel alloy cold-rolled sheet is generally less than 5mm. Unlike <a class="link" target="_blank" href="nickel-alloy-plate.php">nickel alloy plate</a>, nickel alloy sheets have a brighter finish. The nickel alloy sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>
-                    <p itemprop="description">EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy sheet ranges from 0.5mm to 5mm. Customized size is also available.</p>
-                    <p itemprop="description">Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
+                    <p>As a leading nickel alloy materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective <strong>nickel alloy sheet</strong>. As a very common nickel alloy product, nickel alloy sheet is formed by flattening and shearing cold-rolled <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coil</a>. The thickness of the nickel alloy cold-rolled sheet is generally less than 5mm. Unlike <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>, nickel alloy sheets have a brighter finish. The nickel alloy sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>
+                    <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy sheet ranges from 0.5mm to 5mm. Customized size is also available.</p>
+                    <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
-                <!-- <div id="description-catalogue-3" itemscope itemtype="https://schema.org/Book">
+                <!-- <div id="description-catalogue-3">
                     <h2>Catalogue</h2>
-                    <a target="_blank" href="exomet/catalog/Alloy-Sheets-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Sheets%26Coils.jpg?v=2026" alt="catalogue of nickel alloy sheets & coils & strips" itemprop="image" loading="lazy"></a>
-                    <a target="_blank" href="exomet/catalog/Alloy-Sheets-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea" itemprop="url">Download Nickel Alloy Sheets Catalog</a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Sheets-Catalog-EXOMET-ALLOYS.pdf"><img id="catalogueimg" src="exomet/image/products/catalog/Sheets%26Coils.jpg?v=2026" alt="catalogue of nickel alloy sheets & coils & strips" loading="lazy" width="674" height="500"></a>
+                    <a target="_blank" href="exomet/catalog/Alloy-Sheets-Catalog-EXOMET-ALLOYS.pdf" id="cataloguea">Download Nickel Alloy Sheets Catalog</a>
                 </div> -->
             </section>
             <section id="specifications-features-1">
                 <div id="specifications-features-2"></div>
                 <div id="specifications-features-3">
                     <div id="specifications">
-                        <h2 itemprop="additionalProperty">Specifications</h2>
+                        <h2>Specifications</h2>
                         <ul>
-                            <li>• Dimensions:<br>Thickness: ≤ 5mm<br>(For thickness > 5mm, please refer to <a class="link" target="_blank" href="nickel-alloy-plate.php">nickel alloy plate</a>)<br>Width: 500mm - 1000mm<br>Length: 700mm - 6000mm<br>*Customized size needs to be confirmed with us</li>
+                            <li>• Dimensions:<br>Thickness: ≤ 5mm<br>(For thickness > 5mm, please refer to <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>)<br>Width: 500mm - 1000mm<br>Length: 700mm - 6000mm<br>*Customized size needs to be confirmed with us</li>
                             <li>• Delivery State: Cold Rolled</li>
                             <li>• Finish: 2B, No.1, No.2, No.4, BA, 6K, Mirror Finished, 8K, Hair Line with PVC</li>
                             <li>• Brand: <a class="link" target="_blank" href="/">EXOMET ALLOYS</a>, <a class="link" target="_blank" href="https://www.specialmetals.com/">Special Metals(SMC)</a>, <a class="link" target="_blank" href="https://www.haynesintl.com/">HAYNES International</a>, <a class="link" target="_blank" href="https://www.vdm-metals.com/en/">VDM Metals</a>, <a class="link" target="_blank" href="https://www.atimetals.com/">ATI</a>, etc.</li>
                         </ul>
                     </div>
-                    <div id="standards" itemprop="additionalProperty">
+                    <div id="standards">
                         <h2>Standards</h2>
                         <ul>
                             <li>ASTM A240</li>
@@ -179,13 +176,13 @@
                             <li>ASTM B906</li>
                         </ul>
                     </div>
-                    <div id="features" itemprop="additionalProperty">
+                    <div id="features">
                         <h2>Features</h2>
                         <ul>
                             <li>Excellent oxidation resistance, corrosion resistance, cold and thermal fatigue resistance, excellent heat and cold process (cupling, bending) performance and welding performance. It can be used in acid, alkali, and salt corrosive atmospheres, and can meet the requirements of -253℃～ 1300℃ high temperature, abrasion and other harsh environments.</li>
                         </ul>
                     </div>
-                    <div id="applications" itemprop="additionalProperty">
+                    <div id="applications">
                         <h2>Applications</h2>
                         <ul>
                             <li>Combustion chambers of aerospace engines, flame tubes in afterburners, mounting edges, gas ducts, partitions, afterburner cylinders and other parts, as well as high temperature anti-oxidation and load-bearing components such as bellows for various purposes, the plate springs used in special environments, gas ducts, seals and other structural parts with higher requirements. It has also been successfully applied in energy, petroleum, chemical, exploration, nuclear industry, metallurgy, machinery, electric power and glass building materials.</li>
@@ -202,11 +199,11 @@
                 <div id="alloypage-out">
                     <div id="alloypage">
                         <div class="gradeframe1" id="gradeframe1">
-                            <a class="grade-class monel-class" href="monel.php" target="_blank">
+                            <a class="grade-class monel-class" href="/monel" target="_blank">
                                 <h3>MONEL</h3>
                             </a>
-                            <a class="gradebar" href="monel-400-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">400</p>
+                            <a class="gradebar" href="/monel-400-sheet" target="_blank">
+                                <p class="gradename">400</p>
                                 <div class="chemical monel-chemical" id="G400">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -217,8 +214,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="monel-K-500-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">K-500</p>
+                            <a class="gradebar" href="/monel-k-500-sheet" target="_blank">
+                                <p class="gradename">K-500</p>
                                 <div class="chemical monel-chemical" id="GK-500">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -231,11 +228,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                            <a class="grade-class inconel-class" href="/inconel" target="_blank">
                                 <h3>INCONEL</h3>
                             </a>
-                            <a class="gradebar" href="inconel-600-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">600</p>
+                            <a class="gradebar" href="/inconel-600-sheet" target="_blank">
+                                <p class="gradename">600</p>
                                 <div class="chemical inconel-chemical" id="G600">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -247,8 +244,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-601-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">601</p>
+                            <a class="gradebar" href="/inconel-601-sheet" target="_blank">
+                                <p class="gradename">601</p>
                                 <div class="chemical inconel-chemical" id="G601">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -261,8 +258,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-625-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">625</p>
+                            <a class="gradebar" href="/inconel-625-sheet" target="_blank">
+                                <p class="gradename">625</p>
                                 <div class="chemical inconel-chemical" id="G625">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -280,8 +277,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-718-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">718</p>
+                            <a class="gradebar" href="/inconel-718-sheet" target="_blank">
+                                <p class="gradename">718</p>
                                 <div class="chemical inconel-chemical" id="G718">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -301,11 +298,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                            <a class="grade-class incoloy-class" href="/incoloy" target="_blank">
                                 <h3>INCOLOY</h3>
                             </a>
-                            <a class="gradebar" href="incoloy-800-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">800</p>
+                            <a class="gradebar" href="/incoloy-800-sheet" target="_blank">
+                                <p class="gradename">800</p>
                                 <div class="chemical incoloy-chemical" id="G800">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -319,8 +316,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-800H-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">800H</p>
+                            <a class="gradebar" href="/incoloy-800h-sheet" target="_blank">
+                                <p class="gradename">800H</p>
                                 <div class="chemical incoloy-chemical" id="G800H">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -334,8 +331,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-800HT-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">800HT</p>
+                            <a class="gradebar" href="/incoloy-800ht-sheet" target="_blank">
+                                <p class="gradename">800HT</p>
                                 <div class="chemical incoloy-chemical" id="G800HT">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -349,8 +346,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-825-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">825</p>
+                            <a class="gradebar" href="/incoloy-825-sheet" target="_blank">
+                                <p class="gradename">825</p>
                                 <div class="chemical incoloy-chemical" id="G825">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -365,8 +362,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-926-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">926</p>
+                            <a class="gradebar" href="/incoloy-926-sheet" target="_blank">
+                                <p class="gradename">926</p>
                                 <div class="chemical incoloy-chemical" id="G926">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -381,8 +378,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-A-286-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">A-286</p>
+                            <a class="gradebar" href="/incoloy-a-286-sheet" target="_blank">
+                                <p class="gradename">A-286</p>
                                 <div class="chemical incoloy-chemical" id="GA-286">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -399,11 +396,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                            <a class="grade-class hastelloy-class" href="/hastelloy" target="_blank">
                                 <h3>HASTELLOY</h3>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-3-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-3</p>
+                            <a class="gradebar" href="/hastelloy-b-3-sheet" target="_blank">
+                                <p class="gradename">B-3</p>
                                 <div class="chemical hastelloy-chemical" id="GB-3">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -425,8 +422,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-276-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-276</p>
+                            <a class="gradebar" href="/hastelloy-c-276-sheet" target="_blank">
+                                <p class="gradename">C-276</p>
                                 <div class="chemical hastelloy-chemical" id="GC-276">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -442,8 +439,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-30-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-30</p>
+                            <a class="gradebar" href="/hastelloy-g-30-sheet" target="_blank">
+                                <p class="gradename">G-30</p>
                                 <div class="chemical hastelloy-chemical" id="GG-30">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -461,8 +458,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-X-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">X</p>
+                            <a class="gradebar" href="/hastelloy-x-sheet" target="_blank">
+                                <p class="gradename">X</p>
                                 <div class="chemical hastelloy-chemical" id="GX">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -483,11 +480,11 @@
                             </a>
                         </div>
                         <div class="gradeframe1" id="gradeframe11">
-                            <a class="grade-class inconel-class" href="inconel.php" target="_blank">
+                            <a class="grade-class inconel-class" href="/inconel" target="_blank">
                                 <h3>INCONEL</h3>
                             </a>
-                            <a class="gradebar" href="inconel-602CA-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">602CA</p>
+                            <a class="gradebar" href="/inconel-602ca-sheet" target="_blank">
+                                <p class="gradename">602CA</p>
                                 <div class="chemical inconel-chemical" id="G602CA">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -504,8 +501,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-603XL-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">603XL</p>
+                            <a class="gradebar" href="/inconel-603xl-sheet" target="_blank">
+                                <p class="gradename">603XL</p>
                                 <div class="chemical inconel-chemical" id="G603XL">
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
                                     <div class="C"><p class="chemeicalp">C</p></div>
@@ -518,8 +515,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-617-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">617</p>
+                            <a class="gradebar" href="/inconel-617-sheet" target="_blank">
+                                <p class="gradename">617</p>
                                 <div class="chemical inconel-chemical" id="G617">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -536,8 +533,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-625LCF-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">625LCF</p>
+                            <a class="gradebar" href="/inconel-625lcf-sheet" target="_blank">
+                                <p class="gradename">625LCF</p>
                                 <div class="chemical inconel-chemical" id="G625LCF">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -556,8 +553,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-686-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">686</p>
+                            <a class="gradebar" href="/inconel-686-sheet" target="_blank">
+                                <p class="gradename">686</p>
                                 <div class="chemical inconel-chemical" id="G686">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -572,8 +569,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-690-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">690</p>
+                            <a class="gradebar" href="/inconel-690-sheet" target="_blank">
+                                <p class="gradename">690</p>
                                 <div class="chemical inconel-chemical" id="G690">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -585,8 +582,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-693-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">693</p>
+                            <a class="gradebar" href="/inconel-693-sheet" target="_blank">
+                                <p class="gradename">693</p>
                                 <div class="chemical inconel-chemical" id="G693">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -601,8 +598,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-706-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">706</p>
+                            <a class="gradebar" href="/inconel-706-sheet" target="_blank">
+                                <p class="gradename">706</p>
                                 <div class="chemical inconel-chemical" id="G706">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -621,8 +618,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-718SPF-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">718SPF</p>
+                            <a class="gradebar" href="/inconel-718spf-sheet" target="_blank">
+                                <p class="gradename">718SPF</p>
                                 <div class="chemical inconel-chemical" id="G718SPF">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -643,8 +640,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-X-750-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">X-750</p>
+                            <a class="gradebar" href="/inconel-x-750-sheet" target="_blank">
+                                <p class="gradename">X-750</p>
                                 <div class="chemical inconel-chemical" id="GX-750">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -661,8 +658,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-MA754-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">MA754</p>
+                            <a class="gradebar" href="/inconel-ma754-sheet" target="_blank">
+                                <p class="gradename">MA754</p>
                                 <div class="chemical inconel-chemical" id="GMA754">
                                     <div class="C"></div>
                                     <div class="Al"><p class="chemeicalp">Al</p></div>
@@ -673,8 +670,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="inconel-MA758-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">MA758</p>
+                            <a class="gradebar" href="/inconel-ma758-sheet" target="_blank">
+                                <p class="gradename">MA758</p>
                                 <div class="chemical inconel-chemical" id="GMA758">
                                     <div class="C"></div>
                                     <div class="Al"><p class="chemeicalp">Al</p></div>
@@ -685,11 +682,11 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                            <a class="grade-class incoloy-class" href="/incoloy" target="_blank">
                                 <h3>INCOLOY</h3>
                             </a>
-                            <a class="gradebar" href="incoloy-803-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">803</p>
+                            <a class="gradebar" href="/incoloy-803-sheet" target="_blank">
+                                <p class="gradename">803</p>
                                 <div class="chemical incoloy-chemical" id="G803">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -704,8 +701,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-864-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">864</p>
+                            <a class="gradebar" href="/incoloy-864-sheet" target="_blank">
+                                <p class="gradename">864</p>
                                 <div class="chemical incoloy-chemical" id="G864">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -720,8 +717,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-890-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">890</p>
+                            <a class="gradebar" href="/incoloy-890-sheet" target="_blank">
+                                <p class="gradename">890</p>
                                 <div class="chemical incoloy-chemical" id="G890">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -739,8 +736,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-903-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">903</p>
+                            <a class="gradebar" href="/incoloy-903-sheet" target="_blank">
+                                <p class="gradename">903</p>
                                 <div class="chemical incoloy-chemical" id="G903">
                                     <div class="Al"><p class="chemeicalp">Al</p></div>
                                     <div class="Ti"><p class="chemeicalp">Ti</p></div>
@@ -750,8 +747,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-908-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">908</p>
+                            <a class="gradebar" href="/incoloy-908-sheet" target="_blank">
+                                <p class="gradename">908</p>
                                 <div class="chemical incoloy-chemical" id="G908">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -769,8 +766,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-909-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">909</p>
+                            <a class="gradebar" href="/incoloy-909-sheet" target="_blank">
+                                <p class="gradename">909</p>
                                 <div class="chemical incoloy-chemical" id="G909">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -789,8 +786,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-MA956-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">MA956</p>
+                            <a class="gradebar" href="/incoloy-ma956-sheet" target="_blank">
+                                <p class="gradename">MA956</p>
                                 <div class="chemical incoloy-chemical" id="GMA956">
                                     <div class="C"><p class="chemeicalp">C</p></div>
                                     <div class="Mn"></div>
@@ -805,8 +802,8 @@
                                     <div class="Ni"></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-020-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">020</p>
+                            <a class="gradebar" href="/incoloy-020-sheet" target="_blank">
+                                <p class="gradename">020</p>
                                 <div class="chemical incoloy-chemical" id="G020">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -824,11 +821,11 @@
                             </a>
                         </div>
                         <div class="gradeframe1" id="gradeframe22">
-                            <a class="grade-class incoloy-class" href="incoloy.php" target="_blank">
+                            <a class="grade-class incoloy-class" href="/incoloy" target="_blank">
                                 <h3>INCOLOY</h3>
                             </a>
-                            <a class="gradebar" href="incoloy-028-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">028</p>
+                            <a class="gradebar" href="/incoloy-028-sheet" target="_blank">
+                                <p class="gradename">028</p>
                                 <div class="chemical incoloy-chemical" id="G028">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -842,8 +839,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-DS-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">DS</p>
+                            <a class="gradebar" href="/incoloy-ds-sheet" target="_blank">
+                                <p class="gradename">DS</p>
                                 <div class="chemical incoloy-chemical" id="GDS">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -857,8 +854,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-330-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">330</p>
+                            <a class="gradebar" href="/incoloy-330-sheet" target="_blank">
+                                <p class="gradename">330</p>
                                 <div class="chemical incoloy-chemical" id="G330">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -871,8 +868,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-25-6HN-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">25-6HN</p>
+                            <a class="gradebar" href="/incoloy-25-6hn-sheet" target="_blank">
+                                <p class="gradename">25-6HN</p>
                                 <div class="chemical incoloy-chemical" id="G25-6HN">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -887,8 +884,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="incoloy-27-7MO-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">27-7MO</p>
+                            <a class="gradebar" href="/incoloy-27-7mo-sheet" target="_blank">
+                                <p class="gradename">27-7MO</p>
                                 <div class="chemical incoloy-chemical" id="G27-7MO">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -904,11 +901,11 @@
                                 </div>
                             </a>
                             <div class="gradebar"></div>
-                            <a class="grade-class hastelloy-class" href="hastelloy.php" target="_blank">
+                            <a class="grade-class hastelloy-class" href="/hastelloy" target="_blank">
                                 <h3>HASTELLOY</h3>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">B</p>
+                            <a class="gradebar" href="/hastelloy-b-sheet" target="_blank">
+                                <p class="gradename">B</p>
                                 <div class="chemical hastelloy-chemical" id="GB">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -923,8 +920,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-B-2-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">B-2</p>
+                            <a class="gradebar" href="/hastelloy-b-2-sheet" target="_blank">
+                                <p class="gradename">B-2</p>
                                 <div class="chemical hastelloy-chemical" id="GB-2">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -938,8 +935,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C</p>
+                            <a class="gradebar" href="/hastelloy-c-sheet" target="_blank">
+                                <p class="gradename">C</p>
                                 <div class="chemical hastelloy-chemical" id="GC">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -955,8 +952,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-4-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-4</p>
+                            <a class="gradebar" href="/hastelloy-c-4-sheet" target="_blank">
+                                <p class="gradename">C-4</p>
                                 <div class="chemical hastelloy-chemical" id="GC-4">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -971,8 +968,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-22-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-22</p>
+                            <a class="gradebar" href="/hastelloy-c-22-sheet" target="_blank">
+                                <p class="gradename">C-22</p>
                                 <div class="chemical hastelloy-chemical" id="GC-22">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -988,8 +985,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-22HS-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-22HS</p>
+                            <a class="gradebar" href="/hastelloy-c-22hs-sheet" target="_blank">
+                                <p class="gradename">C-22HS</p>
                                 <div class="chemical hastelloy-chemical" id="GC-22HS">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -1008,8 +1005,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-C-2000-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">C-2000</p>
+                            <a class="gradebar" href="/hastelloy-c-2000-sheet" target="_blank">
+                                <p class="gradename">C-2000</p>
                                 <div class="chemical hastelloy-chemical" id="GC-2000">
                                     <div class="S"></div>
                                     <div class="Si"></div>
@@ -1025,8 +1022,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-3-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-3</p>
+                            <a class="gradebar" href="/hastelloy-g-3-sheet" target="_blank">
+                                <p class="gradename">G-3</p>
                                 <div class="chemical hastelloy-chemical" id="GG-3">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -1044,8 +1041,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-G-35-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">G-35</p>
+                            <a class="gradebar" href="/hastelloy-g-35-sheet" target="_blank">
+                                <p class="gradename">G-35</p>
                                 <div class="chemical hastelloy-chemical" id="GG-35">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -1063,8 +1060,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-N-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">N</p>
+                            <a class="gradebar" href="/hastelloy-n-sheet" target="_blank">
+                                <p class="gradename">N</p>
                                 <div class="chemical hastelloy-chemical" id="GN">
                                     <div class="S"></div>
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
@@ -1084,8 +1081,8 @@
                                     <div class="Ni"><p class="chemeicalp">Ni</p></div>
                                 </div>
                             </a>
-                            <a class="gradebar" href="hastelloy-S-nickel-alloy-sheet.php" target="_blank">
-                                <p class="gradename" itemprop="model">S</p>
+                            <a class="gradebar" href="/hastelloy-s-sheet" target="_blank">
+                                <p class="gradename">S</p>
                                 <div class="chemical hastelloy-chemical" id="GS">
                                     <div class="Si"><p class="chemeicalp">Si</p></div>
                                     <div class="C"></div>
@@ -1115,93 +1112,93 @@
                     <div class="process-choose">
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making" loading="lazy">
+                                <img src="exomet/image/products/process/steel-making.svg" alt="Steel Making" loading="lazy" width="142" height="142">
                                 <p>Steel Making</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/coil-ingot-casting.svg" alt="Ingot Casting" loading="lazy">
+                                <img src="exomet/image/products/process/coil-ingot-casting.svg" alt="Ingot Casting" loading="lazy" width="142" height="142">
                                 <p>Ingot Casting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/continuous-casting.svg" alt="Continuous Casting" loading="lazy">
+                                <img src="exomet/image/products/process/continuous-casting.svg" alt="Continuous Casting" loading="lazy" width="142" height="142">
                                 <p>Continuous Casting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/roughing-rolling.svg" alt="Roughing Rolling" loading="lazy">
+                                <img src="exomet/image/products/process/roughing-rolling.svg" alt="Roughing Rolling" loading="lazy" width="142" height="142">
                                 <p>Roughing Rolling</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/steckel-mill.svg" alt="Steckel Mill" loading="lazy">
+                                <img src="exomet/image/products/process/steckel-mill.svg" alt="Steckel Mill" loading="lazy" width="142" height="142">
                                 <p>Steckel Mill</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
                             <div>
-                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/heating.svg" alt="Annealing" loading="lazy" width="142" height="142">
                                 <p>Annealing</p>
                             </div>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/coil-pickling.svg" alt="Pickling" loading="lazy">
+                                <img src="exomet/image/products/process/coil-pickling.svg" alt="Pickling" loading="lazy" width="142" height="142">
                                 <p>Pickling</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/coil-cold-rolling.svg" alt="Cold Rolling" loading="lazy">
+                                <img src="exomet/image/products/process/coil-cold-rolling.svg" alt="Cold Rolling" loading="lazy" width="142" height="142">
                                 <p>Cold Rolling</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy">
+                                <img src="exomet/image/products/process/bright-annealing.svg" alt="Bright Annealing" loading="lazy" width="142" height="142">
                                 <p>Bright Annealing</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/skin-pass-mill.svg" alt="Skin-Pass-Mill" loading="lazy">
+                                <img src="exomet/image/products/process/skin-pass-mill.svg" alt="Skin-Pass-Mill" loading="lazy" width="142" height="142">
                                 <p>Skin-Pass-Mill</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/coil.svg" alt="Coil" loading="lazy">
+                                <img src="exomet/image/products/process/coil.svg" alt="Coil" loading="lazy" width="142" height="142">
                                 <p>Coil</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/cut.svg" alt="Cutting" loading="lazy">
+                                <img src="exomet/image/products/process/cut.svg" alt="Cutting" loading="lazy" width="142" height="142">
                                 <p>Cutting</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/sheet.svg" alt="Sheet" loading="lazy">
+                                <img src="exomet/image/products/process/sheet.svg" alt="Sheet" loading="lazy" width="142" height="142">
                                 <p>Sheet</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy">
+                                <img src="exomet/image/products/process/inspection.svg" alt="Inspection" loading="lazy" width="142" height="142">
                                 <p>Inspection</p>
                             </div>
                         </div>
                         <div class="process-pointer-2"></div>
                         <div class="process-bar">
                             <div>
-                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy">
+                                <img src="exomet/image/products/process/analytic.svg" alt="Analytic" loading="lazy" width="142" height="142">
                                 <p>Analytic</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy">
+                                <img src="exomet/image/products/process/marking.svg" alt="Marking" loading="lazy" width="142" height="142">
                                 <p>Marking</p>
                             </div>
                             <div class="process-pointer"></div>
                             <div>
-                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy">
+                                <img src="exomet/image/products/process/shipping.svg" alt="Packing & Shipping" loading="lazy" width="142" height="142">
                                 <p>Packing & Shipping</p>
                             </div>
                         </div>
@@ -1209,14 +1206,14 @@
                 </div>
                 <div id="drawingandformula">
                     <h2>Drawing & Formula</h2>
-                    <img class="drawing" src="exomet/image/products/sheetdrawing.svg" alt="drawing of nickel alloy sheet" loading="lazy">
+                    <img class="drawing" src="exomet/image/products/sheetdrawing.svg" alt="drawing of nickel alloy sheet" loading="lazy" width="620" height="241">
                     <p class="formula"><b>Formula</b>: m = A (m) × THK (mm) × L (m) × ρ (g/cm³)<br><span class="formula2">A = Width, THK = Thickness, L = Length, ρ = Density</span></p>
                 </div>
             </section>
-            <section id="technical-sheet-1" class="fold1" itemprop="additionalProperty">
+            <section id="technical-sheet-1" class="fold1">
                 <h2><span>Technical Sheet</span></h2>
                     <div class="table-container2">
-                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <table class="tolerence-table" border="4">
                             <caption>Tolerance in Thickness</caption>
                             <tr>
                                 <th colspan="5">ASTM B463, B536, B599, B625, B688, B709 and B718</th>
@@ -1477,7 +1474,7 @@
                         </table>
                     </div>
                     <div class="table-container2">
-                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <table class="tolerence-table" border="4">
                             <caption>Tolerance in Width</caption>
                             <tr>
                                 <th colspan="4">ASTM B463, B536, B599, B625, B688, B709 and B718</th>
@@ -1534,7 +1531,7 @@
                         </table>
                     </div>
                     <div class="table-container2">
-                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <table class="tolerence-table" border="4">
                             <caption>Tolerance in Length</caption>
                             <tr>
                                 <th colspan="2">ASTM B463, B536, B599, B625, B688, B709 and B718</th>
@@ -1554,10 +1551,10 @@
                         </table>
                     </div>
                     <div class="table-container2">
-                        <table class="tolerence-table" border="4" itemscope itemtype="https://schema.org/Table">
+                        <table class="tolerence-table" border="4">
                         <caption>Delivery State</caption>
                             <tr>
-                                <th itemprop="name">Delivery State Choice</th>
+                                <th>Delivery State Choice</th>
                                 <th>Surface Condition</th>
                             </tr>
                             <tr>
@@ -1599,13 +1596,13 @@
                         <h2>Package</h2>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package3.svg" alt="brown paper" loading="lazy">
+                                <img src="exomet/image/products/package3.svg" alt="brown paper" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Brown Paper</p>
                         </div>
                         <div class="package">
                             <div class="packageimg">
-                                <img src="exomet/image/products/package4.svg" alt="wooden pallet" loading="lazy">
+                                <img src="exomet/image/products/package4.svg" alt="wooden pallet" loading="lazy" width="35" height="31">
                             </div>
                             <p class="packagep">Wooden Pallet</p>
                         </div>
@@ -1615,13 +1612,13 @@
                         <h2>Logistics</h2>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy">
+                                <img id="logisticsimg1" src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Sea</p>
                         </div>
                         <div class="logistics">
                             <div class="logisticsimg">
-                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy">
+                                <img id="logisticsimg2" src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy" width="85" height="57">
                             </div>
                             <p class="logisticsp">By Air</p>
                         </div>       
@@ -1663,9 +1660,9 @@
 
         
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -1688,16 +1685,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -1706,8 +1703,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f09c9c2e"></script>
-        <script src="exomet/products/products-all.js?v=ea9b7f81"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/products/products-all.js?v=9102bcb5"></script>
 </body>
 
-</HTML>
+</html>

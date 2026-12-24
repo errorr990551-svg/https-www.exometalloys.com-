@@ -1,8 +1,7 @@
 <?php declare(strict_types=1); ?>
-<!DOCTYPE HTML>
-<HTML lang="en">
+<!DOCTYPE html>
+<html lang="en">
     
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
 <head>
   
     	<meta charset="utf-8">
@@ -15,23 +14,21 @@
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="PRIVACY POLICY -- EXOMET ALLOYS">
         <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/privacy-policy.php">
+        <meta property="og:url" content="https://www.exometalloys.com/privacy-policy">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Thank you for visiting the EXOMET ALLOYS website. In order to avoid sensitive privacy issues on the internet, the Corporation issues its privacy policy.">
         <link rel="shortcut icon" href="https://www.exometalloys.com/exomet/favicon.ico"/>
-        <link rel="Bookmark" href="https://www.exometalloys.com/exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/nav.css?v=3337212b"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/dp.css"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=26dcc36c"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "EXOMET ALLOYS", "item": "https://www.exometalloys.com/index.php"}, {"@type": "ListItem", "position": 2, "name": "PRIVACY POLICY", "item": "https://www.exometalloys.com/privacy-policy.php"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/privacy-policy", "url": "https://www.exometalloys.com/privacy-policy", "name": "Privacy Policy", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/privacy-policy#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/privacy-policy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://www.exometalloys.com/privacy-policy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
 
 
 
-    <body style="overflow: scroll; overflow-x: hidden;" itemscope itemtype="https://schema.org/ContactPage">
+    <body style="overflow: scroll; overflow-x: hidden;">
 
 
     	<?php include __DIR__ . '/header.php'; ?>        
@@ -50,10 +47,8 @@
         <main>
             <section id="ab-head">
                 <h1><span>PRIVACY POLICY</span></h1>
-                <ol id="breadol" itemprop="breadcrumb">
-                    <li>
-                        <a href="index.php" itemprop="brand" itemprop="manufacturer"><b>EXOMET ALLOYS</b></a>
-                    </li>
+                <ol id="breadol" aria-label="Breadcrumb">
+                    <li><a href="/"><b>Home</b></a></li>
                     <li>PRIVACY POLICY</li>
                 </ol>
             </section>
@@ -70,9 +65,9 @@
         </main>
 
 
-        <aside id="float-form" itemscope itemtype="https://schema.org/WPSideBar">
+        <aside id="float-form">
     <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="https://www.exometalloys.com/exomet/image/emaillogo.png" alt="press and contact us">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us">
     </div>
     <div id="floatcontact" class="floatcontact1">
         <div id="floatcross"></div>
@@ -95,16 +90,16 @@
             </div>
         </form>
         <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" itemprop="name"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" itemprop="name"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" itemprop="image" src="https://www.exometalloys.com/exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" itemprop="name" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
+            <li id="email"><img class="contactslogo" src="https://www.exometalloys.com/exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="https://www.exometalloys.com/exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="https://www.exometalloys.com/exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy"><div class="contact-div">Tel: 022 66394468</div></li>
         </ul>
     </div>
 </aside>
 
 
 <aside id="input-copy">
-    <input type="text" value="info@exometalloys.com">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
 </aside>
 
 
@@ -121,8 +116,8 @@
 
 
 
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/dp.js"></script>
-        <script src="exomet/nav.js?v=f09c9c2e"></script>
+        <?php include __DIR__ . '/footer.php'; ?>
+        <script src="exomet/nav.js?v=f9fa5563"></script>
 </body>
 
-</HTML>
+</html>

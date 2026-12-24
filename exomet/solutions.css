@@ -45,7 +45,6 @@
 	    padding: 0;
 	    margin: 0;
 	    z-index: 1;
-		animation: up 1s backwards;
 		animation-delay: .1s;
 	}
 	#breadol li{
@@ -90,7 +89,6 @@
 	}
 	#title-div > h1{
 		margin-bottom: 2.5vw;
-		animation: up 1s backwards;
 		position: relative;
 		left: -0.5vw;
 	}
@@ -111,7 +109,6 @@
 		font-size: 1.3vw;
 		text-align: justify;
 		line-height: 1.8vw;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 	#des-div::before{
@@ -139,7 +136,6 @@
 		width: 100vw;
 		position: relative;
 		padding-bottom: 5vw;
-		animation: up 1s backwards;
 		animation-delay: .3s;
 	}
 	#solutions-choose > a:hover .solutions-logo{
@@ -330,7 +326,6 @@
 	    margin: 5vw 0;
 	    z-index: 1;
 	    padding: 0;
-		animation: up 1s backwards;
 		animation-delay: .1s;
 	}
 	#breadol li{
@@ -378,7 +373,6 @@
 		font-size: 16vw;
 		line-height: 18vw;
 		margin-bottom: 2vw;
-		animation: up 1s backwards;
 		position: relative;
 		text-align: center;
 	}
@@ -401,7 +395,6 @@
 		font-size: 4.5vw;
 		text-align: justify;
 		line-height: 6vw;
-		animation: up 1s backwards;
 		animation-delay: .2s;
 	}
 
@@ -409,7 +402,6 @@
 		width: 100vw;
 		position: relative;
 		padding-bottom: 0vw;
-		animation: up 1s backwards;
 		animation-delay: .3s;
 	}
 	.solutions-photo{

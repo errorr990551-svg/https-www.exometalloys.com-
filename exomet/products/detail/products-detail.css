@@ -55,7 +55,6 @@
 		transform: translate(0, 0);
 		opacity: 1;
 		overflow: hidden;
-		animation: maintext 1s backwards;
 		animation-delay: 0s;
 		margin: 0 37.5vw;
 	}
@@ -113,7 +112,6 @@
 		z-index: 5;
 	}
 	#main-text > h1{
-		animation: maintext 1s backwards;
 		animation-delay: 0s;
 		line-height: 3.2vw;
 	}
@@ -132,7 +130,6 @@
 		font-size: 1.3vw;
 		text-align: center;
 		margin: 5vh 0 0 0;
-		animation: maintext 1s backwards;
 		transform: translate(10vw, 0);
 		animation-delay: 0.1s;
 	}
@@ -149,27 +146,21 @@
 		margin: .5vw 0;
 	}
 	#main-advantage > div:nth-child(1){
-		animation: maintext 1s backwards;
 		animation-delay: 0.2s;
 	}
 	#main-advantage > div:nth-child(2){
-		animation: maintext 1s backwards;
 		animation-delay: 0.3s;
 	}
 	#main-advantage > div:nth-child(3){
-		animation: maintext 1s backwards;
 		animation-delay: 0.4s;
 	}
 	#main-advantage > div:nth-child(4){
-		animation: maintext 1s backwards;
 		animation-delay: 0.5s;
 	}
 	#main-advantage > div:nth-child(5){
-		animation: maintext 1s backwards;
 		animation-delay: 0.6s;
 	}
 	#main-advantage > div:nth-child(6){
-		animation: maintext 1s backwards;
 		animation-delay: 0.7s;
 	}
 	.main-advantage-logo{
@@ -193,7 +184,6 @@
 	    padding: 0;
 		margin: 2vw 0;
 	    z-index: 1;
-		animation: maintext 1s backwards;
 		animation-delay: 0s;
 	}
 	#breadol li{
@@ -237,7 +227,6 @@
 		transition: all 0.5s;
 		transform: translate(0, 0);
 		opacity: 1;
-		animation: maintext 1s backwards;
 		animation-delay: 0s;
 	}
 	#contactbutton:hover{
@@ -270,7 +259,6 @@
 		height: 22vw;
 		margin: 8vh 0 2vw 0;
 		position: relative;
-		animation: opacity 1s backwards;
 		animation-delay: 0.4s;
 	}
 	#main-photo::before, #main-photo::after{
@@ -1029,7 +1017,6 @@
 	}
 	#main-text > h1{
 		font-size: 9vw;
-		animation: maintext 1s backwards;
 		animation-delay: 0s;
 		text-align: center;
 	}
@@ -1046,7 +1033,6 @@
 		font-size: 4.2vw;
 		text-align: center;
 		margin: 5vh 0 0 0;
-		animation: maintext 1s backwards;
 		animation-delay: 0.1s;
 	}
 	#main-advantage{
@@ -1054,7 +1040,6 @@
 		flex-wrap: wrap;
 		width: 90vw;
 		margin: 5vh 5vw;
-		animation: maintext 1s backwards;
 		animation-delay: 0.2s;
 		position: relative;
 		left: 2vw;
@@ -1107,7 +1092,6 @@
 	    margin: 5vw 15vw;
 	    padding: 0;
 	    z-index: 1;
-		animation: maintext 1s backwards;
 		animation-delay: 0.3s;
 	}
 	#breadol li{
@@ -1153,7 +1137,6 @@
 		opacity: 1;
 		overflow: hidden;
 		margin: 8vw 7.5vw;
-		animation: scale 2s backwards;
 		animation-delay: 1s;
 	}
 	#contactbutton:hover{
@@ -1185,7 +1168,6 @@
 		height: 50vw;
 		padding: 5vw 0 10vw 0;
 		position: relative;
-		animation: opacity 1s backwards;
 		animation-delay: 0.4s;
 	}
 	.main-photo{

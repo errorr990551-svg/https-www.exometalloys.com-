@@ -15,7 +15,6 @@
 		margin: 0;
 		user-select: none;
 		background-color: #fff;
-		animation: opacity 2s backwards;
 	}
 	@keyframes opacity{
 		0%{opacity: 0;}
@@ -73,7 +72,8 @@
 	#mat-select > div:nth-of-type(1){
 		width: 10vw;
 	}
-	#mat-select > div > h2{
+	#mat-select > div > .mat-title{
+		font-weight: bold;
 		width: 30vw;
 		font-size: 2.5vw;
 		font-weight: bold;
@@ -472,7 +472,7 @@
 	#mat-select > div:nth-of-type(4){
 		margin: 10vw 5vw 20vw 5vw;
 	}
-	#mat-select > div > h1{
+	#mat-select > div > .mat-title{
 		width: 90vw;
 		font-size: 7.5vw;
 		font-weight: bold;

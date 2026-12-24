@@ -44,7 +44,6 @@
 		top: -3vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#ab-head > h1::after{
 		content: "";
@@ -57,7 +56,6 @@
 		bottom: -3vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -104,7 +102,6 @@
 		text-align: justify;
 	}
 	#overview{
-		animation: tc 1.5s backwards;
 		animation-delay: .1s;
 	}
 
@@ -114,7 +111,6 @@
 		padding: 2.5vw 5vw;
 		display: flex;
 		justify-content: space-between;
-		animation: tc 1.5s backwards;
 		animation-delay: .2s;
 	}
 	#office-factory > div{
@@ -143,7 +139,6 @@
 		margin: 5vw 0;
 		display: flex;
 		align-items: center;
-		animation: tc 1.5s backwards;
 		animation-delay: 0.2s;
 	}
 	#mission > h2{
@@ -199,7 +194,6 @@
 		flex-direction: row-reverse;
 		justify-content: flex-start;
 		align-items: center;
-		animation: tc 1.5s backwards;
 		animation-delay: 0.3s;
 	}
 	#vision > h2{
@@ -253,7 +247,6 @@
 		margin: 5vw 0;
 		display: flex;
 		align-items: center;
-		animation: tc 1.5s backwards;
 		animation-delay: .4s;
 	}
 	#values > h2{
@@ -642,7 +635,6 @@
 		top: -3vw;
 		left: 0vw;
 		opacity: .5;
-		animation: ta 1s backwards;
 	}
 	#ab-head > h1::after{
 		content: "";
@@ -655,7 +647,6 @@
 		bottom: -3vw;
 		right: 0vw;
 		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#breadol{
 	    width: 100vw;
@@ -706,7 +697,6 @@
 		text-align: justify;
 	}
 	#overview{		
-		animation: tc 1.5s backwards;
 		animation-delay: .1s;
 	}
 
@@ -714,7 +704,6 @@
 	#office-factory{
 		width: 90vw;
 		padding: 2.5vw 5vw;
-		animation: tc 1.5s backwards;
 		animation-delay: .2s;
 	}
 	#office-factory > div{
@@ -742,7 +731,6 @@
 	#mission{
 		position: relative;
 		margin: 15vw 0;
-		animation: tc 1.5s backwards;
 		animation-delay: .2s;
 	}
 	#mission > h2{
@@ -794,7 +782,6 @@
 	#vision{
 		position: relative;
 		margin: 10vw 0;
-		animation: tc 1.5s backwards;
 		animation-delay: .3s;
 	}
 	#vision > h2{
@@ -847,7 +834,6 @@
 	#values{
 		position: relative;
 		margin: 15vw 0;
-		animation: tc 1.5s backwards;
 		animation-delay: .4s;
 	}
 	#values > h2{
@@ -971,7 +957,6 @@
 		display: flex;
 		justify-content: space-between;
 		position: relative;
-		animation: tb 1.5s backwards;
 		animation-delay: .1s;
 		transform: translate(-10vw, -15vw) rotate(15deg);
 	}

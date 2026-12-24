@@ -1,0 +1,325 @@
+<?php declare(strict_types=1); ?>
+<!DOCTYPE html>
+<html lang="en">
+        
+<head>
+       
+    	<meta charset="utf-8">
+    	<title>Top Inconel Alloy 690 Wire Rod Manufacturer / Supplier in Mumbai, India</title>
+        <link rel="canonical" href="https://www.exometalloys.com/inconel-690-wire-rod">
+    	<meta name="keywords" content="wire rod, Inconel Alloy 690">
+    	<meta name="author" content="EXOMET ALLOYS">
+    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Inconel690 wire rod.">
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+        <meta name="format-detection" content="telephone=no">
+        <meta property="og:title" content="Inconel Alloy 690 Wire Rod in Mumbai, India">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://www.exometalloys.com/inconel-690-wire-rod">
+        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.jpg">
+        <meta property="og:site_name" content="EXOMET ALLOYS">
+        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Inconel690 wire rod.">
+        <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/wire-rod/main-photo-1-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="shortcut icon" href="exomet/favicon.ico"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=aa9f1b3a"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <style type="text/css">
+            :root{
+                --drawing1: url("/exomet/image/products/drawing/wireroddrawing1.svg");
+                --drawing2: url("/exomet/image/products/drawing/wireroddrawing2.svg");
+                --process1: url("/exomet/image/products/process2/wirerod1.svg");--process2: url("/exomet/image/products/process2/wirerod2.svg");            }
+        </style>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-690-wire-rod", "url": "https://www.exometalloys.com/inconel-690-wire-rod", "name": "Inconel 690 Wire Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-690-wire-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-690-wire-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-690-wire-rod#supply", "name": "Inconel 690 Wire Rod Supply", "serviceType": "Manufacture and supply of Inconel 690 Wire Rod", "url": "https://www.exometalloys.com/inconel-690-wire-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-690-wire-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 690", "item": "https://www.exometalloys.com/inconel-690"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/inconel-690-wires"}, {"@type": "ListItem", "position": 4, "name": "Inconel 690 Wire Rod", "item": "https://www.exometalloys.com/inconel-690-wire-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+    </head>
+
+
+
+
+
+    <body style="overflow: scroll; overflow-x: hidden;">
+
+        
+
+    	<?php include __DIR__ . '/header.php'; ?>        
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        <main class="process-page">
+
+
+
+            <section id="main-page" class="drawing-page">
+                <div id="main-text">
+                    <h1 class="Inconel-color"><span id="big-h">Inconel Alloy 690</span> <span id="small-h">(UNS N06690 / W.Nr. 2.4642)</span><span id="normal-h">Wire Rod</span></h1>                    <ol id="breadol" aria-label="Breadcrumb">
+                        <li><a href="/"><b>Home</b></a></li>
+                        <li><a href="/inconel-690"><b>Inconel 690</b></a></li>
+                        <li><a href="/inconel-690-wires"><b>Wires</b></a></li>
+                        <li>Wire Rod</li>
+                    </ol>
+                    <div id="contactbutton" class="click-event">
+                        <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 690 wire rod by press the button" width="76" height="76">
+                        <p>Request Technical Quote</p>
+                        <div id="send-data" class="send-data"><div><span class="blue">↑ ↑ ↑</span><br><span class="blue">Send Inquiry</span> and Get Our Latest Full Set <span class="blue">Data Sheet</span></div></div>
+                    </div> 
+                </div>
+                <div id="main-advantage">
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/quotation.svg" alt="Quotation with  Valuable Data Sheet" width="425" height="425">
+                        <p class="main-advantage-text">Instant Quote &amp; <br>Technical Data Sheet</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/ship.svg" alt="MTC Acc. to EN 10204/3.1" width="425" height="425">
+                        <p class="main-advantage-text">Certified EN 10204/3.1 <br>Mill Test Reports</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/responce.svg" alt="Fast Technical Response" loading="lazy" width="425" height="425">
+                        <p class="main-advantage-text">Fast Technical Response <br>within 24 Hours</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/treat.svg" alt="Solution Treatment / Aging Treatment" loading="lazy" width="425" height="425">
+                        <p class="main-advantage-text">Complete <br>Solution Treatment</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/tensile.svg" alt="Customized Tensile Strength" loading="lazy" width="425" height="425">
+                        <p class="main-advantage-text">Customized Tensile <br>Strength as Required</p>
+                    </div>
+                    <div>
+                        <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Inconel 690 Round Bar & Rod" loading="lazy" width="425" height="425">
+                        <p class="main-advantage-text">Excellent High-temp <br>Oxidation Resistance</p>
+                    </div>
+                </div>
+                <div id="main-photo">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" srcset="exomet/image/products/wire-rod/main-photo-1-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Inconel 690 wire rod supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/wire-rod/main-photo-2.webp?v=2026" srcset="exomet/image/products/wire-rod/main-photo-2-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 690 wire rod manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/wire-rod/main-photo-3.webp?v=2026" srcset="exomet/image/products/wire-rod/main-photo-3-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 690 wire rod stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/wire-rod/main-photo-4.webp?v=2026" srcset="exomet/image/products/wire-rod/main-photo-4-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 690 wire rod from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/wire-rod/main-photo-5.webp?v=2026" srcset="exomet/image/products/wire-rod/main-photo-5-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Inconel 690 wire rod manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                </div>
+                <div id="main-photo-2">
+                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 690 wire rod supplier" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto22" src="exomet/image/products/wire-rod/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Inconel 690 wire rod manufacturer" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto33" src="exomet/image/products/wire-rod/main-photo-small-3.webp?v=2026" alt="Inconel 690 wire rod stock in Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto44" src="exomet/image/products/wire-rod/main-photo-small-4.webp?v=2026" alt="Inconel 690 wire rod from big mill Mumbai, India" loading="lazy" width="500" height="331">
+                    <img class="main-photo" id="mainphoto55" src="exomet/image/products/wire-rod/main-photo-small-5.webp?v=2026" alt="Get factory price for sale from Inconel 690 wire rod manufacturer EXOMET ALLOYS" loading="lazy" width="500" height="331">
+                </div>
+            </section>
+            <section id="intro-page" class="drawing-page">
+                <h2 class="spec-h"><span>Inconel 690 Wire Rod Supplier</span></h2>
+                <p>As a EXOMET ALLOYS leading <span>Inconel</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Inconel 690 wire rod.</p><p>INCONEL® alloy 690 (UNS N06690 / W.Nr. 2.4642) is a high-chromium nickel alloy having excellent resistance to many corrosive aqueous media and hightemperature atmospheres. In addition to its corrosion resistance, alloy 690 has high strength, good metallurgical stability, and favorable fabrication characteristics.</p><p>Inconel 690 wire rod is a coiled Inconel 690 rod, which is continuously hot rolled from a Inconel 690 ingot. The Inconel 690 wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Inconel 690 wire rod also has good flexibility and workability, so it is also the raw material for our various Inconel 690 wires. We produce high-quality Inconel 690 wire rod in strict accordance with ISO 9001 standards.</p>            </section>
+            <section id="drawing-page"></section>
+            <section id="grades-page" class="drawing-page">
+                <h2 class="spec-h"><span>Chemical Composition of Inconel 690</span></h2>
+                <div class="chemicalc" id="G690">
+                    <div><div class="S"></div></div>
+                    <div><div class="Si"></div></div>
+                    <div><div class="C"></div></div>
+                    <div><div class="Mn"></div></div>
+                    <div><div class="P"></div></div>
+                    <div><div class="B"></div></div>
+                    <div><div class="N"></div></div>
+                    <div><div class="Zr"></div></div>
+                    <div><div class="RE"></div></div>
+                    <div><div class="Al"></div></div>
+                    <div><div class="Ti"></div></div>
+                    <div><div class="Co"></div></div>
+                    <div><div class="Nb"></div></div>
+                    <div><div class="Ta"></div></div>
+                    <div><div class="V"></div></div>
+                    <div><div class="W"></div></div>
+                    <div><div class="La"></div></div>
+                    <div><div class="Pb"></div></div>
+                    <div><div class="Mg"></div></div>
+                    <div><div class="Ce"></div></div>
+                    <div><div class="Cu"></div></div>
+                    <div><div class="Y"></div></div>
+                    <div><div class="Y2O3"></div></div>
+                    <div><div class="Fe"></div></div>
+                    <div><div class="Mo"></div></div>
+                    <div><div class="Cr"></div></div>
+                    <div><div class="Ni"></div></div>
+                </div>
+                <p class="detail-ps">*Chemical Composition According to ASTM B166</p>            </section>
+            <section id="dimension-page" class="drawing-page">
+                <h2 class="spec-h"><span>Customized Dimensions</span></h2>
+                <div id="dimension-page-3" class="Inconel-color">
+                    <div>
+                        <div class="dimension-name">Diameter (D)</div>
+                        <div class="dimension-number-2">6.0<span> ~ </span>20.0</div>
+                        <div class="dimension-unit">mm</div>
+                    </div>
+                    <p class="detail-ex Inconel-color">High precision Tolerance Available</p>
+                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                </div>
+            </section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 690 Wire Rod</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B166</div><div>ASTM B564</div><div>ASME SB 166</div><div>ASME SB 564</div><div>ISO 9723</div><div>MIL-DTL-24801</div><p class="detail-ps">*As a professional manufacturer, our default standard for Inconel 690 wire rod is ASTM B166. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="surface-page" class="process-page">
+                <h2 class="spec-h"><span>Surface to be Customized</span></h2>
+                <div id="surface-page-2" class="Inconel-color">
+                    <div>
+                        <img src="exomet/image/products/surface/wirerodpickled.webp?v=2026" alt="Photo of pickled wire rod" loading="lazy" width="600" height="600">
+                        <div>Pickled Surface</div>
+                    </div>
+                    <div>
+                        <img src="exomet/image/products/surface/wirerodbright.webp?v=2026" alt="Photo of bright wire rod" loading="lazy" width="600" height="600">
+                        <div>Bright Surface</div>
+                    </div>
+                </div>
+            </section>
+            <section id="data-sheet" class="process-page">
+                <h2 class="spec-h"><span>Data Sheet</span></h2>
+                <div id="p-p">
+                    <h3>Physical Properties</h3>
+                    <table class="tolerence-table" border="4">
+                                                <tr>
+                            <th rowspan="2" colspan="2">Density</th>
+                            <td>g/cm<span class="up-word">3</span></td>
+                            <td>8.19</td>
+                        </tr>
+                        <tr>
+                            <td>lb/in.<span class="up-word">3</span></td>
+                            <td>0.296</td>
+                        </tr>
+                        <tr><th rowspan="2" colspan="2">Melting Range</th><td>°F</td><td>2450 - 2510</td></tr><tr><td>°C</td><td>1343 - 1377</td></tr>                    </table>
+                </div>
+                <div id="m-p"><h3>Mechanical Properties</h3><table class="tolerence-table" border="4"><tr><th rowspan="2" class="condition-size">Condition & Size</th><th>Tensile Strength</th><th>Yield Strength<br>(0.2% Offset)</th><th>Elongation</th><th>Reduction of Area</th><th>Hardness</th></tr><tr><th>MPa, min</th><th>MPa, min</th><th>%, min</th><th>%, min</th><th>Rockwell, max</th></tr><tr><td>Cold-worked (as worked) / Under 12.7mm</td><td>825</td><td>620</td><td>7</td><td>...</td><td>...</td></tr><tr><td>Cold-worked (as worked) / 12.7mm to 25.4mm, incl</td><td>760</td><td>585</td><td>10</td><td>...</td><td>...</td></tr><tr><td>Cold-worked (as worked) / Over 25.4mm to 63.5mm, incl</td><td>725</td><td>550</td><td>12</td><td>...</td><td>...</td></tr><tr><td>Hot worked (as worked) / 6.4mm to 12.7mm, incl</td><td>655</td><td>310</td><td>20</td><td>...</td><td>...</td></tr><tr><td>Hot worked (as worked) / Over 12.7mm to 76.2mm, incl</td><td>620</td><td>275</td><td>25</td><td>...</td><td>...</td></tr><tr><td>Hot worked (as worked) / Over 76.2mm</td><td>585</td><td>240</td><td>30</td><td>...</td><td>...</td></tr><tr><td>Cold-worked (annealed) or hot-worked (annealed) / All sizes</td><td>586</td><td>240</td><td>30</td><td>...</td><td>...</td></tr></table></div><p class="detail-ps">*Mechanical Properties According to ASTM B166</p>            </section>
+            <section id="solution-page" class="process-page">
+                <h2 class="spec-h"><span>Inconel 690 Applications</span></h2>
+                <div id="solution-container">                    
+                    <a href="/chemical-processing"><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy" width="99" height="99"><h3>Chemical Processing</h3></a><a href="/petro-processing"><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy" width="99" height="99"><h3>Petro Processing</h3></a><a href="/power-generation"><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy" width="99" height="99"><h3>Power Generation</h3></a><a href="/thermal-processing"><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy" width="99" height="99"><h3>Thermal Processing</h3></a><a href="/welding-products"><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy" width="99" height="99"><h3>Welding Products</h3></a>                </div>
+            </section>
+            <section id="other-page" class="process-page">
+                <h2 class="spec-h"><span>Packaging & Global Logistics</span></h2>
+                <div id="other-container">
+                    <div id="package-div">
+                        <h3>Package</h3>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package1.svg" alt="thick woven plastic bag" loading="lazy" width="35" height="31">
+                            </div>
+                            <p class="packagep">Plastic Bag</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package7.svg" alt="wood reel" loading="lazy" width="35" height="31">
+                            </div>
+                            <p class="packagep">Wood Reel</p>
+                        </div>
+                        <div class="package">
+                            <div class="packageimg">
+                                <img src="exomet/image/products/package2.svg" alt="wooden case" loading="lazy" width="35" height="31">
+                            </div>
+                            <p class="packagep">Wooden Case</p>
+                        </div>
+                    </div>
+                    <div id="logistics-div">
+                        <h3>Logistics</h3>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics1.svg" alt="a logo of steamship" loading="lazy" width="85" height="57">
+                            </div>
+                            <p class="logisticsp">By Sea</p>
+                        </div>
+                        <div class="logistics">
+                            <div class="logisticsimg">
+                                <img src="exomet/image/products/logistics2.svg" alt="a logo of aeroplane" loading="lazy" width="85" height="57">
+                            </div>
+                            <p class="logisticsp">By Air</p>
+                        </div>
+                    </div>
+                    <div id="price-term-div">
+                        <h3>Price Term</h3>
+                        <div>
+                            <div>FOB</div>
+                            <div>FCA</div>
+                            <div>FAS</div>                            
+                        </div>
+                        <div>
+                            <div>CFR</div>
+                            <div>CIF</div>
+                            <div>CPT</div>
+                            <div>CIP</div>                            
+                        </div>
+                        <div>                            
+                            <div>DDU</div>
+                            <div>DDP</div>
+                            <div>DAF</div>
+                            <div>DES</div>
+                            <div>DEQ</div>
+                        </div>
+                        <div>
+                            <div>EXW</div>                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="contactbutton-2">
+                <div class="click-event">
+                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 690 wire rod by press the button" loading="lazy" width="76" height="76">
+                    <p>Request Technical Quote</p>
+                </div>                
+            </section>
+        </main>
+
+        
+
+        <aside id="float-form">
+    <div id="floatbutton" class="click-event">
+        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
+    </div>
+    <div id="floatcontact" class="floatcontact1">
+        <div id="floatcross"></div>
+        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
+            <div class="short-input">
+                <label class="label" for="aside-email">Your E-mail:</label>
+                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
+            </div>
+            <div class="short-input">
+                <label class="label" for="aside-subject">Subject:</label>
+                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
+            </div>
+            <div class="long-input">
+                <label class="label" for="aside-content">Your Request:</label>
+                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
+            </div>
+            <div id="aside-submit">
+                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
+                <p id="errorMessage2">&emsp;</p>
+            </div>
+        </form>
+        <ul id="floatinformation">
+            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
+            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
+            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
+        </ul>
+    </div>
+</aside>
+
+
+<aside id="input-copy">
+    <input type="text" value="info@exometalloys.com" aria-label="Email address">
+</aside>
+
+
+
+
+
+
+
+        <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/products/detail/products-detail.js?v=2e0027e4"></script>
+</body>
+
+</html>
