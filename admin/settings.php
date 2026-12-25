@@ -15,37 +15,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } else {
         $action = (string) ($_POST['action'] ?? 'settings');
         if ($action === 'settings') {
-            $keys = ['site_name', 'tagline', 'email', 'email2', 'inquiry_emails', 'phone', 'phone2', 'landline', 'location', 'address', 'works_address', 'hours', 'contact_person', 'footer_about', 'footer_copy', 'seo_title', 'seo_description'];
+            $keys = ['site_name', 'tagline', 'email', 'email2', 'inquiry_emails', 'inquiry_cc', 'phone', 'phone2', 'landline', 'location', 'address', 'works_address', 'hours', 'contact_person', 'footer_about', 'footer_copy', 'seo_title', 'seo_description'];
             $stmt = $pdo->prepare('INSERT INTO settings (s_key, s_val) VALUES (:k, :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val');
             foreach ($keys as $k) {
                 $stmt->execute([':k' => $k, ':v' => trim((string) ($_POST[$k] ?? ''))]);
             }
             $msg = 'Site settings saved and applied to header.php, footer.php, and index.php!';
         } elseif ($action === 'mail') {
-            $old = ex_mailbox();
-            $box = ['host' => trim((string) ($_POST['smtp_host'] ?? '')) ?: 'smtp.hostinger.com', 'user' => trim((string) ($_POST['smtp_user'] ?? '')), 'pass' => (string) ($_POST['smtp_pass'] ?? '')];
-            // Keep the saved password only for the same mailbox on the same server
-            if ($box['pass'] === '' && $box['host'] === $old['host'] && $box['user'] === $old['user']) {
-                $box['pass'] = $old['pass'];
-            }
-            if (!preg_match('/^[a-z0-9.-]+(:\d{2,5})?$/i', $box['host']) || !filter_var($box['user'], FILTER_VALIDATE_EMAIL)) {
-                $err = 'Please enter a valid mailbox address and mail server.';
-            } elseif ($box['pass'] === '') {
-                $err = 'Please enter the password of this mailbox.';
-            } elseif (!($to = ex_inquiry_addresses())) {
-                $err = 'Please fill in "Send Inquiries To" above first.';
+            $key = trim((string) ($_POST['resend_key'] ?? '')) ?: ex_resend_key();
+            $problem = preg_match('/^re_[A-Za-z0-9_]{10,200}$/', $key) !== 1
+                ? 'Please enter the Resend API key. It starts with re_.'
+                : ex_send_mail('Test email from exometalloys.com', ex_mail_html('Test email', [], "This is a test. The website can send you emails.\nNew inquiries will arrive at this address."), '', $key);
+            if ($problem !== '') {
+                $err = $problem . ' Nothing was changed.';
             } else {
-                $problem = ex_send_mail($to, 'Test email from your website', "This is a test. Your website can send you emails.\n\nNew inquiries will arrive at this address.\n", '', $box);
-                if ($problem !== '') {
-                    $err = $problem . ' Nothing was changed.';
-                } else {
-                    $stmt = $pdo->prepare('INSERT INTO settings (s_key, s_val) VALUES (:k, :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val');
-                    foreach ($box as $k => $v) {
-                        $stmt->execute([':k' => 'smtp_' . $k, ':v' => $v]);
-                    }
-                    ex_note_mail_result('');
-                    $msg = 'Saved. A test email was sent to ' . implode(' and ', $to) . '. Please check that it arrived, also in the spam folder.';
-                }
+                $pdo->prepare("INSERT INTO settings (s_key, s_val) VALUES ('resend_key', :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val")->execute([':v' => $key]);
+                ex_note_mail_result('');
+                $msg = 'Saved. A test email was sent to ' . implode(', ', array_unique([...ex_addresses('inquiry_emails'), ...ex_addresses('inquiry_cc')])) . '. Please check that it arrived, also in the spam folder.';
             }
         } elseif ($action === 'password') {
             $newPass = (string) ($_POST['new_password'] ?? '');
@@ -63,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $s = ExometDB::getSettings();
-$mailbox = ex_mailbox();
+$hasKey = ex_resend_key() !== '';
 ex_admin_header('Site Settings', 'settings');
 ?>
 <?php if ($msg): ?><div class="alert alert-ok"><?= ex_h($msg) ?></div><?php endif; ?>
@@ -80,6 +66,7 @@ ex_admin_header('Site Settings', 'settings');
       <div class="fg"><label>Sales Email</label><input type="email" name="email" value="<?= ex_h($s['email'] ?? '') ?>" required /></div>
       <div class="fg"><label>Second Email</label><input type="email" name="email2" value="<?= ex_h($s['email2']) ?>" /></div>
       <div class="fg"><label>Send Inquiries To (separate emails with a comma)</label><input type="text" name="inquiry_emails" value="<?= ex_h($s['inquiry_emails']) ?>" /></div>
+      <div class="fg"><label>Also Send a Copy To (separate emails with a comma)</label><input type="text" name="inquiry_cc" value="<?= ex_h($s['inquiry_cc']) ?>" /></div>
       <div class="fg"><label>WhatsApp Number (shown on the site)</label><input type="text" name="phone" value="<?= ex_h($s['phone'] ?? '') ?>" /></div>
       <div class="fg"><label>Second Mobile</label><input type="text" name="phone2" value="<?= ex_h($s['phone2']) ?>" /></div>
       <div class="fg"><label>Landline</label><input type="text" name="landline" value="<?= ex_h($s['landline']) ?>" /></div>
@@ -99,14 +86,13 @@ ex_admin_header('Site Settings', 'settings');
 
 <div class="card" id="mail">
   <h2>Email for Inquiries</h2>
-  <p style="max-width:620px; margin-bottom:18px;">The website sends new inquiries through this mailbox. Use the same address and password you use to read its email.
-    <?= $mailbox['user'] === '' ? '<strong>Not set up yet, so inquiries are only saved here and not emailed.</strong>' : 'Now sending from <strong>' . ex_h($mailbox['user']) . '</strong>.' ?></p>
+  <p style="max-width:620px; margin-bottom:18px;"><?= $hasKey
+      ? 'New inquiries are emailed through Resend.'
+      : '<strong>Not set up yet, so inquiries are only saved here and not emailed.</strong> Paste the Resend API key to turn emails on.' ?></p>
   <form method="post" style="max-width:420px;">
     <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
     <input type="hidden" name="action" value="mail" />
-    <div class="fg"><label for="smtp_user">Mailbox Address</label><input type="email" id="smtp_user" name="smtp_user" value="<?= ex_h($mailbox['user'] ?: 'info@exometalloys.com') ?>" autocomplete="off" required /></div>
-    <div class="fg"><label for="smtp_pass">Mailbox Password<?= $mailbox['pass'] !== '' ? ' (leave empty to keep the saved one)' : '' ?></label><input type="password" id="smtp_pass" name="smtp_pass" autocomplete="new-password" /></div>
-    <div class="fg"><label for="smtp_host">Mail Server (leave as it is for Hostinger mailboxes)</label><input type="text" id="smtp_host" name="smtp_host" value="<?= ex_h($mailbox['host']) ?>" required /></div>
+    <div class="fg"><label for="resend_key">Resend API Key<?= $hasKey ? ' (leave empty to keep the saved one)' : '' ?></label><input type="password" id="resend_key" name="resend_key" autocomplete="new-password" placeholder="re_..." /></div>
     <button type="submit" class="btn btn-primary">Save and Send a Test Email</button>
   </form>
 </div>

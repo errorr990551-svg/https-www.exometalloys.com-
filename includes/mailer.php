@@ -2,133 +2,111 @@
 declare(strict_types=1);
 
 /**
- * Sends the inquiry emails. With a mailbox set in the admin panel the site logs in to it and
- * sends through it. Without one it uses the server's own mail(), which many hosts refuse.
+ * Sends the inquiry emails through Resend (resend.com), from the shared address
+ * no-reply@inquiry.errorr.in. The API key is saved in the admin panel, never in the code.
  */
+const EX_MAIL_FROM = 'EXOMET ALLOYS <no-reply@inquiry.errorr.in>';
 
-/** Send a plain text email. Returns '' when it was accepted, or the reason in plain words. */
-function ex_send_mail(array $to, string $subject, string $body, string $replyTo = '', ?array $box = null): string
+/** Send an email. Returns '' when Resend accepted it, or the reason in plain words. */
+function ex_send_mail(string $subject, string $html, string $replyTo = '', ?string $key = null): string
 {
-    $box ??= ex_mailbox();
-    $from = $box['user'] !== '' ? $box['user'] : 'info@exometalloys.com';
-    $oneLine = fn(string $s): string => trim((string) preg_replace('/[\r\n]+/', ' ', $s));
-    $subject = mb_encode_mimeheader(mb_substr($oneLine($subject), 0, 150), 'UTF-8', 'B', "\r\n");
-    $headers = [
-        'From'                      => 'EXOMET ALLOYS website <' . $from . '>',
-        'MIME-Version'              => '1.0',
-        'Content-Type'              => 'text/plain; charset=UTF-8',
-        'Content-Transfer-Encoding' => 'base64',
+    $key ??= ex_resend_key();
+    $to = ex_addresses('inquiry_emails');
+    if ($key === '') {
+        return 'The Resend API key is not set.';
+    }
+    if (!$to) {
+        return 'There is no address under "Send Inquiries To".';
+    }
+    $mail = [
+        'from'    => EX_MAIL_FROM,
+        'to'      => $to,
+        'subject' => mb_substr(trim((string) preg_replace('/\s+/u', ' ', $subject)), 0, 200),
+        'html'    => $html,
     ];
-    if (filter_var($replyTo, FILTER_VALIDATE_EMAIL) !== false) {
-        $headers['Reply-To'] = $replyTo;
+    $cc = array_values(array_diff(ex_addresses('inquiry_cc'), $to));
+    if ($cc) {
+        $mail['cc'] = $cc;
     }
-    $data = chunk_split(base64_encode(str_replace("\n", "\r\n", str_replace("\r\n", "\n", $body))), 76, "\r\n");
-
-    if ($box['user'] === '') {
-        return @mail(implode(', ', $to), $subject, $data, $headers, '-f' . $from)
-            ? '' : 'The hosting server refused to send the email. Set a mailbox under Site Settings.';
+    [$status, $error] = ex_resend($key, $replyTo !== '' ? $mail + ['reply_to' => $replyTo] : $mail);
+    if ($status === 422 && $replyTo !== '') {
+        // Resend may refuse the customer's address. The inquiry still goes out, only without "Reply"
+        [$status, $error] = ex_resend($key, $mail);
     }
-
-    $headers += [
-        'To'         => implode(', ', $to),
-        'Subject'    => $subject,
-        'Date'       => date('r'),
-        'Message-ID' => '<' . bin2hex(random_bytes(16)) . '@exometalloys.com>',
-    ];
-    $head = '';
-    foreach ($headers as $k => $v) {
-        $head .= "$k: $v\r\n";
-    }
-    return ex_smtp_send($box, $to, $head . "\r\n" . $data);
+    return $error;
 }
 
-/** The mailbox saved in the admin panel. */
-function ex_mailbox(): array
+/** One request to Resend. Returns the HTTP status and '' or the reason it failed. */
+function ex_resend(string $key, array $mail): array
 {
-    $rows = ExometDB::conn()->query("SELECT s_key, s_val FROM settings WHERE s_key IN ('smtp_host', 'smtp_user', 'smtp_pass')")->fetchAll(PDO::FETCH_KEY_PAIR);
-    return ['host' => $rows['smtp_host'] ?? 'smtp.hostinger.com', 'user' => $rows['smtp_user'] ?? '', 'pass' => $rows['smtp_pass'] ?? ''];
+    $curl = curl_init('https://api.resend.com/emails');
+    curl_setopt_array($curl, [
+        CURLOPT_POST           => true,
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_CONNECTTIMEOUT => 6,
+        CURLOPT_TIMEOUT        => 12,
+        CURLOPT_HTTPHEADER     => ['Authorization: Bearer ' . $key, 'Content-Type: application/json', 'User-Agent: website-inquiries/1.0'],
+        CURLOPT_POSTFIELDS     => json_encode($mail, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR),
+    ]);
+    $answer = curl_exec($curl);
+    $status = (int) curl_getinfo($curl, CURLINFO_RESPONSE_CODE);
+    if ($answer === false) {
+        return [0, 'Could not connect to Resend: ' . curl_error($curl)];
+    }
+    $data = json_decode((string) $answer, true);
+    if ($status >= 200 && $status < 300 && !empty($data['id'])) {
+        return [$status, ''];
+    }
+    return [$status, "Resend did not accept the email ($status): " . mb_substr((string) ($data['message'] ?? 'no reason given'), 0, 300)];
 }
 
-/** Log in to the mailbox over an encrypted connection and hand the message over. */
-function ex_smtp_send(array $box, array $to, string $message): string
+function ex_resend_key(): string
 {
-    [$host, $port] = explode(':', $box['host']) + [1 => '465'];
-    $conn = @stream_socket_client("ssl://$host:$port", $errNo, $errText, 8);
-    if (!$conn) {
-        error_log("EXOMET: no connection to mail server $host:$port: $errText");
-        return "Could not connect to the mail server $host.";
-    }
-    stream_set_timeout($conn, 8);
-    $say = function (?string $line) use ($conn): string {
-        if ($line !== null) {
-            fwrite($conn, $line . "\r\n");
-        }
-        do {
-            $reply = (string) fgets($conn, 1024);
-        } while (isset($reply[3]) && $reply[3] === '-');
-        return trim($reply);
-    };
-    $ok = fn(string $reply, string $codes): bool => $reply !== '' && str_contains($codes, substr($reply, 0, 3));
-
-    try {
-        if (!$ok($say(null), '220') || !$ok($say('EHLO www.exometalloys.com'), '250')) {
-            return "The mail server $host did not answer correctly.";
-        }
-        $say('AUTH LOGIN');
-        $say(base64_encode($box['user']));
-        if (!$ok($say(base64_encode($box['pass'])), '235')) {
-            return 'The mail server did not accept this mailbox address and password.';
-        }
-        $reply = $say('MAIL FROM:<' . $box['user'] . '>');
-        $accepted = 0;
-        foreach ($to as $address) {
-            $reply = $say("RCPT TO:<$address>");
-            if ($ok($reply, '250 251')) {
-                $accepted++;
-            } else {
-                error_log("EXOMET: mail server refused a recipient: $reply");
-            }
-        }
-        if ($accepted > 0) {
-            $reply = $say('DATA');
-            if ($ok($reply, '354')) {
-                // A line that starts with a dot gets a second one, or it would end the message early
-                $reply = $say(preg_replace('/^\./m', '..', rtrim($message, "\r\n")) . "\r\n.");
-                if ($ok($reply, '250')) {
-                    return $accepted === count($to) ? '' : 'The mail server refused some of the addresses. The others received the email.';
-                }
-            }
-        }
-        error_log("EXOMET: mail server refused the message: $reply");
-        return 'The mail server refused the message: ' . mb_substr(mb_scrub($reply), 0, 200);
-    } finally {
-        @fwrite($conn, "QUIT\r\n");
-        fclose($conn);
-    }
+    return (string) ExometDB::conn()->query("SELECT s_val FROM settings WHERE s_key = 'resend_key'")->fetchColumn();
 }
 
-/** The addresses listed under "Send Inquiries To" in the admin panel. */
-function ex_inquiry_addresses(): array
+/** A comma-separated list of addresses from the admin panel. */
+function ex_addresses(string $setting): array
 {
-    $list = array_map('trim', explode(',', ExometDB::getSettings()['inquiry_emails']));
+    $list = array_map('trim', explode(',', ExometDB::getSettings()[$setting]));
     return array_values(array_unique(array_filter($list, fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL) !== false)));
 }
 
-/** Email a new inquiry. A failure is remembered, so the admin panel can show it. */
-function ex_email_inquiry(array $q): bool
+/** The look of the inquiry email. $rows are label => value; empty ones are left out. */
+function ex_mail_html(string $heading, array $rows, string $message): string
 {
-    $to = ex_inquiry_addresses();
-    if (!$to) {
-        return false;
+    $table = '';
+    foreach ($rows as $label => $value) {
+        if ($value === '') {
+            continue;
+        }
+        $text = ex_h($value);
+        if ($label === 'Email') {
+            $text = '<a href="mailto:' . $text . '" style="color:#B45309;">' . $text . '</a>';
+        } elseif ($label === 'Page' && preg_match('#^https?://#', $value)) {
+            $text = '<a href="' . $text . '" style="color:#B45309;">' . $text . '</a>';
+        }
+        $table .= '<tr><td style="padding:8px 0;font-weight:bold;width:130px;color:#475569;vertical-align:top;">' . ex_h($label)
+            . ':</td><td style="padding:8px 0;color:#0f172a;">' . $text . '</td></tr>';
     }
-    $line = fn(string $s): string => trim((string) preg_replace('/[\r\n]+/', ' ', $s));
-    $about = implode(' ', array_filter([$line($q['grade']), $line($q['product'])]));
-    $body = "Name: {$line($q['name'])}\nEmail: {$q['email']}\nPhone: {$line($q['phone'])}\nAlloy grade: {$line($q['grade'])}\n"
-        . "Product: {$line($q['product'])}\n\nMessage:\n{$q['message']}\n\nSent from page: {$line($q['page_url'])}\n\n"
-        . "Reply to this email to answer the customer. All inquiries are also saved in the admin panel of the website.\n";
-    $error = ex_send_mail($to, 'Website inquiry from ' . $line($q['name']) . ($about !== '' ? ': ' . $about : ''), $body, $q['email']);
-    ex_note_mail_result($error);
-    return $error === '';
+    return '<div style="font-family:Arial,sans-serif;line-height:1.6;color:#333;max-width:600px;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;">'
+        . '<div style="background-color:#0F172A;padding:20px;text-align:center;"><h2 style="margin:0;color:#ffffff;">EXOMET ALLOYS</h2>'
+        . '<p style="margin:5px 0 0;color:#cbd5e1;font-size:14px;">' . ex_h($heading) . '</p></div><div style="padding:24px;">'
+        . ($table !== '' ? '<table style="width:100%;border-collapse:collapse;margin-bottom:20px;">' . $table . '</table>' : '')
+        . '<div style="background-color:#f8fafc;border-left:4px solid #F59E0B;padding:16px;"><p style="margin:0;font-size:14px;color:#334155;">'
+        . nl2br(ex_h($message), false) . '</p></div></div>'
+        . '<div style="background-color:#f1f5f9;padding:12px 24px;text-align:center;font-size:12px;color:#64748b;">Sent automatically from the inquiry form on exometalloys.com</div></div>';
+}
+
+/** Email a new inquiry. A failure is remembered, so the admin panel can show it. */
+function ex_email_inquiry(array $q): void
+{
+    $about = trim($q['grade'] . ' ' . $q['product']);
+    $html = ex_mail_html('New Website Inquiry / Quote Request', [
+        'Name' => $q['name'], 'Email' => $q['email'], 'Phone' => $q['phone'] !== '' ? $q['phone'] : 'Not provided',
+        'Alloy grade' => $q['grade'], 'Product' => $q['product'], 'Page' => $q['page_url'],
+    ], $q['message']);
+    ex_note_mail_result(ex_send_mail($about !== '' ? "New RFQ: $about - {$q['name']}" : "New Website Inquiry from {$q['name']}", $html, $q['email']));
 }
 
 function ex_note_mail_result(string $error): void

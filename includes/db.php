@@ -20,6 +20,7 @@ const EX_SETTINGS = [
     'email'           => 'info@exometalloys.com',
     'email2'          => 'kiranpipefitting@gmail.com',
     'inquiry_emails'  => 'info@exometalloys.com, kiranpipefitting@gmail.com',
+    'inquiry_cc'      => '',
     'phone'           => '+91 7666666522',
     'phone2'          => '+91 9820652157',
     'landline'        => '022 66394468',
@@ -191,8 +192,8 @@ final class ExometDB
 
     public static function getSettings(): array
     {
-        // The mailbox password stays out of here, because public pages use this list
-        $rows = self::conn()->query("SELECT s_key, s_val FROM settings WHERE s_key <> 'smtp_pass'")->fetchAll();
+        // The Resend key stays out of here, because public pages use this list
+        $rows = self::conn()->query("SELECT s_key, s_val FROM settings WHERE s_key <> 'resend_key'")->fetchAll();
         $out = EX_SETTINGS;
         foreach ($rows as $r) {
             $out[$r['s_key']] = $r['s_val'];
