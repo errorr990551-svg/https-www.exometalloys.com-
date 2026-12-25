@@ -77,9 +77,9 @@ img { max-width: 100%; display: block; }
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   padding: 10px 20px; border-radius: 8px;
   background: #FFFFFF; border: 1.5px solid #F59E0B;
-  color: #D97706 !important; font-weight: 700; font-size: 13.5px;
+  color: #B45309 !important; font-weight: 700; font-size: 13.5px;
 }
-.m-btn-outline-orange:hover { background: #F59E0B; color: #FFFFFF !important; }
+.m-btn-outline-orange:hover { background: #B45309; border-color: #B45309; color: #FFFFFF !important; }
 
 /* ==========================================================================
    1. HERO BANNER CAROUSEL (1920x700 AUTO-SCROLL + FLOATING STATS CARD)
@@ -164,10 +164,10 @@ img { max-width: 100%; display: block; }
   z-index: 10; display: flex; gap: 8px;
 }
 .m-dot {
-  width: 8px; height: 8px; border-radius: 999px; border: none;
-  background: rgba(255, 255, 255, 0.45); cursor: pointer; transition: all 0.25s;
+  width: 24px; height: 24px; padding: 8px; margin: -8px; border-radius: 999px; border: none; /* a small dot with a finger-sized tap area */
+  background: rgba(255, 255, 255, 0.45) content-box; cursor: pointer; transition: all 0.25s;
 }
-.m-dot.active { width: 28px; background: #F59E0B; }
+.m-dot.active { width: 44px; background-color: #F59E0B; }
 
 /* ==========================================================================
    2. OVERLAPPING FLOATING WHITE CAPABILITY STRIP
