@@ -49,8 +49,16 @@ ex_admin_header('Quote Inquiries', 'inquiries');
           <tr>
             <td><?= (int)$r['id'] ?></td>
             <td style="white-space:nowrap; color:#94A3B8;"><?= ex_h($r['created_at']) ?></td>
-            <td><strong><?= ex_h($r['name']) ?></strong><br><a href="mailto:<?= ex_h($r['email']) ?>" style="color:#60A5FA;"><?= ex_h($r['email']) ?></a></td>
-            <td><?= ex_h($r['grade'] ?: '—') ?><br><span style="color:#94A3B8;"><?= ex_h($r['product'] ?: '—') ?></span></td>
+            <td><strong><?= ex_h($r['name']) ?></strong><br><a href="mailto:<?= ex_h($r['email']) ?>" style="color:#60A5FA;"><?= ex_h($r['email']) ?></a>
+              <?php if ($r['phone'] !== ''): $tel = preg_replace('/[^0-9+]/', '', $r['phone']); ?>
+                <br><a href="tel:<?= ex_h($tel) ?>" style="color:#60A5FA;"><?= ex_h($r['phone']) ?></a>
+              <?php endif; ?>
+            </td>
+            <td><?= ex_h($r['grade'] ?: '—') ?><br><span style="color:#94A3B8;"><?= ex_h($r['product'] ?: '—') ?></span>
+              <?php if ($r['page_url'] !== ''): ?>
+                <br><small style="color:#94A3B8; overflow-wrap:anywhere;">Page: <?= ex_h((string) (parse_url($r['page_url'], PHP_URL_PATH) ?: '/')) ?></small>
+              <?php endif; ?>
+            </td>
             <td style="max-width:300px;"><?= nl2br(ex_h($r['message'])) ?></td>
             <td>
               <form method="post" style="display:flex; gap:6px; align-items:center;">

@@ -50,5 +50,5 @@ try {
     echo json_encode(['ok' => true, 'message' => 'Thank you! Your inquiry has been received. Our team will respond within 24 hours.']);
 } catch (Throwable $e) {
     http_response_code(500);
-    echo json_encode(['ok' => false, 'error' => 'Unable to save inquiry right now. Please email info@exometalloys.com.']);
+    echo json_encode(['ok' => false, 'error' => 'Your request could not be saved. Please send it on WhatsApp: +91 7666666522.']);
 }

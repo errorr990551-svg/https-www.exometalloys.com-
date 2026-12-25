@@ -411,31 +411,6 @@ footer.ex-site-footer::after {
   .ex-top-bar-inner { justify-content: center; padding: 8px 0; }
 }
 
-/* Quote popup */
-.ex-popup { width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 0; border-radius: 16px; background: #fff; color: #0F172A; box-shadow: 0 30px 80px rgba(2, 6, 23, .45); font-family: Inter, 'Segoe UI', sans-serif; font-size: 14px; line-height: 1.5; text-align: left; overflow: auto; }
-.ex-popup::backdrop { background: rgba(11, 17, 32, .62); }
-.ex-popup-body { padding: 28px; }
-.ex-popup h2 { margin: 0 40px 4px 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 24px; line-height: 1.25; color: #0F172A; }
-.ex-popup-intro { margin: 0 0 18px; color: #475569; font-size: 14px; }
-.ex-popup-close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #F1F5F9; color: #0F172A; font-size: 26px; line-height: 1; cursor: pointer; }
-.ex-popup-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-.ex-popup form label { display: block; margin: 0 0 12px; font-size: 13px; font-weight: 600; color: #0F172A; }
-.ex-popup input, .ex-popup select, .ex-popup textarea { display: block; box-sizing: border-box; width: 100%; margin: 5px 0 0; padding: 10px 12px; border: 1px solid #CBD5E1; border-radius: 8px; background: #fff; color: #0F172A; font: 400 16px/1.4 Inter, 'Segoe UI', sans-serif; }
-.ex-popup textarea { resize: vertical; }
-.ex-popup :is(input, select, textarea):focus { outline: 2px solid #D97706; outline-offset: 1px; }
-.ex-popup-submit { width: 100%; min-height: 48px; border: 0; border-radius: 10px; background: #B45309; color: #fff; font: 700 16px Inter, 'Segoe UI', sans-serif; cursor: pointer; }
-.ex-popup-submit:hover { background: #92400E; }
-.ex-popup-submit:disabled { opacity: .65; cursor: wait; }
-.ex-popup-status { margin: 10px 0 0; min-height: 20px; font-size: 14px; font-weight: 600; }
-.ex-popup-status.is-ok { color: #047857; }
-.ex-popup-status.is-error { color: #B91C1C; }
-.ex-popup-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-@media (max-width: 600px) {
-  .ex-popup { width: 100%; max-width: 100%; max-height: 85dvh; margin: auto 0 0; border-radius: 16px 16px 0 0; }
-  .ex-popup-body { padding: 20px 16px; }
-  .ex-popup-row { grid-template-columns: 1fr; }
-}
-
 /* The width and height on every <img> only reserve its shape while it loads. Page styles still set its size. */
 :where(img) { width: auto; height: auto; }
 
