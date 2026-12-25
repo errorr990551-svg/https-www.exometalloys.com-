@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Inconel Alloy 740H Pipes Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Inconel Alloy 740H Pipes Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/inconel-740h-pipes">
     	<meta name="keywords" content="Pipe, Tube, Inconel Alloy 740H">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy 740H pipes. Here you can find any pipe dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Inconel Alloy 740H Pipes Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Inconel Alloy 740H Pipes Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/inconel-740h-pipes">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/inconel-740h-pipes", "url": "https://www.exometalloys.com/inconel-740h-pipes", "name": "Inconel 740H Pipes", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-740h-pipes#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-740h-pipes#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-740h-pipes#supply", "name": "Inconel 740H Pipes Supply", "serviceType": "Manufacture and supply of Inconel 740H Pipes", "url": "https://www.exometalloys.com/inconel-740h-pipes", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-740h-pipes#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 740H", "item": "https://www.exometalloys.com/inconel-740h"}, {"@type": "ListItem", "position": 3, "name": "Inconel 740H Pipes", "item": "https://www.exometalloys.com/inconel-740h-pipes"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -53,7 +53,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Inconel Alloy 740H pipes. INCONEL alloy 740H is a nickel-base, precipitation hardenable superalloy that offers a unique combination of high strength and creep resistance at elevated temperatures along with resistance to coal ash corrosion.</p>
+                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS supplies different sizes of Inconel Alloy 740H pipes. INCONEL alloy 740H is a nickel-base, precipitation hardenable superalloy that offers a unique combination of high strength and creep resistance at elevated temperatures along with resistance to coal ash corrosion.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 740H pipes by press the button" width="76" height="76">

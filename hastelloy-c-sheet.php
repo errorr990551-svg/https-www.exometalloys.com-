@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-sheet">
     	<meta name="keywords" content="sheet, Hastelloy Alloy C">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective HastelloyC sheet.">
+    	<meta name="description" content="Hastelloy C sheet: thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C Sheet in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective HastelloyC sheet.">
+        <meta property="og:description" content="Hastelloy C sheet: thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/sheetprocesssolution1.svg");--process2: url("/exomet/image/products/process2/sheetprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-sheet", "url": "https://www.exometalloys.com/hastelloy-c-sheet", "name": "Hastelloy C Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-sheet#supply", "name": "Hastelloy C Sheet Supply", "serviceType": "Manufacture and supply of Hastelloy C Sheet", "url": "https://www.exometalloys.com/hastelloy-c-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C", "item": "https://www.exometalloys.com/hastelloy-c"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/hastelloy-c-sheets"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C Sheet", "item": "https://www.exometalloys.com/hastelloy-c-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C Sheet Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective Hastelloy C sheet.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>As a very common nickel alloy product, Hastelloy C sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Hastelloy C cold-rolled sheet is generally less than 5mm. Unlike plate, Hastelloy C sheets have a brighter finish. The Hastelloy C sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy C sheet.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>As a very common nickel alloy product, Hastelloy C sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Hastelloy C cold-rolled sheet is generally less than 5mm. Unlike plate, Hastelloy C sheets have a brighter finish. The Hastelloy C sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C</span></h2>
@@ -170,7 +170,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="process-page"></section>

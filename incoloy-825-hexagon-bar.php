@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-825-hexagon-bar">
     	<meta name="keywords" content="hexagon bar, Incoloy Alloy 825">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Incoloy825 hexagon bars of various sizes.">
+    	<meta name="description" content="Incoloy 825 hexagon bar (UNS N08825): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 825 Hexagon Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-825-hexagon-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Incoloy825 hexagon bars of various sizes.">
+        <meta property="og:description" content="Incoloy 825 hexagon bar (UNS N08825): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/hexagonbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/hexagonbarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/hexagonbarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-825-hexagon-bar", "url": "https://www.exometalloys.com/incoloy-825-hexagon-bar", "name": "Incoloy 825 Hexagon Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-825-hexagon-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-825-hexagon-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-825-hexagon-bar#supply", "name": "Incoloy 825 Hexagon Bar Supply", "serviceType": "Manufacture and supply of Incoloy 825 Hexagon Bar", "url": "https://www.exometalloys.com/incoloy-825-hexagon-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-825-hexagon-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 825", "item": "https://www.exometalloys.com/incoloy-825"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/incoloy-825-bars"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 825 Hexagon Bar", "item": "https://www.exometalloys.com/incoloy-825-hexagon-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 825 Hexagon Bar Supplier</span></h2>
-                <p>As a leading <span>Incoloy</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces Incoloy 825 hexagon bars of various sizes.</p><p>INCOLOY® alloy 825 (UNS N08825 / W.Nr. 2.4858) is a nickel-iron-chromium alloy with additions of molybdenum, copper, and titanium. The alloy’s chemical composition is designed to provide exceptional resistance to many corrosive environments. The nickel content is sufficient for resistance to chloride-ion stress-corrosion cracking.</p><p>Incoloy 825 hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Incoloy 825 fasteners (such as Incoloy 825 screws, Incoloy 825 nuts, etc.), it is also one of our most popular Incoloy 825 bar products. We can provide hot-rolled, cold-drawn or forged Incoloy 825 hexagon bars. The common finish of Incoloy 825 hexagon bar is polished finish. If you need Incoloy 825 hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
+                <p>As a leading <span>Incoloy</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies Incoloy 825 hexagon bars of various sizes.</p><p>INCOLOY® alloy 825 (UNS N08825 / W.Nr. 2.4858) is a nickel-iron-chromium alloy with additions of molybdenum, copper, and titanium. The alloy’s chemical composition is designed to provide exceptional resistance to many corrosive environments. The nickel content is sufficient for resistance to chloride-ion stress-corrosion cracking.</p><p>Incoloy 825 hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Incoloy 825 fasteners (such as Incoloy 825 screws, Incoloy 825 nuts, etc.), it is also one of our most popular Incoloy 825 bar products. We can provide hot-rolled, cold-drawn or forged Incoloy 825 hexagon bars. The common finish of Incoloy 825 hexagon bar is polished finish. If you need Incoloy 825 hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 825</span></h2>
@@ -164,10 +164,10 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 825 Hexagon Bar</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B425</div><div>ASTM B564</div><div>ASME SB 425</div><div>ASME SB 564</div><div>BS 3076NA16</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 432</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><p class="detail-ps">*As a professional manufacturer, our default standard for Incoloy 825 hexagon bar is ASTM B425. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 825 Hexagon Bar</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B425</div><div>ASTM B564</div><div>ASME SB 425</div><div>ASME SB 564</div><div>BS 3076NA16</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 432</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><p class="detail-ps">*Our default standard for Incoloy 825 hexagon bar is ASTM B425. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

@@ -24,9 +24,9 @@ $banners = ExometDB::getActiveBanners();
   <meta name="keywords" content="EXOMET ALLOYS, Nickel Alloy, Monel, Inconel, Incoloy, Hastelloy, Seamless Pipes, Fittings, Bars, Sheets" />
   <meta name="author" content="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b" />
-  <link rel="stylesheet" href="exomet/home-mockup.css?v=66dee568" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/", "url": "https://www.exometalloys.com/", "name": "EXOMET ALLOYS", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "about": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/logo-full.png"}, "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "telephone": "+91 7666666522", "email": "info@exometalloys.com"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Nickel alloy products", "url": "https://www.exometalloys.com/nickel-alloy", "itemListElement": [{"@type": "OfferCatalog", "name": "Nickel Alloy Pipes", "url": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Fittings", "url": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Bars", "url": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Sheets", "url": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Wires", "url": "https://www.exometalloys.com/nickel-alloy-wires"}]}}]}</script>
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5" />
+  <link rel="stylesheet" href="exomet/home-mockup.css?v=79891d1c" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/", "url": "https://www.exometalloys.com/", "name": "EXOMET ALLOYS", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "about": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/logo-full.png"}, "email": "info@exometalloys.com", "telephone": "+91 7666666522", "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 7, 3rd Cross Lane, 7-11, 3rd Falkland Road, opp. 6th Khetwadi Back Road", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "postalCode": "400004", "addressCountry": "IN"}, "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+91 7666666522", "email": "info@exometalloys.com", "availableLanguage": "en"}, {"@type": "ContactPoint", "contactType": "sales", "telephone": "+91 22 66394468"}, {"@type": "ContactPoint", "contactType": "sales", "telephone": "+91 9820652157", "email": "kiranpipefitting@gmail.com"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Nickel alloy products", "url": "https://www.exometalloys.com/nickel-alloy", "itemListElement": [{"@type": "OfferCatalog", "name": "Nickel Alloy Pipes", "url": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Fittings", "url": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Bars", "url": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Sheets", "url": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Wires", "url": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "OfferCatalog", "name": "Forgings", "url": "https://www.exometalloys.com/forgings"}, {"@type": "OfferCatalog", "name": "Fasteners", "url": "https://www.exometalloys.com/fasteners"}, {"@type": "OfferCatalog", "name": "Valves", "url": "https://www.exometalloys.com/valves"}, {"@type": "OfferCatalog", "name": "Gaskets", "url": "https://www.exometalloys.com/gaskets"}, {"@type": "OfferCatalog", "name": "Stainless, duplex, titanium and copper-nickel", "url": "https://www.exometalloys.com/other-metals"}]}, "description": "Supplier, stockist and exporter of nickel and other high-performance alloys, with its own forging works near Mumbai, India.", "foundingDate": "1992", "location": {"@type": "Place", "name": "Works and warehouse", "address": {"@type": "PostalAddress", "streetAddress": "Gala No. 3, National Highway No. 8, next to Baramasil Petrol Pump, near Kamatka Compound, Sativali", "addressLocality": "Vasai (E)", "addressRegion": "Maharashtra", "addressCountry": "IN"}}}]}</script>
 </head>
 <body>
 
@@ -53,13 +53,13 @@ $banners = ExometDB::getActiveBanners();
             <?php else: ?>
               <h2><?= ex_h($b['title']) ?></h2>
             <?php endif; ?>
-            <p><?= $i === 0 ? 'A global supplier of Nickel, Stainless, and Specialty Alloys for high-temperature, high-pressure, and corrosive environments.' : ex_h($b['subtitle']) ?></p>
+            <p><?= $i === 0 ? 'Supplying nickel, stainless and special alloys from Mumbai since 1992, for heat, pressure and corrosive service.' : ex_h($b['subtitle']) ?></p>
             <div class="m-hero-btns">
               <button type="button" class="m-btn-orange js-open-quote">Get a Quote &rarr;</button>
               <a href="/nickel-alloy" class="m-btn-glass">Explore Products</a>
             </div>
             <div class="m-hero-badges">
-              <span><i>&#10004;</i> Certified Quality</span>
+              <span><i>&#10004;</i> EN 10204 3.1 Certificates</span>
               <span><i>&#127760;</i> Global Supply</span>
               <span><i>&#128295;</i> Technical Support</span>
               <span><i>&#128666;</i> On-Time Delivery</span>
@@ -97,11 +97,11 @@ $banners = ExometDB::getActiveBanners();
       <div class="m-cap-bar">
         <div class="m-cap-item">
           <div class="m-cap-icon">&#9881;</div>
-          <div><strong>Custom</strong><span>Material Solutions</span></div>
+          <div><strong>Own Forging</strong><span>Works near Mumbai</span></div>
         </div>
         <div class="m-cap-item">
           <div class="m-cap-icon">&#128230;</div>
-          <div><strong>Small &amp; Bulk</strong><span>Order Supply</span></div>
+          <div><strong>From 1 kg</strong><span>To Bulk Orders</span></div>
         </div>
         <div class="m-cap-item">
           <div class="m-cap-icon">&#127758;</div>
@@ -127,6 +127,7 @@ $banners = ExometDB::getActiveBanners();
         <h2>Comprehensive Alloy Product Portfolio</h2>
         <p>A complete range of pipes, tubes, fittings, bars, sheets and custom metal solutions in nickel, stainless and high-performance alloys.</p>
         <a href="/nickel-alloy" class="m-btn-outline-orange">View All Products &rarr;</a>
+        <p class="m-also">We also supply <a href="/forgings">forgings</a>, <a href="/fasteners">fasteners</a>, <a href="/valves">valves</a>, <a href="/gaskets">gaskets</a> and <a href="/other-metals">other metals</a>, and we <a href="/services">cut and machine</a> to size.</p>
       </div>
 
       <div class="m-product-cards">
@@ -217,10 +218,10 @@ $banners = ExometDB::getActiveBanners();
         </div>
         <div class="m-quality-body">
           <div class="m-eyebrow">Quality &amp; Compliance</div>
-          <p>Stringent testing, inspection and certification to ensure highest quality and global compliance.</p>
+          <p>The chemistry of all material is checked before dispatch. If it fails your inspection, we take it back and replace it.</p>
           <ul class="m-checklist">
-            <li><span class="m-check-dot">&#10003;</span> Material Test Certificates (MTC)</li>
-            <li><span class="m-check-dot">&#10003;</span> Third-Party Inspection (TPI)</li>
+            <li><span class="m-check-dot">&#10003;</span> EN 10204 3.1 certificate with every product</li>
+            <li><span class="m-check-dot">&#10003;</span> TUV, SGS, Lloyd's, BV or DNV inspection on request</li>
             <li><span class="m-check-dot">&#10003;</span> International Standards (ASTM, ASME, DIN, EN)</li>
             <li><span class="m-check-dot">&#10003;</span> Full Traceability &amp; Documentation</li>
           </ul>
@@ -230,10 +231,10 @@ $banners = ExometDB::getActiveBanners();
       <div class="m-why-card">
         <div class="m-eyebrow">Why Choose EXOMET?</div>
         <div class="m-why-grid">
-          <div class="m-why-item"><div class="m-why-icon">&#128142;</div><strong>Premium<br>Quality</strong></div>
-          <div class="m-why-item"><div class="m-why-icon">&#9881;</div><strong>Wide<br>Inventory</strong></div>
-          <div class="m-why-item"><div class="m-why-icon">&#128666;</div><strong>Reliable<br>Delivery</strong></div>
-          <div class="m-why-item"><div class="m-why-icon">&#128101;</div><strong>Expert<br>Support</strong></div>
+          <div class="m-why-item"><div class="m-why-icon">&#128142;</div><strong>Since<br>1992</strong></div>
+          <div class="m-why-item"><div class="m-why-icon">&#9881;</div><strong>85+ Alloy<br>Grades</strong></div>
+          <div class="m-why-item"><div class="m-why-icon">&#128666;</div><strong>Sea and Air<br>Delivery</strong></div>
+          <div class="m-why-item"><div class="m-why-icon">&#128101;</div><strong>Reply in<br>24 Hours</strong></div>
         </div>
       </div>
     </div>
@@ -260,12 +261,12 @@ $banners = ExometDB::getActiveBanners();
     <div class="m-container m-res-layout">
       <div class="m-res-intro">
         <div class="m-eyebrow">Resources &amp; Insights</div>
-        <p>Stay updated with technical catalogs, product datasheets, and metallurgical calculators.</p>
+        <p>Catalogues, calculators and answers to common buying questions.</p>
       </div>
       <div class="m-res-grid">
-        <a href="exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS.pdf" target="_blank" class="m-rcard">
+        <a href="/catalogues" class="m-rcard">
           <div class="m-rcard-icon">&#128196;</div>
-          <strong>Datasheets</strong>
+          <strong>Catalogues</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
         <a href="/grades" class="m-rcard">
@@ -273,9 +274,9 @@ $banners = ExometDB::getActiveBanners();
           <strong>Material Specs</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
-        <a href="/about-us" class="m-rcard">
-          <div class="m-rcard-icon">&#127941;</div>
-          <strong>Certificates</strong>
+        <a href="/how-to-order" class="m-rcard">
+          <div class="m-rcard-icon">&#128230;</div>
+          <strong>How to Order</strong>
           <span class="m-rcard-arrow">&rarr;</span>
         </a>
         <a href="/nickel-alloy-weight-calculator" class="m-rcard">

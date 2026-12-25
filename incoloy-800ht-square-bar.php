@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-800ht-square-bar">
     	<meta name="keywords" content="square bar, Incoloy Alloy 800HT">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective Incoloy800HT square bar.">
+    	<meta name="description" content="Incoloy 800HT square bar (UNS N08811): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 800HT Square Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-800ht-square-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective Incoloy800HT square bar.">
+        <meta property="og:description" content="Incoloy 800HT square bar (UNS N08811): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/squarebardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/squarebarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/squarebarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-800ht-square-bar", "url": "https://www.exometalloys.com/incoloy-800ht-square-bar", "name": "Incoloy 800HT Square Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-800ht-square-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-800ht-square-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-800ht-square-bar#supply", "name": "Incoloy 800HT Square Bar Supply", "serviceType": "Manufacture and supply of Incoloy 800HT Square Bar", "url": "https://www.exometalloys.com/incoloy-800ht-square-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-800ht-square-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 800HT", "item": "https://www.exometalloys.com/incoloy-800ht"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/incoloy-800ht-bars"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 800HT Square Bar", "item": "https://www.exometalloys.com/incoloy-800ht-square-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 800HT Square Bar Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Incoloy</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Cost-effective Incoloy 800HT square bar.</p><p>Several other alloy manufacturers entered the alloy 800H (UNS N08810) market and additional creep and rupture data became available. The Metals Property Council for ASME gathered this data and made a new analysis using parametric procedures, involving 87 heats and 1,052 data points.</p><p>Incoloy 800HT square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Incoloy 800HT square bars can be hot-rolled from Incoloy 800HT billet or cold-drawn from Incoloy 800HT round bar & rod. We provide Incoloy 800HT square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
+                <p>As a leading <span>Incoloy</span> materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Incoloy 800HT square bar.</p><p>Several other alloy manufacturers entered the alloy 800H (UNS N08810) market and additional creep and rupture data became available. The Metals Property Council for ASME gathered this data and made a new analysis using parametric procedures, involving 87 heats and 1,052 data points.</p><p>Incoloy 800HT square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Incoloy 800HT square bars can be hot-rolled from Incoloy 800HT billet or cold-drawn from Incoloy 800HT round bar & rod. We provide Incoloy 800HT square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 800HT</span></h2>
@@ -162,10 +162,10 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800HT Square Bar</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B408</div><div>ASTM B564</div><div>ASME SB 408</div><div>ASME SB 564</div><div>SAE AMS 5766</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><div>BS 3076NA15</div><div>BS 3075NA15</div><div>VdTUV 412</div><p class="detail-ps">*As a professional manufacturer, our default standard for Incoloy 800HT square bar is ASTM B408. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800HT Square Bar</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B408</div><div>ASTM B564</div><div>ASME SB 408</div><div>ASME SB 564</div><div>SAE AMS 5766</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><div>BS 3076NA15</div><div>BS 3075NA15</div><div>VdTUV 412</div><p class="detail-ps">*Our default standard for Incoloy 800HT square bar is ASTM B408. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

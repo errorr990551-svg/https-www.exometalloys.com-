@@ -1441,3 +1441,11 @@ img {
   .banner-arrow.next { right: 10px; }
   .trust-strip-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Contact page addresses */
+.panel-box .contact-who { margin-bottom: 16px; color: #334155; }
+.contact-place { margin: 22px 0 4px; font-size: 1rem !important; }
+.panel-box address { font-style: normal; line-height: 1.6; color: #334155; }
+.tool-row span:last-child { overflow-wrap: anywhere; text-align: right; }
+.tool-row span:first-child { white-space: nowrap; }
+@media (max-width: 420px) { .panel-box .tool-row { gap: 10px; padding-inline: 12px; font-size: .88rem; } }

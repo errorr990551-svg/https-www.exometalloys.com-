@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-plate">
     	<meta name="keywords" content="plate, Hastelloy Alloy C">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective HastelloyC plate for your choice.">
+    	<meta name="description" content="Hastelloy C plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C Plate in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective HastelloyC plate for your choice.">
+        <meta property="og:description" content="Hastelloy C plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("/exomet/image/products/process2/plateprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-plate", "url": "https://www.exometalloys.com/hastelloy-c-plate", "name": "Hastelloy C Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-plate#supply", "name": "Hastelloy C Plate Supply", "serviceType": "Manufacture and supply of Hastelloy C Plate", "url": "https://www.exometalloys.com/hastelloy-c-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C", "item": "https://www.exometalloys.com/hastelloy-c"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/hastelloy-c-sheets"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C Plate", "item": "https://www.exometalloys.com/hastelloy-c-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C Plate Supplier</span></h2>
-                <p>As a powerful <span>Hastelloy</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures high cost-effective Hastelloy C plate for your choice.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Hastelloy C plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Hastelloy C. In terms of the manufacturing process, Hastelloy C plate can be flattened and cut from coil, it also can be directly hot rolled from Hastelloy C billet. Compared with sheets, Hastelloy C plates have a whiter finish.</p>            </section>
+                <p>As a powerful <span>Hastelloy</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy C plate for your choice.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Hastelloy C plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Hastelloy C. In terms of the manufacturing process, Hastelloy C plate can be flattened and cut from coil, it also can be directly hot rolled from Hastelloy C billet. Compared with sheets, Hastelloy C plates have a whiter finish.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C</span></h2>
@@ -170,7 +170,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

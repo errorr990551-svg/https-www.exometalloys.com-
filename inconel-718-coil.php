@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-718-coil">
     	<meta name="keywords" content="coil, Inconel Alloy 718">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Inconel718 coil.">
+    	<meta name="description" content="Inconel 718 coil (UNS N07718): thickness 0.1 to 5 mm, width 0.5 to 1.2 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 718 Coil in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-718-coil">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Inconel718 coil.">
+        <meta property="og:description" content="Inconel 718 coil (UNS N07718): thickness 0.1 to 5 mm, width 0.5 to 1.2 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/coil/main-photo-1-500.webp?v=2026 500w, exomet/image/products/coil/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coildrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coilprocessaging1.svg");--process2: url("/exomet/image/products/process2/coilprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-718-coil", "url": "https://www.exometalloys.com/inconel-718-coil", "name": "Inconel 718 Coil", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-718-coil#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-718-coil#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-718-coil#supply", "name": "Inconel 718 Coil Supply", "serviceType": "Manufacture and supply of Inconel 718 Coil", "url": "https://www.exometalloys.com/inconel-718-coil", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-718-coil#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 718", "item": "https://www.exometalloys.com/inconel-718"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/inconel-718-sheets"}, {"@type": "ListItem", "position": 4, "name": "Inconel 718 Coil", "item": "https://www.exometalloys.com/inconel-718-coil"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 718 Coil Supplier</span></h2>
-                <p>As a powerful <span>Inconel</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Inconel 718 coil of high quality and low price.</p><p>INCONEL® alloy 718 (UNS N07718 / W.Nr. 2.4668) is a high-strength, corrosion-resistant nickel chromium material used at -423° to 1300°F. The age-hardenable alloy can be readily fabricated, even into complex parts. Its welding characteristics, especially its resistance to postweld cracking, are outstanding.</p><p>Inconel 718 coil is a nickel alloy raw material manufactured by rolling up a Inconel 718 sheet/plate. According to different production processes, Inconel 718 coils are divided into Inconel 718 hot rolled coils and Inconel 718 cold rolled coils. After they are flattened, they can be made into plate and sheet. The default finish of Inconel 718 cold rolled coil is 2B finish and the default finish of Inconel 718 hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>            </section>
+                <p>As a powerful <span>Inconel</span> materials supplier, <span>EXOMET ALLOYS</span> supplies Inconel 718 coil of high quality and low price.</p><p>INCONEL® alloy 718 (UNS N07718 / W.Nr. 2.4668) is a high-strength, corrosion-resistant nickel chromium material used at -423° to 1300°F. The age-hardenable alloy can be readily fabricated, even into complex parts. Its welding characteristics, especially its resistance to postweld cracking, are outstanding.</p><p>Inconel 718 coil is a nickel alloy raw material manufactured by rolling up a Inconel 718 sheet/plate. According to different production processes, Inconel 718 coils are divided into Inconel 718 hot rolled coils and Inconel 718 cold rolled coils. After they are flattened, they can be made into plate and sheet. The default finish of Inconel 718 cold rolled coil is 2B finish and the default finish of Inconel 718 hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 718</span></h2>
@@ -165,10 +165,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 718 Coil</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B670</div><div>ASTM B906</div><div>ASME SB 670</div><div>ASME SB 906</div><div>SAE AMS 5596</div><div>SAE AMS 5597</div><div>SAE AMS 5950</div><div>ISO 6208</div><div>DIN 17750</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 718 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 718 Coil</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B670</div><div>ASTM B906</div><div>ASME SB 670</div><div>ASME SB 906</div><div>SAE AMS 5596</div><div>SAE AMS 5597</div><div>SAE AMS 5950</div><div>ISO 6208</div><div>DIN 17750</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel 718 Coil according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">

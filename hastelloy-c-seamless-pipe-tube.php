@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube">
         <meta name="keywords" content="seamless pipe, seamless tube, Hastelloy Alloy C">
         <meta name="author" content="EXOMET ALLOYS">
-        <meta name="description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of HastelloyC seamless pipes & tubes">
+        <meta name="description" content="Hastelloy C seamless pipe and tube: OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C Seamless Pipe & Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of HastelloyC seamless pipes & tubes">
+        <meta property="og:description" content="Hastelloy C seamless pipe and tube: OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-1.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube", "url": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube", "name": "Hastelloy C Seamless Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube#supply", "name": "Hastelloy C Seamless Pipe & Tube Supply", "serviceType": "Manufacture and supply of Hastelloy C Seamless Pipe & Tube", "url": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C", "item": "https://www.exometalloys.com/hastelloy-c"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/hastelloy-c-pipes"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C Seamless Pipe & Tube", "item": "https://www.exometalloys.com/hastelloy-c-seamless-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C Seamless Pipe & Tube Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> manufactures and produces different sizes of Hastelloy C seamless pipes & tubes.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C seamless pipe & tube is a kind of pipe or tube without weld seam. So its leakproofness and high pressure resistance is more better than that of welded pipe & tube. Hastelloy C has excellent corrosion resistance and high temperature resistance. So if your project demand to work in the special or extreme environment, our Hastelloy C seamless pipe & tube is your best choice.</p>            </section>
+                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> supplies different sizes of Hastelloy C seamless pipes & tubes.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C seamless pipe & tube is a kind of pipe or tube without weld seam. So its leakproofness and high pressure resistance is more better than that of welded pipe & tube. Hastelloy C has excellent corrosion resistance and high temperature resistance. So if your project demand to work in the special or extreme environment, our Hastelloy C seamless pipe & tube is your best choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C</span></h2>
@@ -168,7 +168,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

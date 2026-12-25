@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-s-square-bar">
     	<meta name="keywords" content="square bar, Hastelloy Alloy S">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective HastelloyS square bar.">
+    	<meta name="description" content="Hastelloy S square bar (UNS N06635): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy S Square Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-s-square-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective HastelloyS square bar.">
+        <meta property="og:description" content="Hastelloy S square bar (UNS N06635): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/squarebardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/squarebarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/squarebarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-s-square-bar", "url": "https://www.exometalloys.com/hastelloy-s-square-bar", "name": "Hastelloy S Square Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-s-square-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-s-square-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-s-square-bar#supply", "name": "Hastelloy S Square Bar Supply", "serviceType": "Manufacture and supply of Hastelloy S Square Bar", "url": "https://www.exometalloys.com/hastelloy-s-square-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-s-square-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy S", "item": "https://www.exometalloys.com/hastelloy-s"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-s-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy S Square Bar", "item": "https://www.exometalloys.com/hastelloy-s-square-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy S Square Bar Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Hastelloy</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Cost-effective Hastelloy S square bar.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Hastelloy S square bars can be hot-rolled from Hastelloy S billet or cold-drawn from Hastelloy S round bar & rod. We provide Hastelloy S square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy S square bar.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Hastelloy S square bars can be hot-rolled from Hastelloy S billet or cold-drawn from Hastelloy S round bar & rod. We provide Hastelloy S square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy S</span></h2>
@@ -162,7 +162,7 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="process-page"></section>

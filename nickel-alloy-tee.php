@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Tee Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Tee Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-tee">
     	<meta name="keywords" content="tee, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS manufactures and produces nickel alloy tee to connect the pipes or tubes.">
+    	<meta name="description" content="Nickel alloy tees: NPS ½ to 48&quot;, SCH 5 to XXS. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Tee Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Tee Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-tee">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS manufactures and produces nickel alloy tee to connect the pipes or tubes.">
+        <meta property="og:description" content="Nickel alloy tees: NPS ½ to 48&quot;, SCH 5 to XXS. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-tee.css?v=e5ecc601"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-tee", "url": "https://www.exometalloys.com/nickel-alloy-tee", "name": "Nickel Alloy Tee", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-tee#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-tee#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-tee#supply", "name": "Nickel Alloy Tee Supply", "serviceType": "Manufacture and supply of Nickel Alloy Tee", "url": "https://www.exometalloys.com/nickel-alloy-tee", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-tee#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Tee", "item": "https://www.exometalloys.com/nickel-alloy-tee"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS nickel alloy pipe & tube supplier, <span>EXOMET ALLOYS</span> manufactures and produces <strong>nickel alloy tee</strong> to connect the pipes or tubes. Nickel alloy tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the nickel alloy tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Nickel alloy tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Nickel alloy tee has excellent corrosion resistance and high temperature resistance. We produce nickel alloy tees according to ISO 9001 standards for your choice.</p>
+                    <p>As a nickel alloy pipe & tube supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies <strong>nickel alloy tee</strong> to connect the pipes or tubes. Nickel alloy tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the nickel alloy tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Nickel alloy tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Nickel alloy tee has excellent corrosion resistance and high temperature resistance. We produce nickel alloy tees according to ISO 9001 standards for your choice.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy tee ranges from 17.3mm to 762mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

@@ -22,7 +22,7 @@
         <!--<link rel="stylesheet" href="exomet/nav.css?v=3337212b"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/gallery.css?v=cc6c8e20"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ImageGallery", "@id": "https://www.exometalloys.com/gallery", "url": "https://www.exometalloys.com/gallery", "name": "Gallery", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/gallery#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/new-img-5.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/gallery#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Gallery", "item": "https://www.exometalloys.com/gallery"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

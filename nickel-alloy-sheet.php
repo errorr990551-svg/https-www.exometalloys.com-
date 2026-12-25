@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Sheet Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-sheet">
     	<meta name="keywords" content="sheet, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective nickel alloy sheet.">
+    	<meta name="description" content="Nickel alloy sheet: thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Sheet Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Sheet Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective nickel alloy sheet.">
+        <meta property="og:description" content="Nickel alloy sheet: thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-sheet.css?v=224b2d4e"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-sheet", "url": "https://www.exometalloys.com/nickel-alloy-sheet", "name": "Nickel Alloy Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-sheet#supply", "name": "Nickel Alloy Sheet Supply", "serviceType": "Manufacture and supply of Nickel Alloy Sheet", "url": "https://www.exometalloys.com/nickel-alloy-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Sheet", "item": "https://www.exometalloys.com/nickel-alloy-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading nickel alloy materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective <strong>nickel alloy sheet</strong>. As a very common nickel alloy product, nickel alloy sheet is formed by flattening and shearing cold-rolled <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coil</a>. The thickness of the nickel alloy cold-rolled sheet is generally less than 5mm. Unlike <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>, nickel alloy sheets have a brighter finish. The nickel alloy sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>
+                    <p>As a leading nickel alloy materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective <strong>nickel alloy sheet</strong>. As a very common nickel alloy product, nickel alloy sheet is formed by flattening and shearing cold-rolled <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coil</a>. The thickness of the nickel alloy cold-rolled sheet is generally less than 5mm. Unlike <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>, nickel alloy sheets have a brighter finish. The nickel alloy sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy sheet ranges from 0.5mm to 5mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

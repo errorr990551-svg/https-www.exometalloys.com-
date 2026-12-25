@@ -29,14 +29,17 @@
     'bars|round-bar-rod|flat-bar|square-bar|hexagon-bar': 'Bars & Rods',
     'sheets|sheet|plate|coil|strip': 'Sheets, Plates & Coils',
     'wires|wire|wire-rod|filler-metal|welding-electrode': 'Wires & Welding Consumables',
+    'forgings': 'Forgings',
+    'fasteners|valves|gaskets': 'Fasteners, Valves & Gaskets',
+    'services': 'Cutting or Machining',
     'pipes': '' // covers several of the choices
   };
   function fillFromPage() {
     var name = location.pathname.replace(/^\/|\/$/g, '').toLowerCase();
     var product = '';
     Object.keys(PRODUCTS).some(function (ends) {
-      var m = name.match(new RegExp('^(.+)-(?:' + ends + ')$'));
-      if (m) { name = m[1]; product = PRODUCTS[ends]; }
+      var m = name.match(new RegExp('^(?:(.+)-)?(?:' + ends + ')$'));
+      if (m) { name = m[1] || ''; product = PRODUCTS[ends]; }
       return m;
     });
     var g = name.match(/^(monel|inconel|incoloy|hastelloy|stellite)-(.+)$/);

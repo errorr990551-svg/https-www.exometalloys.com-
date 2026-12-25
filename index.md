@@ -1,14 +1,28 @@
 # EXOMET ALLOYS
 
-EXOMET ALLOYS is a manufacturer and exporter of nickel alloy products in Mumbai, India. It supplies Monel, Inconel, Incoloy, Hastelloy and Stellite alloys as pipes, fittings, bars, sheets and wires.
+EXOMET ALLOYS is a supplier, stockist and exporter of nickel and other high-performance alloys in Mumbai, India, in business since 1992. It forges parts at its own works in Vasai, near Mumbai, and supplies Monel, Inconel, Incoloy, Hastelloy and Stellite alloys as pipes, fittings, forgings, bars, sheets and wires.
 
 ## Contact
 
-- Email: info@exometalloys.com
+- Email: info@exometalloys.com, kiranpipefitting@gmail.com
 - WhatsApp: +91 7666666522
+- Mobile: +91 9820652157
 - Phone: 022 66394468
-- Location: Mumbai, Maharashtra, India
+- Contact person: Vikram Purohit
+- Working hours: 9 AM to 8 PM (India time)
+- Office: Shop No. 7, 3rd Cross Lane, 7-11, 3rd Falkland Road, opp. 6th Khetwadi Back Road, Mumbai 400004, India
+- Works and warehouse: Gala No. 3, National Highway No. 8, next to Baramasil Petrol Pump, near Kamatka Compound, Sativali, Vasai (E), Dist. Thane, India
 - [Request a quote](https://www.exometalloys.com/contact-us)
+
+## Buying facts
+
+- Smallest order: 1 kg
+- Certificate: EN 10204 3.1 with every product; TUV, SGS, Lloyd's Register, Bureau Veritas or DNV inspection on request
+- Quality system: ISO 9001:2015
+- Prices: on request, reply within 24 hours
+- Samples: paid
+- Material that fails the buyer's inspection is taken back and replaced
+- Delivery terms: EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DDU, DDP
 
 ## Products
 
@@ -17,6 +31,11 @@ EXOMET ALLOYS is a manufacturer and exporter of nickel alloy products in Mumbai,
 - [Bars](https://www.exometalloys.com/nickel-alloy-bars): [Round Bar & Rod](https://www.exometalloys.com/nickel-alloy-round-bar-rod), [Flat Bar](https://www.exometalloys.com/nickel-alloy-flat-bar), [Square Bar](https://www.exometalloys.com/nickel-alloy-square-bar), [Hexagon Bar](https://www.exometalloys.com/nickel-alloy-hexagon-bar)
 - [Sheets](https://www.exometalloys.com/nickel-alloy-sheets): [Sheet](https://www.exometalloys.com/nickel-alloy-sheet), [Plate](https://www.exometalloys.com/nickel-alloy-plate), [Coil](https://www.exometalloys.com/nickel-alloy-coil), [Strip](https://www.exometalloys.com/nickel-alloy-strip)
 - [Wires](https://www.exometalloys.com/nickel-alloy-wires): [Wire](https://www.exometalloys.com/nickel-alloy-wire), [Wire Rod](https://www.exometalloys.com/nickel-alloy-wire-rod), [Filler Metal](https://www.exometalloys.com/nickel-alloy-filler-metal), [Welding Electrode](https://www.exometalloys.com/nickel-alloy-welding-electrode)
+- [Forgings](https://www.exometalloys.com/forgings)
+- [Fasteners](https://www.exometalloys.com/fasteners)
+- [Valves](https://www.exometalloys.com/valves)
+- [Gaskets](https://www.exometalloys.com/gaskets)
+- [Stainless, duplex, titanium and copper-nickel](https://www.exometalloys.com/other-metals)
 
 ## Alloys
 
@@ -43,6 +62,9 @@ EXOMET ALLOYS is a manufacturer and exporter of nickel alloy products in Mumbai,
 
 ## More
 
+- [How to order](https://www.exometalloys.com/how-to-order)
+- [Cutting, machining, bending and polishing](https://www.exometalloys.com/services)
+- [Brochure and catalogues (PDF)](https://www.exometalloys.com/catalogues)
 - [Tools and calculators](https://www.exometalloys.com/tools)
 - [Product gallery](https://www.exometalloys.com/gallery)
 - [About us](https://www.exometalloys.com/about-us)

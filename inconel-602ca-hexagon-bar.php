@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-602ca-hexagon-bar">
     	<meta name="keywords" content="hexagon bar, Inconel Alloy 602CA">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Inconel602CA hexagon bars of various sizes.">
+    	<meta name="description" content="Inconel 602CA hexagon bar (UNS N06025): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 602CA Hexagon Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-602ca-hexagon-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Inconel602CA hexagon bars of various sizes.">
+        <meta property="og:description" content="Inconel 602CA hexagon bar (UNS N06025): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/hexagonbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/hexagonbarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/hexagonbarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-602ca-hexagon-bar", "url": "https://www.exometalloys.com/inconel-602ca-hexagon-bar", "name": "Inconel 602CA Hexagon Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-602ca-hexagon-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-602ca-hexagon-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-602ca-hexagon-bar#supply", "name": "Inconel 602CA Hexagon Bar Supply", "serviceType": "Manufacture and supply of Inconel 602CA Hexagon Bar", "url": "https://www.exometalloys.com/inconel-602ca-hexagon-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-602ca-hexagon-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 602CA", "item": "https://www.exometalloys.com/inconel-602ca"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/inconel-602ca-bars"}, {"@type": "ListItem", "position": 4, "name": "Inconel 602CA Hexagon Bar", "item": "https://www.exometalloys.com/inconel-602ca-hexagon-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 602CA Hexagon Bar Supplier</span></h2>
-                <p>As a leading <span>Inconel</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces Inconel 602CA hexagon bars of various sizes.</p><p>INCONEL 602CA (UNS N06025 / W.Nr. 2.4633) is one of the most oxidation resistant nickel alloys available. Outstanding oxidation resistance is achieved through a high chromium content (25%) supplemented with aluminum (2.2%) and a microalloying addition of yttrium (0.1%).</p><p>Inconel 602CA hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Inconel 602CA fasteners (such as Inconel 602CA screws, Inconel 602CA nuts, etc.), it is also one of our most popular Inconel 602CA bar products. We can provide hot-rolled, cold-drawn or forged Inconel 602CA hexagon bars. The common finish of Inconel 602CA hexagon bar is polished finish. If you need Inconel 602CA hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
+                <p>As a leading <span>Inconel</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies Inconel 602CA hexagon bars of various sizes.</p><p>INCONEL 602CA (UNS N06025 / W.Nr. 2.4633) is one of the most oxidation resistant nickel alloys available. Outstanding oxidation resistance is achieved through a high chromium content (25%) supplemented with aluminum (2.2%) and a microalloying addition of yttrium (0.1%).</p><p>Inconel 602CA hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Inconel 602CA fasteners (such as Inconel 602CA screws, Inconel 602CA nuts, etc.), it is also one of our most popular Inconel 602CA bar products. We can provide hot-rolled, cold-drawn or forged Inconel 602CA hexagon bars. The common finish of Inconel 602CA hexagon bar is polished finish. If you need Inconel 602CA hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 602CA</span></h2>
@@ -164,10 +164,10 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 602CA Hexagon Bar</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B166</div><div>ASME SB 166</div><div>DIN 17742</div><p class="detail-ps">*As a professional manufacturer, our default standard for Inconel 602CA hexagon bar is ASTM B166. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 602CA Hexagon Bar</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B166</div><div>ASME SB 166</div><div>DIN 17742</div><p class="detail-ps">*Our default standard for Inconel 602CA hexagon bar is ASTM B166. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">

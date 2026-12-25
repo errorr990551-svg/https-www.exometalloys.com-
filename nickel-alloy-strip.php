@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Strip Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Strip Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-strip">
     	<meta name="keywords" content="strip, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy strip for your choice.">
+    	<meta name="description" content="Nickel alloy strip: thickness 0.05 to 3 mm, width 5 to 200 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Strip Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Strip Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-strip">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/strip/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy strip for your choice.">
+        <meta property="og:description" content="Nickel alloy strip: thickness 0.05 to 3 mm, width 5 to 200 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/strip/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/strip/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/strip/main-photo-1-500.webp?v=2026 500w, exomet/image/products/strip/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-strip.css?v=663eb027"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-strip", "url": "https://www.exometalloys.com/nickel-alloy-strip", "name": "Nickel Alloy Strip", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-strip#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/strip/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-strip#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-strip#supply", "name": "Nickel Alloy Strip Supply", "serviceType": "Manufacture and supply of Nickel Alloy Strip", "url": "https://www.exometalloys.com/nickel-alloy-strip", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-strip#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Strip", "item": "https://www.exometalloys.com/nickel-alloy-strip"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading <span>EXOMET ALLOYS</span> supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of <strong>nickel alloy strip</strong> for your choice. Nickel alloy strip, also called nickel alloy belt or nickel alloy strapping, is a kind of narrow and long nickel alloy material. Nickel alloy strip has excellent corrosion resistance, high temperature resistance and fatigue resistance, and it also has good flexibility. Nickel alloy strips are split from <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coils</a>. EXOMET ALLOYS uses high-quality nickel alloy coils and advanced splitting technology to ensure accurate materials and precise dimensions. In addition, we can also provide round edge nickel alloy strips to meet your needs.</p>
+                    <p>As a leading <span>EXOMET ALLOYS</span> supplier in Mumbai, India, EXOMET ALLOYS supplies a wide range of <strong>nickel alloy strip</strong> for your choice. Nickel alloy strip, also called nickel alloy belt or nickel alloy strapping, is a kind of narrow and long nickel alloy material. Nickel alloy strip has excellent corrosion resistance, high temperature resistance and fatigue resistance, and it also has good flexibility. Nickel alloy strips are split from <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coils</a>. EXOMET ALLOYS uses high-quality nickel alloy coils and advanced splitting technology to ensure accurate materials and precise dimensions. In addition, we can also provide round edge nickel alloy strips to meet your needs.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy strip ranges from 0.05mm to 3mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

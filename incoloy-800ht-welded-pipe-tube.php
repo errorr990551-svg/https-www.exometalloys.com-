@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube">
     	<meta name="keywords" content="welded pipe, welded tube, Incoloy Alloy 800HT">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of Incoloy800HT welded pipe & tube.">
+    	<meta name="description" content="Incoloy 800HT welded pipe and tube (UNS N08811): OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 800HT Welded Pipe & Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of Incoloy800HT welded pipe & tube.">
+        <meta property="og:description" content="Incoloy 800HT welded pipe and tube (UNS N08811): OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/weldedpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/weldedpipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/weldedpipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube", "url": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube", "name": "Incoloy 800HT Welded Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube#supply", "name": "Incoloy 800HT Welded Pipe & Tube Supply", "serviceType": "Manufacture and supply of Incoloy 800HT Welded Pipe & Tube", "url": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 800HT", "item": "https://www.exometalloys.com/incoloy-800ht"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/incoloy-800ht-pipes"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 800HT Welded Pipe & Tube", "item": "https://www.exometalloys.com/incoloy-800ht-welded-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 800HT Welded Pipe & Tube Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS Incoloy pipe supplier, <span>EXOMET ALLOYS</span> manufactures and produces different sizes of Incoloy 800HT welded pipes & tubes.</p><p>Several other alloy manufacturers entered the alloy 800H (UNS N08810) market and additional creep and rupture data became available. The Metals Property Council for ASME gathered this data and made a new analysis using parametric procedures, involving 87 heats and 1,052 data points.</p><p>Incoloy 800HT welded pipe & tube is a kind of Incoloy 800HT pipe or tube formed by bending and welding the Incoloy 800HT strip or Incoloy 800HT plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every Incoloy 800HT welded pipe & tube. If you need solution annealed Incoloy 800HT welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>            </section>
+                <p>As a leading EXOMET ALLOYS Incoloy pipe supplier, <span>EXOMET ALLOYS</span> supplies different sizes of Incoloy 800HT welded pipes & tubes.</p><p>Several other alloy manufacturers entered the alloy 800H (UNS N08810) market and additional creep and rupture data became available. The Metals Property Council for ASME gathered this data and made a new analysis using parametric procedures, involving 87 heats and 1,052 data points.</p><p>Incoloy 800HT welded pipe & tube is a kind of Incoloy 800HT pipe or tube formed by bending and welding the Incoloy 800HT strip or Incoloy 800HT plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every Incoloy 800HT welded pipe & tube. If you need solution annealed Incoloy 800HT welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 800HT</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800HT Welded Pipe & Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B514</div><div>ASTM B775</div><div>ASTM B515</div><div>ASTM B751</div><div>ISO 6207</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 800HT Welded Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800HT Welded Pipe & Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B514</div><div>ASTM B775</div><div>ASTM B515</div><div>ASTM B751</div><div>ISO 6207</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 800HT Welded Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

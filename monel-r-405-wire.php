@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-r-405-wire">
     	<meta name="keywords" content="wire, Monel Alloy R-405">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of MonelR-405 wires.">
+    	<meta name="description" content="Monel R-405 wire (UNS N04405): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy R-405 Wire in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-r-405-wire">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of MonelR-405 wires.">
+        <meta property="og:description" content="Monel R-405 wire (UNS N04405): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-5.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wiredrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wire1.svg");--process2: url("/exomet/image/products/process2/wire2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-r-405-wire", "url": "https://www.exometalloys.com/monel-r-405-wire", "name": "Monel R-405 Wire", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-r-405-wire#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-r-405-wire#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-r-405-wire#supply", "name": "Monel R-405 Wire Supply", "serviceType": "Manufacture and supply of Monel R-405 Wire", "url": "https://www.exometalloys.com/monel-r-405-wire", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-r-405-wire#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel R-405", "item": "https://www.exometalloys.com/monel-r-405"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/monel-r-405-wires"}, {"@type": "ListItem", "position": 4, "name": "Monel R-405 Wire", "item": "https://www.exometalloys.com/monel-r-405-wire"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -98,7 +98,7 @@
                     </div>
                     <div>
                         <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Monel R-405 Round Bar & Rod" loading="lazy" width="425" height="425">
-                        <p class="main-advantage-text">Designed for <br>Good MaMumbai, India — bility</p>
+                        <p class="main-advantage-text">Designed for <br>Good machinability</p>
                     </div>
                 </div>
                 <div id="main-photo">
@@ -161,10 +161,10 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Monel-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel R-405 Wire</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASME SB 164</div><div>Federal QQN-281</div><div>SAE AMS 4674</div><div>SAE AMS 7234</div><div>Military MIL-N-894</div><div>NACE MR-01-75</div><p class="detail-ps">*As a professional manufacturer, our default standard for Monel R-405 wire is ASTM B164. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel R-405 Wire</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASME SB 164</div><div>Federal QQN-281</div><div>SAE AMS 4674</div><div>SAE AMS 7234</div><div>Military MIL-N-894</div><div>NACE MR-01-75</div><p class="detail-ps">*Our default standard for Monel R-405 wire is ASTM B164. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

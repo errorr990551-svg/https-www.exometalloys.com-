@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-603xl-plate">
     	<meta name="keywords" content="plate, Inconel Alloy 603XL">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel603XL plate for your choice.">
+    	<meta name="description" content="Inconel 603XL plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 603XL Plate in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-603xl-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Inconel603XL plate for your choice.">
+        <meta property="og:description" content="Inconel 603XL plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("/exomet/image/products/process2/plateprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-603xl-plate", "url": "https://www.exometalloys.com/inconel-603xl-plate", "name": "Inconel 603XL Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-603xl-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-603xl-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-603xl-plate#supply", "name": "Inconel 603XL Plate Supply", "serviceType": "Manufacture and supply of Inconel 603XL Plate", "url": "https://www.exometalloys.com/inconel-603xl-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-603xl-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 603XL", "item": "https://www.exometalloys.com/inconel-603xl"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/inconel-603xl-sheets"}, {"@type": "ListItem", "position": 4, "name": "Inconel 603XL Plate", "item": "https://www.exometalloys.com/inconel-603xl-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 603XL Plate Supplier</span></h2>
-                <p>As a powerful <span>Inconel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures high cost-effective Inconel 603XL plate for your choice.</p><p>INCONEL® alloy 603XL (patent applied for) is a Ni-Cr alloy with the addition of silicon, molybdenum and rare earth elements. The outstanding characteristics of INCONEL alloy 603XL are its resistance to high temperature oxidation and nitridation.</p><p>Inconel 603XL hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Inconel 603XL plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Inconel 603XL. In terms of the manufacturing process, Inconel 603XL plate can be flattened and cut from coil, it also can be directly hot rolled from Inconel 603XL billet. Compared with sheets, Inconel 603XL plates have a whiter finish.</p>            </section>
+                <p>As a powerful <span>Inconel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Inconel 603XL plate for your choice.</p><p>INCONEL® alloy 603XL (patent applied for) is a Ni-Cr alloy with the addition of silicon, molybdenum and rare earth elements. The outstanding characteristics of INCONEL alloy 603XL are its resistance to high temperature oxidation and nitridation.</p><p>Inconel 603XL hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Inconel 603XL plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Inconel 603XL. In terms of the manufacturing process, Inconel 603XL plate can be flattened and cut from coil, it also can be directly hot rolled from Inconel 603XL billet. Compared with sheets, Inconel 603XL plates have a whiter finish.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 603XL</span></h2>
@@ -170,7 +170,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

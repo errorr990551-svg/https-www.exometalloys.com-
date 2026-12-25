@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } else {
         $action = (string) ($_POST['action'] ?? 'settings');
         if ($action === 'settings') {
-            $keys = ['site_name', 'tagline', 'email', 'phone', 'location', 'footer_about', 'footer_copy', 'seo_title', 'seo_description'];
+            $keys = ['site_name', 'tagline', 'email', 'email2', 'inquiry_emails', 'phone', 'phone2', 'landline', 'location', 'address', 'works_address', 'hours', 'contact_person', 'footer_about', 'footer_copy', 'seo_title', 'seo_description'];
             $stmt = $pdo->prepare('INSERT INTO settings (s_key, s_val) VALUES (:k, :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val');
             foreach ($keys as $k) {
                 $stmt->execute([':k' => $k, ':v' => trim((string) ($_POST[$k] ?? ''))]);
@@ -50,10 +50,18 @@ ex_admin_header('Site Settings', 'settings');
       <div class="fg"><label>Company Name</label><input type="text" name="site_name" value="<?= ex_h($s['site_name'] ?? '') ?>" required /></div>
       <div class="fg"><label>Brand Tagline</label><input type="text" name="tagline" value="<?= ex_h($s['tagline'] ?? '') ?>" /></div>
       <div class="fg"><label>Sales Email</label><input type="email" name="email" value="<?= ex_h($s['email'] ?? '') ?>" required /></div>
-      <div class="fg"><label>Phone Number</label><input type="text" name="phone" value="<?= ex_h($s['phone'] ?? '') ?>" /></div>
+      <div class="fg"><label>Second Email</label><input type="email" name="email2" value="<?= ex_h($s['email2']) ?>" /></div>
+      <div class="fg"><label>Send Inquiries To (separate emails with a comma)</label><input type="text" name="inquiry_emails" value="<?= ex_h($s['inquiry_emails']) ?>" /></div>
+      <div class="fg"><label>WhatsApp Number (shown on the site)</label><input type="text" name="phone" value="<?= ex_h($s['phone'] ?? '') ?>" /></div>
+      <div class="fg"><label>Second Mobile</label><input type="text" name="phone2" value="<?= ex_h($s['phone2']) ?>" /></div>
+      <div class="fg"><label>Landline</label><input type="text" name="landline" value="<?= ex_h($s['landline']) ?>" /></div>
+      <div class="fg"><label>Working Hours</label><input type="text" name="hours" value="<?= ex_h($s['hours']) ?>" /></div>
+      <div class="fg"><label>Contact Person</label><input type="text" name="contact_person" value="<?= ex_h($s['contact_person']) ?>" /></div>
       <div class="fg"><label>Top Bar Location Text</label><input type="text" name="location" value="<?= ex_h($s['location'] ?? '') ?>" /></div>
       <div class="fg"><label>Footer Copyright</label><input type="text" name="footer_copy" value="<?= ex_h($s['footer_copy'] ?? '') ?>" /></div>
     </div>
+    <div class="fg"><label>Office Address</label><input type="text" name="address" value="<?= ex_h($s['address']) ?>" /></div>
+    <div class="fg"><label>Works and Warehouse Address</label><input type="text" name="works_address" value="<?= ex_h($s['works_address']) ?>" /></div>
     <div class="fg"><label>Footer Brand Summary</label><textarea name="footer_about" rows="2"><?= ex_h($s['footer_about'] ?? '') ?></textarea></div>
     <div class="fg"><label>Homepage SEO Title</label><input type="text" name="seo_title" value="<?= ex_h($s['seo_title'] ?? '') ?>" /></div>
     <div class="fg"><label>Homepage SEO Meta Description</label><textarea name="seo_description" rows="2"><?= ex_h($s['seo_description'] ?? '') ?></textarea></div>

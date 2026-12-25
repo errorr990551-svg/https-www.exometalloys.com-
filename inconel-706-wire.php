@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-706-wire">
     	<meta name="keywords" content="wire, Inconel Alloy 706">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Inconel706 wires.">
+    	<meta name="description" content="Inconel 706 wire (UNS N09706): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 706 Wire in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-706-wire">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Inconel706 wires.">
+        <meta property="og:description" content="Inconel 706 wire (UNS N09706): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-5.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wiredrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wire1.svg");--process2: url("/exomet/image/products/process2/wire2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-706-wire", "url": "https://www.exometalloys.com/inconel-706-wire", "name": "Inconel 706 Wire", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-706-wire#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-706-wire#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-706-wire#supply", "name": "Inconel 706 Wire Supply", "serviceType": "Manufacture and supply of Inconel 706 Wire", "url": "https://www.exometalloys.com/inconel-706-wire", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-706-wire#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 706", "item": "https://www.exometalloys.com/inconel-706"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/inconel-706-wires"}, {"@type": "ListItem", "position": 4, "name": "Inconel 706 Wire", "item": "https://www.exometalloys.com/inconel-706-wire"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -118,7 +118,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 706 Wire Supplier</span></h2>
-                <p>As a powerful <span>Inconel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures a wide range of Inconel 706 wires.</p><p>INCONEL® nickel-iron-chromium alloy 706 (UNS N09706) is a precipitation-hardenable alloy that provides high mechanical strength in combination with good fabricability. The characteristics of the alloy are similar to those of INCONEL alloy 718 except that alloy 706 is more readily fabricated, particularly by machining.</p><p>Inconel 706 wire is a thinner nickel alloy round material, which is manufactured by cold drawing the wire rods. Compared with ordinary stainless steel wire, it has better corrosion resistance and high temperature performance. As we have complete heat treatment equipment and surface treatment technology, we can provide the Inconel 706 wires with different hardness and different finishes. In addition, if you need Inconel 706 spring wires with higher mechanical performance requirements, we can also meet your needs.</p>            </section>
+                <p>As a powerful <span>Inconel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies a wide range of Inconel 706 wires.</p><p>INCONEL® nickel-iron-chromium alloy 706 (UNS N09706) is a precipitation-hardenable alloy that provides high mechanical strength in combination with good fabricability. The characteristics of the alloy are similar to those of INCONEL alloy 718 except that alloy 706 is more readily fabricated, particularly by machining.</p><p>Inconel 706 wire is a thinner nickel alloy round material, which is manufactured by cold drawing the wire rods. Compared with ordinary stainless steel wire, it has better corrosion resistance and high temperature performance. As we have complete heat treatment equipment and surface treatment technology, we can provide the Inconel 706 wires with different hardness and different finishes. In addition, if you need Inconel 706 spring wires with higher mechanical performance requirements, we can also meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 706</span></h2>
@@ -161,7 +161,7 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Inconel-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
             <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 706 Wire</span></h2><div id="standard-page-2" class="Inconel-color"><div>SAE AMS 5701</div><div>SAE AMS 5702</div><div>SAE AMS 5703</div></section>            <section id="gallery-page" class="drawing-page">

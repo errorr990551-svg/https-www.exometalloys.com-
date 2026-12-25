@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Hastelloy Alloy C-22HS Sheets Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Hastelloy Alloy C-22HS Sheets Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-22hs-sheets">
     	<meta name="keywords" content="Sheet, Plate, Coil, Strip, Hastelloy Alloy C-22HS">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Hastelloy alloy C-22HS sheets. Here you can find any sheet dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Hastelloy Alloy C-22HS Sheets Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Hastelloy Alloy C-22HS Sheets Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-22hs-sheets">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-sheets", "url": "https://www.exometalloys.com/hastelloy-c-22hs-sheets", "name": "Hastelloy C-22HS Sheets", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-sheets#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-sheets#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-sheets#supply", "name": "Hastelloy C-22HS Sheets Supply", "serviceType": "Manufacture and supply of Hastelloy C-22HS Sheets", "url": "https://www.exometalloys.com/hastelloy-c-22hs-sheets", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-sheets#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-22HS", "item": "https://www.exometalloys.com/hastelloy-c-22hs"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy C-22HS Sheets", "item": "https://www.exometalloys.com/hastelloy-c-22hs-sheets"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Hastelloy alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Hastelloy Alloy C-22HS sheets. HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p>
+                    <p>As a leading EXOMET ALLOYS Hastelloy alloy supplier, EXOMET ALLOYS supplies different sizes of Hastelloy Alloy C-22HS sheets. HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Hastelloy alloy C-22HS sheets by press the button" width="76" height="76">

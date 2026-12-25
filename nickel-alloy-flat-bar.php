@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Flat Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Flat Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-flat-bar">
     	<meta name="keywords" content="flat bar, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy bars & rods supplier, EXOMET ALLOYS produces and manufactures cost-effective nickel alloy flat bar.">
+    	<meta name="description" content="Nickel alloy flat bar: thickness 0.5 to 200 mm, width 1.5 to 250 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Flat Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Flat Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-flat-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy bars & rods supplier, EXOMET ALLOYS produces and manufactures cost-effective nickel alloy flat bar.">
+        <meta property="og:description" content="Nickel alloy flat bar: thickness 0.5 to 200 mm, width 1.5 to 250 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-flat-bar.css?v=055da5b6"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar", "url": "https://www.exometalloys.com/nickel-alloy-flat-bar", "name": "Nickel Alloy Flat Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#supply", "name": "Nickel Alloy Flat Bar Supply", "serviceType": "Manufacture and supply of Nickel Alloy Flat Bar", "url": "https://www.exometalloys.com/nickel-alloy-flat-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Flat Bar", "item": "https://www.exometalloys.com/nickel-alloy-flat-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -139,7 +139,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy bars & rods supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective <strong>nickel alloy flat bar</strong>. Nickel alloy flat bar is a nickel alloy bar with a rectangular cross-section. It has excellent corrosion resistance and high temperature resistance, and can work continuously in special environments. Depending on the size and requirements, nickel alloy flat bar can be cold drawn from nickel alloy billet or <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar</a>, or it can be cut from <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a> or <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a>. In surface treatment, we can provide pickling finish, sand blasted finish and polished finish for your choice.</p>
+                    <p>As a leading nickel alloy bars & rods supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective <strong>nickel alloy flat bar</strong>. Nickel alloy flat bar is a nickel alloy bar with a rectangular cross-section. It has excellent corrosion resistance and high temperature resistance, and can work continuously in special environments. Depending on the size and requirements, nickel alloy flat bar can be cold drawn from nickel alloy billet or <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar</a>, or it can be cut from <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a> or <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a>. In surface treatment, we can provide pickling finish, sand blasted finish and polished finish for your choice.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy flat bar ranges from 0.5mm to 200mm. The width of our nickel alloy flat bar ranges from 1.5mm to 250mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Welding Electrode Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-welding-electrode">
     	<meta name="keywords" content="welding electrode, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of nickel alloy welding electrodes.">
+    	<meta name="description" content="Nickel alloy welding electrodes: diameter 2 to 5 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Welding Electrode Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Welding Electrode Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-welding-electrode">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of nickel alloy welding electrodes.">
+        <meta property="og:description" content="Nickel alloy welding electrodes: diameter 2 to 5 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/welding-electrode/img11.webp?v=2026" imagesrcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-welding-electrode.css?v=2c80e3f8"/>
         <link rel="stylesheet" href="exomet/chemical-3.css?v=7fb12d01"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "name": "Nickel Alloy Welding Electrode", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply", "name": "Nickel Alloy Welding Electrode Supply", "serviceType": "Manufacture and supply of Nickel Alloy Welding Electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Welding Electrode", "item": "https://www.exometalloys.com/nickel-alloy-welding-electrode"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -145,7 +145,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a powerful nickel alloy wires supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures various of <strong>nickel alloy welding electrodes</strong>. Nickel alloy welding electrode is mainly used for welding nickel or nickel alloys. According to the structure, the nickel alloy electrode can be divided into two parts: core wire and covering. Core wire is the metal core of nickel alloy welding electrode, which is straightened from <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wire</a>. In order to ensure the quality and performance of the weld, we have strict regulations on the content of each metal element in the core wire. The covering of the nickel alloy welding electrode plays an extremely important role in the welding process. If the welding electrode without covering is used, the mechanical properties (strength, impact value, etc.) of the weld will be greatly reduced.</p>
+                    <p>As a powerful nickel alloy wires supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies various <strong>nickel alloy welding electrodes</strong>. Nickel alloy welding electrode is mainly used for welding nickel or nickel alloys. According to the structure, the nickel alloy electrode can be divided into two parts: core wire and covering. Core wire is the metal core of nickel alloy welding electrode, which is straightened from <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wire</a>. In order to ensure the quality and performance of the weld, we have strict regulations on the content of each metal element in the core wire. The covering of the nickel alloy welding electrode plays an extremely important role in the welding process. If the welding electrode without covering is used, the mechanical properties (strength, impact value, etc.) of the weld will be greatly reduced.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy welding electrode grades in AWS A5.11 such as ENi-1, ENiCu-7, ENiCrFe-12, ENiCrMo-3, ENiCrCoMo-1, etc. The diameter of our nickel alloy welding electrode ranges from 1.6mm to 8.0mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

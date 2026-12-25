@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-718-coil-tube">
     	<meta name="keywords" content="coil tube, Inconel Alloy 718">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized Inconel718 coil tube.">
+    	<meta name="description" content="Inconel 718 coil tube (UNS N07718): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 718 Coil Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-718-coil-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized Inconel718 coil tube.">
+        <meta property="og:description" content="Inconel 718 coil tube (UNS N07718): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coiltubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coiltubeprocess1.svg");--process2: url("/exomet/image/products/process2/coiltubeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-718-coil-tube", "url": "https://www.exometalloys.com/inconel-718-coil-tube", "name": "Inconel 718 Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-718-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-718-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-718-coil-tube#supply", "name": "Inconel 718 Coil Tube Supply", "serviceType": "Manufacture and supply of Inconel 718 Coil Tube", "url": "https://www.exometalloys.com/inconel-718-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-718-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 718", "item": "https://www.exometalloys.com/inconel-718"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/inconel-718-pipes"}, {"@type": "ListItem", "position": 4, "name": "Inconel 718 Coil Tube", "item": "https://www.exometalloys.com/inconel-718-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 718 Coil Tube Supplier</span></h2>
-                <p>As a leading Inconel tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized <strong>Inconel 718 coil tube</strong>.</p><p>INCONEL® alloy 718 (UNS N07718 / W.Nr. 2.4668) is a high-strength, corrosion-resistant nickel chromium material used at -423° to 1300°F. The age-hardenable alloy can be readily fabricated, even into complex parts. Its welding characteristics, especially its resistance to postweld cracking, are outstanding.</p><p><span>Inconel 718 coil tube is a continuous small diameter Inconel 718 tube manufactured by welding, continuously cold drawing and coiling the Inconel 718 strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Inconel 718 coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Inconel 718 seamless coil tube and Inconel 718 welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Inconel 718 seamless coil tube of the same size will be less than that of the Inconel 718 welded coil tube. Please confirm this with us.</p>            </section>
+                <p>As a leading Inconel tube supplier, EXOMET ALLOYS supplies high quality and customized <strong>Inconel 718 coil tube</strong>.</p><p>INCONEL® alloy 718 (UNS N07718 / W.Nr. 2.4668) is a high-strength, corrosion-resistant nickel chromium material used at -423° to 1300°F. The age-hardenable alloy can be readily fabricated, even into complex parts. Its welding characteristics, especially its resistance to postweld cracking, are outstanding.</p><p><span>Inconel 718 coil tube is a continuous small diameter Inconel 718 tube manufactured by welding, continuously cold drawing and coiling the Inconel 718 strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Inconel 718 coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Inconel 718 seamless coil tube and Inconel 718 welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Inconel 718 seamless coil tube of the same size will be less than that of the Inconel 718 welded coil tube. Please confirm this with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 718</span></h2>
@@ -169,10 +169,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 718 Coil Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B983</div><div>ASTM B829</div><div>SAE AMS 5589</div><div>SAE AMS 5590</div><div>DIN 17751</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 718 Coil Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 718 Coil Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B983</div><div>ASTM B829</div><div>SAE AMS 5589</div><div>SAE AMS 5590</div><div>DIN 17751</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel 718 Coil Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

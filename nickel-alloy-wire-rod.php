@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Wire Rod Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Wire Rod Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-wire-rod">
     	<meta name="keywords" content="wire rod, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective nickel alloy wire rod.">
+    	<meta name="description" content="Nickel alloy wire rod: diameter 6 to 20 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Wire Rod Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Wire Rod Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-wire-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective nickel alloy wire rod.">
+        <meta property="og:description" content="Nickel alloy wire rod: diameter 6 to 20 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/wire-rod/main-photo-1-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-wire-rod.css?v=3cfa654a"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-wire-rod", "url": "https://www.exometalloys.com/nickel-alloy-wire-rod", "name": "Nickel Alloy Wire Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-wire-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-wire-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-wire-rod#supply", "name": "Nickel Alloy Wire Rod Supply", "serviceType": "Manufacture and supply of Nickel Alloy Wire Rod", "url": "https://www.exometalloys.com/nickel-alloy-wire-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-wire-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Wire Rod", "item": "https://www.exometalloys.com/nickel-alloy-wire-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -141,7 +141,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective <strong>nickel alloy wire rod</strong>. Nickel alloy wire rod is a coiled <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy rod</a>, which is continuously hot rolled from a nickel alloy ingot. The nickel alloy wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Nickel alloy wire rod also has good flexibility and workability, so it is also the raw material for our various <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wires</a>. We produce high-quality nickel alloy wire rod in strict accordance with ISO 9001 standards.</p>
+                    <p>As a leading nickel alloy materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective <strong>nickel alloy wire rod</strong>. Nickel alloy wire rod is a coiled <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy rod</a>, which is continuously hot rolled from a nickel alloy ingot. The nickel alloy wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Nickel alloy wire rod also has good flexibility and workability, so it is also the raw material for our various <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wires</a>. We produce high-quality nickel alloy wire rod in strict accordance with ISO 9001 standards.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The diameter of our nickel alloy wire rod ranges from 6mm to 20mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

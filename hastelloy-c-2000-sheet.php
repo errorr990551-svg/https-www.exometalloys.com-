@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-2000-sheet">
     	<meta name="keywords" content="sheet, Hastelloy Alloy C-2000">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective HastelloyC-2000 sheet.">
+    	<meta name="description" content="Hastelloy C-2000 sheet (UNS N06200): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-2000 Sheet in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-2000-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective HastelloyC-2000 sheet.">
+        <meta property="og:description" content="Hastelloy C-2000 sheet (UNS N06200): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/sheetprocesssolution1.svg");--process2: url("/exomet/image/products/process2/sheetprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-2000-sheet", "url": "https://www.exometalloys.com/hastelloy-c-2000-sheet", "name": "Hastelloy C-2000 Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-2000-sheet#supply", "name": "Hastelloy C-2000 Sheet Supply", "serviceType": "Manufacture and supply of Hastelloy C-2000 Sheet", "url": "https://www.exometalloys.com/hastelloy-c-2000-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-2000-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-2000", "item": "https://www.exometalloys.com/hastelloy-c-2000"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/hastelloy-c-2000-sheets"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C-2000 Sheet", "item": "https://www.exometalloys.com/hastelloy-c-2000-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C-2000 Sheet Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective Hastelloy C-2000 sheet.</p><p>HASTELLOY® C-2000® alloy (UNS N06200) is unique among the versatile nickel-chromium-molybdenum materials in having a deliberate copper addition. This provides greatly enhanced resistance to sulfuric acid. It also has a high chromium content, to maximize its resistance to oxidizing chemicals and process streams contaminated with ferric ions and dissolved oxygen.</p><p>As a very common nickel alloy product, Hastelloy C-2000 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Hastelloy C-2000 cold-rolled sheet is generally less than 5mm. Unlike plate, Hastelloy C-2000 sheets have a brighter finish. The Hastelloy C-2000 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy C-2000 sheet.</p><p>HASTELLOY® C-2000® alloy (UNS N06200) is unique among the versatile nickel-chromium-molybdenum materials in having a deliberate copper addition. This provides greatly enhanced resistance to sulfuric acid. It also has a high chromium content, to maximize its resistance to oxidizing chemicals and process streams contaminated with ferric ions and dissolved oxygen.</p><p>As a very common nickel alloy product, Hastelloy C-2000 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Hastelloy C-2000 cold-rolled sheet is generally less than 5mm. Unlike plate, Hastelloy C-2000 sheets have a brighter finish. The Hastelloy C-2000 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C-2000</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-2000 Sheet</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B575</div><div>ASME SB 575</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Hastelloy C-2000 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-2000 Sheet</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B575</div><div>ASME SB 575</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Hastelloy C-2000 Sheet according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Hastelloy-color">

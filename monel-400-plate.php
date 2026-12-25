@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-400-plate">
     	<meta name="keywords" content="plate, Monel Alloy 400">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Monel400 plate for your choice.">
+    	<meta name="description" content="Monel 400 plate (UNS N04400): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy 400 Plate in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-400-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Monel400 plate for your choice.">
+        <meta property="og:description" content="Monel 400 plate (UNS N04400): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocesssolution1.svg");--process2: url("/exomet/image/products/process2/plateprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-400-plate", "url": "https://www.exometalloys.com/monel-400-plate", "name": "Monel 400 Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-400-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-400-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-400-plate#supply", "name": "Monel 400 Plate Supply", "serviceType": "Manufacture and supply of Monel 400 Plate", "url": "https://www.exometalloys.com/monel-400-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-400-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel 400", "item": "https://www.exometalloys.com/monel-400"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/monel-400-sheets"}, {"@type": "ListItem", "position": 4, "name": "Monel 400 Plate", "item": "https://www.exometalloys.com/monel-400-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel 400 Plate Supplier</span></h2>
-                <p>Monel 400 is a nickel-copper alloy. It has excellent corrosion resistance and mechanical properties. It can perform well in many strong acid and alkaline environments. In addition, Monel 400 plate also has good maMumbai, India — bility and weldability. This allows it to be widely used in more fields.<br>We can supply Monel 400 plates in various sizes. Our plates meet ASTM B127 standards and are meticulously manufactured and tested. This ensures maximum product quality and performance. Our plates can be widely used in marine and chemical fields, such as seawater desalination equipment, chemical process equipment, seawater ship accessories, etc.<br>Our Monel 400 plate is produced by hot rolling process. This process better guarantees the size and thickness of the material. We can also provide various surface treatments according to customers' requirements, such as polishing, sandblasting and pickling, etc. We are always committed to providing high quality products and excellent customer service.</p>            </section>
+                <p>Monel 400 is a nickel-copper alloy. It has excellent corrosion resistance and mechanical properties. It can perform well in many strong acid and alkaline environments. In addition, Monel 400 plate also has good machinability and weldability. This allows it to be widely used in more fields.<br>We can supply Monel 400 plates in various sizes. Our plates meet ASTM B127 standards and are meticulously manufactured and tested. This ensures maximum product quality and performance. Our plates can be widely used in marine and chemical fields, such as seawater desalination equipment, chemical process equipment, seawater ship accessories, etc.<br>Our Monel 400 plate is produced by hot rolling process. This process better guarantees the size and thickness of the material. We can also provide various surface treatments according to customers' requirements, such as polishing, sandblasting and pickling, etc. We are always committed to providing high quality products and excellent customer service.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel 400</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Monel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Plate</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B127</div><div>ASME SB 127</div><div>BS3072NA13</div><div>BS3073NA13</div><div>SAE AMS 4544</div><div>DIN 17750</div><div>QQ-N-281</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Monel 400 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Plate</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B127</div><div>ASME SB 127</div><div>BS3072NA13</div><div>BS3073NA13</div><div>SAE AMS 4544</div><div>DIN 17750</div><div>QQ-N-281</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Monel 400 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

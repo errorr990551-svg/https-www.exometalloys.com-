@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-600-sheet">
     	<meta name="keywords" content="sheet, Inconel Alloy 600">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective Inconel600 sheet.">
+    	<meta name="description" content="Inconel 600 sheet (UNS N06600): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 600 Sheet in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-600-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective Inconel600 sheet.">
+        <meta property="og:description" content="Inconel 600 sheet (UNS N06600): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/sheetprocesssolution1.svg");--process2: url("/exomet/image/products/process2/sheetprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-600-sheet", "url": "https://www.exometalloys.com/inconel-600-sheet", "name": "Inconel 600 Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-600-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-600-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-600-sheet#supply", "name": "Inconel 600 Sheet Supply", "serviceType": "Manufacture and supply of Inconel 600 Sheet", "url": "https://www.exometalloys.com/inconel-600-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-600-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 600", "item": "https://www.exometalloys.com/inconel-600"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/inconel-600-sheets"}, {"@type": "ListItem", "position": 4, "name": "Inconel 600 Sheet", "item": "https://www.exometalloys.com/inconel-600-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 600 Sheet Supplier</span></h2>
-                <p>As a leading <span>Inconel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective Inconel 600 sheet.</p><p>INCONEL® (nickel-chromium-iron) alloy 600 (UNS N06600 / W.Nr. 2.4816) is a standard engineering material for applications which require resistance to corrosion and heat. The alloy also has excellent mechanical properties and presents the desirable combination of high strength and good workability.</p><p>As a very common nickel alloy product, Inconel 600 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Inconel 600 cold-rolled sheet is generally less than 5mm. Unlike plate, Inconel 600 sheets have a brighter finish. The Inconel 600 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
+                <p>As a leading <span>Inconel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Inconel 600 sheet.</p><p>INCONEL® (nickel-chromium-iron) alloy 600 (UNS N06600 / W.Nr. 2.4816) is a standard engineering material for applications which require resistance to corrosion and heat. The alloy also has excellent mechanical properties and presents the desirable combination of high strength and good workability.</p><p>As a very common nickel alloy product, Inconel 600 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Inconel 600 cold-rolled sheet is generally less than 5mm. Unlike plate, Inconel 600 sheets have a brighter finish. The Inconel 600 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 600</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 600 Sheet</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B168</div><div>ASTM B906</div><div>ASME SB 168</div><div>ASME SB 906</div><div>SAE AMS 5540</div><div>DIN 17750</div><div>ISO 6208</div><div>EN 10095</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 600 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 600 Sheet</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B168</div><div>ASTM B906</div><div>ASME SB 168</div><div>ASME SB 906</div><div>SAE AMS 5540</div><div>DIN 17750</div><div>ISO 6208</div><div>EN 10095</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel 600 Sheet according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">

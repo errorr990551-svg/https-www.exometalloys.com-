@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Hastelloy Alloy G-30 Bars Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Hastelloy Alloy G-30 Bars Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-g-30-bars">
     	<meta name="keywords" content="Bar, Rod, Hastelloy Alloy G-30">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Hastelloy alloy G-30 bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Hastelloy Alloy G-30 Bars Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Hastelloy Alloy G-30 Bars Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-g-30-bars">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy-g-30-bars", "url": "https://www.exometalloys.com/hastelloy-g-30-bars", "name": "Hastelloy G-30 Bars", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-g-30-bars#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-g-30-bars#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-g-30-bars#supply", "name": "Hastelloy G-30 Bars Supply", "serviceType": "Manufacture and supply of Hastelloy G-30 Bars", "url": "https://www.exometalloys.com/hastelloy-g-30-bars", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-g-30-bars#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy G-30", "item": "https://www.exometalloys.com/hastelloy-g-30"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy G-30 Bars", "item": "https://www.exometalloys.com/hastelloy-g-30-bars"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Hastelloy alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Hastelloy Alloy G-30 bars. HASTELLOY® G-30® alloy (UNS # N06030) is a nickel-chromium-iron material highly resistant to “wet process” phosphoric acid (P2O5). P2O5 is one of the most important industrial chemicals, being the primary source of phosphorus for agrichemical fertilizers.</p>
+                    <p>As a leading EXOMET ALLOYS Hastelloy alloy supplier, EXOMET ALLOYS supplies different sizes of Hastelloy Alloy G-30 bars. HASTELLOY® G-30® alloy (UNS # N06030) is a nickel-chromium-iron material highly resistant to “wet process” phosphoric acid (P2O5). P2O5 is one of the most important industrial chemicals, being the primary source of phosphorus for agrichemical fertilizers.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Hastelloy alloy G-30 bars by press the button" width="76" height="76">

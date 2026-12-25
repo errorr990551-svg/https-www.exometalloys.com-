@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Filler Metal Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Filler Metal Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-filler-metal">
     	<meta name="keywords" content="filler metal, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance nickel alloy filler metal.">
+    	<meta name="description" content="Nickel alloy filler metal: wire 0.5 to 1.6 mm, rod 1.6 to 6.4 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Filler Metal Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Filler Metal Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-filler-metal">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance nickel alloy filler metal.">
+        <meta property="og:description" content="Nickel alloy filler metal: wire 0.5 to 1.6 mm, rod 1.6 to 6.4 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/filler-metal/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp?v=2026" imagesrcset="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod-500.webp?v=2026 500w, exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-filler-metal.css?v=178e42b3"/>
         <link rel="stylesheet" href="exomet/chemical-2.css?v=4d15ecad"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-filler-metal", "url": "https://www.exometalloys.com/nickel-alloy-filler-metal", "name": "Nickel Alloy Filler Metal", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-filler-metal#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-filler-metal#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-filler-metal#supply", "name": "Nickel Alloy Filler Metal Supply", "serviceType": "Manufacture and supply of Nickel Alloy Filler Metal", "url": "https://www.exometalloys.com/nickel-alloy-filler-metal", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-filler-metal#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Filler Metal", "item": "https://www.exometalloys.com/nickel-alloy-filler-metal"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy wires manufacturer, <span>EXOMET ALLOYS</span> produces and supplies high performance <strong>nickel alloy filler metal</strong>. Nickel alloy filler metal, also called nickel alloy welding wire, is a kind of <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wires</a> with excellent welding performance. Nickel alloy filler metal can be used for welding mainstream nickel alloys, such as INCONEL series alloys, INCOLOY series alloys, and MONEL series alloys. It can also be used to weld stainless steel and carbon steel. Nickel alloy filler metal is used to weld various nickel alloys by MIG welding, tungsten inert gas shielded welding and submerged arc welding. It can also be used for surfacing welding of steel.</p>
+                    <p>As a leading nickel alloy wires manufacturer in Mumbai, <span>EXOMET ALLOYS</span> supplies high performance <strong>nickel alloy filler metal</strong>. Nickel alloy filler metal, also called nickel alloy welding wire, is a kind of <a class="link" target="_blank" href="/nickel-alloy-wire">nickel alloy wires</a> with excellent welding performance. Nickel alloy filler metal can be used for welding mainstream nickel alloys, such as INCONEL series alloys, INCOLOY series alloys, and MONEL series alloys. It can also be used to weld stainless steel and carbon steel. Nickel alloy filler metal is used to weld various nickel alloys by MIG welding, tungsten inert gas shielded welding and submerged arc welding. It can also be used for surfacing welding of steel.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy filler metal grades in AWS A5.14 such as ERNiCu-7, ERNiCrMo-3, ERNiCr-3, ERNiCrCoMo-1, ERNiFeCr-2, etc. The diameter of our nickel alloy filler metal ranges from 0.5mm to 8mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

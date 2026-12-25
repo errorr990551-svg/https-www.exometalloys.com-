@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-ds-capillary-tube">
     	<meta name="keywords" content="capillary tube, Incoloy Alloy DS">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise IncoloyDS capillary tube.">
+    	<meta name="description" content="Incoloy DS capillary tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy DS Capillary Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-ds-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise IncoloyDS capillary tube.">
+        <meta property="og:description" content="Incoloy DS capillary tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/capillarytubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/capillarytubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/capillarytubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-ds-capillary-tube", "url": "https://www.exometalloys.com/incoloy-ds-capillary-tube", "name": "Incoloy DS Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-ds-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-ds-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-ds-capillary-tube#supply", "name": "Incoloy DS Capillary Tube Supply", "serviceType": "Manufacture and supply of Incoloy DS Capillary Tube", "url": "https://www.exometalloys.com/incoloy-ds-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-ds-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy DS", "item": "https://www.exometalloys.com/incoloy-ds"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/incoloy-ds-pipes"}, {"@type": "ListItem", "position": 4, "name": "Incoloy DS Capillary Tube", "item": "https://www.exometalloys.com/incoloy-ds-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy DS Capillary Tube Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading Incoloy supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>Incoloy DS capillary tube</strong>.</p><p>INCOLOY® alloy DS (W.Nr. 1.4862), first developed for woven wire furnace conveyor belts, is now widely used for a range of heat-treatment applications where its strength and corrosion resistance at high temperatures enable its use in light section.</p><p>Incoloy DS capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Incoloy DS coil tube straightened and polished. Incoloy DS capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Incoloy DS capillary tube and welded Incoloy DS capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Incoloy DS capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
+                <p>As a leading Incoloy supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies precise <strong>Incoloy DS capillary tube</strong>.</p><p>INCOLOY® alloy DS (W.Nr. 1.4862), first developed for woven wire furnace conveyor belts, is now widely used for a range of heat-treatment applications where its strength and corrosion resistance at high temperatures enable its use in light section.</p><p>Incoloy DS capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Incoloy DS coil tube straightened and polished. Incoloy DS capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Incoloy DS capillary tube and welded Incoloy DS capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Incoloy DS capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy DS</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy DS Capillary Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>BS 3074</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy DS Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy DS Capillary Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>BS 3074</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy DS Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

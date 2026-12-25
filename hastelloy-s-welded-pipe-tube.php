@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-s-welded-pipe-tube">
     	<meta name="keywords" content="welded pipe, welded tube, Hastelloy Alloy S">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of HastelloyS welded pipe & tube.">
+    	<meta name="description" content="Hastelloy S welded pipe and tube (UNS N06635): OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy S Welded Pipe & Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-s-welded-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of HastelloyS welded pipe & tube.">
+        <meta property="og:description" content="Hastelloy S welded pipe and tube (UNS N06635): OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/weldedpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/weldedpipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/weldedpipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube", "url": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube", "name": "Hastelloy S Welded Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube#supply", "name": "Hastelloy S Welded Pipe & Tube Supply", "serviceType": "Manufacture and supply of Hastelloy S Welded Pipe & Tube", "url": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy S", "item": "https://www.exometalloys.com/hastelloy-s"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/hastelloy-s-pipes"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy S Welded Pipe & Tube", "item": "https://www.exometalloys.com/hastelloy-s-welded-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy S Welded Pipe & Tube Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> manufactures and produces different sizes of Hastelloy S welded pipes & tubes.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S welded pipe & tube is a kind of Hastelloy S pipe or tube formed by bending and welding the Hastelloy S strip or Hastelloy S plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every Hastelloy S welded pipe & tube. If you need solution annealed Hastelloy S welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>            </section>
+                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> supplies different sizes of Hastelloy S welded pipes & tubes.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S welded pipe & tube is a kind of Hastelloy S pipe or tube formed by bending and welding the Hastelloy S strip or Hastelloy S plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every Hastelloy S welded pipe & tube. If you need solution annealed Hastelloy S welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy S</span></h2>
@@ -170,7 +170,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-690-welding-electrode">
     	<meta name="keywords" content="welding electrode, Inconel Alloy 690, ENiCrFe-7">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of Inconel690 (ENiCrFe-7) welding electrodes.">
+    	<meta name="description" content="Inconel 690 welding electrodes: diameter 2 to 5 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 690 Welding Electrode in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-690-welding-electrode">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy wires supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures various of Inconel690 welding electrodes.">
+        <meta property="og:description" content="Inconel 690 welding electrodes: diameter 2 to 5 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/welding-electrode/img11.webp?v=2026" imagesrcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/weldingelectrodedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/weldingelectrode1.svg");--process2: url("/exomet/image/products/process2/weldingelectrode2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-690-welding-electrode", "url": "https://www.exometalloys.com/inconel-690-welding-electrode", "name": "Inconel 690 Welding Electrode", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-690-welding-electrode#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-690-welding-electrode#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-690-welding-electrode#supply", "name": "Inconel 690 Welding Electrode Supply", "serviceType": "Manufacture and supply of Inconel 690 Welding Electrode", "url": "https://www.exometalloys.com/inconel-690-welding-electrode", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-690-welding-electrode#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 690", "item": "https://www.exometalloys.com/inconel-690"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/inconel-690-wires"}, {"@type": "ListItem", "position": 4, "name": "Inconel 690 Welding Electrode", "item": "https://www.exometalloys.com/inconel-690-welding-electrode"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -172,10 +172,10 @@
                         <div class="dimension-number-2">350</div>
                         <div class="dimension-unit">mm</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standard for Inconel 690 Welding Electrode</span></h2><div id="standard-page-3" class="Inconel-color"><div>AWS A5.11 ENiCrFe-7</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies the Inconel 690 welding electrode according to AWS A5.11.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standard for Inconel 690 Welding Electrode</span></h2><div id="standard-page-3" class="Inconel-color"><div>AWS A5.11 ENiCrFe-7</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies the Inconel 690 welding electrode according to AWS A5.11.</p></section>            <section id="process-page"></section>
             <section id="data-sheet" class="process-page">
                 <h2 class="spec-h"><span>Data Sheet</span></h2>
                 <div id="p-p">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-330-flange">
     	<meta name="keywords" content="flange, Incoloy Alloy 330">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various Incoloy330 flanges.">
+    	<meta name="description" content="Incoloy 330 flanges (UNS N08330): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 330 Flange in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-330-flange">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various Incoloy330 flanges.">
+        <meta property="og:description" content="Incoloy 330 flanges (UNS N08330): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/flangedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/flangeprocess1.svg");--process2: url("/exomet/image/products/process2/flangeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-330-flange", "url": "https://www.exometalloys.com/incoloy-330-flange", "name": "Incoloy 330 Flange", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-330-flange#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-330-flange#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-330-flange#supply", "name": "Incoloy 330 Flange Supply", "serviceType": "Manufacture and supply of Incoloy 330 Flange", "url": "https://www.exometalloys.com/incoloy-330-flange", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-330-flange#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 330", "item": "https://www.exometalloys.com/incoloy-330"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/incoloy-330-fittings"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 330 Flange", "item": "https://www.exometalloys.com/incoloy-330-flange"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 330 Flange Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Incoloy</span> pipe fitting supplier, <span>EXOMET ALLOYS</span> produces and manufactures various Incoloy 330 flanges.</p><p>INCOLOY® alloy 330 (UNS N08330 / W.Nr. 1.4886) is an austenitic alloy with good high-temperature strength and corrosion resistance. It has a solid solution composition and is not hardenable by heat treatment. Its high nickel and chromium provide good resistance to oxidation and carburization. Its oxidation resistance is enhanced by the silicon content.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Incoloy 330 flange produced by EXOMET ALLOYS can be well matched with various Incoloy 330 pipes to ensure the stability and firmness of the connection. So if you are interested in our Incoloy 330 pipes, our Incoloy 330 flanges should also be your best choice. Incoloy 330 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Incoloy 330 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
+                <p>As a leading <span>Incoloy</span> pipe fitting supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies various Incoloy 330 flanges.</p><p>INCOLOY® alloy 330 (UNS N08330 / W.Nr. 1.4886) is an austenitic alloy with good high-temperature strength and corrosion resistance. It has a solid solution composition and is not hardenable by heat treatment. Its high nickel and chromium provide good resistance to oxidation and carburization. Its oxidation resistance is enhanced by the silicon content.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Incoloy 330 flange produced by EXOMET ALLOYS can be well matched with various Incoloy 330 pipes to ensure the stability and firmness of the connection. So if you are interested in our Incoloy 330 pipes, our Incoloy 330 flanges should also be your best choice. Incoloy 330 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Incoloy 330 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 330</span></h2>
@@ -167,10 +167,10 @@
                         <div class="dimension-unit">#</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B16.5</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 330 Flange</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B462</div><div>ASME B16.5</div><div>MSS SP-25</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 330 Flange according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 330 Flange</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B462</div><div>ASME B16.5</div><div>MSS SP-25</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 330 Flange according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

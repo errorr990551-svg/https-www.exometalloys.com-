@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-27-7mo-capillary-tube">
     	<meta name="keywords" content="capillary tube, Incoloy Alloy 27-7MO">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise Incoloy27-7MO capillary tube.">
+    	<meta name="description" content="Incoloy 27-7MO capillary tube (UNS S31277): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 27-7MO Capillary Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-27-7mo-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise Incoloy27-7MO capillary tube.">
+        <meta property="og:description" content="Incoloy 27-7MO capillary tube (UNS S31277): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/capillarytubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/capillarytubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/capillarytubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube", "url": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube", "name": "Incoloy 27-7MO Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube#supply", "name": "Incoloy 27-7MO Capillary Tube Supply", "serviceType": "Manufacture and supply of Incoloy 27-7MO Capillary Tube", "url": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 27-7MO", "item": "https://www.exometalloys.com/incoloy-27-7mo"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/incoloy-27-7mo-pipes"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 27-7MO Capillary Tube", "item": "https://www.exometalloys.com/incoloy-27-7mo-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 27-7MO Capillary Tube Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading Incoloy supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>Incoloy 27-7MO capillary tube</strong>.</p><p>INCOLOY® alloy 27-7MO (UNS S31277; EP 1,263,999 B1) is an advanced 7% molybdenum super-austenitic stainless steel offering corrosion resistance in most environments superior to 6% molybdenum super-austenitic stainless steels. In many environments alloy 27-7MO offers resistance approaching that of much more highly alloyed materials such as INCONEL alloys 625, 22, and C-276.</p><p>Incoloy 27-7MO capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Incoloy 27-7MO coil tube straightened and polished. Incoloy 27-7MO capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Incoloy 27-7MO capillary tube and welded Incoloy 27-7MO capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Incoloy 27-7MO capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
+                <p>As a leading Incoloy supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies precise <strong>Incoloy 27-7MO capillary tube</strong>.</p><p>INCOLOY® alloy 27-7MO (UNS S31277; EP 1,263,999 B1) is an advanced 7% molybdenum super-austenitic stainless steel offering corrosion resistance in most environments superior to 6% molybdenum super-austenitic stainless steels. In many environments alloy 27-7MO offers resistance approaching that of much more highly alloyed materials such as INCONEL alloys 625, 22, and C-276.</p><p>Incoloy 27-7MO capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Incoloy 27-7MO coil tube straightened and polished. Incoloy 27-7MO capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Incoloy 27-7MO capillary tube and welded Incoloy 27-7MO capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Incoloy 27-7MO capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 27-7MO</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 27-7MO Capillary Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM A213</div><div>ASTM A249</div><div>ASTM A312</div><div>ASME SA 213</div><div>ASME SA 249</div><div>ASME SA 312</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 27-7MO Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 27-7MO Capillary Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM A213</div><div>ASTM A249</div><div>ASTM A312</div><div>ASME SA 213</div><div>ASME SA 249</div><div>ASME SA 312</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 27-7MO Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

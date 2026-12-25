@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-25-6hn-coil">
     	<meta name="keywords" content="coil, Incoloy Alloy 25-6HN">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Incoloy25-6HN coil.">
+    	<meta name="description" content="Incoloy 25-6HN coil (UNS N08367): thickness 0.1 to 5 mm, width 0.5 to 1.2 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 25-6HN Coil in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-25-6hn-coil">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price Incoloy25-6HN coil.">
+        <meta property="og:description" content="Incoloy 25-6HN coil (UNS N08367): thickness 0.1 to 5 mm, width 0.5 to 1.2 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/coil/main-photo-1-500.webp?v=2026 500w, exomet/image/products/coil/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coildrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coilprocesssolution1.svg");--process2: url("/exomet/image/products/process2/coilprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-25-6hn-coil", "url": "https://www.exometalloys.com/incoloy-25-6hn-coil", "name": "Incoloy 25-6HN Coil", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-coil#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-coil#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-25-6hn-coil#supply", "name": "Incoloy 25-6HN Coil Supply", "serviceType": "Manufacture and supply of Incoloy 25-6HN Coil", "url": "https://www.exometalloys.com/incoloy-25-6hn-coil", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-25-6hn-coil#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 25-6HN", "item": "https://www.exometalloys.com/incoloy-25-6hn"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/incoloy-25-6hn-sheets"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 25-6HN Coil", "item": "https://www.exometalloys.com/incoloy-25-6hn-coil"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 25-6HN Coil Supplier</span></h2>
-                <p>As a powerful <span>Incoloy</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Incoloy 25-6HN coil of high quality and low price.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN coil is a nickel alloy raw material manufactured by rolling up a Incoloy 25-6HN sheet/plate. According to different production processes, Incoloy 25-6HN coils are divided into Incoloy 25-6HN hot rolled coils and Incoloy 25-6HN cold rolled coils. After they are flattened, they can be made into plate and sheet. The default finish of Incoloy 25-6HN cold rolled coil is 2B finish and the default finish of Incoloy 25-6HN hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>            </section>
+                <p>As a powerful <span>Incoloy</span> materials supplier, <span>EXOMET ALLOYS</span> supplies Incoloy 25-6HN coil of high quality and low price.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN coil is a nickel alloy raw material manufactured by rolling up a Incoloy 25-6HN sheet/plate. According to different production processes, Incoloy 25-6HN coils are divided into Incoloy 25-6HN hot rolled coils and Incoloy 25-6HN cold rolled coils. After they are flattened, they can be made into plate and sheet. The default finish of Incoloy 25-6HN cold rolled coil is 2B finish and the default finish of Incoloy 25-6HN hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 25-6HN</span></h2>
@@ -165,10 +165,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 25-6HN Coil</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM A240</div><div>ASTM B688</div><div>ASME SA 240</div><div>ASME SB 688</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 25-6HN Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 25-6HN Coil</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM A240</div><div>ASTM B688</div><div>ASME SA 240</div><div>ASME SB 688</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 25-6HN Coil according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

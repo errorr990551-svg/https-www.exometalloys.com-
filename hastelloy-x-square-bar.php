@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-x-square-bar">
     	<meta name="keywords" content="square bar, Hastelloy Alloy X">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective HastelloyX square bar.">
+    	<meta name="description" content="Hastelloy X square bar (UNS N06002): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy X Square Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-x-square-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective HastelloyX square bar.">
+        <meta property="og:description" content="Hastelloy X square bar (UNS N06002): side 2 to 200 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/squarebardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/squarebarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/squarebarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-x-square-bar", "url": "https://www.exometalloys.com/hastelloy-x-square-bar", "name": "Hastelloy X Square Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-x-square-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-x-square-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-x-square-bar#supply", "name": "Hastelloy X Square Bar Supply", "serviceType": "Manufacture and supply of Hastelloy X Square Bar", "url": "https://www.exometalloys.com/hastelloy-x-square-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-x-square-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy X", "item": "https://www.exometalloys.com/hastelloy-x"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-x-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy X Square Bar", "item": "https://www.exometalloys.com/hastelloy-x-square-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy X Square Bar Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Hastelloy</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Cost-effective Hastelloy X square bar.</p><p>HASTELLOY® X alloy (UNS N06002 (W86002) is a nickel-chromium-iron-molybdenum alloy that possesses an exceptional combination of oxidation resistance, fabricability and high-temperature strength. It has also been found to be exceptionally resistant to stress-corrosion cracking in petrochemical applications.</p><p>Hastelloy X square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Hastelloy X square bars can be hot-rolled from Hastelloy X billet or cold-drawn from Hastelloy X round bar & rod. We provide Hastelloy X square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy X square bar.</p><p>HASTELLOY® X alloy (UNS N06002 (W86002) is a nickel-chromium-iron-molybdenum alloy that possesses an exceptional combination of oxidation resistance, fabricability and high-temperature strength. It has also been found to be exceptionally resistant to stress-corrosion cracking in petrochemical applications.</p><p>Hastelloy X square bar is nickel alloy bars with square section. Depending on the manufacturing process and size, Hastelloy X square bars can be hot-rolled from Hastelloy X billet or cold-drawn from Hastelloy X round bar & rod. We provide Hastelloy X square bars with polished, pickled and sandblasted finish for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy X</span></h2>
@@ -162,10 +162,10 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy X Square Bar</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B572</div><div>ASME SB 572</div><div>SAE AMS 5754</div><p class="detail-ps">*As a professional manufacturer, our default standard for Hastelloy X square bar is ASTM B572. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy X Square Bar</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B572</div><div>ASME SB 572</div><div>SAE AMS 5754</div><p class="detail-ps">*Our default standard for Hastelloy X square bar is ASTM B572. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Hastelloy-color">

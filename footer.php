@@ -8,6 +8,13 @@ if (!isset($exSettings)) {
 <!-- EXOMET ALLOYS EXECUTIVE FOOTER (EXACT MOCKUP LAYOUT, NO SOCIAL MEDIA ICONS) -->
 <footer class="ex-site-footer">
   <div class="ex-container">
+    <ul class="ex-facts">
+      <li><strong>Since 1992</strong> in nickel alloys</li>
+      <li><strong>Own forging works</strong> at Vasai</li>
+      <li><strong>Orders from 1 kg</strong> up to bulk</li>
+      <li><strong>EN 10204 3.1</strong> test certificate</li>
+      <li><strong>Replacement</strong> if material fails inspection</li>
+    </ul>
     <div class="ex-footer-grid">
       <div class="ex-footer-brand">
         <div style="display:inline-flex; align-items:center; background:#FFFFFF; padding:8px 14px; border-radius:10px;">
@@ -25,6 +32,10 @@ if (!isset($exSettings)) {
           <li><a href="/grades">&rsaquo; Alloy Grades</a></li>
           <li><a href="/solutions">&rsaquo; Industries</a></li>
           <li><a href="/tools">&rsaquo; Resources</a></li>
+          <li><a href="/how-to-order">&rsaquo; How to Order</a></li>
+          <li><a href="/services">&rsaquo; Cutting &amp; Machining</a></li>
+          <li><a href="/catalogues">&rsaquo; Catalogues</a></li>
+          <li><a href="/gallery">&rsaquo; Gallery</a></li>
           <li><a href="/contact-us">&rsaquo; Contact</a></li>
         </ul>
       </div>
@@ -38,7 +49,11 @@ if (!isset($exSettings)) {
           <li><a href="/nickel-alloy-sheets">&rsaquo; Sheets &amp; Plates</a></li>
           <li><a href="/nickel-alloy-wires">&rsaquo; Wires &amp; Coils</a></li>
           <li><a href="/nickel-alloy-flange">&rsaquo; Flanges</a></li>
-          <li><a href="/gallery">&rsaquo; Product Gallery</a></li>
+          <li><a href="/forgings">&rsaquo; Forgings</a></li>
+          <li><a href="/fasteners">&rsaquo; Fasteners</a></li>
+          <li><a href="/valves">&rsaquo; Valves</a></li>
+          <li><a href="/gaskets">&rsaquo; Gaskets</a></li>
+          <li><a href="/other-metals">&rsaquo; Other Metals</a></li>
         </ul>
       </div>
 
@@ -57,37 +72,22 @@ if (!isset($exSettings)) {
       <div class="ex-footer-col">
         <div class="ex-col-title">Contact Us</div>
         <ul style="gap:10px;">
-          <li style="font-size:13px; color:#CBD5E1;">&#128205; Mumbai, Maharashtra, India</li>
-          <li><a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; <?= ex_h($exSettings['phone'] ?? '+91 7666666522') ?> (WhatsApp)</a></li>
-          <li><a href="tel:02266394468">&#9742; 022 66394468</a></li>
-          <li><a href="mailto:<?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?>">&#9993; <?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?></a></li>
-          <li><a href="/">&#127760; www.exometalloys.com</a></li>
+          <li><a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; <?= ex_h($exSettings['phone']) ?> (WhatsApp)</a></li>
+          <?php if ($exSettings['phone2'] !== ''): ?><li><a href="tel:<?= ex_h(ex_tel($exSettings['phone2'])) ?>">&#128241; <?= ex_h($exSettings['phone2']) ?></a></li><?php endif; ?>
+
+          <li><a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>">&#9742; <?= ex_h($exSettings['landline']) ?></a></li>
+          <li><a href="mailto:<?= ex_h($exSettings['email']) ?>">&#9993; <?= ex_h($exSettings['email']) ?></a></li>
+          <?php if ($exSettings['email2'] !== ''): ?><li><a href="mailto:<?= ex_h($exSettings['email2']) ?>">&#9993; <?= ex_h($exSettings['email2']) ?></a></li><?php endif; ?>
+
+          <li class="ex-hours">&#128339; <?= ex_h($exSettings['hours']) ?></li>
         </ul>
       </div>
 
-      <div class="ex-footer-col">
-        <div class="ex-col-title">Global Supply Network</div>
-        <svg viewBox="0 0 240 120" width="100%" style="max-width:230px; opacity:0.9;" aria-label="Global Export Network Map">
-          <g fill="#334155">
-            <!-- Americas -->
-            <circle cx="38" cy="36" r="2.2"/><circle cx="45" cy="34" r="2.2"/><circle cx="52" cy="38" r="2.2"/><circle cx="42" cy="44" r="2.2"/><circle cx="50" cy="46" r="2.2"/><circle cx="58" cy="44" r="2.2"/><circle cx="54" cy="54" r="2.2"/>
-            <circle cx="66" cy="68" r="2.2"/><circle cx="72" cy="74" r="2.2"/><circle cx="70" cy="84" r="2.2"/><circle cx="65" cy="92" r="2.2"/>
-            <!-- Europe & Africa -->
-            <circle cx="112" cy="34" r="2.2"/><circle cx="120" cy="32" r="2.2"/><circle cx="128" cy="34" r="2.2"/><circle cx="116" cy="42" r="2.2"/><circle cx="124" cy="42" r="2.2"/>
-            <circle cx="114" cy="56" r="2.2"/><circle cx="122" cy="58" r="2.2"/><circle cx="130" cy="60" r="2.2"/><circle cx="120" cy="68" r="2.2"/><circle cx="126" cy="76" r="2.2"/><circle cx="122" cy="84" r="2.2"/>
-            <!-- Middle East & Asia -->
-            <circle cx="144" cy="46" r="2.2"/><circle cx="154" cy="42" r="2.2"/><circle cx="164" cy="38" r="2.2"/><circle cx="174" cy="40" r="2.2"/><circle cx="184" cy="44" r="2.2"/>
-            <circle cx="152" cy="54" r="2.2"/><circle cx="162" cy="56" r="2.2"/><circle cx="172" cy="54" r="2.2"/><circle cx="182" cy="58" r="2.2"/><circle cx="192" cy="52" r="2.2"/>
-            <circle cx="164" cy="66" r="2.2"/><circle cx="178" cy="68" r="2.2"/>
-            <!-- Australia -->
-            <circle cx="194" cy="84" r="2.2"/><circle cx="204" cy="86" r="2.2"/><circle cx="198" cy="94" r="2.2"/><circle cx="208" cy="92" r="2.2"/>
-          </g>
-          <!-- Glowing Orange Export Hubs -->
-          <circle cx="52" cy="44" r="4.5" fill="#F59E0B" opacity="0.35"/><circle cx="52" cy="44" r="2.5" fill="#F59E0B"/>
-          <circle cx="122" cy="38" r="4.5" fill="#F59E0B" opacity="0.35"/><circle cx="122" cy="38" r="2.5" fill="#F59E0B"/>
-          <circle cx="162" cy="56" r="6" fill="#F59E0B" opacity="0.4"/><circle cx="162" cy="56" r="3" fill="#F59E0B"/>
-          <circle cx="200" cy="88" r="4.5" fill="#F59E0B" opacity="0.35"/><circle cx="200" cy="88" r="2.5" fill="#F59E0B"/>
-        </svg>
+      <div class="ex-footer-col ex-footer-places">
+        <div class="ex-col-title">Office</div>
+        <p><?= ex_h($exSettings['address']) ?></p>
+        <div class="ex-col-title">Works &amp; Warehouse</div>
+        <p><?= ex_h($exSettings['works_address']) ?></p>
       </div>
     </div>
 

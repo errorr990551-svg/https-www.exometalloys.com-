@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-s-round-bar-rod">
     	<meta name="keywords" content="round bar, rod, Hastelloy Alloy S">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyS round bar & rod.">
+    	<meta name="description" content="Hastelloy S round bar and rod (UNS N06635): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy S Round Bar & Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-s-round-bar-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyS round bar & rod.">
+        <meta property="og:description" content="Hastelloy S round bar and rod (UNS N06635): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-3.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/roundbarrodprocesssolution1.svg");--process2: url("/exomet/image/products/process2/roundbarrodprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-s-round-bar-rod", "url": "https://www.exometalloys.com/hastelloy-s-round-bar-rod", "name": "Hastelloy S Round Bar & Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-s-round-bar-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-s-round-bar-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-s-round-bar-rod#supply", "name": "Hastelloy S Round Bar & Rod Supply", "serviceType": "Manufacture and supply of Hastelloy S Round Bar & Rod", "url": "https://www.exometalloys.com/hastelloy-s-round-bar-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-s-round-bar-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy S", "item": "https://www.exometalloys.com/hastelloy-s"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-s-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy S Round Bar & Rod", "item": "https://www.exometalloys.com/hastelloy-s-round-bar-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy S Round Bar & Rod Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Hastelloy S round bar & rod.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy S round bar & rod, we can also meet your needs.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy S round bar & rod.</p><p>HASTELLOY® S (UNS N06635) is a nickel-base, high-temperature alloy with a unique combination of properties. It has excellent thermal stability, low thermal expansion and excellent oxidation resistance to 2000 °F (1093 °C). In addition, the alloy has good high-temperature and thermal fatigue strength.</p><p>Hastelloy S round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy S round bar & rod, we can also meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy S</span></h2>
@@ -165,7 +165,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">h9 / h11 Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-a-286-tee">
     	<meta name="keywords" content="tee, Incoloy Alloy A-286">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS manufactures and produces IncoloyA-286 tee to connect the pipes or tubes.">
+    	<meta name="description" content="Incoloy A-286 tees (UNS S66286): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy A-286 Tee in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-a-286-tee">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS IncoloyA-286 pipe & tube supplier, EXOMET ALLOYS manufactures and produces nickel alloy tee to connect the pipes or tubes.">
+        <meta property="og:description" content="Incoloy A-286 tees (UNS S66286): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/teedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/teeprocess1.svg");--process2: url("/exomet/image/products/process2/teeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-a-286-tee", "url": "https://www.exometalloys.com/incoloy-a-286-tee", "name": "Incoloy A-286 Tee", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-a-286-tee#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-a-286-tee#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-a-286-tee#supply", "name": "Incoloy A-286 Tee Supply", "serviceType": "Manufacture and supply of Incoloy A-286 Tee", "url": "https://www.exometalloys.com/incoloy-a-286-tee", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-a-286-tee#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy A-286", "item": "https://www.exometalloys.com/incoloy-a-286"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/incoloy-a-286-fittings"}, {"@type": "ListItem", "position": 4, "name": "Incoloy A-286 Tee", "item": "https://www.exometalloys.com/incoloy-a-286-tee"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -114,7 +114,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy A-286 Tee Supplier</span></h2>
-                <p>As a EXOMET ALLOYS <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> manufactures and produces Incoloy A-286 tee to connect the pipes or tubes.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p>Incoloy A-286 tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the Incoloy A-286 tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Incoloy A-286 tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Incoloy A-286 tee has excellent corrosion resistance and high temperature resistance. We produce Incoloy A-286 tees according to ISO 9001 standards for your choice.</p>            </section>
+                <p>As an <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies Incoloy A-286 tee to connect the pipes or tubes.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p>Incoloy A-286 tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the Incoloy A-286 tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Incoloy A-286 tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Incoloy A-286 tee has excellent corrosion resistance and high temperature resistance. We produce Incoloy A-286 tees according to ISO 9001 standards for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy A-286</span></h2>
@@ -161,7 +161,7 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="process-page"></section>

@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Nickel Price -- EXOMET ALLOYS</title>
+    	<title>Nickel Price — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-price">
     	<meta name="keywords" content="Nickel Price">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="Here you can see the latest nickel prices and trends in nickel prices, the comparison of nickel prices and the distribution of nickel prices.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Nickel Price--EXOMET ALLOYS">
+        <meta property="og:title" content="Nickel Price — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-price">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/newsletter.jpg">
@@ -21,7 +21,7 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/nickel-price.css?v=97576881"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-price", "url": "https://www.exometalloys.com/nickel-price", "name": "Nickel Price", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-price#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-price#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price"}, {"@type": "ListItem", "position": 4, "name": "Nickel Price", "item": "https://www.exometalloys.com/nickel-price"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

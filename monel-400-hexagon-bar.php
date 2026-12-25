@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-400-hexagon-bar">
     	<meta name="keywords" content="hexagon bar, Monel Alloy 400">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Monel400 hexagon bars of various sizes.">
+    	<meta name="description" content="Monel 400 hexagon bar (UNS N04400): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy 400 Hexagon Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-400-hexagon-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces Monel400 hexagon bars of various sizes.">
+        <meta property="og:description" content="Monel 400 hexagon bar (UNS N04400): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/hexagonbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/hexagonbarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/hexagonbarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-400-hexagon-bar", "url": "https://www.exometalloys.com/monel-400-hexagon-bar", "name": "Monel 400 Hexagon Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-400-hexagon-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-400-hexagon-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-400-hexagon-bar#supply", "name": "Monel 400 Hexagon Bar Supply", "serviceType": "Manufacture and supply of Monel 400 Hexagon Bar", "url": "https://www.exometalloys.com/monel-400-hexagon-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-400-hexagon-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel 400", "item": "https://www.exometalloys.com/monel-400"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/monel-400-bars"}, {"@type": "ListItem", "position": 4, "name": "Monel 400 Hexagon Bar", "item": "https://www.exometalloys.com/monel-400-hexagon-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel 400 Hexagon Bar Supplier</span></h2>
-                <p>As a leading <span>Monel</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces Monel 400 hexagon bars of various sizes.</p><p>MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working. It has high strength and toughness over a wide temperature rangeand excellent resistance to many corrosive environments.</p><p>Monel 400 hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Monel 400 fasteners (such as Monel 400 screws, Monel 400 nuts, etc.), it is also one of our most popular Monel 400 bar products. We can provide hot-rolled, cold-drawn or forged Monel 400 hexagon bars. The common finish of Monel 400 hexagon bar is polished finish. If you need Monel 400 hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
+                <p>As a leading <span>Monel</span> bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies Monel 400 hexagon bars of various sizes.</p><p>MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working. It has high strength and toughness over a wide temperature range and excellent resistance to many corrosive environments.</p><p>Monel 400 hexagon bar (hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. Since it can be used as the raw material for many Monel 400 fasteners (such as Monel 400 screws, Monel 400 nuts, etc.), it is also one of our most popular Monel 400 bar products. We can provide hot-rolled, cold-drawn or forged Monel 400 hexagon bars. The common finish of Monel 400 hexagon bar is polished finish. If you need Monel 400 hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel 400</span></h2>
@@ -164,10 +164,10 @@
                         <div class="dimension-number-2">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Hexagon Bar</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASTM B564</div><div>ASME SB 164</div><div>ASME SB 564</div><div>BS3075NA13</div><div>BS3076NA13</div><div>AECMA PrEN 2305</div><div>SAE AMS 4675</div><div>SAE AMS 4730</div><div>SAE AMS 4731</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 263</div><div>QQ-N-281</div><p class="detail-ps">*As a professional manufacturer, our default standard for Monel 400 hexagon bar is ASTM B164. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Hexagon Bar</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASTM B564</div><div>ASME SB 164</div><div>ASME SB 564</div><div>BS3075NA13</div><div>BS3076NA13</div><div>AECMA PrEN 2305</div><div>SAE AMS 4675</div><div>SAE AMS 4730</div><div>SAE AMS 4731</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 263</div><div>QQ-N-281</div><p class="detail-ps">*Our default standard for Monel 400 hexagon bar is ASTM B164. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Monel-color">

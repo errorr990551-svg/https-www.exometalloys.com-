@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-22hs-coil-tube">
     	<meta name="keywords" content="coil tube, Hastelloy Alloy C-22HS">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyC-22HS coil tube.">
+    	<meta name="description" content="Hastelloy C-22HS coil tube (UNS N07022): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-22HS Coil Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-22hs-coil-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyC-22HS coil tube.">
+        <meta property="og:description" content="Hastelloy C-22HS coil tube (UNS N07022): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coiltubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coiltubeprocess1.svg");--process2: url("/exomet/image/products/process2/coiltubeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube", "url": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube", "name": "Hastelloy C-22HS Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube#supply", "name": "Hastelloy C-22HS Coil Tube Supply", "serviceType": "Manufacture and supply of Hastelloy C-22HS Coil Tube", "url": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-22HS", "item": "https://www.exometalloys.com/hastelloy-c-22hs"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/hastelloy-c-22hs-pipes"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C-22HS Coil Tube", "item": "https://www.exometalloys.com/hastelloy-c-22hs-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C-22HS Coil Tube Supplier</span></h2>
-                <p>As a leading Hastelloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized <strong>Hastelloy C-22HS coil tube</strong>.</p><p>HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p><p><span>Hastelloy C-22HS coil tube is a continuous small diameter Hastelloy C-22HS tube manufactured by welding, continuously cold drawing and coiling the Hastelloy C-22HS strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Hastelloy C-22HS coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Hastelloy C-22HS seamless coil tube and Hastelloy C-22HS welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Hastelloy C-22HS seamless coil tube of the same size will be less than that of the Hastelloy C-22HS welded coil tube. Please confirm this with us.</p>            </section>
+                <p>As a leading Hastelloy tube supplier, EXOMET ALLOYS supplies high quality and customized <strong>Hastelloy C-22HS coil tube</strong>.</p><p>HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p><p><span>Hastelloy C-22HS coil tube is a continuous small diameter Hastelloy C-22HS tube manufactured by welding, continuously cold drawing and coiling the Hastelloy C-22HS strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Hastelloy C-22HS coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Hastelloy C-22HS seamless coil tube and Hastelloy C-22HS welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Hastelloy C-22HS seamless coil tube of the same size will be less than that of the Hastelloy C-22HS welded coil tube. Please confirm this with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C-22HS</span></h2>
@@ -169,7 +169,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Flange Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Flange Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-flange">
     	<meta name="keywords" content="flange, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various nickel alloy flanges.">
+    	<meta name="description" content="Nickel alloy flanges: NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Flange Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Flange Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-flange">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various nickel alloy flanges.">
+        <meta property="og:description" content="Nickel alloy flanges: NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-flange.css?v=20d8be8b"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-flange", "url": "https://www.exometalloys.com/nickel-alloy-flange", "name": "Nickel Alloy Flange", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-flange#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-flange#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-flange#supply", "name": "Nickel Alloy Flange Supply", "serviceType": "Manufacture and supply of Nickel Alloy Flange", "url": "https://www.exometalloys.com/nickel-alloy-flange", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-flange#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Flange", "item": "https://www.exometalloys.com/nickel-alloy-flange"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, <span>EXOMET ALLOYS</span> produces and manufactures various <strong>nickel alloy flanges</strong>. Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The nickel alloy flange produced by EXOMET ALLOYS can be well matched with various nickel alloy pipes to ensure the stability and firmness of the connection. So if you are interested in our nickel alloy pipes, our nickel alloy flanges should also be your best choice. Nickel alloy flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our nickel alloy flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>
+                    <p>As a leading nickel alloy pipe fitting supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies various <strong>nickel alloy flanges</strong>. Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The nickel alloy flange produced by EXOMET ALLOYS can be well matched with various nickel alloy pipes to ensure the stability and firmness of the connection. So if you are interested in our nickel alloy pipes, our nickel alloy flanges should also be your best choice. Nickel alloy flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our nickel alloy flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc).</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

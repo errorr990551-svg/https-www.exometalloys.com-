@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Welded Pipe & Tube Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Welded Pipe & Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-welded-pipe-tube">
     	<meta name="keywords" content="welded pipe, welded tube, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of nickel alloy welded pipe & tube.">
+    	<meta name="description" content="Nickel alloy welded pipe and tube: OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Welded Pipe & Tube Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Welded Pipe & Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-welded-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipes & tubes supplier, EXOMET ALLOYS produces and manufactures a wide range of nickel alloy welded pipe & tube.">
+        <meta property="og:description" content="Nickel alloy welded pipe and tube: OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-welded-pipe-tube.css?v=67ce3564"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube", "url": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube", "name": "Nickel Alloy Welded Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube#supply", "name": "Nickel Alloy Welded Pipe & Tube Supply", "serviceType": "Manufacture and supply of Nickel Alloy Welded Pipe & Tube", "url": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Welded Pipe & Tube", "item": "https://www.exometalloys.com/nickel-alloy-welded-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -139,7 +139,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading nickel alloy pipes & tubes supplier, <span>EXOMET ALLOYS</span> produces and manufactures a wide range of <strong>nickel alloy welded pipe & tube</strong>. Nickel alloy welded pipe & tube is a kind of nickel alloy pipe or tube formed by bending and welding the <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a> or <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every nickel alloy welded pipe & tube. If you need solution annealed nickel alloy welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>
+                    <p>As a leading nickel alloy pipes & tubes supplier, <span>EXOMET ALLOYS</span> supplies a wide range of <strong>nickel alloy welded pipe & tube</strong>. Nickel alloy welded pipe & tube is a kind of nickel alloy pipe or tube formed by bending and welding the <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a> or <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a>, so the quality of raw materials is very important and decisive. In EXOMET ALLOYS, we choose the raw materials from big factory and use the most advanced splitting and welding technology to manufacture every nickel alloy welded pipe & tube. If you need solution annealed nickel alloy welded pipe or tube to meet the higher demand, we can also anneal the pipe or tube with our online solid solution equipment.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy welded pipe & tube ranges from 6mm to 200mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
@@ -158,7 +158,7 @@
                             <li>• Outside Diameter: Φ6 - Φ200mm</li>
                             <li>• Wall Thickness: 0.35 - 6.00mm</li>
                             <li>• Length ≤ 12000mm</li>
-                            <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
+                            <li>• *Other sizes and cut lengths on request</li>
                         </ul>
                     </div>
                     <div id="standards">
@@ -2098,7 +2098,7 @@
                                 <td>-</td>
                             </tr>
                             <tr>
-                                <td colspan="18">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</td>
+                                <td colspan="18">*Other sizes and cut lengths on request</td>
                             </tr>
                         </table>
                     </div>

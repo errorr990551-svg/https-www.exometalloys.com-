@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Inconel Alloy X-750 Fittings Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Inconel Alloy X-750 Fittings Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/inconel-x-750-fittings">
     	<meta name="keywords" content="Elbow, Flange, Tee, Reducer, Pipe Cap, Inconel Alloy X-750">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy X-750 fittings. Here you can find any pipe fitting dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Inconel Alloy X-750 Fittings Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Inconel Alloy X-750 Fittings Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/inconel-x-750-fittings">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/inconel-x-750-fittings", "url": "https://www.exometalloys.com/inconel-x-750-fittings", "name": "Inconel X-750 Fittings", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-x-750-fittings#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-x-750-fittings#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-x-750-fittings#supply", "name": "Inconel X-750 Fittings Supply", "serviceType": "Manufacture and supply of Inconel X-750 Fittings", "url": "https://www.exometalloys.com/inconel-x-750-fittings", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-x-750-fittings#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel X-750", "item": "https://www.exometalloys.com/inconel-x-750"}, {"@type": "ListItem", "position": 3, "name": "Inconel X-750 Fittings", "item": "https://www.exometalloys.com/inconel-x-750-fittings"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Inconel Alloy X-750 fittings. INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p>
+                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS supplies different sizes of Inconel Alloy X-750 fittings. INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy X-750 fittings by press the button" width="76" height="76">

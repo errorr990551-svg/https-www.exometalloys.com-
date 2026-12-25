@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Incoloy Alloy 926 Pipes Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Incoloy Alloy 926 Pipes Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-926-pipes">
     	<meta name="keywords" content="Pipe, Tube, Incoloy Alloy 926">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Incoloy alloy 926 pipes. Here you can find any pipe dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Incoloy Alloy 926 Pipes Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Incoloy Alloy 926 Pipes Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-926-pipes">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/incoloy-926-pipes", "url": "https://www.exometalloys.com/incoloy-926-pipes", "name": "Incoloy 926 Pipes", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-926-pipes#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-926-pipes#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-926-pipes#supply", "name": "Incoloy 926 Pipes Supply", "serviceType": "Manufacture and supply of Incoloy 926 Pipes", "url": "https://www.exometalloys.com/incoloy-926-pipes", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-926-pipes#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 926", "item": "https://www.exometalloys.com/incoloy-926"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 926 Pipes", "item": "https://www.exometalloys.com/incoloy-926-pipes"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -53,7 +53,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Incoloy alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Incoloy Alloy 926 pipes. INCOLOY® alloy 926 (UNS N08926 / W.Nr. 1.4529 / INCOLOY® alloy 25-6MO) is a super-austenitic stainless steel containing 6% molybdenum and enhanced by an addition of nitrogen. The nickel and chromium contents of this alloy make it resistant to a wide range of corrosive environments.</p>
+                    <p>As a leading EXOMET ALLOYS Incoloy alloy supplier, EXOMET ALLOYS supplies different sizes of Incoloy Alloy 926 pipes. INCOLOY® alloy 926 (UNS N08926 / W.Nr. 1.4529 / INCOLOY® alloy 25-6MO) is a super-austenitic stainless steel containing 6% molybdenum and enhanced by an addition of nitrogen. The nickel and chromium contents of this alloy make it resistant to a wide range of corrosive environments.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 926 pipes by press the button" width="76" height="76">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-a-286-sheet">
     	<meta name="keywords" content="sheet, Incoloy Alloy A-286">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective IncoloyA-286 sheet.">
+    	<meta name="description" content="Incoloy A-286 sheet (UNS S66286): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy A-286 Sheet in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-a-286-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective IncoloyA-286 sheet.">
+        <meta property="og:description" content="Incoloy A-286 sheet (UNS S66286): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/sheetprocessaging1.svg");--process2: url("/exomet/image/products/process2/sheetprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-a-286-sheet", "url": "https://www.exometalloys.com/incoloy-a-286-sheet", "name": "Incoloy A-286 Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-a-286-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-a-286-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-a-286-sheet#supply", "name": "Incoloy A-286 Sheet Supply", "serviceType": "Manufacture and supply of Incoloy A-286 Sheet", "url": "https://www.exometalloys.com/incoloy-a-286-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-a-286-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy A-286", "item": "https://www.exometalloys.com/incoloy-a-286"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/incoloy-a-286-sheets"}, {"@type": "ListItem", "position": 4, "name": "Incoloy A-286 Sheet", "item": "https://www.exometalloys.com/incoloy-a-286-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy A-286 Sheet Supplier</span></h2>
-                <p>As a leading <span>Incoloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective Incoloy A-286 sheet.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p>As a very common nickel alloy product, Incoloy A-286 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Incoloy A-286 cold-rolled sheet is generally less than 5mm. Unlike plate, Incoloy A-286 sheets have a brighter finish. The Incoloy A-286 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
+                <p>As a leading <span>Incoloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Incoloy A-286 sheet.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p>As a very common nickel alloy product, Incoloy A-286 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Incoloy A-286 cold-rolled sheet is generally less than 5mm. Unlike plate, Incoloy A-286 sheets have a brighter finish. The Incoloy A-286 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy A-286</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy A-286 Sheet</span></h2><div id="standard-page-2" class="Incoloy-color"><div>SAE AMS 5525</div><div>SAE AMS 5858</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy A-286 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy A-286 Sheet</span></h2><div id="standard-page-2" class="Incoloy-color"><div>SAE AMS 5525</div><div>SAE AMS 5858</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy A-286 Sheet according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

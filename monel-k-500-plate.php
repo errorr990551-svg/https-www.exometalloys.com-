@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-k-500-plate">
     	<meta name="keywords" content="plate, Monel Alloy K-500">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective MonelK-500 plate for your choice.">
+    	<meta name="description" content="Monel K-500 plate (UNS N05500): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy K-500 Plate in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-k-500-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective MonelK-500 plate for your choice.">
+        <meta property="og:description" content="Monel K-500 plate (UNS N05500): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocessaging1.svg");--process2: url("/exomet/image/products/process2/plateprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-k-500-plate", "url": "https://www.exometalloys.com/monel-k-500-plate", "name": "Monel K-500 Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-k-500-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-k-500-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-k-500-plate#supply", "name": "Monel K-500 Plate Supply", "serviceType": "Manufacture and supply of Monel K-500 Plate", "url": "https://www.exometalloys.com/monel-k-500-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-k-500-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel K-500", "item": "https://www.exometalloys.com/monel-k-500"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/monel-k-500-sheets"}, {"@type": "ListItem", "position": 4, "name": "Monel K-500 Plate", "item": "https://www.exometalloys.com/monel-k-500-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel K-500 Plate Supplier</span></h2>
-                <p>As a powerful <span>Monel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures high cost-effective Monel K-500 plate for your choice.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Monel K-500 hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Monel K-500 plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Monel K-500. In terms of the manufacturing process, Monel K-500 plate can be flattened and cut from coil, it also can be directly hot rolled from Monel K-500 billet. Compared with sheets, Monel K-500 plates have a whiter finish.</p>            </section>
+                <p>As a powerful <span>Monel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Monel K-500 plate for your choice.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Monel K-500 hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Monel K-500 plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Monel K-500. In terms of the manufacturing process, Monel K-500 plate can be flattened and cut from coil, it also can be directly hot rolled from Monel K-500 billet. Compared with sheets, Monel K-500 plates have a whiter finish.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel K-500</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Monel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Plate</span></h2><div id="standard-page-2" class="Monel-color"><div>BS3072NA18</div><div>BS3073NA18</div><div>QQ-N-286</div><div>DIN 17750</div><div>ISO 6208</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Monel K-500 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Plate</span></h2><div id="standard-page-2" class="Monel-color"><div>BS3072NA18</div><div>BS3073NA18</div><div>QQ-N-286</div><div>DIN 17750</div><div>ISO 6208</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Monel K-500 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

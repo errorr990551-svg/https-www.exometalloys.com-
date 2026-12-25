@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-k-500-flange">
     	<meta name="keywords" content="flange, Monel Alloy K-500">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various MonelK-500 flanges.">
+    	<meta name="description" content="Monel K-500 flanges (UNS N05500): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy K-500 Flange in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-k-500-flange">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various MonelK-500 flanges.">
+        <meta property="og:description" content="Monel K-500 flanges (UNS N05500): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/flangedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/flangeprocess1.svg");--process2: url("/exomet/image/products/process2/flangeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-k-500-flange", "url": "https://www.exometalloys.com/monel-k-500-flange", "name": "Monel K-500 Flange", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-k-500-flange#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-k-500-flange#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-k-500-flange#supply", "name": "Monel K-500 Flange Supply", "serviceType": "Manufacture and supply of Monel K-500 Flange", "url": "https://www.exometalloys.com/monel-k-500-flange", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-k-500-flange#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel K-500", "item": "https://www.exometalloys.com/monel-k-500"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/monel-k-500-fittings"}, {"@type": "ListItem", "position": 4, "name": "Monel K-500 Flange", "item": "https://www.exometalloys.com/monel-k-500-flange"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel K-500 Flange Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Monel</span> pipe fitting supplier, <span>EXOMET ALLOYS</span> produces and manufactures various Monel K-500 flanges.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Monel K-500 flange produced by EXOMET ALLOYS can be well matched with various Monel K-500 pipes to ensure the stability and firmness of the connection. So if you are interested in our Monel K-500 pipes, our Monel K-500 flanges should also be your best choice. Monel K-500 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Monel K-500 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
+                <p>As a leading <span>Monel</span> pipe fitting supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies various Monel K-500 flanges.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Monel K-500 flange produced by EXOMET ALLOYS can be well matched with various Monel K-500 pipes to ensure the stability and firmness of the connection. So if you are interested in our Monel K-500 pipes, our Monel K-500 flanges should also be your best choice. Monel K-500 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Monel K-500 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel K-500</span></h2>
@@ -167,10 +167,10 @@
                         <div class="dimension-unit">#</div>
                     </div>
                     <p class="detail-ex Monel-color">The size can be customized according to ASME B16.5</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Flange</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B462</div><div>ASME B16.5</div><div>MSS SP-25</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Monel K-500 Flange according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Flange</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B462</div><div>ASME B16.5</div><div>MSS SP-25</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Monel K-500 Flange according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

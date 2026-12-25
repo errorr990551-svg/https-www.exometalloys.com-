@@ -5,26 +5,26 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Nickel Alloy Materials Quality Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Nickel Alloy Materials Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy">
     	<meta name="keywords" content="Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="With 30 years’ accumulated experience in alloy industry, EXOMET ALLOYS has developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.">
+    	<meta name="description" content="In the alloy business since 1992, EXOMET ALLOYS has developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Nickel Alloy Materials Quality Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Nickel Alloy Materials Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="With 30 years’ accumulated experience in alloy industry, EXOMET ALLOYS has developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.">
+        <meta property="og:description" content="In the alloy business since 1992, EXOMET ALLOYS has developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.">
         <link rel="preload" as="image" href="/exomet/image/nickel-alloy-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/nickel-alloy.webp" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/nickel-alloy.css?v=e971d442"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy", "url": "https://www.exometalloys.com/nickel-alloy", "name": "Products", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -53,7 +53,7 @@
         <main class="blur1">
             <section id="main-pro">
                 <div id="main-text">
-                    <h1>Nickel Alloy Materials<br><span>From Mumbai, India — Quality Supplier & Manufacturer</span></h1>
+                    <h1>Nickel Alloy Materials<br><span>Supplied from Mumbai, India since 1992</span></h1>
                     <div class="grade-point">
                         <a href="/monel" class="monel-point">MONEL</a>
                         <a href="/inconel" class="inconel-point">INCONEL</a>
@@ -98,7 +98,7 @@
                     <li><a href="/"><b>Home</b></a></li>
                     <li>NICKEL ALLOY</li>
                 </ol>
-                <p>As a professional manufacturer of nickel alloys in Mumbai, India, EXOMET ALLOYS provides a quite wide range of nickel alloy products to our worldwide customers. The forms of our supply come into five categories: pipes, fittings, bars, sheets, wires. Monel, Inconel, Incoloy, Hastelloy are our four major grades. We also have other special alloys like Nimonic, Nitronic, pure-nickel and etc. to cater for your custom demands. With 30 years’ accumulated experience in alloy industry, we have developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.</p>
+                <p>As a professional manufacturer of nickel alloys in Mumbai, India, EXOMET ALLOYS provides a quite wide range of nickel alloy products to our worldwide customers. The forms of our supply come into five categories: pipes, fittings, bars, sheets, wires. Monel, Inconel, Incoloy, Hastelloy are our four major grades. We also have other special alloys like Nimonic, Nitronic, pure-nickel and etc. to cater for your custom demands. In the alloy business since 1992, we have developed mature and diverse quality control solutions to free you from purchasing worries. At EXOMET, you buy trustworthy nickel alloys.</p>
             </section>
             <section id="products-page" class="products-page-1">
                 <h2 class="products-h2"><span>Products</span></h2>

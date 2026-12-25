@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Elbow Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Elbow Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-elbow">
     	<meta name="keywords" content="elbow, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures nickel alloy elbow to match the pipes & tubes.">
+    	<meta name="description" content="Nickel alloy elbows: NPS ½ to 48&quot;, SCH 5 to XXS. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Elbow Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Elbow Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-elbow">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures nickel alloy elbow to match the pipes & tubes.">
+        <meta property="og:description" content="Nickel alloy elbows: NPS ½ to 48&quot;, SCH 5 to XXS. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-elbow.css?v=1e3833a3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-elbow", "url": "https://www.exometalloys.com/nickel-alloy-elbow", "name": "Nickel Alloy Elbow", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-elbow#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-elbow#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-elbow#supply", "name": "Nickel Alloy Elbow Supply", "serviceType": "Manufacture and supply of Nickel Alloy Elbow", "url": "https://www.exometalloys.com/nickel-alloy-elbow", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-elbow#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Elbow", "item": "https://www.exometalloys.com/nickel-alloy-elbow"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading nickel alloy pipe & tube supplier, <span>EXOMET ALLOYS</span> produces and manufactures <strong>nickel alloy elbow</strong> to match the pipes & tubes. Nickel alloy elbow is a kind of pipe fittings manufactured by forming <a class="link" target="_blank" href="/nickel-alloy-welded-pipe-tube">nickel alloy welded pipes</a>. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Nickel alloy elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of nickel alloy elbows plays an important role. Therefore, if you are a customer of our nickel alloy pipes & tubes, our nickel alloy elbows will be your best choice.</p>
+                    <p>As a leading nickel alloy pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies <strong>nickel alloy elbow</strong> to match the pipes & tubes. Nickel alloy elbow is a kind of pipe fittings manufactured by forming <a class="link" target="_blank" href="/nickel-alloy-welded-pipe-tube">nickel alloy welded pipes</a>. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Nickel alloy elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of nickel alloy elbows plays an important role. Therefore, if you are a customer of our nickel alloy pipes & tubes, our nickel alloy elbows will be your best choice.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy elbow ranges from 21.3mm to 1219mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

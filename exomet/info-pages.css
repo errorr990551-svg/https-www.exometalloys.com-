@@ -1,0 +1,52 @@
+/* Information pages built with includes/page.php */
+.xi { margin: 0; background: #fff; color: #1E293B; font: 400 17px/1.65 Inter, 'Segoe UI', sans-serif; }
+.xi main * { box-sizing: border-box; }
+.xi-wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.xi main a { color: #1D4ED8; }
+.xi-hero { padding: 48px 0 52px; background: #0F172A; border-bottom: 4px solid #D97706; color: #CBD5E1; }
+.xi-hero nav { margin: 0 0 22px; font-size: 14px; }
+.xi main .xi-hero nav a { color: #FBBF24; }
+.xi-hero h1 { max-width: 820px; margin: 0 0 14px; font: 700 clamp(30px, 4.6vw, 46px)/1.15 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -.01em; color: #fff; text-wrap: balance; }
+.xi-hero p { max-width: 680px; margin: 0; font-size: 18px; }
+.xi main .xi-hero p a { color: #FBBF24; }
+.xi-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.xi main .xi-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1.5px solid #B45309; border-radius: 10px; background: #B45309; color: #fff; font: 700 16px/1.2 Inter, 'Segoe UI', sans-serif; text-decoration: none; cursor: pointer; }
+.xi main .xi-btn:hover { background: #92400E; border-color: #92400E; }
+.xi main .xi-btn-line { background: transparent; border-color: #64748B; }
+.xi main .xi-btn-line:hover { background: #1E293B; border-color: #94A3B8; }
+.xi main :is(a, button, summary, .xi-scroll):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+.xi-body { padding-top: 20px; padding-bottom: 40px; }
+.xi-body h2 { margin: 44px 0 12px; font: 700 clamp(23px, 3vw, 29px)/1.25 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-wrap: balance; }
+.xi-body h3 { margin: 26px 0 6px; font: 700 19px/1.35 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; }
+.xi-body p { max-width: 720px; margin: 0 0 14px; }
+.xi-body :is(ul, ol):not([class]) { max-width: 720px; margin: 0 0 16px; padding-left: 22px; }
+.xi-body li { margin-bottom: 7px; }
+.xi-scroll { margin: 16px 0 20px; overflow-x: auto; border: 1px solid #CBD5E1; border-radius: 10px; }
+.xi table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.xi :is(th, td) { padding: 12px 16px; border-bottom: 1px solid #E2E8F0; text-align: left; vertical-align: top; }
+.xi thead th { background: #F1F5F9; font-size: 14px; font-weight: 700; color: #334155; }
+.xi tbody th { font-weight: 600; color: #0F172A; }
+.xi tbody tr:last-child > * { border-bottom: 0; }
+.xi-note { padding: 14px 18px; border-left: 4px solid #D97706; background: #FFFBEB; }
+.xi-faq { max-width: 760px; border-bottom: 1px solid #CBD5E1; }
+.xi-faq summary { padding: 16px 4px; font-size: 18px; font-weight: 600; color: #0F172A; cursor: pointer; }
+.xi-faq p { padding: 0 4px 6px; }
+.xi-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 24px; margin: 24px 0; padding: 0; list-style: none; }
+.xi-cards li { margin: 0; }
+.xi-cards a { display: block; height: 100%; border: 1px solid #CBD5E1; border-radius: 12px; overflow: hidden; color: #0F172A; text-decoration: none; }
+.xi main .xi-cards a { color: #0F172A; }
+.xi-cards a:hover { border-color: #B45309; }
+.xi-cards img { display: block; width: 100%; height: auto; border-bottom: 1px solid #E2E8F0; }
+.xi-cards span { display: block; padding: 12px 16px 14px; font-size: 14.5px; color: #475569; }
+.xi-cards strong { display: block; font-size: 17px; color: #0F172A; }
+.xi-wide table { min-width: 680px; }
+@media (max-width: 600px) {
+  .xi table { font-size: 15px; }
+  .xi :is(th, td) { padding: 10px 11px; }
+  .xi-cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .xi-cards span { padding: 10px 12px 12px; font-size: 13.5px; }
+  .xi-cards strong { font-size: 15.5px; }
+  .xi-hero { padding: 28px 0 34px; }
+  .xi-wrap { padding: 0 18px; }
+  .xi-hero p { font-size: 17px; }
+}

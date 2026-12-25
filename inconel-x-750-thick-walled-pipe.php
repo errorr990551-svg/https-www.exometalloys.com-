@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-x-750-thick-walled-pipe">
     	<meta name="keywords" content="thick-walled pipe, Inconel Alloy X-750">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of InconelX-750 thick-walled pipe.">
+    	<meta name="description" content="Inconel X-750 thick-walled pipe (UNS N07750): OD 10 to 600 mm, wall 2.5 to 100 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy X-750 Thick-walled Pipe in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-x-750-thick-walled-pipe">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/thick-walled-pipe/img3.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of InconelX-750 thick-walled pipe.">
+        <meta property="og:description" content="Inconel X-750 thick-walled pipe (UNS N07750): OD 10 to 600 mm, wall 2.5 to 100 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <link rel="preload" as="image" href="exomet/image/products/thick-walled-pipe/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" imagesrcset="exomet/image/products/thick-walled-pipe/img3-500.webp?v=2026 500w, exomet/image/products/thick-walled-pipe/img3.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/thickwalledpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/thickwalledpipeprocessaging1.svg");--process2: url("/exomet/image/products/process2/thickwalledpipeprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe", "url": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe", "name": "Inconel X-750 Thick-Walled Pipe", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/thick-walled-pipe/img3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe#supply", "name": "Inconel X-750 Thick-Walled Pipe Supply", "serviceType": "Manufacture and supply of Inconel X-750 Thick-Walled Pipe", "url": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel X-750", "item": "https://www.exometalloys.com/inconel-x-750"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/inconel-x-750-pipes"}, {"@type": "ListItem", "position": 4, "name": "Inconel X-750 Thick-Walled Pipe", "item": "https://www.exometalloys.com/inconel-x-750-thick-walled-pipe"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel X-750 Thick-walled Pipe Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading Inconel pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of <strong>Inconel X-750 thick-walled pipe</strong>.</p>
+                <p>As a leading Inconel pipe supplier in Mumbai, EXOMET ALLOYS supplies a wide range of <strong>Inconel X-750 thick-walled pipe</strong>.</p>
                 <p>INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p>
                 <p>Inconel X-750 thick-walled pipe is a seamless, thick-walled Inconel X-750 pipe. Compared with Inconel X-750 seamless pipe, it not only inherits high temperature resistance and corrosion resistance, but also has better high pressure resistance. Therefore, Inconel X-750 thick-walled tubes are often used in high-pressure equipment. In the manufacturing process, due to the thicker wall thickness, cold rolling and cold drawing processes are no longer applicable, so the Inconel X-750 thick-walled pipe is perforated and hot-rolled from Inconel X-750 round bar.</p>
             </section>
@@ -172,10 +172,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel X-750 Thick-walled Pipe</span></h2><div id="standard-page-2" class="Inconel-color"><div>SAE AMS 5582</div><div>ASTM B829</div><div>ASME SB 829</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel X-750 Thick-walled Pipe according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel X-750 Thick-walled Pipe</span></h2><div id="standard-page-2" class="Inconel-color"><div>SAE AMS 5582</div><div>ASTM B829</div><div>ASME SB 829</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel X-750 Thick-walled Pipe according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Inconel-color">

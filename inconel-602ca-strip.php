@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-602ca-strip">
     	<meta name="keywords" content="strip, Inconel Alloy 602CA">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of Inconel602CA strip for your choice.">
+    	<meta name="description" content="Inconel 602CA strip (UNS N06025): thickness 0.05 to 3 mm, width 5 to 200 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 602CA Strip in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-602ca-strip">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/strip/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces a wide range of Inconel602CA strip for your choice.">
+        <meta property="og:description" content="Inconel 602CA strip (UNS N06025): thickness 0.05 to 3 mm, width 5 to 200 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/strip/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/strip/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/strip/main-photo-1-500.webp?v=2026 500w, exomet/image/products/strip/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/stripdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/stripprocesssolution1.svg");--process2: url("/exomet/image/products/process2/stripprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-602ca-strip", "url": "https://www.exometalloys.com/inconel-602ca-strip", "name": "Inconel 602CA Strip", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-602ca-strip#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/strip/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-602ca-strip#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-602ca-strip#supply", "name": "Inconel 602CA Strip Supply", "serviceType": "Manufacture and supply of Inconel 602CA Strip", "url": "https://www.exometalloys.com/inconel-602ca-strip", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-602ca-strip#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 602CA", "item": "https://www.exometalloys.com/inconel-602ca"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/inconel-602ca-sheets"}, {"@type": "ListItem", "position": 4, "name": "Inconel 602CA Strip", "item": "https://www.exometalloys.com/inconel-602ca-strip"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 602CA Strip Supplier</span></h2>
-                <p>As a leading <span>Inconel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces a wide range of Inconel 602CA strip for your choice.</p><p>INCONEL 602CA (UNS N06025 / W.Nr. 2.4633) is one of the most oxidation resistant nickel alloys available. Outstanding oxidation resistance is achieved through a high chromium content (25%) supplemented with aluminum (2.2%) and a microalloying addition of yttrium (0.1%).</p><p>Inconel 602CA strip, also called Inconel 602CA belt or Inconel 602CA strapping, is a kind of narrow and long nickel alloy material. Inconel 602CA strip has excellent corrosion resistance, high temperature resistance and fatigue resistance, and it also has good flexibility. Inconel 602CA strips are split from coils. EXOMET ALLOYS uses high-quality Inconel 602CA coils and advanced splitting technology to ensure accurate materials and precise dimensions. In addition, we can also provide round edge Inconel 602CA strips to meet your needs.</p>            </section>
+                <p>As a leading <span>Inconel</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies a wide range of Inconel 602CA strip for your choice.</p><p>INCONEL 602CA (UNS N06025 / W.Nr. 2.4633) is one of the most oxidation resistant nickel alloys available. Outstanding oxidation resistance is achieved through a high chromium content (25%) supplemented with aluminum (2.2%) and a microalloying addition of yttrium (0.1%).</p><p>Inconel 602CA strip, also called Inconel 602CA belt or Inconel 602CA strapping, is a kind of narrow and long nickel alloy material. Inconel 602CA strip has excellent corrosion resistance, high temperature resistance and fatigue resistance, and it also has good flexibility. Inconel 602CA strips are split from coils. EXOMET ALLOYS uses high-quality Inconel 602CA coils and advanced splitting technology to ensure accurate materials and precise dimensions. In addition, we can also provide round edge Inconel 602CA strips to meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 602CA</span></h2>
@@ -164,10 +164,10 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Inconel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 602CA Strip</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B168</div><div>ASTM B906</div><div>ASME SB 168</div><div>ASME SB 906</div><div>DIN 17742</div><div>DIN 17750</div><p class="detail-ps">*As a professional manufacturer, our default standard for Inconel 602CA strip is ASTM B168. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 602CA Strip</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B168</div><div>ASTM B906</div><div>ASME SB 168</div><div>ASME SB 906</div><div>DIN 17742</div><div>DIN 17750</div><p class="detail-ps">*Our default standard for Inconel 602CA strip is ASTM B168. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

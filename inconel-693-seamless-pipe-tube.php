@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-693-seamless-pipe-tube">
         <meta name="keywords" content="seamless pipe, seamless tube, Inconel Alloy 693">
         <meta name="author" content="EXOMET ALLOYS">
-        <meta name="description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of Inconel693 seamless pipes & tubes">
+        <meta name="description" content="Inconel 693 seamless pipe and tube (UNS N06693): OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 693 Seamless Pipe & Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-693-seamless-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of Inconel693 seamless pipes & tubes">
+        <meta property="og:description" content="Inconel 693 seamless pipe and tube (UNS N06693): OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <link rel="preload" as="image" href="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-1.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube", "url": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube", "name": "Inconel 693 Seamless Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube#supply", "name": "Inconel 693 Seamless Pipe & Tube Supply", "serviceType": "Manufacture and supply of Inconel 693 Seamless Pipe & Tube", "url": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 693", "item": "https://www.exometalloys.com/inconel-693"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/inconel-693-pipes"}, {"@type": "ListItem", "position": 4, "name": "Inconel 693 Seamless Pipe & Tube", "item": "https://www.exometalloys.com/inconel-693-seamless-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 693 Seamless Pipe & Tube Supplier</span></h2>
-                <p>Inconel 693 is a superalloy. It has excellent corrosion resistance and high temperature performance. This alloy is commonly used in applications in high temperature, high pressure, and corrosive environments, such as in the chemical industry and aerospace.<br>Our Inconel 693 seamless pipe & tube complies with ASTM B167 standard and has the following features:<br>High Temperature Performance: Inconel 693 alloy has excellent performance at high temperature. It can be used for applications in high temperature environments. It is able to withstand the stress of high temperature and pressure while maintaining its strength and stability. The alloy retains its strength and creep resistance up to 800°C (1472°F), making it ideal for high temperature applications.<br>Corrosion resistance: Inconel 693 alloy has excellent corrosion resistance. It can resist the erosion of corrosive media such as strong acid, strong alkali and salt water. It can be used for a long time in harsh corrosive environments without problems such as corrosion and embrittlement.<br>Good MaMumbai, India — bility: Our Inconel 693 seamless pipe tube can be easily machined and formed. In addition, it also has good wear resistance and heat resistance, and can withstand shear force and friction under high temperature and high pressure.<br>Accurate size and surface: We can carry out precise processing according to customer requirements to ensure the dimensional accuracy of the pipe. The surface of our seamless pipe & tube is smooth without pitting and oxidation.</p>            </section>
+                <p>Inconel 693 is a superalloy. It has excellent corrosion resistance and high temperature performance. This alloy is commonly used in applications in high temperature, high pressure, and corrosive environments, such as in the chemical industry and aerospace.<br>Our Inconel 693 seamless pipe & tube complies with ASTM B167 standard and has the following features:<br>High Temperature Performance: Inconel 693 alloy has excellent performance at high temperature. It can be used for applications in high temperature environments. It is able to withstand the stress of high temperature and pressure while maintaining its strength and stability. The alloy retains its strength and creep resistance up to 800°C (1472°F), making it ideal for high temperature applications.<br>Corrosion resistance: Inconel 693 alloy has excellent corrosion resistance. It can resist the erosion of corrosive media such as strong acid, strong alkali and salt water. It can be used for a long time in harsh corrosive environments without problems such as corrosion and embrittlement.<br>Good machinability: Our Inconel 693 seamless pipe tube can be easily machined and formed. In addition, it also has good wear resistance and heat resistance, and can withstand shear force and friction under high temperature and high pressure.<br>Accurate size and surface: We can carry out precise processing according to customer requirements to ensure the dimensional accuracy of the pipe. The surface of our seamless pipe & tube is smooth without pitting and oxidation.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 693</span></h2>
@@ -168,10 +168,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 693 Seamless Pipe & Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B167</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 693 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 693 Seamless Pipe & Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B167</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel 693 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

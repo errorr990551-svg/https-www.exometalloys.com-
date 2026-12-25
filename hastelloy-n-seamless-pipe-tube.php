@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube">
         <meta name="keywords" content="seamless pipe, seamless tube, Hastelloy Alloy N">
         <meta name="author" content="EXOMET ALLOYS">
-        <meta name="description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of HastelloyN seamless pipes & tubes">
+        <meta name="description" content="Hastelloy N seamless pipe and tube (UNS N10003): OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy N Seamless Pipe & Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS engineers and exports precision-manufactured different sizes of HastelloyN seamless pipes & tubes">
+        <meta property="og:description" content="Hastelloy N seamless pipe and tube (UNS N10003): OD 3 to 600 mm, wall 0.5 to 30 mm, length 0.5 to 12 m. EN 10204 3.1 certificate. Orders from 1 kg.">
         <link rel="preload" as="image" href="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-1.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/seamlesspipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube", "url": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube", "name": "Hastelloy N Seamless Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube#supply", "name": "Hastelloy N Seamless Pipe & Tube Supply", "serviceType": "Manufacture and supply of Hastelloy N Seamless Pipe & Tube", "url": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy N", "item": "https://www.exometalloys.com/hastelloy-n"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/hastelloy-n-pipes"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy N Seamless Pipe & Tube", "item": "https://www.exometalloys.com/hastelloy-n-seamless-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy N Seamless Pipe & Tube Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> manufactures and produces different sizes of Hastelloy N seamless pipes & tubes.</p><p>HASTELLOY® N alloy (UNS N10003) is a nickel-base alloy that was invented at Oak Ridge National Laboratories as a container material for molten fluoride salts. It has good oxidation resistance to hot fluoride salts in the temperature range of 1300 to 1600°F (704 to 871°C).</p><p>Hastelloy N seamless pipe & tube is a kind of pipe or tube without weld seam. So its leakproofness and high pressure resistance is more better than that of welded pipe & tube. Hastelloy N has excellent corrosion resistance and high temperature resistance. So if your project demand to work in the special or extreme environment, our Hastelloy N seamless pipe & tube is your best choice.</p>            </section>
+                <p>As a leading EXOMET ALLOYS Hastelloy pipe supplier, <span>EXOMET ALLOYS</span> supplies different sizes of Hastelloy N seamless pipes & tubes.</p><p>HASTELLOY® N alloy (UNS N10003) is a nickel-base alloy that was invented at Oak Ridge National Laboratories as a container material for molten fluoride salts. It has good oxidation resistance to hot fluoride salts in the temperature range of 1300 to 1600°F (704 to 871°C).</p><p>Hastelloy N seamless pipe & tube is a kind of pipe or tube without weld seam. So its leakproofness and high pressure resistance is more better than that of welded pipe & tube. Hastelloy N has excellent corrosion resistance and high temperature resistance. So if your project demand to work in the special or extreme environment, our Hastelloy N seamless pipe & tube is your best choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy N</span></h2>
@@ -168,10 +168,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy N Seamless Pipe & Tube</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B829</div><div>ASME SB 829</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Hastelloy N Seamless Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy N Seamless Pipe & Tube</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B829</div><div>ASME SB 829</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Hastelloy N Seamless Pipe & Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

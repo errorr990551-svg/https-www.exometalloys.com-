@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-reducer">
     	<meta name="keywords" content="reducer, Hastelloy Alloy C">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipes & tubes supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures HastelloyC reducer to match the pipes & tubes.">
+    	<meta name="description" content="Hastelloy C reducers: NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C Reducer in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-reducer">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/reducer/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipes & tubes supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures HastelloyC reducer to match the pipes & tubes.">
+        <meta property="og:description" content="Hastelloy C reducers: NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/reducer/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/reducer/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/reducer/main-photo-1-500.webp?v=2026 500w, exomet/image/products/reducer/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/reducerdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/reducerprocess1.svg");--process2: url("/exomet/image/products/process2/reducerprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-reducer", "url": "https://www.exometalloys.com/hastelloy-c-reducer", "name": "Hastelloy C Reducer", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-reducer#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/reducer/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-reducer#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-reducer#supply", "name": "Hastelloy C Reducer Supply", "serviceType": "Manufacture and supply of Hastelloy C Reducer", "url": "https://www.exometalloys.com/hastelloy-c-reducer", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-reducer#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C", "item": "https://www.exometalloys.com/hastelloy-c"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/hastelloy-c-fittings"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C Reducer", "item": "https://www.exometalloys.com/hastelloy-c-reducer"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C Reducer Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> pipes & tubes supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures Hastelloy C reducer to match the pipes & tubes.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C reducer is also called Hastelloy C size head. It is one of the important pipe fittings for the connection between two different pipe diameters. It is always used with Hastelloy C seamless pipe & tube or Hastelloy C welded pipe & tube. It has outstanding corrosion resistance and high temperature resistance. According to different shapes, there are two types: concentric reducer and eccentric reducer. EXOMET ALLOYS provides Hastelloy C reducers of various shapes and sizes. According to your needs, we can perform sand blasting, sand rolling or polishing treatment on the finish of Hastelloy C reducers.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> pipes & tubes supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies Hastelloy C reducer to match the pipes & tubes.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p>Hastelloy C reducer is also called Hastelloy C size head. It is one of the important pipe fittings for the connection between two different pipe diameters. It is always used with Hastelloy C seamless pipe & tube or Hastelloy C welded pipe & tube. It has outstanding corrosion resistance and high temperature resistance. According to different shapes, there are two types: concentric reducer and eccentric reducer. EXOMET ALLOYS provides Hastelloy C reducers of various shapes and sizes. According to your needs, we can perform sand blasting, sand rolling or polishing treatment on the finish of Hastelloy C reducers.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C</span></h2>
@@ -162,7 +162,7 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="process-page"></section>

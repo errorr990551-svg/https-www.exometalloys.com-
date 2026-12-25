@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Square Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Square Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-square-bar">
     	<meta name="keywords" content="square bar, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective nickel alloy square bar.">
+    	<meta name="description" content="Nickel alloy square bar: side 2 to 200 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Square Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Square Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-square-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures Cost-effective nickel alloy square bar.">
+        <meta property="og:description" content="Nickel alloy square bar: side 2 to 200 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-square-bar.css?v=89181375"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar", "url": "https://www.exometalloys.com/nickel-alloy-square-bar", "name": "Nickel Alloy Square Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-square-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-square-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar#supply", "name": "Nickel Alloy Square Bar Supply", "serviceType": "Manufacture and supply of Nickel Alloy Square Bar", "url": "https://www.exometalloys.com/nickel-alloy-square-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Square Bar", "item": "https://www.exometalloys.com/nickel-alloy-square-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -139,7 +139,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures Cost-effective <strong>nickel alloy square bar</strong>. Nickel alloy square bar is nickel alloy bars with square section. Due to the high degree of shape adaptability, it is also one of the most common nickel alloy bars. Nickel alloy square bar has excellent corrosion resistance and high temperature resistance, and can work well in most environments. Depending on the manufacturing process and size, nickel alloy square bars can be hot-rolled from nickel alloy billet or cold-drawn from <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar & rod</a>. We provide nickel alloy square bars with polished, pickled and sandblasted finish for your choice.</p>
+                    <p>As a leading nickel alloy materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective <strong>nickel alloy square bar</strong>. Nickel alloy square bar is nickel alloy bars with square section. Due to the high degree of shape adaptability, it is also one of the most common nickel alloy bars. Nickel alloy square bar has excellent corrosion resistance and high temperature resistance, and can work well in most environments. Depending on the manufacturing process and size, nickel alloy square bars can be hot-rolled from nickel alloy billet or cold-drawn from <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar & rod</a>. We provide nickel alloy square bars with polished, pickled and sandblasted finish for your choice.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The width of our nickel alloy square bar ranges from 2mm to 200mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

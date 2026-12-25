@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Hexagon Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Hexagon Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-hexagon-bar">
     	<meta name="keywords" content="hexagon bar, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces nickel alloy hexagon bars of various sizes.">
+    	<meta name="description" content="Nickel alloy hexagon bar: across flats 3 to 180 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Hexagon Bar Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Hexagon Bar Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-hexagon-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces nickel alloy hexagon bars of various sizes.">
+        <meta property="og:description" content="Nickel alloy hexagon bar: across flats 3 to 180 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-hexagon-bar.css?v=723e4bec"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-hexagon-bar", "url": "https://www.exometalloys.com/nickel-alloy-hexagon-bar", "name": "Nickel Alloy Hexagon Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-hexagon-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-hexagon-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-hexagon-bar#supply", "name": "Nickel Alloy Hexagon Bar Supply", "serviceType": "Manufacture and supply of Nickel Alloy Hexagon Bar", "url": "https://www.exometalloys.com/nickel-alloy-hexagon-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-hexagon-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Hexagon Bar", "item": "https://www.exometalloys.com/nickel-alloy-hexagon-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -140,7 +140,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading nickel alloy bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces <strong>nickel alloy hexagon bars</strong> of various sizes. Nickel alloy hexagon bar(hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. It has good corrosion resistance and high temperature resistance, as well as good workability. Since it can be used as the raw material for many nickel alloy fasteners (such as nickel alloy screws, nickel alloy nuts, etc.), it is also one of our most popular nickel alloy bar products. We can provide hot-rolled, cold-drawn or forged nickel alloy hexagon bars. The common finish of nickel alloy hexagon bar is polished finish. If you need nickel alloy hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>
+                    <p>As a leading nickel alloy bars supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies <strong>nickel alloy hexagon bars</strong> of various sizes. Nickel alloy hexagon bar(hex bar, hexagonal bar) is a nickel alloy bar with a hexagon cross-section. It has good corrosion resistance and high temperature resistance, as well as good workability. Since it can be used as the raw material for many nickel alloy fasteners (such as nickel alloy screws, nickel alloy nuts, etc.), it is also one of our most popular nickel alloy bar products. We can provide hot-rolled, cold-drawn or forged nickel alloy hexagon bars. The common finish of nickel alloy hexagon bar is polished finish. If you need nickel alloy hexagon bar with other finishes such as pickling or sandblasting, please confirm with us.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The diameter between two adjacent side width of our nickel alloy hexagon bar ranges from 3mm to 180mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

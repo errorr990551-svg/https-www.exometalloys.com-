@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Inconel Alloy 706 Wires Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Inconel Alloy 706 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/inconel-706-wires">
     	<meta name="keywords" content="Wire, Wire Rod, Filler Metal, Welding Electrode, Inconel Alloy 706">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy 706 wires. Here you can find any wire dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Inconel Alloy 706 Wires Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Inconel Alloy 706 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/inconel-706-wires">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/inconel-706-wires", "url": "https://www.exometalloys.com/inconel-706-wires", "name": "Inconel 706 Wires", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-706-wires#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-706-wires#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-706-wires#supply", "name": "Inconel 706 Wires Supply", "serviceType": "Manufacture and supply of Inconel 706 Wires", "url": "https://www.exometalloys.com/inconel-706-wires", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-706-wires#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 706", "item": "https://www.exometalloys.com/inconel-706"}, {"@type": "ListItem", "position": 3, "name": "Inconel 706 Wires", "item": "https://www.exometalloys.com/inconel-706-wires"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Inconel Alloy 706 wires. INCONEL® nickel-iron-chromium alloy 706 (UNS N09706) is a precipitation-hardenable alloy that provides high mechanical strength in combination with good fabricability. The characteristics of the alloy are similar to those of INCONEL alloy 718 except that alloy 706 is more readily fabricated, particularly by machining.</p>
+                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS supplies different sizes of Inconel Alloy 706 wires. INCONEL® nickel-iron-chromium alloy 706 (UNS N09706) is a precipitation-hardenable alloy that provides high mechanical strength in combination with good fabricability. The characteristics of the alloy are similar to those of INCONEL alloy 718 except that alloy 706 is more readily fabricated, particularly by machining.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy 706 wires by press the button" width="76" height="76">

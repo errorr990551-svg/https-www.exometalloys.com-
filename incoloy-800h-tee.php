@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-800h-tee">
     	<meta name="keywords" content="tee, Incoloy Alloy 800H">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS manufactures and produces Incoloy800H tee to connect the pipes or tubes.">
+    	<meta name="description" content="Incoloy 800H tees (UNS N08810): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 800H Tee in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-800h-tee">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS Incoloy800H pipe & tube supplier, EXOMET ALLOYS manufactures and produces nickel alloy tee to connect the pipes or tubes.">
+        <meta property="og:description" content="Incoloy 800H tees (UNS N08810): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/teedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/teeprocess1.svg");--process2: url("/exomet/image/products/process2/teeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-800h-tee", "url": "https://www.exometalloys.com/incoloy-800h-tee", "name": "Incoloy 800H Tee", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-800h-tee#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-800h-tee#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-800h-tee#supply", "name": "Incoloy 800H Tee Supply", "serviceType": "Manufacture and supply of Incoloy 800H Tee", "url": "https://www.exometalloys.com/incoloy-800h-tee", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-800h-tee#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 800H", "item": "https://www.exometalloys.com/incoloy-800h"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/incoloy-800h-fittings"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 800H Tee", "item": "https://www.exometalloys.com/incoloy-800h-tee"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -114,7 +114,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 800H Tee Supplier</span></h2>
-                <p>As a EXOMET ALLOYS <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> manufactures and produces Incoloy 800H tee to connect the pipes or tubes.</p><p>INCOLOY® alloy 800H (UNS N08810) had been known for some time that higher carbon alloy 800 had higher creep and rupture properties than low-carbon material. For that reason, Special Metals had melted to a carbon range of 0.05 to 0.10% except for special orders where customers specified a lower carbon content.</p><p>Incoloy 800H tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the Incoloy 800H tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Incoloy 800H tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Incoloy 800H tee has excellent corrosion resistance and high temperature resistance. We produce Incoloy 800H tees according to ISO 9001 standards for your choice.</p>            </section>
+                <p>As an <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies Incoloy 800H tee to connect the pipes or tubes.</p><p>INCOLOY® alloy 800H (UNS N08810) had been known for some time that higher carbon alloy 800 had higher creep and rupture properties than low-carbon material. For that reason, Special Metals had melted to a carbon range of 0.05 to 0.10% except for special orders where customers specified a lower carbon content.</p><p>Incoloy 800H tee is a kind of nickel alloy pipe fitting with three ports, namely one inlet and two outlets; or two inlets and one outlet. There are T-shaped and Y-shaped, with straight nozzles and reducing nozzles. It is used for the collection of three same or different pipelines. The main function of the Incoloy 800H tee is to change the direction of the fluid, which is used at the branch pipe of the main pipeline. Incoloy 800H tee plays an irreplaceable role in pipe connection, so it is one of our most popular fitting products. Incoloy 800H tee has excellent corrosion resistance and high temperature resistance. We produce Incoloy 800H tees according to ISO 9001 standards for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 800H</span></h2>
@@ -161,10 +161,10 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800H Tee</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 800H Tee according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 800H Tee</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 800H Tee according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

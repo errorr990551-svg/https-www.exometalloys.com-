@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-x-pipe-cap">
     	<meta name="keywords" content="pipe cap, Hastelloy Alloy X">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of HastelloyX pipe caps for your choice.">
+    	<meta name="description" content="Hastelloy X pipe caps (UNS N06002): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy X Pipe Cap in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-x-pipe-cap">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/pipe-cap/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of HastelloyX pipe caps for your choice.">
+        <meta property="og:description" content="Hastelloy X pipe caps (UNS N06002): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/pipe-cap/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/pipe-cap/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/pipe-cap/main-photo-1-500.webp?v=2026 500w, exomet/image/products/pipe-cap/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/pipecapdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/pipecapprocess1.svg");--process2: url("/exomet/image/products/process2/pipecapprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-x-pipe-cap", "url": "https://www.exometalloys.com/hastelloy-x-pipe-cap", "name": "Hastelloy X Pipe Cap", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-x-pipe-cap#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/pipe-cap/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-x-pipe-cap#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-x-pipe-cap#supply", "name": "Hastelloy X Pipe Cap Supply", "serviceType": "Manufacture and supply of Hastelloy X Pipe Cap", "url": "https://www.exometalloys.com/hastelloy-x-pipe-cap", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-x-pipe-cap#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy X", "item": "https://www.exometalloys.com/hastelloy-x"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/hastelloy-x-fittings"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy X Pipe Cap", "item": "https://www.exometalloys.com/hastelloy-x-pipe-cap"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -114,7 +114,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy X Pipe Cap Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> produces and manufactures various of Hastelloy X pipe caps for your choice.</p><p>HASTELLOY® X alloy (UNS N06002 (W86002) is a nickel-chromium-iron-molybdenum alloy that possesses an exceptional combination of oxidation resistance, fabricability and high-temperature strength. It has also been found to be exceptionally resistant to stress-corrosion cracking in petrochemical applications.</p><p>Hastelloy X pipe caps, also called Hastelloy X heads, are pipe fittings welded on the pipe end or installed on the external thread of the pipe end to cover the pipe. Hastelloy X pipe caps are cut from Hastelloy X plates into a round shape and then formed. For this reason, we will choose high-quality Hastelloy X plates as raw materials to ensure the quality of the finished products. Hastelloy X pipe caps have excellent corrosion resistance and high temperature resistance. We produce Hastelloy X pipe caps in various materials and sizes according to the ISO 9001 standard.</p>            </section>
+                <p>As a leading EXOMET ALLOYS <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies various Hastelloy X pipe caps for your choice.</p><p>HASTELLOY® X alloy (UNS N06002 (W86002) is a nickel-chromium-iron-molybdenum alloy that possesses an exceptional combination of oxidation resistance, fabricability and high-temperature strength. It has also been found to be exceptionally resistant to stress-corrosion cracking in petrochemical applications.</p><p>Hastelloy X pipe caps, also called Hastelloy X heads, are pipe fittings welded on the pipe end or installed on the external thread of the pipe end to cover the pipe. Hastelloy X pipe caps are cut from Hastelloy X plates into a round shape and then formed. For this reason, we will choose high-quality Hastelloy X plates as raw materials to ensure the quality of the finished products. Hastelloy X pipe caps have excellent corrosion resistance and high temperature resistance. We produce Hastelloy X pipe caps in various materials and sizes according to the ISO 9001 standard.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy X</span></h2>
@@ -161,10 +161,10 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy X Pipe Cap</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Hastelloy X Pipe Cap according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy X Pipe Cap</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Hastelloy X Pipe Cap according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="data-sheet" class="process-page">
                 <h2 class="spec-h"><span>Data Sheet</span></h2>
                 <div id="p-p">

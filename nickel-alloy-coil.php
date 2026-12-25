@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Coil Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Coil Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-coil">
     	<meta name="keywords" content="coil, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price nickel alloy coil.">
+    	<meta name="description" content="Nickel alloy coil: thickness 0.1 to 5 mm, width 0.5 to 1.2 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Coil Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Coil Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-coil">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier, EXOMET ALLOYS produces and manufactures high quality and low price nickel alloy coil.">
+        <meta property="og:description" content="Nickel alloy coil: thickness 0.1 to 5 mm, width 0.5 to 1.2 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/coil/main-photo-1-500.webp?v=2026 500w, exomet/image/products/coil/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-coil.css?v=13b45d1e"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-coil", "url": "https://www.exometalloys.com/nickel-alloy-coil", "name": "Nickel Alloy Coil", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-coil#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-coil#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-coil#supply", "name": "Nickel Alloy Coil Supply", "serviceType": "Manufacture and supply of Nickel Alloy Coil", "url": "https://www.exometalloys.com/nickel-alloy-coil", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-coil#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Coil", "item": "https://www.exometalloys.com/nickel-alloy-coil"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a powerful nickel alloy materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures <strong>nickel alloy coil</strong> of high quality and low price. Nickel alloy coil is a nickel alloy raw material manufactured by rolling up a nickel alloy sheet/plate. According to different production processes, nickel alloy coils are divided into nickel alloy hot rolled coils and nickel alloy cold rolled coils. After they are flattened, they can be made into <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a> and <a class="link" target="_blank" href="/nickel-alloy-sheet">nickel alloy sheet</a>. The default finish of nickel alloy cold rolled coil is 2B finish and the default finish of nickel alloy hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>
+                    <p>As a powerful nickel alloy materials supplier, <span>EXOMET ALLOYS</span> supplies <strong>nickel alloy coil</strong> of high quality and low price. Nickel alloy coil is a nickel alloy raw material manufactured by rolling up a nickel alloy sheet/plate. According to different production processes, nickel alloy coils are divided into nickel alloy hot rolled coils and nickel alloy cold rolled coils. After they are flattened, they can be made into <a class="link" target="_blank" href="/nickel-alloy-plate">nickel alloy plate</a> and <a class="link" target="_blank" href="/nickel-alloy-sheet">nickel alloy sheet</a>. The default finish of nickel alloy cold rolled coil is 2B finish and the default finish of nickel alloy hot rolled coil is No.1 finish. If you need other finish, please confirm with us to customize.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy coil ranges from 0.5mm to 5mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-a-286-coil-tube">
     	<meta name="keywords" content="coil tube, Incoloy Alloy A-286">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized IncoloyA-286 coil tube.">
+    	<meta name="description" content="Incoloy A-286 coil tube (UNS S66286): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy A-286 Coil Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-a-286-coil-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized IncoloyA-286 coil tube.">
+        <meta property="og:description" content="Incoloy A-286 coil tube (UNS S66286): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coiltubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coiltubeprocess1.svg");--process2: url("/exomet/image/products/process2/coiltubeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-a-286-coil-tube", "url": "https://www.exometalloys.com/incoloy-a-286-coil-tube", "name": "Incoloy A-286 Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-a-286-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-a-286-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-a-286-coil-tube#supply", "name": "Incoloy A-286 Coil Tube Supply", "serviceType": "Manufacture and supply of Incoloy A-286 Coil Tube", "url": "https://www.exometalloys.com/incoloy-a-286-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-a-286-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy A-286", "item": "https://www.exometalloys.com/incoloy-a-286"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/incoloy-a-286-pipes"}, {"@type": "ListItem", "position": 4, "name": "Incoloy A-286 Coil Tube", "item": "https://www.exometalloys.com/incoloy-a-286-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy A-286 Coil Tube Supplier</span></h2>
-                <p>As a leading Incoloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized <strong>Incoloy A-286 coil tube</strong>.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p><span>Incoloy A-286 coil tube is a continuous small diameter Incoloy A-286 tube manufactured by welding, continuously cold drawing and coiling the Incoloy A-286 strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Incoloy A-286 coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Incoloy A-286 seamless coil tube and Incoloy A-286 welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Incoloy A-286 seamless coil tube of the same size will be less than that of the Incoloy A-286 welded coil tube. Please confirm this with us.</p>            </section>
+                <p>As a leading Incoloy tube supplier, EXOMET ALLOYS supplies high quality and customized <strong>Incoloy A-286 coil tube</strong>.</p><p>INCOLOY® alloy A-286 (UNS S66286 / W.Nr. 1.4980) is an iron-nickel-chromium alloy with additions of molybdenum and titanium. It is agehardenable for high mechanical properties. The alloy maintains good strength and oxidation resistance at temperatures up to about 1300°F (700°C). The alloy is austenitic in all metallurgical conditions.</p><p><span>Incoloy A-286 coil tube is a continuous small diameter Incoloy A-286 tube manufactured by welding, continuously cold drawing and coiling the Incoloy A-286 strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Incoloy A-286 coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Incoloy A-286 seamless coil tube and Incoloy A-286 welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Incoloy A-286 seamless coil tube of the same size will be less than that of the Incoloy A-286 welded coil tube. Please confirm this with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy A-286</span></h2>
@@ -169,10 +169,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy A-286 Coil Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>SAE AMS 5731</div><div>SAE AMS 5732</div><div>SAE AMS 5734</div><div>SAE AMS 5737</div><div>SAE AMS 5895</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy A-286 Coil Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy A-286 Coil Tube</span></h2><div id="standard-page-2" class="Incoloy-color"><div>SAE AMS 5731</div><div>SAE AMS 5732</div><div>SAE AMS 5734</div><div>SAE AMS 5737</div><div>SAE AMS 5895</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy A-286 Coil Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

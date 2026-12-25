@@ -20,7 +20,7 @@
         <link rel="shortcut icon" href="https://www.exometalloys.com/exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/nav.css?v=3337212b"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/privacy-policy", "url": "https://www.exometalloys.com/privacy-policy", "name": "Privacy Policy", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/privacy-policy#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/privacy-policy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://www.exometalloys.com/privacy-policy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -109,7 +109,7 @@
         <p>To All U.S. Customers:</p>
     </div>
     <div id="tariff-body">
-        <p>To celebrate the return of normal trade between Mumbai, India — and the United States, we have prepared a <b class="click-event"><u>2.5% Discount</u></b> for all U.S. customers (valid for one month). If you have any inquiries, please don't hesitate to <b class="click-event"><u>Contact Us</u></b>.</p>
+        <p>To celebrate the return of normal trade between India and the United States, we have prepared a <b class="click-event"><u>2.5% Discount</u></b> for all U.S. customers (valid for one month). If you have any inquiries, please don't hesitate to <b class="click-event"><u>Contact Us</u></b>.</p>
     </div>
 </aside>
 

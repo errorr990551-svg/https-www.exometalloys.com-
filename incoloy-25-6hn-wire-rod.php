@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-25-6hn-wire-rod">
     	<meta name="keywords" content="wire rod, Incoloy Alloy 25-6HN">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Incoloy25-6HN wire rod.">
+    	<meta name="description" content="Incoloy 25-6HN wire rod (UNS N08367): diameter 6 to 20 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 25-6HN Wire Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-25-6hn-wire-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Incoloy25-6HN wire rod.">
+        <meta property="og:description" content="Incoloy 25-6HN wire rod (UNS N08367): diameter 6 to 20 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/wire-rod/main-photo-1-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wireroddrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wirerod1.svg");--process2: url("/exomet/image/products/process2/wirerod2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod", "url": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod", "name": "Incoloy 25-6HN Wire Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod#supply", "name": "Incoloy 25-6HN Wire Rod Supply", "serviceType": "Manufacture and supply of Incoloy 25-6HN Wire Rod", "url": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 25-6HN", "item": "https://www.exometalloys.com/incoloy-25-6hn"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/incoloy-25-6hn-wires"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 25-6HN Wire Rod", "item": "https://www.exometalloys.com/incoloy-25-6hn-wire-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 25-6HN Wire Rod Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Incoloy</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Incoloy 25-6HN wire rod.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN wire rod is a coiled Incoloy 25-6HN rod, which is continuously hot rolled from a Incoloy 25-6HN ingot. The Incoloy 25-6HN wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Incoloy 25-6HN wire rod also has good flexibility and workability, so it is also the raw material for our various Incoloy 25-6HN wires. We produce high-quality Incoloy 25-6HN wire rod in strict accordance with ISO 9001 standards.</p>            </section>
+                <p>As a leading <span>Incoloy</span> materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Incoloy 25-6HN wire rod.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN wire rod is a coiled Incoloy 25-6HN rod, which is continuously hot rolled from a Incoloy 25-6HN ingot. The Incoloy 25-6HN wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Incoloy 25-6HN wire rod also has good flexibility and workability, so it is also the raw material for our various Incoloy 25-6HN wires. We produce high-quality Incoloy 25-6HN wire rod in strict accordance with ISO 9001 standards.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 25-6HN</span></h2>
@@ -160,10 +160,10 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Incoloy-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 25-6HN Wire Rod</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B691</div><div>ASME SB 691</div><p class="detail-ps">*As a professional manufacturer, our default standard for Incoloy 25-6HN wire rod is ASTM B691. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 25-6HN Wire Rod</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B691</div><div>ASME SB 691</div><p class="detail-ps">*Our default standard for Incoloy 25-6HN wire rod is ASTM B691. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

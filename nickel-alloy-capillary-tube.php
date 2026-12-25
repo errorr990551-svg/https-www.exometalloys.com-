@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Capillary Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-capillary-tube">
     	<meta name="keywords" content="capillary tube, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
+    	<meta name="description" content="Nickel alloy capillary tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Nickel Alloy Capillary Tube Manufacturer(Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Capillary Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise nickel alloy capillary tube.">
+        <meta property="og:description" content="Nickel alloy capillary tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-capillary-tube.css?v=81848b3c"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "url": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "name": "Nickel Alloy Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#supply", "name": "Nickel Alloy Capillary Tube Supply", "serviceType": "Manufacture and supply of Nickel Alloy Capillary Tube", "url": "https://www.exometalloys.com/nickel-alloy-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Capillary Tube", "item": "https://www.exometalloys.com/nickel-alloy-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -147,7 +147,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>nickel alloy capillary tube</strong>. Nickel alloy capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of <a class="link" target="_blank" href="/nickel-alloy-coil-tube">nickel alloy coil tube</a> straightened and polished. Nickel alloy capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless nickel alloy capillary tube and welded nickel alloy capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The nickel alloy capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>
+                    <p>As a leading nickel alloy supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies precise <strong>nickel alloy capillary tube</strong>. Nickel alloy capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of <a class="link" target="_blank" href="/nickel-alloy-coil-tube">nickel alloy coil tube</a> straightened and polished. Nickel alloy capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless nickel alloy capillary tube and welded nickel alloy capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The nickel alloy capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy capillary tube ranges from 0.4mm to 16mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
@@ -166,7 +166,7 @@
                             <li>• Outside Diameter: Φ0.4 - Φ16mm</li>
                             <li>• Wall Thickness: 0.1 - 3.0mm</li>
                             <li>• Length ≤ 12000mm</li>
-                            <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
+                            <li>• *Other sizes and cut lengths on request</li>
                         </ul>
                     </div>
                     <div id="standards">
@@ -1425,7 +1425,7 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td colspan="14">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</td>
+                                    <td colspan="14">*Other sizes and cut lengths on request</td>
                                 </tr>
                             </table>
                         </div>

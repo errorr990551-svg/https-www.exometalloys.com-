@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-k-500-sheet">
     	<meta name="keywords" content="sheet, Monel Alloy K-500">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective MonelK-500 sheet.">
+    	<meta name="description" content="Monel K-500 sheet (UNS N05500): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy K-500 Sheet in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-k-500-sheet">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS manufactures and produces cost-effective MonelK-500 sheet.">
+        <meta property="og:description" content="Monel K-500 sheet (UNS N05500): thickness 0.1 to 5 mm, width 0.5 to 1 m, length 0.7 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-4.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/sheetdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/sheetprocessaging1.svg");--process2: url("/exomet/image/products/process2/sheetprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-k-500-sheet", "url": "https://www.exometalloys.com/monel-k-500-sheet", "name": "Monel K-500 Sheet", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-k-500-sheet#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-k-500-sheet#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-k-500-sheet#supply", "name": "Monel K-500 Sheet Supply", "serviceType": "Manufacture and supply of Monel K-500 Sheet", "url": "https://www.exometalloys.com/monel-k-500-sheet", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-k-500-sheet#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel K-500", "item": "https://www.exometalloys.com/monel-k-500"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/monel-k-500-sheets"}, {"@type": "ListItem", "position": 4, "name": "Monel K-500 Sheet", "item": "https://www.exometalloys.com/monel-k-500-sheet"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel K-500 Sheet Supplier</span></h2>
-                <p>As a leading <span>Monel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> manufactures and produces cost-effective Monel K-500 sheet.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>As a very common nickel alloy product, Monel K-500 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Monel K-500 cold-rolled sheet is generally less than 5mm. Unlike plate, Monel K-500 sheets have a brighter finish. The Monel K-500 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
+                <p>As a leading <span>Monel</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Monel K-500 sheet.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>As a very common nickel alloy product, Monel K-500 sheet is formed by flattening and shearing cold-rolled coil. The thickness of the Monel K-500 cold-rolled sheet is generally less than 5mm. Unlike plate, Monel K-500 sheets have a brighter finish. The Monel K-500 sheet has high strength and good creep resistance at any temperature. It is more fatigue resistant than ordinary alloy sheet. In addition, oxidation resistance is also one of its excellent properties.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel K-500</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Monel-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Sheet</span></h2><div id="standard-page-2" class="Monel-color"><div>BS3072NA18</div><div>BS3073NA18</div><div>QQ-N-286</div><div>DIN 17750</div><div>ISO 6208</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Monel K-500 Seamless Pipe & Tube according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Sheet</span></h2><div id="standard-page-2" class="Monel-color"><div>BS3072NA18</div><div>BS3073NA18</div><div>QQ-N-286</div><div>DIN 17750</div><div>ISO 6208</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Monel K-500 Sheet according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Monel-color">

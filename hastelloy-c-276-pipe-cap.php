@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-276-pipe-cap">
     	<meta name="keywords" content="pipe cap, Hastelloy Alloy C-276">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of HastelloyC-276 pipe caps for your choice.">
+    	<meta name="description" content="Hastelloy C-276 pipe caps (UNS N10276): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-276 Pipe Cap in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-276-pipe-cap">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/pipe-cap/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading EXOMET ALLOYS nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures various of HastelloyC-276 pipe caps for your choice.">
+        <meta property="og:description" content="Hastelloy C-276 pipe caps (UNS N10276): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/pipe-cap/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/pipe-cap/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/pipe-cap/main-photo-1-500.webp?v=2026 500w, exomet/image/products/pipe-cap/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/pipecapdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/pipecapprocess1.svg");--process2: url("/exomet/image/products/process2/pipecapprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap", "url": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap", "name": "Hastelloy C-276 Pipe Cap", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/pipe-cap/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap#supply", "name": "Hastelloy C-276 Pipe Cap Supply", "serviceType": "Manufacture and supply of Hastelloy C-276 Pipe Cap", "url": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-276", "item": "https://www.exometalloys.com/hastelloy-c-276"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/hastelloy-c-276-fittings"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C-276 Pipe Cap", "item": "https://www.exometalloys.com/hastelloy-c-276-pipe-cap"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -114,7 +114,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C-276 Pipe Cap Supplier</span></h2>
-                <p>As a leading EXOMET ALLOYS <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> produces and manufactures various of Hastelloy C-276 pipe caps for your choice.</p><p>HASTELLOY® C-276 alloy (UNS N10276) was the first wrought, nickel-chromium-molybdenum material to alleviate concerns over welding (by virtue of extremely low carbon and silicon contents). As such, it was widely accepted in the chemical process and associated industries, and now has a 50-year-old track record of proven performance in a vast number of corrosive chemicals.</p><p>Hastelloy C-276 pipe caps, also called Hastelloy C-276 heads, are pipe fittings welded on the pipe end or installed on the external thread of the pipe end to cover the pipe. Hastelloy C-276 pipe caps are cut from Hastelloy C-276 plates into a round shape and then formed. For this reason, we will choose high-quality Hastelloy C-276 plates as raw materials to ensure the quality of the finished products. Hastelloy C-276 pipe caps have excellent corrosion resistance and high temperature resistance. We produce Hastelloy C-276 pipe caps in various materials and sizes according to the ISO 9001 standard.</p>            </section>
+                <p>As a leading EXOMET ALLOYS <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies various Hastelloy C-276 pipe caps for your choice.</p><p>HASTELLOY® C-276 alloy (UNS N10276) was the first wrought, nickel-chromium-molybdenum material to alleviate concerns over welding (by virtue of extremely low carbon and silicon contents). As such, it was widely accepted in the chemical process and associated industries, and now has a 50-year-old track record of proven performance in a vast number of corrosive chemicals.</p><p>Hastelloy C-276 pipe caps, also called Hastelloy C-276 heads, are pipe fittings welded on the pipe end or installed on the external thread of the pipe end to cover the pipe. Hastelloy C-276 pipe caps are cut from Hastelloy C-276 plates into a round shape and then formed. For this reason, we will choose high-quality Hastelloy C-276 plates as raw materials to ensure the quality of the finished products. Hastelloy C-276 pipe caps have excellent corrosion resistance and high temperature resistance. We produce Hastelloy C-276 pipe caps in various materials and sizes according to the ISO 9001 standard.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C-276</span></h2>
@@ -161,10 +161,10 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-276 Pipe Cap</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Hastelloy C-276 Pipe Cap according to the standard</p></div></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-276 Pipe Cap</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Hastelloy C-276 Pipe Cap according to the standard</p></div></section>            <section id="process-page"></section>
             <section id="data-sheet" class="process-page">
                 <h2 class="spec-h"><span>Data Sheet</span></h2>
                 <div id="p-p">

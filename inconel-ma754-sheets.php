@@ -5,14 +5,14 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Inconel Alloy MA754 Sheets Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Inconel Alloy MA754 Sheets Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/inconel-ma754-sheets">
     	<meta name="keywords" content="Sheet, Plate, Coil, Strip, Inconel Alloy MA754">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of Inconel alloy MA754 sheets. Here you can find any sheet dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Inconel Alloy MA754 Sheets Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Inconel Alloy MA754 Sheets Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/inconel-ma754-sheets">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-4.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/inconel-ma754-sheets", "url": "https://www.exometalloys.com/inconel-ma754-sheets", "name": "Inconel MA754 Sheets", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-ma754-sheets#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-ma754-sheets#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-ma754-sheets#supply", "name": "Inconel MA754 Sheets Supply", "serviceType": "Manufacture and supply of Inconel MA754 Sheets", "url": "https://www.exometalloys.com/inconel-ma754-sheets", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-ma754-sheets#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel MA754", "item": "https://www.exometalloys.com/inconel-ma754"}, {"@type": "ListItem", "position": 3, "name": "Inconel MA754 Sheets", "item": "https://www.exometalloys.com/inconel-ma754-sheets"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of Inconel Alloy MA754 sheets. INCONEL alloy MA754 (UNS N07754) is an oxide dispersion strengthened, nickel-chromium superalloy, produced by mechanical alloying. Its yttrium oxide dispersoid imparts exceptional high-temperature strength and creep resistance to the highly corrosionresistant nickel-chromium matrix.</p>
+                    <p>As a leading EXOMET ALLOYS Inconel alloy supplier, EXOMET ALLOYS supplies different sizes of Inconel Alloy MA754 sheets. INCONEL alloy MA754 (UNS N07754) is an oxide dispersion strengthened, nickel-chromium superalloy, produced by mechanical alloying. Its yttrium oxide dispersoid imparts exceptional high-temperature strength and creep resistance to the highly corrosionresistant nickel-chromium matrix.</p>
                 </div>
                 <div id="contactbutton" class="click-event">
                     <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Inconel alloy MA754 sheets by press the button" width="76" height="76">

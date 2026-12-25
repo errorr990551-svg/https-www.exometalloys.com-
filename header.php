@@ -17,7 +17,7 @@ $exSettings = ExometDB::getSettings();
       <span class="ex-top-sep">|</span>
       <a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; WhatsApp: <?= ex_h($exSettings['phone'] ?? '+91 7666666522') ?></a>
       <span class="ex-top-sep">|</span>
-      <a href="tel:02266394468">&#9742; 022 66394468</a>
+      <a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>">&#9742; <?= ex_h($exSettings['landline']) ?></a>
     </div>
   </div>
 </div>
@@ -85,6 +85,15 @@ $exSettings = ExometDB::getSettings();
               <li><a href="/nickel-alloy-filler-metal">TIG/MIG Filler Metal</a></li>
               <li><a href="/nickel-alloy-welding-electrode">Welding Electrode</a></li>
             </ul>
+          </div>
+          <div class="ex-mega-more">
+            <strong>We also supply:</strong>
+            <a href="/forgings">Forgings</a>
+            <a href="/fasteners">Fasteners</a>
+            <a href="/valves">Valves</a>
+            <a href="/gaskets">Gaskets</a>
+            <a href="/other-metals">Stainless, Duplex, Titanium &amp; Copper-Nickel</a>
+            <a href="/services">Cutting &amp; Machining</a>
           </div>
         </div>
       </li>
@@ -183,7 +192,7 @@ $exSettings = ExometDB::getSettings();
 
       <li class="ex-nav-item">
         <a class="ex-nav-link" href="/tools">Resources <span class="ex-nav-caret">&#9662;</span></a>
-        <div class="ex-mega-menu ex-mega-2">
+        <div class="ex-mega-menu ex-mega-3">
           <div class="ex-mega-col">
             <div class="ex-col-title">Engineering Tools</div>
             <ul>
@@ -192,6 +201,15 @@ $exSettings = ExometDB::getSettings();
               <li><a href="/pipe-schedule-calculator">Pipe Schedule Calculator</a></li>
               <li><a href="/alloy-unit-conversion">Unit Conversion Tool</a></li>
               <li><a href="/metal-price">Global Metal Benchmarks</a></li>
+            </ul>
+          </div>
+          <div class="ex-mega-col">
+            <div class="ex-col-title">Buying from Us</div>
+            <ul>
+              <li><a href="/how-to-order">How to Order</a></li>
+              <li><a href="/catalogues">Brochure &amp; Catalogues</a></li>
+              <li><a href="/services">Cutting &amp; Machining</a></li>
+              <li><a href="/contact-us">Contact</a></li>
             </ul>
           </div>
           <div class="ex-mega-col">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-028-wire">
     	<meta name="keywords" content="wire, Incoloy Alloy 028">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Incoloy028 wires.">
+    	<meta name="description" content="Incoloy 028 wire (UNS N08028): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 028 Wire in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-028-wire">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Incoloy028 wires.">
+        <meta property="og:description" content="Incoloy 028 wire (UNS N08028): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-5.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wiredrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wire1.svg");--process2: url("/exomet/image/products/process2/wire2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-028-wire", "url": "https://www.exometalloys.com/incoloy-028-wire", "name": "Incoloy 028 Wire", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-028-wire#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-028-wire#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-028-wire#supply", "name": "Incoloy 028 Wire Supply", "serviceType": "Manufacture and supply of Incoloy 028 Wire", "url": "https://www.exometalloys.com/incoloy-028-wire", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-028-wire#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 028", "item": "https://www.exometalloys.com/incoloy-028"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/incoloy-028-wires"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 028 Wire", "item": "https://www.exometalloys.com/incoloy-028-wire"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -118,7 +118,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 028 Wire Supplier</span></h2>
-                <p>As a powerful <span>Incoloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures a wide range of Incoloy 028 wires.</p><p>INCOLOY® alloy 028 (UNS N08028 / W.Nr. 1.4563) is a highly alloyed austenitic stainless steel offering resistance to a variety of corrosive media. By virtue of its contents of chromium and molybdenum, the alloy offers resistance to both oxidizing and reducing acids and salts. The presence of copper increases its resistance to sulfuric acid.</p><p>Incoloy 028 wire is a thinner nickel alloy round material, which is manufactured by cold drawing the wire rods. Compared with ordinary stainless steel wire, it has better corrosion resistance and high temperature performance. As we have complete heat treatment equipment and surface treatment technology, we can provide the Incoloy 028 wires with different hardness and different finishes. In addition, if you need Incoloy 028 spring wires with higher mechanical performance requirements, we can also meet your needs.</p>            </section>
+                <p>As a powerful <span>Incoloy</span> materials supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies a wide range of Incoloy 028 wires.</p><p>INCOLOY® alloy 028 (UNS N08028 / W.Nr. 1.4563) is a highly alloyed austenitic stainless steel offering resistance to a variety of corrosive media. By virtue of its contents of chromium and molybdenum, the alloy offers resistance to both oxidizing and reducing acids and salts. The presence of copper increases its resistance to sulfuric acid.</p><p>Incoloy 028 wire is a thinner nickel alloy round material, which is manufactured by cold drawing the wire rods. Compared with ordinary stainless steel wire, it has better corrosion resistance and high temperature performance. As we have complete heat treatment equipment and surface treatment technology, we can provide the Incoloy 028 wires with different hardness and different finishes. In addition, if you need Incoloy 028 spring wires with higher mechanical performance requirements, we can also meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 028</span></h2>
@@ -161,7 +161,7 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Incoloy-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Coil Tube Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Coil Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-coil-tube">
     	<meta name="keywords" content="coil tube, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized nickel alloy coil tube.">
+    	<meta name="description" content="Nickel alloy coil tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Coil Tube Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Coil Tube Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-coil-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized nickel alloy coil tube.">
+        <meta property="og:description" content="Nickel alloy coil tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-coil-tube.css?v=c385bfff"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube", "url": "https://www.exometalloys.com/nickel-alloy-coil-tube", "name": "Nickel Alloy Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#supply", "name": "Nickel Alloy Coil Tube Supply", "serviceType": "Manufacture and supply of Nickel Alloy Coil Tube", "url": "https://www.exometalloys.com/nickel-alloy-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Coil Tube", "item": "https://www.exometalloys.com/nickel-alloy-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a leading nickel alloy tube supplier, <span>EXOMET ALLOYS</span> manufactures and produces high quality and customized <strong>nickel alloy coil tube</strong>. Nickel alloy coil tube is a continuous small diameter nickel alloy tube manufactured by welding, continuously cold drawing and coiling the <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a>. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Nickel alloy coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide nickel alloy seamless coil tube and nickel alloy welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the nickel alloy seamless coil tube of the same size will be less than that of the nickel alloy welded coil tube. Please confirm this with us.</p>
+                    <p>As a leading nickel alloy tube supplier, <span>EXOMET ALLOYS</span> supplies high quality and customized <strong>nickel alloy coil tube</strong>. Nickel alloy coil tube is a continuous small diameter nickel alloy tube manufactured by welding, continuously cold drawing and coiling the <a class="link" target="_blank" href="/nickel-alloy-strip">nickel alloy strip</a>. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Nickel alloy coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide nickel alloy seamless coil tube and nickel alloy welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the nickel alloy seamless coil tube of the same size will be less than that of the nickel alloy welded coil tube. Please confirm this with us.</p>
                     <p><span>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy coil tube ranges from 0.4mm to 16mm. Customized size is also available.</p>
                     <p><span>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
@@ -164,7 +164,7 @@
                             <li>3. I type</li>
                             <li>4. W type</li>
                             <li>5. U type</li>
-                            <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
+                            <li>• *Other sizes and cut lengths on request</li>
                         </ul>
                     </div>
                     <div id="standards">
@@ -1318,7 +1318,7 @@
                                     <td></td>
                                 </tr>
                                 <tr>
-                                    <td colspan="14">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</td>
+                                    <td colspan="14">*Other sizes and cut lengths on request</td>
                                 </tr>
                             </table>
                         </div>

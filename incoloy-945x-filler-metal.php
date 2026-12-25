@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-945x-filler-metal">
     	<meta name="keywords" content="filler metal, Incoloy Alloy 945X, ERNiFeCr-3">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance Incoloy945X (ERNiFeCr-3) filler metal.">
+    	<meta name="description" content="Incoloy 945X filler metal: wire 0.5 to 1.6 mm, rod 1.6 to 6.4 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 945X Filler Metal in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-945x-filler-metal">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy wires manufacturer, EXOMET ALLOYS produces and supplies high performance Incoloy945X filler metal.">
+        <meta property="og:description" content="Incoloy 945X filler metal: wire 0.5 to 1.6 mm, rod 1.6 to 6.4 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/filler-metal/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp?v=2026" imagesrcset="exomet/image/products/filler-metal/stainless-steel-tig-filler-rod-500.webp?v=2026 500w, exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/fillermetaldrawing2.svg");
                 --process1: url("/exomet/image/products/process2/fillermetal1.svg");--process2: url("/exomet/image/products/process2/fillermetal2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-945x-filler-metal", "url": "https://www.exometalloys.com/incoloy-945x-filler-metal", "name": "Incoloy 945X Filler Metal", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-945x-filler-metal#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/filler-metal/stainless-steel-tig-filler-rod.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-945x-filler-metal#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-945x-filler-metal#supply", "name": "Incoloy 945X Filler Metal Supply", "serviceType": "Manufacture and supply of Incoloy 945X Filler Metal", "url": "https://www.exometalloys.com/incoloy-945x-filler-metal", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-945x-filler-metal#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 945X", "item": "https://www.exometalloys.com/incoloy-945x"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/incoloy-945x-wires"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 945X Filler Metal", "item": "https://www.exometalloys.com/incoloy-945x-filler-metal"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -198,10 +198,10 @@
                         <div class="dimension-number-2">1000</div>
                         <div class="dimension-unit">mm</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standard for Incoloy 945X Filler Metal</span></h2><div id="standard-page-3" class="Incoloy-color"><div>AWS A5.14 ERNiFeCr-3</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies the Incoloy 945X filler metal according to AWS A5.14.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standard for Incoloy 945X Filler Metal</span></h2><div id="standard-page-3" class="Incoloy-color"><div>AWS A5.14 ERNiFeCr-3</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies the Incoloy 945X filler metal according to AWS A5.14.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Two Forms</span></h2>
                 <div id="surface-page-2" class="Incoloy-color">

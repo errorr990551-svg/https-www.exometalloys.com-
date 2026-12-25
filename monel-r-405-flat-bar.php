@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-r-405-flat-bar">
     	<meta name="keywords" content="flat bar, Monel Alloy R-405">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy bars & rods supplier, EXOMET ALLOYS produces and manufactures cost-effective MonelR-405 flat bar.">
+    	<meta name="description" content="Monel R-405 flat bar (UNS N04405): thickness 0.5 to 200 mm, width 1.5 to 250 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy R-405 Flat Bar in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-r-405-flat-bar">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy bars & rods supplier, EXOMET ALLOYS produces and manufactures cost-effective MonelR-405 flat bar.">
+        <meta property="og:description" content="Monel R-405 flat bar (UNS N04405): thickness 0.5 to 200 mm, width 1.5 to 250 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/flatbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/flatbarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/flatbarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-r-405-flat-bar", "url": "https://www.exometalloys.com/monel-r-405-flat-bar", "name": "Monel R-405 Flat Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-r-405-flat-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-r-405-flat-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-r-405-flat-bar#supply", "name": "Monel R-405 Flat Bar Supply", "serviceType": "Manufacture and supply of Monel R-405 Flat Bar", "url": "https://www.exometalloys.com/monel-r-405-flat-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-r-405-flat-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel R-405", "item": "https://www.exometalloys.com/monel-r-405"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/monel-r-405-bars"}, {"@type": "ListItem", "position": 4, "name": "Monel R-405 Flat Bar", "item": "https://www.exometalloys.com/monel-r-405-flat-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -98,7 +98,7 @@
                     </div>
                     <div>
                         <img class="main-advantage-logo" src="exomet/image/products/feature.svg" alt="Feature of Monel R-405 Round Bar & Rod" loading="lazy" width="425" height="425">
-                        <p class="main-advantage-text">Designed for <br>Good MaMumbai, India — bility</p>
+                        <p class="main-advantage-text">Designed for <br>Good machinability</p>
                     </div>
                 </div>
                 <div id="main-photo">
@@ -118,7 +118,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel R-405 Flat Bar Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Monel</span> bars & rods supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Monel R-405 flat bar.</p><p>MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances maMumbai, India — bility. It has essentially the same corrosion resistance and physical properties as alloy 400, but a slightly different range of mechanical properties.</p><p>Monel R-405 flat bar is a nickel alloy bar with a rectangular cross-section. It has excellent corrosion resistance and high temperature resistance, and can work continuously in special environments. Depending on the size and requirements, Monel R-405 flat bar can be cold drawn from Monel R-405 billet or round bar, or it can be cut from plate or strip. In surface treatment, we can provide pickling finish, sand blasted finish and polished finish for your choice.</p>            </section>
+                <p>As a leading <span>Monel</span> bars & rods supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Monel R-405 flat bar.</p><p>MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances machinability. It has essentially the same corrosion resistance and physical properties as alloy 400, but a slightly different range of mechanical properties.</p><p>Monel R-405 flat bar is a nickel alloy bar with a rectangular cross-section. It has excellent corrosion resistance and high temperature resistance, and can work continuously in special environments. Depending on the size and requirements, Monel R-405 flat bar can be cold drawn from Monel R-405 billet or round bar, or it can be cut from plate or strip. In surface treatment, we can provide pickling finish, sand blasted finish and polished finish for your choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel R-405</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-number">0.5<span> ~ </span>6.0</div>
                         <div class="dimension-unit">m</div>
                     </div>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel R-405 Flat Bar</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASME SB 164</div><div>Federal QQN-281</div><div>SAE AMS 4674</div><div>SAE AMS 7234</div><div>Military MIL-N-894</div><div>NACE MR-01-75</div><p class="detail-ps">*As a professional manufacturer, our default standard for Monel R-405 flat bar is ASTM B164. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel R-405 Flat Bar</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASME SB 164</div><div>Federal QQN-281</div><div>SAE AMS 4674</div><div>SAE AMS 7234</div><div>Military MIL-N-894</div><div>NACE MR-01-75</div><p class="detail-ps">*Our default standard for Monel R-405 flat bar is ASTM B164. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Monel-color">

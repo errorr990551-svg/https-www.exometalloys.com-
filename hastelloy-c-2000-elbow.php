@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-2000-elbow">
     	<meta name="keywords" content="elbow, Hastelloy Alloy C-2000">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures HastelloyC-2000 elbow to match the pipes & tubes.">
+    	<meta name="description" content="Hastelloy C-2000 elbows (UNS N06200): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-2000 Elbow in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-2000-elbow">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures HastelloyC-2000 elbow to match the pipes & tubes.">
+        <meta property="og:description" content="Hastelloy C-2000 elbows (UNS N06200): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/elbowdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/elbowprocess1.svg");--process2: url("/exomet/image/products/process2/elbowprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-2000-elbow", "url": "https://www.exometalloys.com/hastelloy-c-2000-elbow", "name": "Hastelloy C-2000 Elbow", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-elbow#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-elbow#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-2000-elbow#supply", "name": "Hastelloy C-2000 Elbow Supply", "serviceType": "Manufacture and supply of Hastelloy C-2000 Elbow", "url": "https://www.exometalloys.com/hastelloy-c-2000-elbow", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-2000-elbow#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-2000", "item": "https://www.exometalloys.com/hastelloy-c-2000"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/hastelloy-c-2000-fittings"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C-2000 Elbow", "item": "https://www.exometalloys.com/hastelloy-c-2000-elbow"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C-2000 Elbow Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> produces and manufactures Hastelloy C-2000 elbow to match the pipes & tubes.</p><p>HASTELLOY® C-2000® alloy (UNS N06200) is unique among the versatile nickel-chromium-molybdenum materials in having a deliberate copper addition. This provides greatly enhanced resistance to sulfuric acid. It also has a high chromium content, to maximize its resistance to oxidizing chemicals and process streams contaminated with ferric ions and dissolved oxygen.</p><p>Hastelloy C-2000 elbow is a kind of pipe fittings manufactured by forming Hastelloy C-2000 welded pipes. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Hastelloy C-2000 elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of Hastelloy C-2000 elbows plays an important role. Therefore, if you are a customer of our Hastelloy C-2000 pipes & tubes, our Hastelloy C-2000 elbows will be your best choice.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies Hastelloy C-2000 elbow to match the pipes & tubes.</p><p>HASTELLOY® C-2000® alloy (UNS N06200) is unique among the versatile nickel-chromium-molybdenum materials in having a deliberate copper addition. This provides greatly enhanced resistance to sulfuric acid. It also has a high chromium content, to maximize its resistance to oxidizing chemicals and process streams contaminated with ferric ions and dissolved oxygen.</p><p>Hastelloy C-2000 elbow is a kind of pipe fittings manufactured by forming Hastelloy C-2000 welded pipes. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Hastelloy C-2000 elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of Hastelloy C-2000 elbows plays an important role. Therefore, if you are a customer of our Hastelloy C-2000 pipes & tubes, our Hastelloy C-2000 elbows will be your best choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C-2000</span></h2>
@@ -164,10 +164,10 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-2000 Elbow</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Hastelloy C-2000 Elbow according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-2000 Elbow</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B366</div><div>ASTM B366M</div><div>ASTM B462</div><div>ASME B16.9</div><div>ASME B16.11</div><div>MSS SP-25</div><div>MSS SP-43</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Hastelloy C-2000 Elbow according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-601-wire">
     	<meta name="keywords" content="wire, Inconel Alloy 601">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Inconel601 wires.">
+    	<meta name="description" content="Inconel 601 wire (UNS N06601): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 601 Wire in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-601-wire">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy materials supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures a wide range of Inconel601 wires.">
+        <meta property="og:description" content="Inconel 601 wire (UNS N06601): diameter 0.05 to 15 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-5.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wiredrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wire1.svg");--process2: url("/exomet/image/products/process2/wire2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-601-wire", "url": "https://www.exometalloys.com/inconel-601-wire", "name": "Inconel 601 Wire", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-601-wire#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-601-wire#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-601-wire#supply", "name": "Inconel 601 Wire Supply", "serviceType": "Manufacture and supply of Inconel 601 Wire", "url": "https://www.exometalloys.com/inconel-601-wire", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-601-wire#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 601", "item": "https://www.exometalloys.com/inconel-601"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/inconel-601-wires"}, {"@type": "ListItem", "position": 4, "name": "Inconel 601 Wire", "item": "https://www.exometalloys.com/inconel-601-wire"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -161,10 +161,10 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Inconel-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 601 Wire</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B166</div><div>ASME SB 166</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>EN10095</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><p class="detail-ps">*As a professional manufacturer, our default standard for Inconel 601 wire is ASTM B166. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 601 Wire</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B166</div><div>ASME SB 166</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>EN10095</div><div>ISO 9723</div><div>ISO 9724</div><div>ISO 9725</div><p class="detail-ps">*Our default standard for Inconel 601 wire is ASTM B166. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

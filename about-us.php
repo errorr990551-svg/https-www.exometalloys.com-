@@ -1,89 +1,48 @@
 <?php
 declare(strict_types=1);
-require_once __DIR__ . '/includes/db.php';
+require_once __DIR__ . '/includes/page.php';
 $exSettings = ExometDB::getSettings();
+ex_page_top([
+    'type' => 'AboutPage',
+    'slug' => 'about-us',
+    'name' => 'About Us',
+    'title' => 'About EXOMET ALLOYS: Nickel Alloy Supplier in Mumbai since 1992',
+    'description' => 'EXOMET ALLOYS has supplied nickel alloys from Mumbai since 1992. We forge at our own works, import from mills in Europe and China, and export worldwide.',
+    'h1' => 'Nickel alloys from Mumbai since 1992',
+    'lead' => 'EXOMET ALLOYS forges, stocks, trades and exports nickel and other high-performance alloys. We serve 1000+ clients in 50+ countries.',
+]);
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us — <?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?></title>
-        <link rel="canonical" href="https://www.exometalloys.com/about-us">
-  <meta name="description" content="Learn about EXOMET ALLOYS, an independent nickel superalloy manufacturer and global exporter based in Mumbai, India." />
-  <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=940444b5" />
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "@id": "https://www.exometalloys.com/about-us", "url": "https://www.exometalloys.com/about-us", "name": "About Us", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/about-us#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/about-us#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "About Us", "item": "https://www.exometalloys.com/about-us"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
-<body>
-  <?php include __DIR__ . '/header.php'; ?>
-  <main>
+<h2>What we do</h2>
+<p>Buyers come to us for alloys that ordinary metal suppliers do not carry: Monel, Inconel, Incoloy, Hastelloy and Stellite, in <a href="/grades">85+ grades</a>. We supply them as pipe, fittings, bar, sheet and wire, and we make forged parts ourselves.</p>
+<ul>
+  <li><strong>We forge.</strong> Our own works has a drop hammer and CNC machines. See <a href="/forgings">forgings</a>.</li>
+  <li><strong>We import.</strong> Other products come from mills in Europe and China.</li>
+  <li><strong>We stock.</strong> Send us your size and we will tell you what is ready to dispatch.</li>
+  <li><strong>We finish.</strong> We <a href="/services">cut, machine, bend and polish</a> material, and work from drawings.</li>
+</ul>
 
-  <section class="section section-dark" style="padding: 72px 0;">
-    <div class="container">
-      <span class="eyebrow">Who We Are</span>
-      <h1 style="color:#fff; font-size:clamp(2rem, 3.8vw, 3.2rem); margin-bottom:16px;">About EXOMET ALLOYS</h1>
-      <p style="color:#CBD5E1; max-width:740px; font-size:1.06rem;">
-        EXOMET ALLOYS is an independent specialty metallurgy manufacturer and global stockist headquartered in Mumbai, India—supplying precision-engineered nickel, copper-nickel, and cobalt superalloys to high-reliability industries across five continents.
-      </p>
-    </div>
-  </section>
+<h2>Company facts</h2>
+<?php ex_table(['Detail', 'Information'], [
+    ['Company name', ex_h($exSettings['site_name'])],
+    ['In business since', '1992'],
+    ['Run by', ex_h($exSettings['contact_person'])],
+    ['Office', ex_h($exSettings['address'])],
+    ['Works and warehouse', ex_h($exSettings['works_address'])],
+    ['Working hours', ex_h($exSettings['hours'])],
+    ['Quality system', 'ISO 9001:2015'],
+    ['Main industries', '<a href="/chemical-processing">Chemical processing</a>, <a href="/oil-gas">oil and gas</a>, <a href="/aerospace">aerospace and defence</a>'],
+    ['Smallest order', '1 kg'],
+]); ?>
 
-  <section class="section">
-    <div class="container split-feature">
-      <div class="feature-visual">
-        <img src="exomet/image/ai/hero.webp?v=2026" srcset="exomet/image/ai/hero-500.webp?v=2026 500w, exomet/image/ai/hero.webp?v=2026 1200w" sizes="(max-width: 600px) 90vw, 45vw" alt="EXOMET ALLOYS Superalloy Manufacturing" width="1200" height="675" />
-        <div class="feature-visual-caption">
-          <div>
-            <strong>Mumbai, India Export Hub</strong>
-            <span>Global Air &amp; Sea Logistics with Full Mill Traceability</span>
-          </div>
-          <span class="mono" style="color:#F59E0B; font-weight:700;">ISO 9001</span>
-        </div>
-      </div>
+<h2>How we check material</h2>
+<ul>
+  <li>The chemistry of all material is checked before dispatch (100% PMI testing).</li>
+  <li>Every lot gets hydrostatic, ultrasonic and eddy current testing.</li>
+  <li>Every product comes with an EN 10204 3.1 mill test certificate.</li>
+  <li>TUV, SGS, Lloyd's Register, Bureau Veritas and DNV inspections can be arranged.</li>
+</ul>
+<p>If material still fails your inspection, we take it back and replace it. <a href="/how-to-order">How to order</a> covers samples, packing and delivery terms.</p>
 
-      <div>
-        <span class="eyebrow">Our Engineering Commitment</span>
-        <h2 style="margin-bottom:16px;">Built on Metallurgical Integrity &amp; Technical Precision</h2>
-        <p style="margin-bottom:16px;">
-          Modern aerospace propulsion, deep-sea oil &amp; gas extraction, and aggressive chemical processing leave zero margin for material failure. EXOMET ALLOYS was established to bridge the gap between raw alloy melting and application-ready precision mill forms.
-        </p>
-        <p style="margin-bottom:24px;">
-          Every pipe, forged fitting, round bar, plate, and welding consumable we dispatch is backed by positive material identification (PMI), controlled heat treatment, non-destructive testing, and certified EN 10204 / 3.1 mill test documentation.
-        </p>
-        <div class="pillars-grid">
-          <div class="pillar-card">
-            <h3>Our Mission</h3>
-            <p>Deliver traceable, zero-defect superalloy mill products on schedule with transparent technical support.</p>
-          </div>
-          <div class="pillar-card">
-            <h3>Our Vision</h3>
-            <p>Serve as the preferred global supply partner for critical corrosion-resistant and high-temperature alloys.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-mist">
-    <div class="container">
-      <div class="section-header center">
-        <span class="eyebrow">Core Capabilities</span>
-        <h2>Six Pillars of EXOMET ALLOYS Quality</h2>
-      </div>
-      <div class="products-grid">
-        <div class="panel-box"><h3>Spectrographic Verification</h3><p>100% optical emission spectroscopy and PMI checks verify exact elemental compliance before dispatch.</p></div>
-        <div class="panel-box"><h3>Full NDT Coverage</h3><p>Hydrostatic pressure testing, ultrasonic flaw detection, and eddy current inspection on every lot.</p></div>
-        <div class="panel-box"><h3>Custom Dimensions</h3><p>Cut-to-length bars, precision-slit strips, custom wall schedules, and CNC-machined forgings.</p></div>
-        <div class="panel-box"><h3>Global Standards</h3><p>Produced to ASTM, ASME, DIN, EN, SAE AMS, and NACE MR0175 / ISO 15156 requirements.</p></div>
-        <div class="panel-box"><h3>Third-Party Inspection</h3><p>Seamless coordination with TUV, SGS, Lloyd's Register, Bureau Veritas, and DNV inspectors.</p></div>
-        <div class="panel-box"><h3>Seaworthy Packaging</h3><p>Protective end caps, VCI moisture barriers, and ISPM-15 certified export wooden crates.</p></div>
-      </div>
-    </div>
-  </section>
-
-  </main>
-  <?php include __DIR__ . '/footer.php'; ?>
-</body>
-</html>
+<h2>Talk to us</h2>
+<p><?= ex_h($exSettings['contact_person']) ?> answers inquiries. Call <a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>"><?= ex_h($exSettings['landline']) ?></a>, send a message on <a href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp</a>, or use the <a href="/contact-us">contact page</a>.</p>
+<?php ex_page_bottom();

@@ -504,3 +504,6 @@ img { max-width: 100%; display: block; }
   .m-quality-card { grid-template-columns: 1fr; }
   .mf-row { grid-template-columns: 1fr; }
 }
+
+.m-product-intro .m-also { margin-top: 18px; font-size: 14.5px; line-height: 1.65; }
+.m-also a { color: #1D4ED8; }

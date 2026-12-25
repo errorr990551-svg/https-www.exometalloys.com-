@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-k-500-capillary-tube">
     	<meta name="keywords" content="capillary tube, Monel Alloy K-500">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise MonelK-500 capillary tube.">
+    	<meta name="description" content="Monel K-500 capillary tube (UNS N05500): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy K-500 Capillary Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-k-500-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise MonelK-500 capillary tube.">
+        <meta property="og:description" content="Monel K-500 capillary tube (UNS N05500): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/capillarytubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/capillarytubeprocessaging1.svg");--process2: url("/exomet/image/products/process2/capillarytubeprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-k-500-capillary-tube", "url": "https://www.exometalloys.com/monel-k-500-capillary-tube", "name": "Monel K-500 Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-k-500-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-k-500-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-k-500-capillary-tube#supply", "name": "Monel K-500 Capillary Tube Supply", "serviceType": "Manufacture and supply of Monel K-500 Capillary Tube", "url": "https://www.exometalloys.com/monel-k-500-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-k-500-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel K-500", "item": "https://www.exometalloys.com/monel-k-500"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/monel-k-500-pipes"}, {"@type": "ListItem", "position": 4, "name": "Monel K-500 Capillary Tube", "item": "https://www.exometalloys.com/monel-k-500-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel K-500 Capillary Tube Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading Monel supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>Monel K-500 capillary tube</strong>.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Monel K-500 capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Monel K-500 coil tube straightened and polished. Monel K-500 capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Monel K-500 capillary tube and welded Monel K-500 capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Monel K-500 capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
+                <p>As a leading Monel supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies precise <strong>Monel K-500 capillary tube</strong>.</p><p>MONEL® alloy K-500 (UNS N05500 / W.Nr. 2.4375) is a nickel-copper alloy which combines the excellent corrosion resistance of MONEL alloy 400 with the added advantages of greater strength and hardness. The increased properties are obtained by adding aluminum and titanium to the nickel-copper base.</p><p>Monel K-500 capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Monel K-500 coil tube straightened and polished. Monel K-500 capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Monel K-500 capillary tube and welded Monel K-500 capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Monel K-500 capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel K-500</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Monel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Capillary Tube</span></h2><div id="standard-page-2" class="Monel-color"><div>DIN 17751</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Monel K-500 Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel K-500 Capillary Tube</span></h2><div id="standard-page-2" class="Monel-color"><div>DIN 17751</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Monel K-500 Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

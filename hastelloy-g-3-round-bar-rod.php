@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-g-3-round-bar-rod">
     	<meta name="keywords" content="round bar, rod, Hastelloy Alloy G-3">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyG-3 round bar & rod.">
+    	<meta name="description" content="Hastelloy G-3 round bar and rod (UNS N06985): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy G-3 Round Bar & Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-g-3-round-bar-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyG-3 round bar & rod.">
+        <meta property="og:description" content="Hastelloy G-3 round bar and rod (UNS N06985): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-3.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/roundbarrodprocesssolution1.svg");--process2: url("/exomet/image/products/process2/roundbarrodprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod", "url": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod", "name": "Hastelloy G-3 Round Bar & Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod#supply", "name": "Hastelloy G-3 Round Bar & Rod Supply", "serviceType": "Manufacture and supply of Hastelloy G-3 Round Bar & Rod", "url": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy G-3", "item": "https://www.exometalloys.com/hastelloy-g-3"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-g-3-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy G-3 Round Bar & Rod", "item": "https://www.exometalloys.com/hastelloy-g-3-round-bar-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -165,10 +165,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">h9 / h11 Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy G-3 Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B581</div><div>ASTM B472</div><div>ASME SB 581</div><p class="detail-ps">*As a professional manufacturer, our default standard for Hastelloy G-3 round bar & rod is ASTM B581. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy G-3 Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B581</div><div>ASTM B472</div><div>ASME SB 581</div><p class="detail-ps">*Our default standard for Hastelloy G-3 round bar & rod is ASTM B581. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

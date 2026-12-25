@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-x-750-flange">
     	<meta name="keywords" content="flange, Inconel Alloy X-750">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various InconelX-750 flanges.">
+    	<meta name="description" content="Inconel X-750 flanges (UNS N07750): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy X-750 Flange in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-x-750-flange">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe fitting supplier, EXOMET ALLOYS produces and manufactures various InconelX-750 flanges.">
+        <meta property="og:description" content="Inconel X-750 flanges (UNS N07750): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/flangedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/flangeprocess1.svg");--process2: url("/exomet/image/products/process2/flangeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-x-750-flange", "url": "https://www.exometalloys.com/inconel-x-750-flange", "name": "Inconel X-750 Flange", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-x-750-flange#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-x-750-flange#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-x-750-flange#supply", "name": "Inconel X-750 Flange Supply", "serviceType": "Manufacture and supply of Inconel X-750 Flange", "url": "https://www.exometalloys.com/inconel-x-750-flange", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-x-750-flange#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel X-750", "item": "https://www.exometalloys.com/inconel-x-750"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/inconel-x-750-fittings"}, {"@type": "ListItem", "position": 4, "name": "Inconel X-750 Flange", "item": "https://www.exometalloys.com/inconel-x-750-flange"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -115,7 +115,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel X-750 Flange Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Inconel</span> pipe fitting supplier, <span>EXOMET ALLOYS</span> produces and manufactures various Inconel X-750 flanges.</p><p>INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Inconel X-750 flange produced by EXOMET ALLOYS can be well matched with various Inconel X-750 pipes to ensure the stability and firmness of the connection. So if you are interested in our Inconel X-750 pipes, our Inconel X-750 flanges should also be your best choice. Inconel X-750 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Inconel X-750 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
+                <p>As a leading <span>Inconel</span> pipe fitting supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies various Inconel X-750 flanges.</p><p>INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F. Although much of the effect of precipitation hardening is lost with increasing temperature over 1300°F, heat-treated material has useful strength up to 1800°F.</p><p>Flanges are fittings that connect pipes to each other and are used to connect pipe ends. The Inconel X-750 flange produced by EXOMET ALLOYS can be well matched with various Inconel X-750 pipes to ensure the stability and firmness of the connection. So if you are interested in our Inconel X-750 pipes, our Inconel X-750 flanges should also be your best choice. Inconel X-750 flanges have excellent corrosion resistance and high temperature resistance, which are very suitable for operations in extreme environments. According to different shapes and functions, our Inconel X-750 flanges are divided into threaded flange, slip-on welding flange, blind flange, socket welding flange, lapped flange and welding neck flange.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel X-750</span></h2>
@@ -167,7 +167,7 @@
                         <div class="dimension-unit">#</div>
                     </div>
                     <p class="detail-ex Inconel-color">The size can be customized according to ASME B16.5</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

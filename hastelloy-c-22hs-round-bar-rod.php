@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod">
     	<meta name="keywords" content="round bar, rod, Hastelloy Alloy C-22HS">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyC-22HS round bar & rod.">
+    	<meta name="description" content="Hastelloy C-22HS round bar and rod (UNS N07022): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C-22HS Round Bar & Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyC-22HS round bar & rod.">
+        <meta property="og:description" content="Hastelloy C-22HS round bar and rod (UNS N07022): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-3.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/roundbarrodprocessaging1.svg");--process2: url("/exomet/image/products/process2/roundbarrodprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod", "url": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod", "name": "Hastelloy C-22HS Round Bar & Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod#supply", "name": "Hastelloy C-22HS Round Bar & Rod Supply", "serviceType": "Manufacture and supply of Hastelloy C-22HS Round Bar & Rod", "url": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-22HS", "item": "https://www.exometalloys.com/hastelloy-c-22hs"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-c-22hs-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C-22HS Round Bar & Rod", "item": "https://www.exometalloys.com/hastelloy-c-22hs-round-bar-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C-22HS Round Bar & Rod Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Hastelloy C-22HS round bar & rod.</p><p>HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p><p>Hastelloy C-22HS round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy C-22HS round bar & rod, we can also meet your needs.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy C-22HS round bar & rod.</p><p>HASTELLOY® C-22HS® alloy is the premier nickel-chromium-molybdenum, corrosion-resistant material for oil and gas industry use. Cold working of the alloy at levels between 30 and 65% result in high room temperature yield strengths. It exhibits exceptional resistance to sour gas environments and is NACE/ISO approved.</p><p>Hastelloy C-22HS round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy C-22HS round bar & rod, we can also meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C-22HS</span></h2>
@@ -165,10 +165,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">h9 / h11 Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-22HS Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B637</div><p class="detail-ps">*As a professional manufacturer, our default standard for Hastelloy C-22HS round bar & rod is ASTM B637. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy C-22HS Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B637</div><p class="detail-ps">*Our default standard for Hastelloy C-22HS round bar & rod is ASTM B637. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

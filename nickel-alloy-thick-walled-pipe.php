@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Thick-walled Pipe Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Thick-walled Pipe Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-thick-walled-pipe">
     	<meta name="keywords" content="thick-walled pipe, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy thick-walled pipe.">
+    	<meta name="description" content="Nickel alloy thick-walled pipe: OD 10 to 600 mm, wall 2.5 to 100 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Thick-walled Pipe Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Thick-walled Pipe Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-thick-walled-pipe">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/thick-walled-pipe/img3.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy pipe supplier, EXOMET ALLOYS manufactures and produces a wide range of nickel alloy thick-walled pipe.">
+        <meta property="og:description" content="Nickel alloy thick-walled pipe: OD 10 to 600 mm, wall 2.5 to 100 mm, length 0.5 to 12 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/thick-walled-pipe/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" imagesrcset="exomet/image/products/thick-walled-pipe/img3-500.webp?v=2026 500w, exomet/image/products/thick-walled-pipe/img3.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-thick-walled-pipe.css?v=7159a62f"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe", "url": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe", "name": "Nickel Alloy Thick-Walled Pipe", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/thick-walled-pipe/img3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe#supply", "name": "Nickel Alloy Thick-Walled Pipe Supply", "serviceType": "Manufacture and supply of Nickel Alloy Thick-Walled Pipe", "url": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Thick-Walled Pipe", "item": "https://www.exometalloys.com/nickel-alloy-thick-walled-pipe"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -138,7 +138,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a EXOMET ALLOYS leading nickel alloy pipe supplier, <span>EXOMET ALLOYS</span> manufactures and produces a wide range of <strong>nickel alloy thick-walled pipe</strong>. Nickel alloy thick-walled pipe is a seamless, thick-walled nickel alloy pipe. Compared with <a class="link" target="_blank" href="/nickel-alloy-seamless-pipe-tube">nickel alloy seamless pipe</a>, it not only inherits high temperature resistance and corrosion resistance, but also has better high pressure resistance. Therefore, nickel alloy thick-walled tubes are often used in high-pressure equipment. In the manufacturing process, due to the thicker wall thickness, cold rolling and cold drawing processes are no longer applicable, so the nickel alloy thick-walled pipe is perforated and hot-rolled from <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar</a>.</p>
+                    <p>As a leading nickel alloy pipe supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies a wide range of <strong>nickel alloy thick-walled pipe</strong>. Nickel alloy thick-walled pipe is a seamless, thick-walled nickel alloy pipe. Compared with <a class="link" target="_blank" href="/nickel-alloy-seamless-pipe-tube">nickel alloy seamless pipe</a>, it not only inherits high temperature resistance and corrosion resistance, but also has better high pressure resistance. Therefore, nickel alloy thick-walled tubes are often used in high-pressure equipment. In the manufacturing process, due to the thicker wall thickness, cold rolling and cold drawing processes are no longer applicable, so the nickel alloy thick-walled pipe is perforated and hot-rolled from <a class="link" target="_blank" href="/nickel-alloy-round-bar-rod">nickel alloy round bar</a>.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The outer diameter of our nickel alloy coil tube ranges from 10m to 600mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>
@@ -157,7 +157,7 @@
                             <li>• Outside Diameter: Φ10 - Φ600mm</li>
                             <li>• Wall Thickness: SCH80S, SCH120, SCH160, XXS</li>
                             <li>• Length ≤ 12000mm</li>
-                            <li>• *Custom diameters, wall schedules, and cut-to-length tolerances available on request</li>
+                            <li>• *Other sizes and cut lengths on request</li>
                         </ul>
                     </div>
                     <div id="standards">
@@ -1649,7 +1649,7 @@
                                 <td></td>
                             </tr>
                             <tr>
-                                <td colspan="14">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</td>
+                                <td colspan="14">*Other sizes and cut lengths on request</td>
                             </tr>
                         </table>
                     </div>

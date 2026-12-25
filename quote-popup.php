@@ -24,7 +24,7 @@ if (basename((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === basename(__FILE__
           <li>Delivery country</li>
         </ul>
       </div>
-      <p class="exq-call">Prefer to call? <a href="tel:+912266394468">022 66394468</a></p>
+      <p class="exq-call">Prefer to call? <a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>"><?= ex_h($exSettings['landline']) ?></a></p>
     </div>
     <div class="exq-main">
       <form id="exQuoteForm" novalidate>
@@ -47,6 +47,9 @@ if (basename((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === basename(__FILE__
             <option>Bars &amp; Rods</option>
             <option>Sheets, Plates &amp; Coils</option>
             <option>Wires &amp; Welding Consumables</option>
+            <option>Forgings</option>
+            <option>Fasteners, Valves &amp; Gaskets</option>
+            <option>Cutting or Machining</option>
           </select>
         </label>
         <label>Size, quantity and delivery country *<textarea name="message" rows="3" required maxlength="5000"></textarea></label>
@@ -65,4 +68,4 @@ if (basename((string) ($_SERVER['SCRIPT_FILENAME'] ?? '')) === basename(__FILE__
     </div>
   </div>
 </dialog>
-<script src="exomet/quote-popup.js?v=ad6135bd" defer></script>
+<script src="exomet/quote-popup.js?v=5f0f15a5" defer></script>

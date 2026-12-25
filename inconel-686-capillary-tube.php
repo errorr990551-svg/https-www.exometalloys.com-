@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/inconel-686-capillary-tube">
     	<meta name="keywords" content="capillary tube, Inconel Alloy 686">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise Inconel686 capillary tube.">
+    	<meta name="description" content="Inconel 686 capillary tube (UNS N06686): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Inconel Alloy 686 Capillary Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/inconel-686-capillary-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy supplier, EXOMET ALLOYS produces and manufactures precise Inconel686 capillary tube.">
+        <meta property="og:description" content="Inconel 686 capillary tube (UNS N06686): OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/capillary-tube/img1.webp?v=2026" imagesrcset="exomet/image/products/capillary-tube/img1-500.webp?v=2026 500w, exomet/image/products/capillary-tube/img1.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/capillarytubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/capillarytubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/capillarytubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-686-capillary-tube", "url": "https://www.exometalloys.com/inconel-686-capillary-tube", "name": "Inconel 686 Capillary Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-686-capillary-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/capillary-tube/img1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-686-capillary-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-686-capillary-tube#supply", "name": "Inconel 686 Capillary Tube Supply", "serviceType": "Manufacture and supply of Inconel 686 Capillary Tube", "url": "https://www.exometalloys.com/inconel-686-capillary-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-686-capillary-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 686", "item": "https://www.exometalloys.com/inconel-686"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/inconel-686-pipes"}, {"@type": "ListItem", "position": 4, "name": "Inconel 686 Capillary Tube", "item": "https://www.exometalloys.com/inconel-686-capillary-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Inconel 686 Capillary Tube Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading Inconel supplier, <span>EXOMET ALLOYS</span> produces and manufactures precise <strong>Inconel 686 capillary tube</strong>.</p><p>INCONEL® alloy 686 (UNS N06686 / W.Nr. 2.4606) is a single-phase, austenitic Ni-Cr-Mo-W alloy offering outstanding corrosion-resistance in a range of severe environments. Its high nickel (Ni) and molybdenum (Mo) provide good resistance in reducing conditions, and high chromium (Cr) offers resistance to oxidizing media.</p><p>Inconel 686 capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Inconel 686 coil tube straightened and polished. Inconel 686 capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Inconel 686 capillary tube and welded Inconel 686 capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Inconel 686 capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
+                <p>As a leading Inconel supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies precise <strong>Inconel 686 capillary tube</strong>.</p><p>INCONEL® alloy 686 (UNS N06686 / W.Nr. 2.4606) is a single-phase, austenitic Ni-Cr-Mo-W alloy offering outstanding corrosion-resistance in a range of severe environments. Its high nickel (Ni) and molybdenum (Mo) provide good resistance in reducing conditions, and high chromium (Cr) offers resistance to oxidizing media.</p><p>Inconel 686 capillary tube is a kind of alloy tube with smaller size and higher process difficulty. It is made of Inconel 686 coil tube straightened and polished. Inconel 686 capillary tubes are suitable for use in some products that require high corrosion resistance and have a more precise internal structure. In terms of manufacturing process, we can provide seamless Inconel 686 capillary tube and welded Inconel 686 capillary tube. In the polishing process, we can provide MP, EP, BA, AP and other technologies to meet your different needs. The Inconel 686 capillary tubes we produce have beautiful appearance, strict dimensional tolerances and suitable conditions.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Inconel 686</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Inconel-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 686 Capillary Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B622</div><div>ASTM B829</div><div>ASTM B626</div><div>ASTM B751</div><div>ASME SB 622</div><div>ASME SB 829</div><div>ASME SB 626</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Inconel 686 Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Inconel 686 Capillary Tube</span></h2><div id="standard-page-2" class="Inconel-color"><div>ASTM B622</div><div>ASTM B829</div><div>ASTM B626</div><div>ASTM B751</div><div>ASME SB 622</div><div>ASME SB 829</div><div>ASME SB 626</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Inconel 686 Capillary Tube according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

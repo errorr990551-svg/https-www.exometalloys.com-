@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-25-6hn-elbow">
     	<meta name="keywords" content="elbow, Incoloy Alloy 25-6HN">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures Incoloy25-6HN elbow to match the pipes & tubes.">
+    	<meta name="description" content="Incoloy 25-6HN elbows (UNS N08367): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 25-6HN Elbow in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-25-6hn-elbow">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy pipe & tube supplier, EXOMET ALLOYS produces and manufactures Incoloy25-6HN elbow to match the pipes & tubes.">
+        <meta property="og:description" content="Incoloy 25-6HN elbows (UNS N08367): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/elbow/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/elbowdrawing2.svg");
                 --process1: url("/exomet/image/products/process2/elbowprocess1.svg");--process2: url("/exomet/image/products/process2/elbowprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-25-6hn-elbow", "url": "https://www.exometalloys.com/incoloy-25-6hn-elbow", "name": "Incoloy 25-6HN Elbow", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-elbow#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-elbow#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-25-6hn-elbow#supply", "name": "Incoloy 25-6HN Elbow Supply", "serviceType": "Manufacture and supply of Incoloy 25-6HN Elbow", "url": "https://www.exometalloys.com/incoloy-25-6hn-elbow", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-25-6hn-elbow#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 25-6HN", "item": "https://www.exometalloys.com/incoloy-25-6hn"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/incoloy-25-6hn-fittings"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 25-6HN Elbow", "item": "https://www.exometalloys.com/incoloy-25-6hn-elbow"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 25-6HN Elbow Supplier</span></h2>
-                <p>As a leading <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> produces and manufactures Incoloy 25-6HN elbow to match the pipes & tubes.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN elbow is a kind of pipe fittings manufactured by forming Incoloy 25-6HN welded pipes. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Incoloy 25-6HN elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of Incoloy 25-6HN elbows plays an important role. Therefore, if you are a customer of our Incoloy 25-6HN pipes & tubes, our Incoloy 25-6HN elbows will be your best choice.</p>            </section>
+                <p>As a leading <span>Incoloy</span> pipe & tube supplier, <span>EXOMET ALLOYS</span> supplies Incoloy 25-6HN elbow to match the pipes & tubes.</p><p>INCOLOY alloy 25-6HN is a super-austenitic stainless steel containing 6% molybdenum. The alloy’s properties are enhanced by its content of nitrogen. Its high content of nickel results in thermal stability and resistance to stress corrosion cracking. Designated as UNS N08367, alloy 25-6HN directly competes with similar super-austenitic stainless steels.</p><p>Incoloy 25-6HN elbow is a kind of pipe fittings manufactured by forming Incoloy 25-6HN welded pipes. In the pipeline system, the elbow has the function of changing the direction of the pipeline. Its important role determines that it is one of our best-selling fitting products. Incoloy 25-6HN elbows can be divided into 45° elbows, 90° elbows and 180° elbows according to their shapes. As a device for connecting pipelines, the quality of Incoloy 25-6HN elbows plays an important role. Therefore, if you are a customer of our Incoloy 25-6HN pipes & tubes, our Incoloy 25-6HN elbows will be your best choice.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 25-6HN</span></h2>
@@ -164,7 +164,7 @@
                         <div class="dimension-number-2">5<span> ~ </span>XXS</div>
                     </div>
                     <p class="detail-ex Incoloy-color">The size can be customized according to ASME B16.9</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">

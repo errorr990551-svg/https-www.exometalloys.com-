@@ -1,0 +1,115 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/db.php';
+
+/** Address of a CSS or JS file with a version number that changes when the file changes. */
+function ex_asset(string $path): string
+{
+    return $path . '?v=' . substr((string) md5_file(dirname(__DIR__) . '/' . $path), 0, 8);
+}
+
+/**
+ * Start an information page: head, menu and heading.
+ * $page: type (schema.org page type, optional), slug, name (short, for the breadcrumb), title, description, h1, lead (may hold links), faq (question => answer).
+ */
+function ex_page_top(array $page): void
+{
+    global $exSettings;
+    $exSettings = ExometDB::getSettings();
+    $url = 'https://www.exometalloys.com/' . $page['slug'];
+    $site = 'https://www.exometalloys.com/';
+    $graph = [
+        ['@type' => $page['type'] ?? 'WebPage', '@id' => $url, 'url' => $url, 'name' => $page['h1'], 'description' => $page['description'], 'inLanguage' => 'en',
+            'isPartOf' => ['@id' => $site . '#website'], 'publisher' => ['@id' => $site . '#organization'], 'breadcrumb' => ['@id' => $url . '#breadcrumb']],
+        ['@type' => 'BreadcrumbList', '@id' => $url . '#breadcrumb', 'itemListElement' => [
+            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $site],
+            ['@type' => 'ListItem', 'position' => 2, 'name' => $page['name'], 'item' => $url],
+        ]],
+        ['@type' => 'WebSite', '@id' => $site . '#website', 'name' => 'EXOMET ALLOYS', 'url' => $site, 'publisher' => ['@id' => $site . '#organization']],
+        ['@type' => 'Organization', '@id' => $site . '#organization', 'name' => 'EXOMET ALLOYS', 'url' => $site],
+    ];
+    if (!empty($page['faq'])) {
+        $graph[] = ['@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => array_map(
+            fn(string $q, string $a): array => ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($a)]],
+            array_keys($page['faq']),
+            $page['faq']
+        )];
+    }
+    ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><?= ex_h($page['title']) ?></title>
+  <link rel="canonical" href="<?= ex_h($url) ?>">
+  <meta name="description" content="<?= ex_h($page['description']) ?>" />
+  <meta property="og:title" content="<?= ex_h($page['title']) ?>" />
+  <meta property="og:description" content="<?= ex_h($page['description']) ?>" />
+  <meta property="og:url" content="<?= ex_h($url) ?>" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EXOMET ALLOYS" />
+  <meta property="og:image" content="https://www.exometalloys.com/exomet/logo-full.png" />
+  <link rel="shortcut icon" href="exomet/favicon.ico" />
+  <link rel="stylesheet" href="<?= ex_asset('exomet/shared-layout.css') ?>" />
+  <link rel="stylesheet" href="<?= ex_asset('exomet/info-pages.css') ?>" />
+  <script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org', '@graph' => $graph], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+</head>
+<body class="xi">
+  <?php include dirname(__DIR__) . '/header.php'; ?>
+  <main>
+  <div class="xi-hero">
+    <div class="xi-wrap">
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page"><?= ex_h($page['name']) ?></span></nav>
+      <h1><?= ex_h($page['h1']) ?></h1>
+      <p><?= $page['lead'] ?></p>
+      <div class="xi-actions">
+        <button type="button" class="xi-btn js-open-quote">Get a Quote</button>
+        <a class="xi-btn xi-btn-line" href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp <?= ex_h($exSettings['phone']) ?></a>
+      </div>
+    </div>
+  </div>
+  <div class="xi-wrap xi-body">
+    <?php
+}
+
+/** Questions and answers. Use the same list as the page's faq entry. */
+function ex_faq(array $faq): void
+{
+    foreach ($faq as $q => $a) {
+        echo '<details class="xi-faq"><summary>' . ex_h($q) . '</summary><p>' . $a . "</p></details>\n";
+    }
+}
+
+/** A table. With more than three columns it scrolls sideways on phones. $rows may hold HTML. */
+function ex_table(array $head, array $rows): void
+{
+    echo count($head) > 3
+        ? '<div class="xi-scroll xi-wide" tabindex="0" role="region" aria-label="' . ex_h($head[0]) . ' table">'
+        : '<div class="xi-scroll">';
+    echo '<table><thead><tr>';
+    foreach ($head as $h) {
+        echo '<th scope="col">' . ex_h($h) . '</th>';
+    }
+    echo "</tr></thead><tbody>\n";
+    foreach ($rows as $r) {
+        echo '<tr><th scope="row">' . array_shift($r) . '</th>';
+        foreach ($r as $c) {
+            echo '<td>' . $c . '</td>';
+        }
+        echo "</tr>\n";
+    }
+    echo "</tbody></table></div>\n";
+}
+
+function ex_page_bottom(): void
+{
+    global $exSettings;
+    ?>
+  </div>
+  </main>
+  <?php include dirname(__DIR__) . '/footer.php'; ?>
+</body>
+</html>
+    <?php
+}

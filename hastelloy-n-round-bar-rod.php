@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-n-round-bar-rod">
     	<meta name="keywords" content="round bar, rod, Hastelloy Alloy N">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyN round bar & rod.">
+    	<meta name="description" content="Hastelloy N round bar and rod (UNS N10003): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy N Round Bar & Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-n-round-bar-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy bars & rods supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures cost-effective HastelloyN round bar & rod.">
+        <meta property="og:description" content="Hastelloy N round bar and rod (UNS N10003): diameter 3 to 600 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/gallery/gallery-3.webp?v=2026" imagesrcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/roundbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/roundbarrodprocesssolution1.svg");--process2: url("/exomet/image/products/process2/roundbarrodprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-n-round-bar-rod", "url": "https://www.exometalloys.com/hastelloy-n-round-bar-rod", "name": "Hastelloy N Round Bar & Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-n-round-bar-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-n-round-bar-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-n-round-bar-rod#supply", "name": "Hastelloy N Round Bar & Rod Supply", "serviceType": "Manufacture and supply of Hastelloy N Round Bar & Rod", "url": "https://www.exometalloys.com/hastelloy-n-round-bar-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-n-round-bar-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy N", "item": "https://www.exometalloys.com/hastelloy-n"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/hastelloy-n-bars"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy N Round Bar & Rod", "item": "https://www.exometalloys.com/hastelloy-n-round-bar-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy N Round Bar & Rod Supplier</span></h2>
-                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Hastelloy N round bar & rod.</p><p>HASTELLOY® N alloy (UNS N10003) is a nickel-base alloy that was invented at Oak Ridge National Laboratories as a container material for molten fluoride salts. It has good oxidation resistance to hot fluoride salts in the temperature range of 1300 to 1600°F (704 to 871°C).</p><p>Hastelloy N round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy N round bar & rod, we can also meet your needs.</p>            </section>
+                <p>As a leading <span>Hastelloy</span> bars & rods supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Hastelloy N round bar & rod.</p><p>HASTELLOY® N alloy (UNS N10003) is a nickel-base alloy that was invented at Oak Ridge National Laboratories as a container material for molten fluoride salts. It has good oxidation resistance to hot fluoride salts in the temperature range of 1300 to 1600°F (704 to 871°C).</p><p>Hastelloy N round bar & rod is a kind of nickel alloy bar with a circular cross section. Because this product form is suitable for many applications, it is the most basic and popular product among our bar & rod products. If you need us to polish or grind the Hastelloy N round bar & rod, we can also meet your needs.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy N</span></h2>
@@ -165,10 +165,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">h9 / h11 Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy N Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B573</div><div>ASME SB 573</div><div>SAE AMS 5771</div><p class="detail-ps">*As a professional manufacturer, our default standard for Hastelloy N round bar & rod is ASTM B573. We can also produce according to other standards as per you required.</p></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Hastelloy N Round Bar & Rod</span></h2><div id="standard-page-2" class="Hastelloy-color"><div>ASTM B573</div><div>ASME SB 573</div><div>SAE AMS 5771</div><p class="detail-ps">*Our default standard for Hastelloy N round bar & rod is ASTM B573. We can also produce according to other standards as you require.</p></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

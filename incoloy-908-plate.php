@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/incoloy-908-plate">
     	<meta name="keywords" content="plate, Incoloy Alloy 908">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Incoloy908 plate for your choice.">
+    	<meta name="description" content="Incoloy 908 plate (UNS N09908): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Incoloy Alloy 908 Plate in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/incoloy-908-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective Incoloy908 plate for your choice.">
+        <meta property="og:description" content="Incoloy 908 plate (UNS N09908): thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/platedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/plateprocessaging1.svg");--process2: url("/exomet/image/products/process2/plateprocessaging2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-908-plate", "url": "https://www.exometalloys.com/incoloy-908-plate", "name": "Incoloy 908 Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-908-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-908-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-908-plate#supply", "name": "Incoloy 908 Plate Supply", "serviceType": "Manufacture and supply of Incoloy 908 Plate", "url": "https://www.exometalloys.com/incoloy-908-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-908-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 908", "item": "https://www.exometalloys.com/incoloy-908"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/incoloy-908-sheets"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 908 Plate", "item": "https://www.exometalloys.com/incoloy-908-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Incoloy 908 Plate Supplier</span></h2>
-                <p>As a powerful <span>Incoloy</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures high cost-effective Incoloy 908 plate for your choice.</p><p>INCOLOY® alloy 908 (UNS N09908) is an agehardenable nickel-iron alloy which exhibits a low coefficient of thermal expansion, high tensile strength, high fracture and impact toughness, fatigue crack growth resistance, good ductility, metallurgical stability.</p><p>Incoloy 908 hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Incoloy 908 plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Incoloy 908. In terms of the manufacturing process, Incoloy 908 plate can be flattened and cut from coil, it also can be directly hot rolled from Incoloy 908 billet. Compared with sheets, Incoloy 908 plates have a whiter finish.</p>            </section>
+                <p>As a powerful <span>Incoloy</span> supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective Incoloy 908 plate for your choice.</p><p>INCOLOY® alloy 908 (UNS N09908) is an agehardenable nickel-iron alloy which exhibits a low coefficient of thermal expansion, high tensile strength, high fracture and impact toughness, fatigue crack growth resistance, good ductility, metallurgical stability.</p><p>Incoloy 908 hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. Incoloy 908 plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of Incoloy 908. In terms of the manufacturing process, Incoloy 908 plate can be flattened and cut from coil, it also can be directly hot rolled from Incoloy 908 billet. Compared with sheets, Incoloy 908 plates have a whiter finish.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Incoloy 908</span></h2>
@@ -170,10 +170,10 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Incoloy-color">Tolerance according to ASTM B906</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 908 Plate</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B872</div><p class="detail-ps">*EXOMET ALLOYS manufactures and certifies Incoloy 908 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Incoloy 908 Plate</span></h2><div id="standard-page-2" class="Incoloy-color"><div>ASTM B872</div><p class="detail-ps">*EXOMET ALLOYS supplies and certifies Incoloy 908 Plate according to the standard</p></div></section>            <section id="gallery-page" class="drawing-page">
                 <h2 class="spec-h"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">

@@ -21,7 +21,7 @@
         <link rel="shortcut icon" href="https://www.exometalloys.com/exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/nav.css?v=3337212b"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/sitemap", "url": "https://www.exometalloys.com/sitemap", "name": "Sitemap", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/sitemap#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/sitemap#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Sitemap", "item": "https://www.exometalloys.com/sitemap"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
         <style>
             #ab-head, #main-sitemap { max-width: 1280px; margin: 0 auto; padding: 32px 24px; box-sizing: border-box; font-family: Inter, 'Segoe UI', sans-serif; }
@@ -268,6 +268,28 @@
                 </div>
                 <div class="sitemap">
                     <div class="s1">
+                        <a href="/other-metals">MORE PRODUCTS</a>
+                    </div>
+                    <div class="s3">
+                        <a href="/forgings">Forgings</a>
+                        <a href="/fasteners">Fasteners</a>
+                        <a href="/valves">Valves</a>
+                        <a href="/gaskets">Gaskets</a>
+                        <a href="/other-metals">Stainless, Duplex, Titanium, Copper-Nickel</a>
+                        <a href="/services">Cutting &amp; Machining</a>
+                    </div>
+                </div>
+                <div class="sitemap">
+                    <div class="s1">
+                        <a href="/how-to-order">HOW TO ORDER</a>
+                    </div>
+                    <div class="s3">
+                        <a href="/catalogues">Catalogues</a>
+                        <a href="/about-us">About Us</a>
+                    </div>
+                </div>
+                <div class="sitemap">
+                    <div class="s1">
                         <a href="/tools">RESOURCES</a>
                     </div>
                     <div class="s2">
@@ -360,7 +382,7 @@
         <p>To All U.S. Customers:</p>
     </div>
     <div id="tariff-body">
-        <p>To celebrate the return of normal trade between Mumbai, India — and the United States, we have prepared a <b class="click-event"><u>2.5% Discount</u></b> for all U.S. customers (valid for one month). If you have any inquiries, please don't hesitate to <b class="click-event"><u>Contact Us</u></b>.</p>
+        <p>To celebrate the return of normal trade between India and the United States, we have prepared a <b class="click-event"><u>2.5% Discount</u></b> for all U.S. customers (valid for one month). If you have any inquiries, please don't hesitate to <b class="click-event"><u>Contact Us</u></b>.</p>
     </div>
 </aside>
 

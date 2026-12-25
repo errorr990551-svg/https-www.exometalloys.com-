@@ -47,6 +47,16 @@ try {
         ':message'  => $message,
         ':page_url' => $pageUrl,
     ]);
+    // The inquiry is saved by now, so a mail problem must not show the visitor an error.
+    // During a flood of spam, keep saving but stop emailing.
+    try {
+        $lastHour = (int) ExometDB::conn()->query("SELECT COUNT(*) FROM inquiries WHERE created_at > datetime('now', '-1 hour')")->fetchColumn();
+        if ($lastHour <= 30) {
+            ex_email_inquiry(['name' => $name, 'email' => $email, 'phone' => $phone, 'grade' => $grade, 'product' => $product, 'message' => $message, 'page_url' => $pageUrl]);
+        }
+    } catch (Throwable $e) {
+        error_log('EXOMET: inquiry email failed: ' . $e->getMessage());
+    }
     echo json_encode(['ok' => true, 'message' => 'Thank you! Your inquiry has been received. Our team will respond within 24 hours.']);
 } catch (Throwable $e) {
     http_response_code(500);

@@ -5,14 +5,14 @@
 <head>
         
     	<meta charset="utf-8">
-    	<title>Mumbai, India — Nickel Alloy Bars Supplier & Manufacturer -- EXOMET ALLOYS</title>
+    	<title>Nickel Alloy Bars Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-bars">
     	<meta name="keywords" content="Bar, Rod, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
     	<meta name="description" content="EXOMET ALLOYS supplies full range of nickel alloy bars. Here you can find any bar & rod dimensions and any grades you are looking for.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Mumbai, India — Nickel Alloy Bars Supplier & Manufacturer -- EXOMET ALLOYS">
+        <meta property="og:title" content="Nickel Alloy Bars Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-bars">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-3.jpg">
@@ -22,7 +22,7 @@
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
         <link id="maincss" rel="stylesheet" href="exomet/products.css?v=d5d68063"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-bars", "url": "https://www.exometalloys.com/nickel-alloy-bars", "name": "Nickel Alloy Bars", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-bars#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-bars#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-bars#supply", "name": "Nickel Alloy Bars Supply", "serviceType": "Manufacture and supply of Nickel Alloy Bars", "url": "https://www.exometalloys.com/nickel-alloy-bars", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-bars#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -58,7 +58,7 @@
                     </ol>
                 </div>
                 <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS nickel alloy supplier, EXOMET ALLOYS manufactures and produces different sizes of nickel alloy bars.</p>
+                    <p>As a leading EXOMET ALLOYS nickel alloy supplier, EXOMET ALLOYS supplies different sizes of nickel alloy bars.</p>
                     <div class="grade-point">
                         <a href="/monel" class="monel-point">MONEL</a>
                         <a href="/inconel" class="inconel-point">INCONEL</a>

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-r-405">
     	<meta name="keywords" content="Monel R-405, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel R-405 Products. MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances maMumbai, India — bility.">
+    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel R-405 Products. MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances machinability.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy R-405 (UNS N04405) -- Technical Overview & Supplier / Manufacturer in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-r-405">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances maMumbai, India — bility.">
+        <meta property="og:description" content="MONEL® nickel-copper alloy R-405 (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances machinability.">
         <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -41,7 +41,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-r-405", "url": "https://www.exometalloys.com/monel-r-405", "name": "Monel R-405", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-r-405#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-r-405#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/monel-r-405#article", "headline": "Monel R-405 Technical Overview", "about": {"@type": "Thing", "name": "Monel R-405"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/monel-r-405"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-3.webp"}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-r-405#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel", "item": "https://www.exometalloys.com/monel"}, {"@type": "ListItem", "position": 4, "name": "Monel R-405", "item": "https://www.exometalloys.com/monel-r-405"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -214,10 +214,10 @@
                     </div>
                     <h3>Overview</h3>
                     <p>EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel R-405 Products.</p>
-                    <p><strong>MONEL® nickel-copper alloy R-405</strong> (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances maMumbai, India — bility. It has essentially the same corrosion resistance and physical properties as alloy 400, but a slightly different range of mechanical properties. Alloy R-405 is used chiefly for automaticscrew- machine stock and is not generally recommended for other applications.</p>
+                    <p><strong>MONEL® nickel-copper alloy R-405</strong> (UNS N04405) is the free-machining grade of alloy 400. Its greater sulfur content enhances machinability. It has essentially the same corrosion resistance and physical properties as alloy 400, but a slightly different range of mechanical properties. Alloy R-405 is used chiefly for automaticscrew- machine stock and is not generally recommended for other applications.</p>
                     <p>Alloy R-405 is approved as a material of construction under Section VIII (Pressure Vessels - Division 1) of the ASME Boiler and Pressure Vessel Code and in Section III, Nuclear Vessels, of the Code.</p>
                     <p>MONEL alloy R-405 is fabricated, pickled and heat-treated by the same procedures as for alloy 400. The alloy is not recommended for forging.</p>
-                    <p>MONEL alloy R-405 was especially developed for good maMumbai, India — bility and is recommended for use with automatic screw machines. The nickel-copper sulfides resulting from the sulfur in its composition act as chip breakers. Because of these inclusions the surface finish of the alloy is not as smooth as that of MONEL alloy 400.</p>
+                    <p>MONEL alloy R-405 was especially developed for good machinability and is recommended for use with automatic screw machines. The nickel-copper sulfides resulting from the sulfur in its composition act as chip breakers. Because of these inclusions the surface finish of the alloy is not as smooth as that of MONEL alloy 400.</p>
                 </div>
             </section>
             <section id="chemical-composition">

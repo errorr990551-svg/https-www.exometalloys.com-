@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/monel-400-wire-rod">
     	<meta name="keywords" content="wire rod, Monel Alloy 400">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Monel400 wire rod.">
+    	<meta name="description" content="Monel 400 wire rod (UNS N04400): diameter 6 to 20 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Monel Alloy 400 Wire Rod in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/monel-400-wire-rod">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a EXOMET ALLOYS leading nickel alloy materials supplier, EXOMET ALLOYS produces and manufactures cost-effective Monel400 wire rod.">
+        <meta property="og:description" content="Monel 400 wire rod (UNS N04400): diameter 6 to 20 mm. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/wire-rod/main-photo-1-500.webp?v=2026 500w, exomet/image/products/wire-rod/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -30,7 +30,7 @@
                 --drawing2: url("/exomet/image/products/drawing/wireroddrawing2.svg");
                 --process1: url("/exomet/image/products/process2/wirerod1.svg");--process2: url("/exomet/image/products/process2/wirerod2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-400-wire-rod", "url": "https://www.exometalloys.com/monel-400-wire-rod", "name": "Monel 400 Wire Rod", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-400-wire-rod#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/wire-rod/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-400-wire-rod#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/monel-400-wire-rod#supply", "name": "Monel 400 Wire Rod Supply", "serviceType": "Manufacture and supply of Monel 400 Wire Rod", "url": "https://www.exometalloys.com/monel-400-wire-rod", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-400-wire-rod#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Monel 400", "item": "https://www.exometalloys.com/monel-400"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/monel-400-wires"}, {"@type": "ListItem", "position": 4, "name": "Monel 400 Wire Rod", "item": "https://www.exometalloys.com/monel-400-wire-rod"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -117,7 +117,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Monel 400 Wire Rod Supplier</span></h2>
-                <p>As a EXOMET ALLOYS leading <span>Monel</span> materials supplier, <span>EXOMET ALLOYS</span> produces and manufactures cost-effective Monel 400 wire rod.</p><p>MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working. It has high strength and toughness over a wide temperature rangeand excellent resistance to many corrosive environments.</p><p>Monel 400 wire rod is a coiled Monel 400 rod, which is continuously hot rolled from a Monel 400 ingot. The Monel 400 wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Monel 400 wire rod also has good flexibility and workability, so it is also the raw material for our various Monel 400 wires. We produce high-quality Monel 400 wire rod in strict accordance with ISO 9001 standards.</p>            </section>
+                <p>As a leading <span>Monel</span> materials supplier in Mumbai, <span>EXOMET ALLOYS</span> supplies cost-effective Monel 400 wire rod.</p><p>MONEL® nickel-copper alloy 400 (UNS N04400 / W.Nr. 2.4360 and 2.4361) is a solid-solution alloy that can be hardened only by cold working. It has high strength and toughness over a wide temperature range and excellent resistance to many corrosive environments.</p><p>Monel 400 wire rod is a coiled Monel 400 rod, which is continuously hot rolled from a Monel 400 ingot. The Monel 400 wire rod produced by EXOMET ALLOYS has outstanding corrosion resistance and high temperature resistance, excellent roundness and white surface. Monel 400 wire rod also has good flexibility and workability, so it is also the raw material for our various Monel 400 wires. We produce high-quality Monel 400 wire rod in strict accordance with ISO 9001 standards.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Monel 400</span></h2>
@@ -160,10 +160,10 @@
                         <div class="dimension-unit">mm</div>
                     </div>
                     <p class="detail-ex Monel-color">High precision Tolerance Available</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
-            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Wire Rod</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASTM B564</div><div>ASME SB 164</div><div>ASME SB 564</div><div>BS3075NA13</div><div>BS3076NA13</div><div>AECMA PrEN 2305</div><div>SAE AMS 4675</div><div>SAE AMS 4730</div><div>SAE AMS 4731</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 263</div><div>QQ-N-281</div><p class="detail-ps">*As a professional manufacturer, our default standard for Monel 400 wire rod is ASTM B164. We can also produce according to other standards as per you required.</p></section>            <section id="process-page"></section>
+            <section id="standard-page" class="drawing-page"><h2 class="spec-h"><span>Standards for Monel 400 Wire Rod</span></h2><div id="standard-page-2" class="Monel-color"><div>ASTM B164</div><div>ASTM B564</div><div>ASME SB 164</div><div>ASME SB 564</div><div>BS3075NA13</div><div>BS3076NA13</div><div>AECMA PrEN 2305</div><div>SAE AMS 4675</div><div>SAE AMS 4730</div><div>SAE AMS 4731</div><div>DIN 17752</div><div>DIN 17753</div><div>DIN 17754</div><div>VdTUV 263</div><div>QQ-N-281</div><p class="detail-ps">*Our default standard for Monel 400 wire rod is ASTM B164. We can also produce according to other standards as you require.</p></section>            <section id="process-page"></section>
             <section id="surface-page" class="process-page">
                 <h2 class="spec-h"><span>Surface to be Customized</span></h2>
                 <div id="surface-page-2" class="Monel-color">

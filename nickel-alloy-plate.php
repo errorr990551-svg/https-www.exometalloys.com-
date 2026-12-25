@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Top Mumbai, India — Nickel Alloy Plate Manufacturer (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Plate Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)</title>
         <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-plate">
     	<meta name="keywords" content="plate, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective nickel alloy plate for your choice.">
+    	<meta name="description" content="Nickel alloy plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Top Mumbai, India — Nickel Alloy Plate Manufacturer (Monel, Inconel, Incoloy & Hastelloy)">
+        <meta property="og:title" content="Nickel Alloy Plate Manufacturer in Mumbai, India (Monel, Inconel, Incoloy & Hastelloy)">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-plate">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets.png">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a powerful nickel alloy supplier in Mumbai, India, EXOMET ALLOYS produces and manufactures high cost-effective nickel alloy plate for your choice.">
+        <meta property="og:description" content="Nickel alloy plate: thickness 2.5 to 100 mm, width 0.05 to 2 m, length 0.1 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/plate/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" imagesrcset="exomet/image/index/Nickel-Alloy-Sheets-photo-500.webp?v=2026 500w, exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -25,7 +25,7 @@
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=aafb5769"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-plate.css?v=457015ce"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-plate", "url": "https://www.exometalloys.com/nickel-alloy-plate", "name": "Nickel Alloy Plate", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-plate#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/index/Nickel-Alloy-Sheets-photo.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-plate#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-plate#supply", "name": "Nickel Alloy Plate Supply", "serviceType": "Manufacture and supply of Nickel Alloy Plate", "url": "https://www.exometalloys.com/nickel-alloy-plate", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-plate#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Sheets", "item": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Plate", "item": "https://www.exometalloys.com/nickel-alloy-plate"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -140,7 +140,7 @@
             <section id="description-catalogue-1">
                 <div id="description-catalogue-2">
                     <h2>Overview</h2>
-                    <p>As a powerful nickel alloy supplier in Mumbai, India, <span>EXOMET ALLOYS</span> produces and manufactures high cost-effective <strong>nickel alloy plate</strong> for your choice. Nickel alloy hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. The nickel alloy plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of nickel alloy. In terms of the manufacturing process, the nickel alloy plate can be flattened and cut from the <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coil</a>, it also can be directly hot rolled from the nickel alloy billet. Compared with <a class="link" target="_blank" href="/nickel-alloy-sheet">nickel alloy sheets</a>, nickel alloy plates have a whiter finish.</p>
+                    <p>As a powerful nickel alloy supplier in Mumbai, India, <span>EXOMET ALLOYS</span> supplies cost-effective <strong>nickel alloy plate</strong> for your choice. Nickel alloy hot-rolled plates are generally nickel alloy sheets & plates products with a thickness more than 3mm - 5mm. The nickel alloy plate inherits the superior corrosion resistance, high temperature resistance and fatigue resistance of nickel alloy. In terms of the manufacturing process, the nickel alloy plate can be flattened and cut from the <a class="link" target="_blank" href="/nickel-alloy-coil">nickel alloy coil</a>, it also can be directly hot rolled from the nickel alloy billet. Compared with <a class="link" target="_blank" href="/nickel-alloy-sheet">nickel alloy sheets</a>, nickel alloy plates have a whiter finish.</p>
                     <p>EXOMET ALLOYS supplies different nickel alloy grades: Monel(400, 401, K-500, etc), Inconel(600, 601, 625, 718, etc), Incoloy(800, 825, A-286, etc) and Hastelloy(B-2, C-22, C-276, etc). The thickness of our nickel alloy hot rolled plate ranges from 2.5mm to 50mm. Customized size is also available.</p>
                     <p>Our products have higher quality and lower price. Our sales are more professional and responsible. Please don't hesitate to contact us!</p>
                 </div>

@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-coil-tube">
     	<meta name="keywords" content="coil tube, Hastelloy Alloy C">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyC coil tube.">
+    	<meta name="description" content="Hastelloy C coil tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Hastelloy Alloy C Coil Tube in Mumbai, India">
@@ -17,7 +17,7 @@
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-coil-tube">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="As a leading nickel alloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized HastelloyC coil tube.">
+        <meta property="og:description" content="Hastelloy C coil tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -31,7 +31,7 @@
                 --drawing2: url("/exomet/image/products/drawing/coiltubedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/coiltubeprocess1.svg");--process2: url("/exomet/image/products/process2/coiltubeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=bc03233b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/hastelloy-c-coil-tube", "url": "https://www.exometalloys.com/hastelloy-c-coil-tube", "name": "Hastelloy C Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-coil-tube#supply", "name": "Hastelloy C Coil Tube Supply", "serviceType": "Manufacture and supply of Hastelloy C Coil Tube", "url": "https://www.exometalloys.com/hastelloy-c-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C", "item": "https://www.exometalloys.com/hastelloy-c"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/hastelloy-c-pipes"}, {"@type": "ListItem", "position": 4, "name": "Hastelloy C Coil Tube", "item": "https://www.exometalloys.com/hastelloy-c-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -116,7 +116,7 @@
             </section>
             <section id="intro-page" class="drawing-page">
                 <h2 class="spec-h"><span>Hastelloy C Coil Tube Supplier</span></h2>
-                <p>As a leading Hastelloy tube supplier, EXOMET ALLOYS manufactures and produces high quality and customized <strong>Hastelloy C coil tube</strong>.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p><span>Hastelloy C coil tube is a continuous small diameter Hastelloy C tube manufactured by welding, continuously cold drawing and coiling the Hastelloy C strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Hastelloy C coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Hastelloy C seamless coil tube and Hastelloy C welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Hastelloy C seamless coil tube of the same size will be less than that of the Hastelloy C welded coil tube. Please confirm this with us.</p>            </section>
+                <p>As a leading Hastelloy tube supplier, EXOMET ALLOYS supplies high quality and customized <strong>Hastelloy C coil tube</strong>.</p><p>In order for Hastelloy C to, in a wide range of environments that can be considered severe, offer superior corrosion resistance, tungsten has been added to a nickel-molybdenum-chromium super-alloy. How does this work? To maintain resistance against corrosion in as-sprayed structures, the low carbon content, during spraying, minimizes carbide precipitation.</p><p><span>Hastelloy C coil tube is a continuous small diameter Hastelloy C tube manufactured by welding, continuously cold drawing and coiling the Hastelloy C strip. Due to its continuity, we will use bright annealing process to avoid the generation of oxide skin inside the tube. Hastelloy C coil tubes have excellent high temperature resistance and corrosion resistance, as well as good integration. We also provide Hastelloy C seamless coil tube and Hastelloy C welded coil tube for your choice. It should be noted that due to the difference in technology, the length of the Hastelloy C seamless coil tube of the same size will be less than that of the Hastelloy C welded coil tube. Please confirm this with us.</p>            </section>
             <section id="drawing-page"></section>
             <section id="grades-page" class="drawing-page">
                 <h2 class="spec-h"><span>Chemical Composition of Hastelloy C</span></h2>
@@ -169,7 +169,7 @@
                         <div class="dimension-unit">m</div>
                     </div>
                     <p class="detail-ex Hastelloy-color">The size can be customized according to ASME B36.10 / ASME B36.19</p>
-                    <p class="detail-ps">*Custom diameters, wall schedules, and cut-to-length tolerances available on request</p>
+                    <p class="detail-ps">*Other sizes and cut lengths on request</p>
                 </div>
             </section>
                         <section id="gallery-page" class="drawing-page">
