@@ -18,10 +18,10 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=e02f7d3f"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "url": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "name": "Nickel Alloy Grades Comparison", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Grades Comparison", "item": "https://www.exometalloys.com/nickel-alloy-grades-comparison"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -433,52 +433,7 @@
         <aside id="loading">
             <div></div>
         </aside>
-
-
-        <aside id="float-form">
-    <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" width="76" height="76">
-    </div>
-    <div id="floatcontact" class="floatcontact1">
-        <div id="floatcross"></div>
-        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-            <div class="short-input">
-                <label class="label" for="aside-email">Your E-mail:</label>
-                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
-            </div>
-            <div class="short-input">
-                <label class="label" for="aside-subject">Subject:</label>
-                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
-            </div>
-            <div class="long-input">
-                <label class="label" for="aside-content">Your Request:</label>
-                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
-            </div>
-            <div id="aside-submit">
-                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
-                <p id="errorMessage2">&emsp;</p>
-            </div>
-        </form>
-        <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
-        </ul>
-    </div>
-</aside>
-
-
-<aside id="input-copy">
-    <input type="text" value="info@exometalloys.com" aria-label="Email address">
-</aside>
-
-
-
-
-
-
-
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
         <script src="exomet/tools/comparison.js?v=ff8eb153"></script>
 </body>
 

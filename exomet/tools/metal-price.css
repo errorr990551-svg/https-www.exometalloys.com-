@@ -19,7 +19,7 @@
 	main p{
 		color: #333333;
 		width: 900px;
-		text-align: justify;
+		text-align: left;
 	}
 
 
@@ -144,7 +144,7 @@
 		border-bottom: none;
 	}
 	#nickel-price > .price{	
-		background-color: white;
+		background-color: #64748B;
 	}
 	#nickel-price{
 		opacity: 1;
@@ -214,7 +214,7 @@
 
 	main p{
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}	
 	#pagepicture{
         width: 100vw;
@@ -337,7 +337,7 @@
 		border-bottom: none;
 	}
 	#nickel-price > .price{	
-		background-color: white;
+		background-color: #64748B;
 	}
 	#nickel-price{
 		opacity: 1;
@@ -369,4 +369,10 @@
 
 
 
+}
+#price-day{
+	margin: 16px 0 0;
+	text-align: center;
+	font-size: 16px;
+	color: #475569;
 }

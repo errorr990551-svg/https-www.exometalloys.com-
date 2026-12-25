@@ -170,15 +170,6 @@
 		position: relative;
 		white-space: nowrap;
 	}
-	.h1-1 > span{
-		letter-spacing: 2vh;
-	}
-	.h1-1 > img{
-		width: 2.35vh;
-		position: absolute;
-		top: 1.65vh;
-		left: 1.7vh;
-	}
 	.h1-2{
 		font-size: 18vh;
 	}
@@ -249,15 +240,6 @@
 		top: 0vw;
 		right: -1.1vw;		
 	}
-	.bread-li > span{
-		letter-spacing: .6vw;
-	}
-	.bread-li > img{
-		width: 0.7vw;
-		position: absolute;
-		top: 0.25vw;
-		left: 0.5vw;
-	}
 	#main-cta{
 		width: 100vw;
 		display: flex;
@@ -266,7 +248,7 @@
 		padding: 5vh 0;
 		font-size: 1.3vw;
 		line-height: 2vw;
-		text-align: justify;
+		text-align: left;
 	}
 	#main-cta > p{
 		display: block;
@@ -633,19 +615,6 @@
 		opacity: .5;
 		animation: tb 1s backwards;
 	}
-	#more-stellite{
-		position: relative;
-		white-space: nowrap;
-	}
-	#more-stellite > span{
-		letter-spacing: 1.8vw;
-	}
-	#more-stellite > img{
-		width: 2.2vw;
-		position: absolute;
-		top: 1.6vw;
-		left: 1.55vw;
-	}
 	#intro-page{
 		position: relative;
 		overflow: hidden;
@@ -671,27 +640,14 @@
 		width: 60vw;
 		font-size: 1.3vw;
 		line-height: 2vw;
-		text-align: justify;
+		text-align: left;
 		margin: 1vw 20vw;
-	}
-	.intro-stellite{
-		position: relative;
-		white-space: nowrap;
-	}
-	.intro-stellite > span{
-		letter-spacing: .6vw;
-	}
-	.intro-stellite > img{
-		width: .73vw;
-		position: absolute;
-		top: .57vw;
-		left: .52vw;
 	}
 	#intro-page ul{
 		width: 60vw;
 		font-size: 1.3vw;
 		line-height: 2vw;
-		text-align: justify;
+		text-align: left;
 		margin: 1vw 20vw;
 	}
 	#intro-page li{
@@ -1121,7 +1077,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;
@@ -1189,7 +1145,7 @@
 		top: 0;
 		border-radius: 1vw;
 	}
-	.media-blog > a > h4{
+	.media-blog > a > h3{
 		font-size: 2.5vw;
 		width: 65vw;
 		margin: 0;
@@ -1205,7 +1161,7 @@
 		position: absolute;
 		left: 25vw;
 		top: 4.5vw;
-		text-align: justify;
+		text-align: left;
 	}
 	.media-time{
 		font-size: 1vw;
@@ -1357,7 +1313,7 @@
 		flex-wrap: wrap;
 		justify-content: space-between;
 	}
-	#corrosion-type > h4{
+	#corrosion-type > h3{
 		width: 60vw;
 		font-size: 2vw;
 		line-height: 2vw;
@@ -1387,7 +1343,7 @@
 		color: #666;
 	}
 	.corrosion-high{
-		background-color: white;
+		background-color: #111827;
 	}
 	.corrosion-mid{
 		background: linear-gradient(0deg, #111827 50%, #eee 50%);
@@ -1405,7 +1361,7 @@
 		flex-wrap: wrap;
 		justify-content: space-between;
 	}
-	#high-temp-type > h4{
+	#high-temp-type > h3{
 		width: 60vw;
 		font-size: 2vw;
 		line-height: 2vw;
@@ -1470,7 +1426,7 @@
 		position: absolute;
 		width: 10vw;
 		height: 3vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 2vw;
 		line-height: 2.9vw;
 		left: 45vw;
@@ -1504,7 +1460,7 @@
 		position: absolute;
 		width: 10vw;
 		height: 3vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 2vw;
 		line-height: 2.9vw;
 		left: 45vw;
@@ -1542,7 +1498,7 @@
 		position: absolute;
 		width: 10vw;
 		height: 3vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 2vw;
 		line-height: 2.9vw;
 		left: 45vw;
@@ -1726,53 +1682,11 @@
 
 
 @media screen and (max-width: 600px) {
-	main::before{
-		content: "";
-		width: 100vw;
-		height: 100vh;
-		background-image: url(../image/products/technical-sheet.webp);
-		background-size: cover;
-		background-repeat: no-repeat;
-		position: fixed;
-		left: 0;
-		top: 0;
-		z-index: -1;
-	}
 	#main-page{
 		width: 100vw;
 		position: relative;
 		padding-bottom: 3vw;
 		background: #fff;
-	}
-	#main-page::before, #main-page::after{
-		content: "";
-		position: absolute;
-		top: 12vw;
-		width: 50vw;
-		height: 60vw;
-		background-repeat: no-repeat;
-		z-index: -1;
-		background-size: 50vw;
-	}
-	#main-page::before{
-		background-image: url(../image/grades/grades-mobile.webp);
-		left: 0;
-		width: 35vw;
-		height: 90vw;
-		background-position: bottom left;
-		animation-delay: .1s;
-		background-size: contain;
-		z-index: 1;
-	}
-	#main-page::after{
-		background-image: url(../image/grades/grades2-mobile.webp);
-		right: 0;
-		width: 35vw;
-		height: 90vw;
-		background-position: bottom right;
-		animation-delay: .1s;
-		background-size: contain;
-		z-index: 1;
 	}
 	#main-title{
 		color: var(--color);
@@ -1788,7 +1702,7 @@
 	#main-title > h1{
 		text-align: center;
 		line-height: 15vw;
-		margin: 12vw 0 8vw 0;
+		margin: 2vw 0 8vw 0;
 		order: 0;
 	}
 	#main-title > div{
@@ -1799,15 +1713,6 @@
 		font-size: 8vw;
 		position: relative;
 		white-space: nowrap;
-	}
-	.h1-1 > span{
-		letter-spacing: 4vw;
-	}
-	.h1-1 > img{
-		width: 4.7vw;
-		position: absolute;
-		top: 3.3vw;
-		left: 3.4vw;
 	}
 	.h1-2{
 		font-size: 25vw;
@@ -1879,15 +1784,6 @@
 		top: 0vw;
 		right: -3.3vw;		
 	}
-	.bread-li > span{
-		letter-spacing: 1.5vw;
-	}
-	.bread-li > img{
-		width: 2vw;
-		position: absolute;
-		top: .8vw;
-		left: 1.35vw;
-	}
 	#main-cta{
 		width: 100vw;
 		display: flex;
@@ -1896,7 +1792,7 @@
 		padding: 5vh 0;
 		font-size: 1.3vw;
 		line-height: 2vw;
-		text-align: justify;
+		text-align: left;
 	}
 	#main-cta > p{
 		display: block;
@@ -2182,19 +2078,6 @@
 		opacity: .5;
 		animation: tb 1s backwards;
 	}
-	#more-stellite{
-		position: relative;
-		white-space: nowrap;
-	}
-	#more-stellite > span{
-		letter-spacing: 4.253vw;
-	}
-	#more-stellite > img{
-		width: 5.175vw;
-		position: absolute;
-		top: 3.825vw;
-		left: 3.66vw;
-	}
 	#intro-page{
 		position: relative;
 		overflow: hidden;
@@ -2221,27 +2104,14 @@
 		width: 85vw;
 		font-size: 4.5vw;
 		line-height: 6vw;
-		text-align: justify;
+		text-align: left;
 		margin: 3vw 7.5vw;
-	}
-	.intro-stellite{
-		position: relative;		
-		white-space: nowrap;
-	}
-	.intro-stellite > span{
-		letter-spacing: 2vw;
-	}
-	.intro-stellite > img{
-		width: 2.5vw;
-		position: absolute;
-		top: 2vw;
-		left: 1.8vw;
 	}
 	#intro-page ul{
 		width: 85vw;
 		font-size: 4.5vw;
 		line-height: 6vw;
-		text-align: justify;
+		text-align: left;
 		margin: 3vw 7.5vw;
 	}
 	#intro-page ul > li{
@@ -2590,7 +2460,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;
@@ -2646,7 +2516,7 @@
 		left: 0;
 		top: 0;
 	}
-	.media-blog > a > h4{
+	.media-blog > a > h3{
 		font-size: 7.5vw;
 		width: 85vw;
 		margin: 3vw 2.5vw;
@@ -2657,7 +2527,7 @@
 		width: 85vw;
 		margin: 0 2.5vw;
 		line-height: 6vw;
-		text-align: justify;
+		text-align: left;
 	}
 	.media-time{
 		width: 30vw;
@@ -2805,7 +2675,7 @@
 		flex-wrap: wrap;
 		justify-content: space-between;
 	}
-	#corrosion-type > h4{
+	#corrosion-type > h3{
 		width: 90vw;
 		font-size: 6vw;
 		line-height: 6vw;
@@ -2836,7 +2706,7 @@
 		color: #666;
 	}
 	.corrosion-high{
-		background-color: white;
+		background-color: #111827;
 	}
 	.corrosion-mid{
 		background: linear-gradient(0deg, #111827 50%, #eee 50%);
@@ -2854,7 +2724,7 @@
 		flex-wrap: wrap;
 		justify-content: space-between;
 	}
-	#high-temp-type > h4{
+	#high-temp-type > h3{
 		width: 90vw;
 		font-size: 6vw;
 		line-height: 6vw;
@@ -2922,7 +2792,7 @@
 		position: absolute;
 		width: 30vw;
 		height: 9vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 6vw;
 		line-height: 8.7vw;
 		left: 35vw;
@@ -2957,7 +2827,7 @@
 		position: absolute;
 		width: 30vw;
 		height: 9vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 6vw;
 		line-height: 8.7vw;
 		left: 35vw;
@@ -2996,7 +2866,7 @@
 		position: absolute;
 		width: 30vw;
 		height: 9vw;
-		background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+		background: #B45309;
 		border-radius: 6vw;
 		line-height: 8.7vw;
 		left: 35vw;

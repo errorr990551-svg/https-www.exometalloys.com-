@@ -636,7 +636,7 @@
 		left: 14vw;
 		top: -1vw;
 		transform: rotate(45deg);
-		background: linear-gradient(45deg, #8653ea 0%, #7053ea 20%, #535aea 40%, #5385ea 60%, #4fabde 80%, #50aadc 100%);
+		background: #B45309;
 	}
 	#bookmark-des{
 		width: 30vw;
@@ -1251,3 +1251,15 @@
 
 
 
+
+/* On phones the header must not cover the first line of the material and product lists */
+@media screen and (max-width: 860px) {
+	#mat-select, #pro-select{
+		z-index: 1;
+		top: 0;
+		height: 100%;
+		box-sizing: border-box;
+		padding-top: 118px;
+		padding-bottom: 56px;
+	}
+}

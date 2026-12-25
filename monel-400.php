@@ -21,9 +21,9 @@
         <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=a18bf74a"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=963a89a0"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
         <style type="text/css">
             :root{
                 --width1: 87vw;
@@ -33,8 +33,8 @@
                 --color: #334155;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-400", "url": "https://www.exometalloys.com/monel-400", "name": "Monel 400", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-400#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-400#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/monel-400#article", "headline": "Monel 400 Technical Overview", "about": {"@type": "Thing", "name": "Monel 400"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/monel-400"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, {"@type": "FAQPage", "@id": "https://www.exometalloys.com/monel-400#faq", "mainEntity": [{"@type": "Question", "name": "What is the difference between Monel 400 and pure nickel or pure copper?", "acceptedAnswer": {"@type": "Answer", "text": "Monel 400 is an alloy made from a mixture of various elements (mainly nickel and copper), while pure nickel and pure copper contain no other elements. In terms of properties, pure copper and pure nickel are relatively soft, while Monel 400 not only achieves higher strength through alloying but also gains better corrosion resistance and certain high-temperature performance."}}, {"@type": "Question", "name": "What is the difference between copper-nickel alloys and nickel-copper alloys?", "acceptedAnswer": {"@type": "Answer", "text": "Copper-nickel alloys are copper alloys, with copper as the main element. Nickel-copper alloys are nickel alloys, with nickel as the main element and copper as a minor element. Their properties are significantly different, so please carefully consider your needs before purchasing."}}, {"@type": "Question", "name": "What are the roles of the main elements in Monel 400 alloys?", "acceptedAnswer": {"@type": "Answer", "text": "Nickel contributes to a more stable structure in Monel 400, enabling it to withstand certain high temperatures while maintaining good ductility. Copper provides the alloy with better corrosion resistance and better electrical conductivity."}}, {"@type": "Question", "name": "How can I purchase your products?", "acceptedAnswer": {"@type": "Answer", "text": "You can send us your requirements directly via email: info@exometalloys.com , or fill out the form at the bottom of the page and submit it. Our sales team will send you a detailed quotation. If you are interested in our offer, you can send us a PO (Purchase Order). We will provide you with a PI (Proforma Invoice) for payment. We will begin material production upon receiving the prepayment. We will notify you as soon as the materials are complete."}}, {"@type": "Question", "name": "Why do different products have different mechanical properties?", "acceptedAnswer": {"@type": "Answer", "text": "Different mechanical properties may depend on many factors: 1) Different product processes; 2) Different cold working and heat treatment methods; 3) Different dimensions."}}, {"@type": "Question", "name": "Is Monel 400 material suitable for room temperature or high temperature?", "acceptedAnswer": {"@type": "Answer", "text": "Although Monel 400 can withstand certain high temperatures, its high-temperature resistance is limited. Therefore, Monel 400 is generally used in some room-temperature applications, typically marine vessels."}}, {"@type": "Question", "name": "What is purity?", "acceptedAnswer": {"@type": "Answer", "text": "Purity is an indicator of the proportion of impurity or harmful elements in an alloy. The lower the proportion of impurity or harmful elements, the higher the purity, and thus the better the material's performance."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-400#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel", "item": "https://www.exometalloys.com/monel"}, {"@type": "ListItem", "position": 4, "name": "Monel 400", "item": "https://www.exometalloys.com/monel-400"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-400", "url": "https://www.exometalloys.com/monel-400", "name": "Monel 400", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-400#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-400#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/monel-400#article", "headline": "Monel 400 Technical Overview", "about": {"@type": "Thing", "name": "Monel 400"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/monel-400"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, {"@type": "FAQPage", "@id": "https://www.exometalloys.com/monel-400#faq", "mainEntity": [{"@type": "Question", "name": "What is the difference between Monel 400 and pure nickel or pure copper?", "acceptedAnswer": {"@type": "Answer", "text": "Monel 400 is an alloy made from a mixture of various elements (mainly nickel and copper), while pure nickel and pure copper contain no other elements. In terms of properties, pure copper and pure nickel are relatively soft, while Monel 400 not only achieves higher strength through alloying but also gains better corrosion resistance and certain high-temperature performance."}}, {"@type": "Question", "name": "What is the difference between copper-nickel alloys and nickel-copper alloys?", "acceptedAnswer": {"@type": "Answer", "text": "Copper-nickel alloys are copper alloys, with copper as the main element. Nickel-copper alloys are nickel alloys, with nickel as the main element and copper as a minor element. Their properties are significantly different, so please carefully consider your needs before purchasing."}}, {"@type": "Question", "name": "What are the roles of the main elements in Monel 400 alloys?", "acceptedAnswer": {"@type": "Answer", "text": "Nickel contributes to a more stable structure in Monel 400, enabling it to withstand certain high temperatures while maintaining good ductility. Copper provides the alloy with better corrosion resistance and better electrical conductivity."}}, {"@type": "Question", "name": "How can I purchase your products?", "acceptedAnswer": {"@type": "Answer", "text": "Fill in our quote form with your requirement. Our sales team will send you a detailed quotation. If you are interested in our offer, you can send us a PO (Purchase Order). We will provide you with a PI (Proforma Invoice) for payment. We will begin material production upon receiving the prepayment. We will notify you as soon as the materials are complete."}}, {"@type": "Question", "name": "Why do different products have different mechanical properties?", "acceptedAnswer": {"@type": "Answer", "text": "Different mechanical properties may depend on many factors: 1) Different product processes; 2) Different cold working and heat treatment methods; 3) Different dimensions."}}, {"@type": "Question", "name": "Is Monel 400 material suitable for room temperature or high temperature?", "acceptedAnswer": {"@type": "Answer", "text": "Although Monel 400 can withstand certain high temperatures, its high-temperature resistance is limited. Therefore, Monel 400 is generally used in some room-temperature applications, typically marine vessels."}}, {"@type": "Question", "name": "What is purity?", "acceptedAnswer": {"@type": "Answer", "text": "Purity is an indicator of the proportion of impurity or harmful elements in an alloy. The lower the proportion of impurity or harmful elements, the higher the purity, and thus the better the material's performance."}}]}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-400#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel", "item": "https://www.exometalloys.com/monel"}, {"@type": "ListItem", "position": 4, "name": "Monel 400", "item": "https://www.exometalloys.com/monel-400"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -858,7 +858,7 @@
                             <div class="a-frame">
                                 <div class="a-t">A</div>
                                 <img src="exomet/image/products/plate/main-photo-small-2.webp?v=2026" alt="core strengths" loading="lazy" width="500" height="331">
-                                <p class="a-text">You can send us your requirements directly via email: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a>, or fill out the form at the bottom of the page and submit it. Our sales team will send you a detailed quotation. If you are interested in our offer, you can send us a PO (Purchase Order). We will provide you with a PI (Proforma Invoice) for payment. We will begin material production upon receiving the prepayment. We will notify you as soon as the materials are complete.</p>
+                                <p class="a-text">Fill in our <a href="/contact-us">quote form</a> with your requirement. Our sales team will send you a detailed quotation. If you are interested in our offer, you can send us a PO (Purchase Order). We will provide you with a PI (Proforma Invoice) for payment. We will begin material production upon receiving the prepayment. We will notify you as soon as the materials are complete.</p>
                             </div>
                         </div>
                         <div class="faq-frame faq-u">
@@ -987,54 +987,8 @@
                 </div>                
             </section>
         </main>
-
-        
-
-        <aside id="float-form">
-    <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
-    </div>
-    <div id="floatcontact" class="floatcontact1">
-        <div id="floatcross"></div>
-        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-            <div class="short-input">
-                <label class="label" for="aside-email">Your E-mail:</label>
-                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
-            </div>
-            <div class="short-input">
-                <label class="label" for="aside-subject">Subject:</label>
-                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
-            </div>
-            <div class="long-input">
-                <label class="label" for="aside-content">Your Request:</label>
-                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
-            </div>
-            <div id="aside-submit">
-                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
-                <p id="errorMessage2">&emsp;</p>
-            </div>
-        </form>
-        <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
-        </ul>
-    </div>
-</aside>
-
-
-<aside id="input-copy">
-    <input type="text" value="info@exometalloys.com" aria-label="Email address">
-</aside>
-
-
-
-
-
-
-
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=3f67dc34"></script>
-        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=994ba0e2"></script>
+        <script src="exomet/nav.js?v=56591bc9"></script>
 </body>
 
 </html>

@@ -4,7 +4,7 @@ require_once __DIR__ . '/includes/db.php';
 $exSettings = ExometDB::getSettings();
 ?>
 <!-- EXOMET ALLOYS SHARED TOP BAR & NAVIGATION (MOCKUP EXACT) -->
-<div class="ex-top-bar">
+<div class="ex-top-bar" role="region" aria-label="Contact">
   <div class="ex-container ex-top-bar-inner">
     <div class="ex-top-left">
       <span style="color:#F59E0B;">&#9733;</span>
@@ -13,11 +13,11 @@ $exSettings = ExometDB::getSettings();
       <span>Global Supplier of High Performance Alloys</span>
     </div>
     <div class="ex-top-contact">
-      <a href="mailto:<?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?>">&#9993; <?= ex_h($exSettings['email'] ?? 'info@exometalloys.com') ?></a>
+      <a href="/contact-us" data-contact="email">&#9993; <span data-text="{}">Show email</span></a>
       <span class="ex-top-sep">|</span>
-      <a href="https://wa.me/917666666522" target="_blank" rel="noopener">&#128241; WhatsApp: <?= ex_h($exSettings['phone'] ?? '+91 7666666522') ?></a>
+      <a href="/contact-us" data-contact="whatsapp">&#128241; <span data-text="WhatsApp: {}">Chat on WhatsApp</span></a>
       <span class="ex-top-sep">|</span>
-      <a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>">&#9742; <?= ex_h($exSettings['landline']) ?></a>
+      <a href="/contact-us" data-contact="landline">&#9742; <span data-text="{}">Show phone number</span></a>
     </div>
   </div>
 </div>

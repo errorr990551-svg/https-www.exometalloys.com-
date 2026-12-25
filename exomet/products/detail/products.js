@@ -9,7 +9,6 @@ for (var i = 0; i < elements.length; i++) {
 
 let alloyPage = document.querySelector("#alloypage");
 let se = document.querySelectorAll(".s-e-1, .s-e-2");
-let floatcontact = document.querySelector(".floatcontact1");
 let position = 0;
 
 

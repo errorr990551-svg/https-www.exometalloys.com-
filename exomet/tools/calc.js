@@ -113,7 +113,7 @@ batchButton.addEventListener("click", function(){
 	batchFrame.style.pointerEvents = "inherit";
 	backButton.style.background = "transparent";
 	backButton.style.color = "#333";
-	batchButton.style.background = "linear-gradient(105deg, #8653ea 0%, #7053ea 20%, #535aea 40%, #5385ea 60%, #4fabde 80%, #50aadc 100%)";
+	batchButton.style.background = "#B45309";
 	batchButton.style.color = "#fff";
 	for (let i = 0; i < calcFormInner.length; i++) {
 		calcFormInner[i].style.opacity = 0;
@@ -130,7 +130,7 @@ backButton.addEventListener("click", function(){
 	calcFormInner[position].style.pointerEvents = "inherit";
 	batchButton.style.background = "transparent";
 	batchButton.style.color = "#333";
-	backButton.style.background = "linear-gradient(105deg, #8653ea 0%, #7053ea 20%, #535aea 40%, #5385ea 60%, #4fabde 80%, #50aadc 100%)";
+	backButton.style.background = "#B45309";
 	backButton.style.color = "#fff";
 });
 

@@ -4,15 +4,11 @@ EXOMET ALLOYS is a supplier, stockist and exporter of nickel and other high-perf
 
 ## Contact
 
-- Email: info@exometalloys.com, kiranpipefitting@gmail.com
-- WhatsApp: +91 7666666522
-- Mobile: +91 9820652157
-- Phone: 022 66394468
+- Phone, WhatsApp and email: shown after sending the short form on the [contact page](https://www.exometalloys.com/contact-us)
 - Contact person: Vikram Purohit
 - Working hours: 9 AM to 8 PM (India time)
 - Office: Shop No. 7, 3rd Cross Lane, 7-11, 3rd Falkland Road, opp. 6th Khetwadi Back Road, Mumbai 400004, India
 - Works and warehouse: Gala No. 3, National Highway No. 8, next to Baramasil Petrol Pump, near Kamatka Compound, Sativali, Vasai (E), Dist. Thane, India
-- [Request a quote](https://www.exometalloys.com/contact-us)
 
 ## Buying facts
 

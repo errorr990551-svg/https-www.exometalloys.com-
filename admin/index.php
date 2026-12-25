@@ -55,7 +55,7 @@ ex_admin_header('Dashboard', 'dashboard');
         <?php foreach ($recentInq as $r): ?>
           <tr>
             <td style="white-space:nowrap; color:#94A3B8;"><?= ex_h($r['created_at']) ?></td>
-            <td><strong><?= ex_h($r['name']) ?></strong><br><span style="color:#94A3B8;"><?= ex_h($r['email']) ?></span></td>
+            <td><strong><?= ex_h($r['name']) ?></strong><?php if ($r['company'] !== ''): ?>, <?= ex_h($r['company']) ?><?php endif; ?><br><span style="color:#94A3B8;"><?= ex_h($r['email']) ?></span></td>
             <td><?= ex_h($r['grade'] ?: '—') ?><br><span style="color:#94A3B8;"><?= ex_h($r['product'] ?: '—') ?></span></td>
             <td><?= ex_h(mb_strimwidth($r['message'], 0, 90, '...')) ?></td>
             <td><span class="badge <?= $r['status'] === 'New' ? 'badge-new' : 'badge-ok' ?>"><?= ex_h($r['status']) ?></span></td>

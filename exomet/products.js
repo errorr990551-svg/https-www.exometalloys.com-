@@ -2,7 +2,6 @@ let rightButton = document.querySelector("#rightbutton1");
 let leftButton = document.querySelector("#leftbutton1");
 let alloyPage = document.querySelector("#alloypage");
 let se = document.querySelectorAll(".s-e-1, .s-e-2");
-let floatcontact = document.querySelector(".floatcontact1");
 let position = 0;
 
 let proCard = document.querySelectorAll(".products-card");

@@ -17,42 +17,43 @@
 .exq-tips ul { margin: 10px 0 0; padding: 0; list-style: none; }
 .exq-tips li { position: relative; margin: 0 0 7px; padding: 0 0 0 24px; font-size: 14px; color: #CBD5E1; }
 .exq-tips li::before { content: '\2713'; position: absolute; left: 0; color: #F59E0B; font-weight: 700; }
-.exq-side .exq-call { margin-top: auto; font-size: 14px; }
-.exq-call a { color: #FBBF24; font-weight: 600; white-space: nowrap; }
 
 .exq-main { display: grid; align-content: center; padding: 56px 32px 24px; }
+
+/* The form itself, also used on the contact page */
+.exq-box { font: 400 14px/1.5 Inter, 'Segoe UI', sans-serif; color: #0F172A; text-align: left; }
+.exq-box * { box-sizing: border-box; }
 .exq-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
-.exq label { display: block; margin: 0 0 14px; font-size: 13px; font-weight: 600; color: #0F172A; }
-.exq :is(input, select, textarea) { display: block; width: 100%; height: auto; margin: 5px 0 0; padding: 10px 12px; border: 1px solid #94A3B8; border-radius: 8px; background: #fff; color: #0F172A; font: 400 16px/1.4 Inter, 'Segoe UI', sans-serif; }
-.exq ::placeholder { color: #64748B; opacity: 1; }
-.exq textarea { min-height: 84px; resize: vertical; }
-.exq :is(input, select, textarea):focus { outline: 2px solid #D97706; outline-offset: 1px; }
-.exq :is(button, a):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+.exq-box label { display: block; margin: 0 0 14px; font-size: 14px; font-weight: 600; color: #0F172A; }
+.exq-box :is(input, textarea) { display: block; width: 100%; height: auto; margin: 5px 0 0; padding: 10px 12px; border: 1px solid #94A3B8; border-radius: 8px; background: #fff; color: #0F172A; font: 400 16px/1.4 Inter, 'Segoe UI', sans-serif; }
+.exq-box ::placeholder { color: #64748B; opacity: 1; }
+.exq-box textarea { min-height: 96px; resize: vertical; }
+.exq-box :is(input, textarea):focus { outline: 2px solid #D97706; outline-offset: 1px; }
+.exq-box :is(button, a):focus-visible, .exq-close:focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+.exq-box [tabindex="-1"]:focus { outline: none; }
 .exq-close { position: absolute; z-index: 1; top: 10px; right: 10px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #F1F5F9; color: #0F172A; font: 400 26px/1 Inter, sans-serif; cursor: pointer; }
 .exq-close:hover { background: #E2E8F0; }
-.exq-submit, .exq-wa { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border-radius: 10px; font: 700 16px/1.2 Inter, 'Segoe UI', sans-serif; text-decoration: none; cursor: pointer; }
-.exq-submit { border: 0; background: #B45309; color: #fff; }
+.exq-submit { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: 10px; background: #B45309; color: #fff; font: 700 16px/1.2 Inter, 'Segoe UI', sans-serif; cursor: pointer; }
 .exq-submit:hover { background: #92400E; }
 .exq-submit:disabled { opacity: .65; cursor: wait; }
-.exq-wa { margin-top: 10px; border: 1.5px solid #15803D; background: #fff; color: #166534; }
-.exq-wa:hover { background: #F0FDF4; color: #166534; }
 .exq-error { margin: 0 0 10px; font-size: 14px; font-weight: 600; color: #B91C1C; }
 .exq-error:empty { display: none; }
 .exq-privacy { margin: 10px 0 0; font-size: 13px; text-align: center; color: #475569; }
 .exq-privacy a { color: #475569; text-decoration: underline; }
 .exq-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
+/* After sending: the phone number, WhatsApp and email */
 .exq-done { max-width: 340px; margin: 0 auto; text-align: center; }
-.exq [hidden] { display: none; }
-.exq-tick { display: inline-grid; place-items: center; width: 68px; height: 68px; border-radius: 50%; background: #DCFCE7; color: #15803D; font-size: 34px; line-height: 1; }
-.exq-done h3 { margin: 18px 0 8px; font: 700 24px/1.25 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; }
-.exq-done p { margin: 0 0 22px; font-size: 16px; color: #334155; }
-
-/* Phones hide the header button, so this one stays on screen beside the WhatsApp button */
-.exq-open { display: none; position: fixed; z-index: 9998; right: 94px; bottom: 27px; width: auto; height: 52px; margin: 0; padding: 0 24px; border: 0; border-radius: 26px; background: #B45309; color: #fff; box-shadow: 0 6px 20px rgba(2, 6, 23, .35); font: 700 16px/1 Inter, 'Segoe UI', sans-serif; cursor: pointer; }
-@media (max-width: 860px) { .exq-open { display: block; } }
-@media (max-width: 600px) { .exq-open { right: 80px; bottom: 16px; } }
-@media print { .exq-open { display: none; } }
+.exq-tick { display: inline-grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: #DCFCE7; color: #15803D; font-size: 30px; line-height: 1; }
+.exq-done h3 { margin: 14px 0 6px; font: 700 24px/1.25 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; }
+.exq-done p { margin: 0 0 18px; font-size: 16px; color: #334155; }
+.exq-direct { margin: 0; padding: 0; list-style: none; }
+.exq-direct li { margin: 0 0 10px; }
+.exq-direct a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 14px; border: 1.5px solid #94A3B8; border-radius: 10px; background: #fff; color: #0F172A; font: 600 16px/1.2 Inter, 'Segoe UI', sans-serif; text-decoration: none; overflow-wrap: anywhere; }
+.exq-direct a:hover { background: #F1F5F9; color: #0F172A; }
+.exq-direct .exq-wa { border-color: #15803D; background: #15803D; color: #fff; }
+.exq-direct .exq-wa:hover { background: #166534; color: #fff; }
+.exq-box [hidden], [data-extra][hidden] { display: none !important; }
 
 @media (max-width: 760px) {
   .exq { width: 100%; max-width: 100%; max-height: 90dvh; margin: auto 0 0; border-radius: 18px 18px 0 0; }
@@ -60,9 +61,10 @@
   .exq-side { padding: 18px 64px 16px 16px; border-right: 0; border-bottom: 4px solid #D97706; }
   .exq-side h2 { margin: 0 0 2px; font-size: 22px; }
   .exq-side p { font-size: 14px; }
-  .exq-logo, .exq-tips, .exq-side .exq-call { display: none; }
+  .exq-logo, .exq-tips { display: none; }
   .exq-main { padding: 16px 16px 20px; }
   .exq label { margin-bottom: 11px; }
+  .exq textarea { min-height: 76px; }
 }
 @media (max-width: 480px) { .exq-row { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .exq[open] { animation: none; } }

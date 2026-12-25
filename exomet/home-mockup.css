@@ -161,10 +161,10 @@ img { max-width: 100%; display: block; }
 
 .m-hero-dots {
   position: absolute; bottom: 52px; left: max(24px, calc((100% - 1280px)/2 + 24px));
-  z-index: 10; display: flex; gap: 8px;
+  z-index: 10; display: flex; gap: 0;
 }
 .m-dot {
-  width: 24px; height: 24px; padding: 8px; margin: -8px; border-radius: 999px; border: none; /* a small dot with a finger-sized tap area */
+  width: 24px; height: 24px; padding: 8px; margin: -8px 0; border-radius: 999px; border: none; /* a small dot with a finger-sized tap area */
   background: rgba(255, 255, 255, 0.45) content-box; cursor: pointer; transition: all 0.25s;
 }
 .m-dot.active { width: 44px; background-color: #F59E0B; }
@@ -494,7 +494,10 @@ img { max-width: 100%; display: block; }
   .m-product-cards, .m-res-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 768px) {
-  .m-hero { height: auto; padding: 48px 0 80px; }
+  .m-hero { display: grid; height: auto; min-height: 0; }
+  .m-slide { position: relative; inset: auto; grid-area: 1 / 1; padding: 36px 0 108px; }
+  .m-slide .m-hero-inner { padding-bottom: 0; }
+  .m-hero-dots { bottom: 66px; left: 24px; }
   .m-hero-inner { flex-direction: column; align-items: flex-start; }
   .m-hero-stats { flex-direction: row; width: 100%; justify-content: space-around; }
   .m-stat-row { border-bottom: none; padding-bottom: 0; }

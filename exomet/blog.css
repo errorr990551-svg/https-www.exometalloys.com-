@@ -229,7 +229,7 @@
 		transition: all 1s;	
 		text-align: left;
 		text-shadow: .2vw .2vw .2vw #333;
-		text-align: justify;
+		text-align: left;
 	}
 
 
@@ -523,7 +523,7 @@
 		top: 0;
 		border-radius: 1vw;
 	}
-	.media-blog > a > h4{
+	.media-blog > a > h3{
 		font-size: 2.5vw;
 		width: 65vw;
 		margin: 0;
@@ -539,7 +539,7 @@
 		position: absolute;
 		left: 25vw;
 		top: 4.5vw;
-		text-align: justify;
+		text-align: left;
 	}
 	.media-time{
 		font-size: 1vw;
@@ -782,7 +782,7 @@
 		width: 75vw;
 		transition: all 1s;	
 		text-align: left;
-		text-align: justify;
+		text-align: left;
 	}
 
 
@@ -1068,7 +1068,7 @@
 		left: 0;
 		top: 0;
 	}
-	.media-blog > a > h4{
+	.media-blog > a > h3{
 		font-size: 7.5vw;
 		width: 85vw;
 		margin: 3vw 2.5vw;
@@ -1079,7 +1079,7 @@
 		width: 85vw;
 		margin: 0 2.5vw;
 		line-height: 6vw;
-		text-align: justify;
+		text-align: left;
 	}
 	.media-time{
 		width: 30vw;

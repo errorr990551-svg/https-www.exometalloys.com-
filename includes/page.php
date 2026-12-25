@@ -65,7 +65,7 @@ function ex_page_top(array $page): void
       <p><?= $page['lead'] ?></p>
       <div class="xi-actions">
         <button type="button" class="xi-btn js-open-quote">Get a Quote</button>
-        <a class="xi-btn xi-btn-line" href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp <?= ex_h($exSettings['phone']) ?></a>
+        <a class="xi-btn xi-btn-line" href="/contact-us" data-contact="whatsapp"><span data-text="WhatsApp {}">Chat on WhatsApp</span></a>
       </div>
     </div>
   </div>

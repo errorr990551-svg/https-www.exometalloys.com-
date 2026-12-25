@@ -1,6 +1,5 @@
 
 
-let floatLogo = document.querySelector("#floatlogo");
 
 
 let fold = document.querySelector("#fold");
@@ -97,14 +96,6 @@ for (let i = 0; i < processButton.length; i++) {
 
 
 
-let mainAdvantage = document.querySelectorAll("#main-advantage > div");
-
-for (let i = 0; i < mainAdvantage.length; i++) {
-  mainAdvantage[i].addEventListener("click", () => {
-    floatcontact.className = (floatcontact.className == "floatcontact1")?"floatcontact2":"floatcontact1";
-  });
-  
-}
 
 
 
@@ -113,7 +104,6 @@ let rightButton = document.querySelector("#rightbutton1");
 let leftButton = document.querySelector("#leftbutton1");
 let alloyPage = document.querySelector("#alloypage");
 let se = document.querySelectorAll(".s-e-1, .s-e-2");
-let floatcontact = document.querySelector(".floatcontact1");
 let position = 0;
 let gradeFrame = document.querySelectorAll(".gradeframe1").length;
 
@@ -166,30 +156,3 @@ for (let i = 0; i < learnButton2.length; i++) {
 document.addEventListener("mousewheel", function(){
   clearInterval(navTimer);
 });
-
-//自动填充
-
-function tagDel(x) {
-  y = x.innerHTML.replace(/from Mumbai india/g, '').replace(/<[^<]+>/g, '').replace(/\s+/g, ' ').replace(/(\r\n|\n|\r)/gm, "").trim();
-  return y;
-}
-
-let bigContactBtn = document.querySelector("#contactbutton");
-let smallContactBtn = document.querySelectorAll("#main-advantage > div");
-let mainTitle = document.querySelector("#main-text > h1");
-let asideSubject = document.querySelector("#aside-subject");
-
-bigContactBtn.addEventListener("click", () => {
-  asideSubject.value = tagDel(mainTitle);
-});
-
-if (smallContactBtn !== null) {
-  for (let i = 0; i < smallContactBtn.length; i++) {
-    smallContactBtn[i].addEventListener("click", () => {
-      asideSubject.value = tagDel(mainTitle);
-    });
-  }
-}
-
-let footerSubject = document.querySelector("#footer-subject");
-if (footerSubject) footerSubject.value = tagDel(mainTitle);

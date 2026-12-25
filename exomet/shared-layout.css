@@ -93,7 +93,7 @@ header.ex-site-header {
   position: sticky !important;
   top: 0 !important;
   z-index: 10000 !important;
-  background: rgba(255, 255, 255, 0.97) !important;
+  background: #fff !important;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid #E2E8F0 !important;
@@ -390,7 +390,7 @@ footer.ex-site-footer::after {
   .ex-footer-grid { grid-template-columns: 1fr 1fr; }
   .ex-mega-menu { min-width: 620px; grid-template-columns: repeat(3, 1fr); }
 }
-@media (max-width: 860px) {
+@media (max-width: 1024px) {
   .ex-nav-links, .ex-nav-cta-group { display: none; }
   .ex-mobile-toggle { display: inline-flex; }
   .ex-nav-links.open {
@@ -407,8 +407,16 @@ footer.ex-site-footer::after {
     align-items: stretch;
   }
   .ex-mega-menu { display: none !important; }
-  .ex-footer-grid { grid-template-columns: 1fr; }
   .ex-top-bar-inner { justify-content: center; padding: 8px 0; }
+}
+@media (max-width: 860px) { .ex-footer-grid { grid-template-columns: 1fr; } }
+/* Small laptops: a tighter menu, so that it stays on one line */
+.ex-nav-link { white-space: nowrap; }
+@media (min-width: 1025px) and (max-width: 1240px) {
+  .ex-nav-inner { gap: 10px; }
+  .ex-nav-links { gap: 0; }
+  .ex-nav-link { padding: 10px 8px; font-size: 14px; }
+  .ex-btn-quote { padding: 10px 14px; }
 }
 
 /* The width and height on every <img> only reserve its shape while it loads. Page styles still set its size. */
@@ -429,7 +437,7 @@ footer.ex-site-footer::after {
 .ex-footer-places p { margin: 0 0 18px; font-size: 13.5px; line-height: 1.6; color: #CBD5E1; }
 .ex-footer-places .ex-col-title { margin-bottom: 8px; }
 .ex-footer-col a { overflow-wrap: anywhere; }
-.ex-hours { font-size: 13.5px; line-height: 1.5; }
+.ex-hours { font-size: 13.5px; line-height: 1.5; color: #CBD5E1; }
 .ex-mega-more { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; padding-top: 14px; border-top: 1px solid #E2E8F0; font-size: 13.5px; }
 .ex-mega-more strong { color: #0F172A; font-weight: 600; }
 .ex-mega-more a { color: #1D4ED8; text-decoration: none; }
@@ -437,6 +445,97 @@ footer.ex-site-footer::after {
 @media (max-width: 1024px) { .ex-facts { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 420px) { .ex-facts { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
-  .ex-top-left, .ex-top-contact a[href^="mailto"], .ex-top-contact a[href^="mailto"] + .ex-top-sep { display: none; }
-  .ex-top-contact { gap: 10px; font-size: 13px; }
+  .ex-top-left, .ex-top-contact [data-contact="email"], .ex-top-contact [data-contact="email"] + .ex-top-sep { display: none; }
+  .ex-top-bar-inner { padding: 0 12px; min-height: 40px; }
+  .ex-top-contact { gap: 12px; flex-wrap: nowrap; font-size: 13px; white-space: nowrap; }
 }
+
+/* Quote and WhatsApp buttons that stay on screen: a round button on computers, a bar with two buttons on phones and tablets */
+.ex-bar .exq-open { display: none; }
+.ex-wa-float { position: fixed; right: 24px; bottom: 24px; z-index: 9999; display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; box-shadow: 0 6px 20px rgba(15, 23, 42, .3); text-decoration: none; transition: transform .2s ease, background-color .2s ease; }
+.ex-wa-float:hover { background: #1EBE5D; transform: translateY(-2px) scale(1.06); }
+.ex-wa-float svg { display: block; width: 32px; height: 32px; fill: #fff; }
+.ex-wa-float span { display: none; }
+.ex-bar :is(a, button):focus-visible { outline: 3px solid #0F172A; outline-offset: -5px; }
+@media (max-width: 1024px) {
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
+  .ex-bar { position: fixed; z-index: 9999; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1fr 1fr; padding-bottom: env(safe-area-inset-bottom); background: #0A1628; box-shadow: 0 -4px 16px rgba(15, 23, 42, .25); }
+  .ex-bar .exq-open, .ex-wa-float { position: static; display: flex; align-items: center; justify-content: center; width: 100%; height: 56px; margin: 0; padding: 0 8px; border: 0; border-radius: 0; box-shadow: none; color: #fff; font: 700 16px/1.2 Inter, 'Segoe UI', sans-serif; cursor: pointer; }
+  .ex-bar .exq-open { background: #B45309; }
+  .ex-wa-float, .ex-wa-float:hover { background: #15803D; transform: none; }
+  .ex-wa-float svg { width: 24px; height: 24px; }
+  .ex-wa-float span { display: inline; }
+}
+@media print { .ex-bar { display: none; } }
+
+/* Buttons that open the quote form */
+.click-event { cursor: pointer; }
+.click-event:focus-visible { outline: 3px solid #D97706; outline-offset: 3px; }
+:is(#contactbutton, #contactbutton2, .contactbutton).click-event { display: flex; align-items: center; justify-content: center; gap: .5em; box-sizing: border-box; padding: 0 1em; }
+:is(#contactbutton, #contactbutton2, .contactbutton).click-event > :is(img, p) { position: static; flex: none; margin: 0; }
+:is(#contactbutton, #contactbutton2, .contactbutton).click-event > p { width: auto; line-height: 1.2; white-space: nowrap; }
+
+/* Element names inside the light parts of the composition bars */
+:is(.Cr, .Mo, .Ti, .Al, .Cu, .Ce, .S, .Si, .Fe, .Ni, .Co, .Mg) > .chemeicalp { color: #1E293B; }
+
+/* Data tables on grade and product pages: dark text on white. They used to lie on a photo. */
+#data-sheet, #technical-sheet-1 { background: #F8FAFC none !important; }
+#data-sheet::before, #data-sheet::after { content: none !important; }
+:is(#data-sheet, #technical-sheet-1) :is(h2, h2 > span, h3, caption) { color: #0F172A !important; text-shadow: none !important; }
+#data-sheet .tolerence-table, #technical-sheet-1 .tolerence-table { border: 1px solid #CBD5E1; border-collapse: collapse; background: #fff; color: #1E293B; }
+:is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { padding: .55em .7em; border: 1px solid #CBD5E1; text-align: center; }
+:is(#data-sheet, #technical-sheet-1) .tolerence-table th { background: #EEF2F7; color: #0F172A; }
+@media (max-width: 600px) {
+  :is(#data-sheet, #technical-sheet-1) .tolerence-table { width: max-content !important; min-width: 90vw; max-width: 900px; left: 0; margin: 0 5vw; padding: 0; }
+  :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { font-size: 14px; line-height: 1.4; }
+}
+
+/* Product pages: the specifications lie on a solid panel, and on phones the photo stays above them */
+#specifications-features-1::before { background-color: #EDEDED !important; }
+@media (max-width: 600px) {
+  #specifications-features-1 > #specifications-features-2 { position: relative; top: auto; }
+  #specifications-features-1 > #specifications-features-3 { padding-bottom: 12vw; }
+  /* Grade panels are wider than the screen, so keep each alloy name in view */
+  [id^="gradeframe"] > .grade-class { width: 72vw; margin: 4vw 98vw 4vw 5vw; }
+  #alloypage-out::before { content: "Swipe sideways for more grades \2192"; position: sticky; left: 0; display: block; padding: 0 0 10px; text-align: center; font: 600 14px/1.4 Inter, 'Segoe UI', sans-serif; color: #475569; }
+  main p { text-align: left; }
+}
+
+/* Grade pages: the size of the title follows the width as well as the height of the screen,
+   and the photos beside it leave room for the numbers. .long = names with 4 letters or more. */
+@media (min-width: 601px) {
+  body:has(#main-page > #main-title) { --u: min(1vh, 1vw); --half: 47; }
+  body:has(#main-page > #main-title.long) { --u: min(1vh, .8vw); --half: 62; }
+  body:has(#main-page > #main-title)::before, body:has(#main-page > #main-title)::after { background-size: max(0px, min(38vh, calc(50vw - var(--half) * var(--u)))); }
+  #main-page > #main-title > h1 { line-height: calc(9 * var(--u)); padding: 0 calc(6 * var(--u)); }
+  #main-title .h1-1 { font-size: calc(4 * var(--u)); }
+  #main-title .h1-2 { font-size: calc(18 * var(--u)); white-space: nowrap; }
+  #main-page > #main-title > div { width: calc(25 * var(--u)); height: calc(5 * var(--u)); font-size: calc(4 * var(--u)); line-height: calc(5 * var(--u)); white-space: nowrap; }
+  #main-page > #main-title > div::before, #main-page > #main-title > div::after { width: 100%; }
+}
+/* No room for the photos on tablets, nor beside long names on small laptops */
+@media (max-width: 1024px) { body:has(#main-page > #main-title)::before, body:has(#main-page > #main-title)::after { display: none; } }
+@media (max-width: 1240px) { body:has(#main-page > #main-title.long)::before, body:has(#main-page > #main-title.long)::after { display: none; } }
+:is(#data-sheet, #technical-sheet-1) .tolerence-table, :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { text-shadow: none; box-shadow: none; }
+
+/* The moving shapes behind product pages stay behind the header and footer, and off on phones */
+.ex-top-bar, .ex-site-footer { position: relative; z-index: 2; }
+@media (max-width: 1024px) { #background-thing { display: none; } }
+
+/* Readable text colours on the older pages */
+#fold > div, #fold5 > div { color: #fff !important; }
+.pro-div-3 { color: #334155 !important; }
+:is(.cr-matrix, .mo-matrix, .al-matrix, .ti-matrix, .cu-matrix, .fe-matrix, .co-matrix, .ni-matrix) { color: #1E293B !important; }
+.inconel-point { color: #B45309 !important; }
+.popular { opacity: 1 !important; }
+
+/* Phones: a dark layer behind the white process drawings, and room for the price button text */
+@media (max-width: 600px) {
+  #process-formula-1 { background-image: linear-gradient(rgba(15, 23, 42, .78), rgba(15, 23, 42, .78)), url(image/products/process-mobile.webp) !important; }
+}
+.price-lm { width: fit-content !important; margin-left: auto !important; margin-right: auto !important; padding-left: 1em !important; padding-right: 1em !important; white-space: nowrap; }
+
+/* Price pages and small headings: darker text */
+#current-price, #current-price > span, .circle-0 .value span { color: #334155 !important; }
+#con-1 .price { opacity: 1 !important; }
+h1 #small-h, #small-h { color: #475569; }

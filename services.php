@@ -27,7 +27,7 @@ ex_page_top([
 </ul>
 
 <h2>Sending a drawing</h2>
-<p>A PDF is best, but a clear photo of a hand sketch is enough to start. Send it on <a href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp</a> or by <a href="mailto:info@exometalloys.com">email</a> with:</p>
+<p>A PDF is best, but a clear photo of a hand sketch is enough to start. Send it on <a href="/contact-us" data-contact="whatsapp">WhatsApp</a> or by <a href="/contact-us" data-contact="email">email</a> with:</p>
 <ol>
   <li>The alloy and its standard</li>
   <li>The quantity</li>

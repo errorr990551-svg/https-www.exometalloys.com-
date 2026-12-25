@@ -44,5 +44,5 @@ ex_page_top([
 <p>If material still fails your inspection, we take it back and replace it. <a href="/how-to-order">How to order</a> covers samples, packing and delivery terms.</p>
 
 <h2>Talk to us</h2>
-<p><?= ex_h($exSettings['contact_person']) ?> answers inquiries. Call <a href="tel:<?= ex_h(ex_tel($exSettings['landline'])) ?>"><?= ex_h($exSettings['landline']) ?></a>, send a message on <a href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp</a>, or use the <a href="/contact-us">contact page</a>.</p>
+<p><?= ex_h($exSettings['contact_person']) ?> answers inquiries. Send your requirement through the <a href="/contact-us">contact page</a>, and you can then <a href="/contact-us" data-contact="landline">call us</a> or chat on <a href="/contact-us" data-contact="whatsapp">WhatsApp</a>.</p>
 <?php ex_page_bottom();

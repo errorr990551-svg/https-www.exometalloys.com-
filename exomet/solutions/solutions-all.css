@@ -249,7 +249,7 @@
 		font-size: 2vw;
 		line-height: 3vw;
 		font-weight: lighter;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#grade-section{
@@ -462,7 +462,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;
@@ -1099,7 +1099,7 @@
 		font-size: 5vw;
 		line-height: 7vw;
 		font-weight: lighter;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#grade-section{
@@ -1260,7 +1260,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;

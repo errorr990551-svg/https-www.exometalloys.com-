@@ -44,9 +44,6 @@
 		transform: translate(-50%, 0vw);
 		background: linear-gradient(white 0%, white 80%, transparent 100%);
 	}
-	#nav-btn{
-		display: none;
-	}
 	.click-event{
 		cursor: pointer;
 	}
@@ -1048,24 +1045,6 @@
 		top: 2.3vw;
 		left: -2vw;
 	}
-	#footer-contact-1{
-		font-size: 2.2vw;
-		font-weight: bold;
-		color: #dddddd;
-		width: 25vw;
-		position: absolute;
-		top: 16vw;
-		left: 18vw;
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-	}
-	#footer-contact-1 > .copy-button{
-		margin: 0;
-	}
-	#footer-contact-1 > .copy-text{
-		color: #fff;
-	}
 	#footer-contact-2{
 		font-size: 2.2vw;
 		font-weight: bold;
@@ -1138,9 +1117,6 @@
 	.footer-form-2 textarea:focus{
 		border-bottom: solid 0.15vw white;
 	}
-	#footer-form{
-		padding-left: 2vw;
-	} 
 	#footer-submit{
 		width: 10vw;
 		height: 2.5vw;
@@ -1345,35 +1321,6 @@
 		font-size: 1.2vw;
 		text-align: center;
 	}
-	#arrowup::after{
-		content: "";
-		display: block;
-		width: 0;
-		height: 0;
-		border: solid 1vw transparent;
-		border-bottom: solid 1vw white;
-		margin: 0;
-		position: absolute;
-		left: 0.75vw; 
-		transform: scale(0.7, 1);
-		top: 0.1vw;
-	}
-	#arrowup{
-		width: 3.5vw;
-		height: 3.5vw;
-		background-color: #333333;
-		position: absolute;
-		right: 2.25vw;
-		bottom: 3vw;
-		border-radius: 5vw;
-		cursor: pointer;
-		box-shadow: 0.6vw 0.6vw 1.8vw #333333;
-		transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
-	}
-	#arrowup:hover{
-		transform: scale(1.1, 1.1);
-		box-shadow: 0.6vw 0.6vw 2.4vw #333333;
-	}
 	
 	#calc-logo{
 		width: 3.5vw;
@@ -1424,204 +1371,8 @@
 		background-color: #333333;
 		transform: translate(0, 0.55vw);
 	}
-
-
-
-
-
-	#floatbutton{
-		width: 3.5vw;
-		height: 3.5vw;
-		background: #111827;
-		position: fixed;
-		right: 2.2vw;
-		bottom: 2.2vw;
-		border-radius: 5vw;
-		cursor: pointer;
-		box-shadow: 0.6vw 0.6vw 1.8vw #333333;
-		transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
-		z-index: 50;
-	}
-	#floatbutton:hover{
-		transform: scale(1.1, 1.1);
-		box-shadow: 0.6vw 0.6vw 2.4vw #333333;
-	}
-	#floatlogo{
-		position: absolute;
-		left: 0.25vw;
-		top: 0.25vw;
-		width: 3vw;
-		height: auto;
-		cursor: pointer;
-	}
-	#floatcontact{
-		flex-direction: column-reverse;
-		display: flex;
-		justify-content: center;
-		position: fixed;
-		left: 0;
-		bottom: 0;
-		width: 60vw;
-		height: 100vh;
-		transition: transform 0.6s, opacity 0.6s;
-		background-color: white;
-		transform-origin: 95vw 85vh;
-		z-index: 201;
-	}
-	#floatcontact::before{
-		content: "";
-		height: 100vh;
-		width: 60vw;
-		background-color: #fff;
-		position: absolute;
-		top: 0;
-		left: 0vw;
-		transform: skew(-15deg);
-		z-index: -1;
-	}
-	#floatcontact::after{
-		content: "GET A QUOTE NOW";
-		background-color: rgba(25, 25, 25, 0.9);
-		padding: 6vh 0;
-		padding-right: 30vw;
-		height: 100vh;
-		font-size: 20vh;
-		line-height: 22vh;
-		font-weight: bold;
-		width: 30vh;
-		position: absolute;
-		color: #fff;
-		top: 0;
-		left: 59vw;
-		transform: skew(-15deg);
-		z-index: -1;
-	}
-	.floatcontact1{
-		transform: translate(-110%, 0);
-		opacity: 0;
-		pointer-events: none;
-	}
-	.floatcontact2{
-		transform: translate(0, 0);
-		opacity: 1;
-		pointer-events: inherit;
-	}
-	#floatcross{
-		position: absolute;
-		right: -36.75vw;
-		bottom: 2.5vw;
-		border-radius: 3vw;
-		width: 3vw;
-		height: 3vw;
-		cursor: pointer;
-		display: block;
-		background: #111827;
-	    transform: rotate(45deg);
-	}
-	#floatcross::before{
-		content: "";
-		width: 2vw;
-		height: .5vw;
-		background-color: #fff;
-		position: absolute;
-		left: .5vw;
-		top: 1.25vw;
-	}
-	#floatcross::after{
-		content: "";
-		height: 2vw;
-		width: .5vw;
-		background-color: #fff;
-		position: absolute;
-		top: .5vw;
-		left: 1.25vw;
-	}
-	.contactslogo{
-		width: 2.3vw;
-	}
 	.contact-div{
 		margin-left: 1vw;
-	}
-	#floatinformation{
-		font-weight: bold;
-		color: #333333;
-		font-size: 2vw;
-		justify-content: center;
-		margin-bottom: 3vh;
-		padding-left: 6vw;
-	}
-	#floatinformation li{
-		margin-top: 3vh!important;
-		margin-bottom: 3vh!important;
-		line-height: 0px!important;
-		margin: 0;
-		display: flex;
-		align-items: center;
-	}
-	.copy-button{
-		width: 8vw;
-		height: 2.3vw;
-		border-radius: 2.3vw;
-		margin-left: 1vw;
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		cursor: pointer;
-		transition: transform .2s;
-	    background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
-	}
-	.copy-button:hover{
-		transform: scale(1.1);
-	}
-	.copy-button:active{
-		transform: scale(1);
-	}
-	.copy-button::before{
-		content: "";
-		width: .5vw;
-		height: .8vw;
-		border-radius: .2vw;
-		border: solid .2vw #fff;
-		box-shadow: .25vw .25vw 0 0 #fff;
-		transform: translate(0, -.125vw);
-	}
-	.copy-button::after{
-		content: "COPY";
-		font-size: 1.35vw;
-		font-weight: bold;
-		color: #fff;
-		margin-left: .8vw;
-	}
-	.copy-text{
-		color: #111827;
-		font-size: 1.3vw;
-		line-height: 3.5vw;
-		padding-left: 1vw;
-		opacity: 0;
-		font-weight: bold;
-		pointer-events: none;
-		transition: all .2s;
-	}
-	#input-copy{
-		position: fixed;
-		top: 0;
-		left: 0;
-		opacity: 0;
-		pointer-events: none;
-	}
-	#floatform{
-		width: 45vw;
-		padding-left: 6vw;
-		display: flex;
-		flex-wrap: wrap;
-	}
-	.short-input{
-		width: 20vw;
-		margin: 1.5vw 1vw;
-	}
-	.long-input{
-		width: 42vw;
-		margin: 1.5vw 1vw;
 	}
 	.form1{
 	    border-color: #666666;
@@ -1677,7 +1428,7 @@
 	    font-weight: bold;
 		font-size: 1.8vw;
 	    text-align: center;
-	    background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+	    background: #B45309;
 	    color: white;
 	    box-shadow: 0.5vw 0.5vw 1vw #666666;
 	    border-radius: 10vw;
@@ -1686,10 +1437,6 @@
 	    height: 3.5vw;
 	    border-style: none;
 		line-height: 3.5vw;
-	}
-	#aside-submit{
-		display: flex;
-		margin: 1vw;
 	}
 	#errorMessage2{
 		color: #F59E0B;
@@ -1922,49 +1669,10 @@
 		color: #111827;
 		font-size: 1.5vw;
 	}
-
-	#tariff{
-		width: 100vw;
-		height: 3.5vw;
-		display: flex;
-		align-items: center;
-		position: fixed;
-		left: 0;
-		bottom: 0;
-		z-index: 49;
-		background: #111827;
-	}
-	#tariff-head{
-		width: 18.5vw;
-		display: flex;
-		align-items: center;
-		padding: 0 .8vw;
-	}
-	#tariff-head > img{
-		width: 3.8vw;
-		border-radius: .5vw;
-		margin-right: .8vw;
-	}
-	#tariff-head > p{
-		font-size: 1.5vw;
-		color: #fff;
-		font-weight: bold;
-	}
-	#tariff-body{
-		width: 79vw;
-		overflow: hidden;
-	}
 	@keyframes tariff{
 		0% {transform: translate(100%, 0);}
 		100% {transform: translate(-150%, 0);}
-	}
-	#tariff-body > p{
-		white-space: nowrap;
-		font-size: 1.2vw;
-		color: #fff;
-		animation: tariff backwards infinite linear 20s;
-	}
-}
+	}}
 
 
 
@@ -2075,24 +1783,6 @@
 	.up-word{
 		font-size: 1vw;
 		vertical-align: super;
-	}
-	#nav-btn{
-		width: 12vw;
-		height: 12vw;
-		position: absolute;
-		top: 0;
-		right: 2vw;
-	}
-	#nav-btn::before{
-		content: "";
-		position: absolute;
-		left: 2vw;
-		top: 4vw;
-		width: 8vw;
-		height: 1.5vw;
-		background-color: #333;
-		border-radius: 2vw;
-		box-shadow: 0 2.5vw 0 0 #333;
 	}
 	.header-content{
 		display: none;
@@ -2268,14 +1958,6 @@
 		position: absolute;
 		top: 9.9vw;
 		left: -6vw;
-	}
-	#footer-contact-1{
-		font-size: 6vw;
-		font-weight: bold;
-		color: #dddddd;
-		width: 80vw;
-		position: relative;
-		padding: 2vw 10vw;
 	}
 	#footer-contact-2{
 		font-size: 6vw;
@@ -2521,36 +2203,6 @@
 		font-size: 3.6vw;
 		text-align: center;
 	}
-	#arrowup::after{
-		content: "";
-		display: block;
-		width: 0;
-		height: 0;
-		border: solid 3vw transparent;
-		border-bottom: solid 3vw white;
-		margin: 0;
-		position: absolute;
-		left: 2.25vw; 
-		transform: scale(0.7, 1);
-		top: 0.3vw;
-	}
-	#arrowup{
-		width: 10.5vw;
-		height: 10.5vw;
-		background-color: #333333;
-		position: absolute;
-		right: 5vw;
-		bottom: calc(2.5vh + 13vw);
-		border-radius: 15vw;
-		cursor: pointer;
-		box-shadow: 1.8vw 1.8vw 5.4vw #333333;
-		-moz-box-shadow: 1.8vw 1.8vw 5.4vw #333333;
-		transition: all 0.3s ease-out;
-		-webkit-transition: all 0.3s ease-out;
-		-o-transition: all 0.3s ease-out;
-		-moz-transition: all 0.3s ease-out;
-		z-index: 1;
-	}
 	
 	
 	
@@ -2564,184 +2216,11 @@
 		opacity: 1!important;
 		text-decoration: none;
 	}
-
-
-
-
-
-
-	#floatbutton{
-		width: 10.5vw;
-		height: 10.5vw;
-		background: #111827;
-		position: fixed;
-		right: 5vw;
-		bottom: 2.5vh;
-		border-radius: 15vw;
-		cursor: pointer;
-		box-shadow: 1.8vw 1.8vw 5.4vw #333333;
-		-moz-box-shadow: 1.8vw 1.8vw 5.4vw #333333;
-		transition: all 0.3s ease-out;
-		-webkit-transition: all 0.3s ease-out;
-		-o-transition: all 0.3s ease-out;
-		-moz-transition: all 0.3s ease-out;
-		z-index: 50;
-	}
-	#floatlogo{
-		position: absolute;
-		left: 0.75vw;
-		top: 0.75vw;
-		width: 9vw;
-		height: auto;
-		cursor: pointer;
-	}
-	#floatcontact{
-		flex-direction: column-reverse;
-		display: flex;
-		justify-content: center;
-		position: fixed;
-		left: 0;
-		bottom: 0;
-		width: 100vw;
-		height: 100vh;
-		transition: all 0.6s;
-		background-color: #fff;
-		transform-origin: 95vw 85vh;
-		z-index: 201;
-	}
-	.floatcontact1{
-		transform: translate(-100vw, 0);
-		pointer-events: none;
-		opacity: 0;
-	}
-	.floatcontact2{
-		transform: translate(0, 0);
-		pointer-events: inherit;
-		opacity: 1;
-	}
-	#floatcross{
-		position: absolute;
-		left: 85vw;
-		bottom: 6.5vw;
-		border-radius: 9vw;
-		width: 9vw;
-		height: 9vw;
-		cursor: pointer;
-		display: block;
-		background: #111827;
-	    transform: rotate(45deg);
-	}
-	#floatcross::before{
-		content: "";
-		width: 6vw;
-		height: 1.5vw;
-		background-color: #fff;
-		position: absolute;
-		left: 1.5vw;
-		top: 3.75vw;
-	}
-	#floatcross::after{
-		content: "";
-		height: 6vw;
-		width: 1.5vw;
-		background-color: #fff;
-		position: absolute;
-		top: 1.5vw;
-		left: 3.75vw;
-	}
-	.contactslogo{
-		width: 6.9vw;
-	}
 	.contact-div{
 		margin-left: 3vw;
 		width: 80vw;
 		height: 6vw;
 		line-height: 6vw;
-	}
-	#floatinformation{
-		font-weight: bold;
-		color: #333333;
-		font-size: 6vw;
-		justify-content: center;
-		margin: 10vh 0 3vh 0;
-		padding-left: 10vw;
-	}
-	#floatinformation li{
-		margin-top: 1.5vh!important;
-		margin-bottom: 1.5vh!important;
-		line-height: 0px!important;
-		margin: 0;
-		width: 100vw;
-		display: flex;
-		align-items: center;
-		flex-wrap: wrap;
-	}
-	#footer-contact-1{
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-	}
-	.copy-button{
-		width: 24vw;
-		height: 6.9vw;
-		border-radius: 6.9vw;
-		margin: 3vw 0;
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		cursor: pointer;
-		transition: transform .2s;
-	    background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
-		display: none;
-	}
-	.copy-button:active{
-		transform: scale(.9);
-	}
-	.copy-button::before{
-		content: "";
-		width: 1.5vw;
-		height: 2.4vw;
-		border-radius: .6vw;
-		border: solid .6vw #fff;
-		box-shadow: .75vw .75vw 0 0 #fff;
-		transform: translate(0, -.375vw);
-	}
-	.copy-button::after{
-		content: "COPY";
-		font-size: 4.05vw;
-		font-weight: bold;
-		color: #fff;
-		margin-left: 2.4vw;
-	}
-	.copy-text{
-		display: none;
-		color: #111827;
-		font-size: 4.5vw;
-		padding-left: 3vw;
-		opacity: 0;
-		font-weight: bold;
-		pointer-events: none;
-		transition: all .2s;
-	}
-	#footer-contact-1 > .copy-text{
-		color: #fff;
-		font-size: 4.5vw;
-	}
-	#input-copy{
-		position: fixed;
-		top: 0;
-		left: 0;
-		opacity: 0;
-		pointer-events: none;
-	}
-	#floatform{
-		width: 80vw;
-		padding-left: 10vw;
-	}
-	#floatform div{
-		margin: 5vh 0 0 0;
-		padding: 0;
-		width: 80vw;
 	}
 	.form1{
 	    border-color: #666666;
@@ -2796,7 +2275,7 @@
 		font-size: 6vw;
 		padding: 1.5vw;
 	    text-align: center;
-	    background: linear-gradient(105deg, #535aea 0%, #5385ea 50%, #4fabde 100%);
+	    background: #B45309;
 	    color: white;
 	    box-shadow: 1.5vw 1.5vw 3vw #666666;
 	    border-radius: 10vw;
@@ -2844,10 +2323,6 @@
 
 	#send-data{
 		display: none;
-	}
-
-	#tariff{
-		display: none;		
 	}
 
 }

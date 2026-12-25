@@ -5,7 +5,7 @@
 	background-color: #D97706;
 }
 .incoloy-point::before{
-	background-color: #eeeeee;
+	background-color: #1E293B;
 }
 .hastelloy-point::before{
 	background-color: #475569;
@@ -369,7 +369,7 @@
 		line-height: 3.5vw;
 		color: #fff;
 		border-radius: 50vw;
-		background: linear-gradient(105deg, #cd53ea 0, #a853ea 10%, #8653ea 20%, #7053ea 30%, #535aea 40%, #5385ea 50%, #4fabde 60%, #50aadc 70%, #53b4ea 80%, #5e53ea 90%, #a678ef 100%);
+		background: #B45309;
 		position: absolute;
 		left: -7vw;
 		top: 0vw;
@@ -1001,7 +1001,7 @@
 		right: 1vw;
 		width: 6vw;
 		height: 2vw;
-		background-color: white;
+		background-color: #111827;
 		color: #fff;
 		text-align: center;
 		border-radius: 2vw;
@@ -1018,7 +1018,7 @@
 		left: 1vw;
 		width: 6vw;
 		height: 2vw;
-		background-color: white;
+		background-color: #111827;
 		color: #fff;
 		text-align: center;
 		border-radius: 2vw;
@@ -1191,7 +1191,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;
@@ -1891,7 +1891,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		margin: 1.5vw 0;
-		text-align: justify;
+		text-align: left;
 	}
 	.grade-point{
 		display: flex;
@@ -2242,7 +2242,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-class{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-class{
 		background-color: #475569;

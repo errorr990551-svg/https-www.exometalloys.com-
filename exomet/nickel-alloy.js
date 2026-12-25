@@ -2,7 +2,6 @@ let rightButton = document.querySelector("#rightbutton1");
 let leftButton = document.querySelector("#leftbutton1");
 let alloyPage = document.querySelector("#alloypage");
 let contactButton = document.querySelector("#contactbutton");
-let floatcontact = document.querySelector(".floatcontact1");
 let position = 0;
 
 rightButton.addEventListener("click", function(){

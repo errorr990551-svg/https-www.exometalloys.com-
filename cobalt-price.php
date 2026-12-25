@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/cobalt-price">
     	<meta name="keywords" content="Cobalt Price">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="Here you can see the latest cobalt prices and trends in cobalt prices, the comparison of cobalt prices and the distribution of cobalt prices.">
+    	<meta name="description" content="Cobalt price history in RMB per ton for the two years up to April 2026, with charts by month, week and day. Ask EXOMET ALLOYS for a price based on today's market.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Cobalt Price — EXOMET ALLOYS">
@@ -17,11 +17,11 @@
         <meta property="og:url" content="https://www.exometalloys.com/cobalt-price">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/newsletter.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="Here you can see the latest cobalt prices and trends in cobalt prices, the comparison of cobalt prices and the distribution of cobalt prices.">
+        <meta property="og:description" content="Cobalt price history in RMB per ton for the two years up to April 2026, with charts by month, week and day. Ask EXOMET ALLOYS for a price based on today's market.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/cobalt-price.css?v=f794ec46"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/cobalt-price.css?v=639330c9"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/cobalt-price", "url": "https://www.exometalloys.com/cobalt-price", "name": "Cobalt Price", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/cobalt-price#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/cobalt-price#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price"}, {"@type": "ListItem", "position": 4, "name": "Cobalt Price", "item": "https://www.exometalloys.com/cobalt-price"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -48,7 +48,7 @@
 
         <main>
             <section id="pricepage">
-                <h1>Mumbai, India<span>Cobalt Price</span> (RMB)</h1>
+                <h1><span>Cobalt Price</span> (RMB per ton)</h1>
                 <div id="date-current">
                     <div id="date-button">
                         <div class="time">12 Months</div>
@@ -57,7 +57,7 @@
                         <div class="time">8 Days</div>
                         <div class="time">2 Years</div>
                     </div>
-                    <p id="current-price">Current Price<br> RMB 
+                    <p id="current-price">Price on 20 Apr 2026<br> RMB 
                         <span>
                             416500                        </span> / Ton
                     </p>                    
@@ -71,7 +71,7 @@
                 <div id="price-table-1-2">
                     <div>
                         <div id="con-1">                            
-                            <div class="price" data-time="2 Years Ago" style="opacity: 0.6; width: calc(228000vw / 18000 - 45000vw / 18000)"><div class="current-price">228000</div><div class="current-date">24/03/26</div></div><div class="price" data-time="1 Year Ago" style="opacity: 0.6; width: calc(163500vw / 18000 - 45000vw / 18000)"><div class="current-price">163500</div><div class="current-date">25/02/03</div></div><div class="price" data-time="1 Season Ago" style="opacity: 0.7; width: calc(409000vw / 18000 - 45000vw / 18000)"><div class="current-price">409000</div><div class="current-date">25/12/02</div></div><div class="price" data-time="1 Month Ago" style="opacity: 0.8; width: calc(434000vw / 18000 - 45000vw / 18000)"><div class="current-price">434000</div><div class="current-date">26/03/06</div></div><div class="price" data-time="1 Week Ago" style="opacity: 0.9; width: calc(414000vw / 18000 - 45000vw / 18000)"><div class="current-price">414000</div><div class="current-date">26/04/13</div></div><div class="price" data-time="Now" style="width: calc(416500vw / 18000 - 45000vw / 18000)"><div class="current-price">416500</div><div class="current-date">26/04/20</div></div>                        </div>
+                            <div class="price" data-time="2 Years Ago" style="opacity: 0.6; width: calc(228000vw / 18000 - 45000vw / 18000)"><div class="current-price">228000</div><div class="current-date">24/03/26</div></div><div class="price" data-time="1 Year Ago" style="opacity: 0.6; width: calc(163500vw / 18000 - 45000vw / 18000)"><div class="current-price">163500</div><div class="current-date">25/02/03</div></div><div class="price" data-time="1 Season Ago" style="opacity: 0.7; width: calc(409000vw / 18000 - 45000vw / 18000)"><div class="current-price">409000</div><div class="current-date">25/12/02</div></div><div class="price" data-time="1 Month Ago" style="opacity: 0.8; width: calc(434000vw / 18000 - 45000vw / 18000)"><div class="current-price">434000</div><div class="current-date">26/03/06</div></div><div class="price" data-time="1 Week Ago" style="opacity: 0.9; width: calc(414000vw / 18000 - 45000vw / 18000)"><div class="current-price">414000</div><div class="current-date">26/04/13</div></div><div class="price" data-time="Latest" style="width: calc(416500vw / 18000 - 45000vw / 18000)"><div class="current-price">416500</div><div class="current-date">26/04/20</div></div>                        </div>
                         <div id="p-c">Price Contrast</div>
                     </div>
                     <div>
@@ -82,53 +82,8 @@
                 </div>
             </section>
         </main>
-
-
-        <aside id="float-form">
-    <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" width="76" height="76">
-    </div>
-    <div id="floatcontact" class="floatcontact1">
-        <div id="floatcross"></div>
-        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-            <div class="short-input">
-                <label class="label" for="aside-email">Your E-mail:</label>
-                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
-            </div>
-            <div class="short-input">
-                <label class="label" for="aside-subject">Subject:</label>
-                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
-            </div>
-            <div class="long-input">
-                <label class="label" for="aside-content">Your Request:</label>
-                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
-            </div>
-            <div id="aside-submit">
-                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
-                <p id="errorMessage2">&emsp;</p>
-            </div>
-        </form>
-        <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
-        </ul>
-    </div>
-</aside>
-
-
-<aside id="input-copy">
-    <input type="text" value="info@exometalloys.com" aria-label="Email address">
-</aside>
-
-
-
-
-
-
-
         <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/cobalt-price.js?v=e2c8ec6f"></script>
-        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/nav.js?v=56591bc9"></script>
 </body>
 
 </html>

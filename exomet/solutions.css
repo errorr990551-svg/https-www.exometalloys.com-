@@ -17,7 +17,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-point::before{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-point::before{
 		background-color: #475569;
@@ -107,7 +107,7 @@
 	}
 	#des-div > p{
 		font-size: 1.3vw;
-		text-align: justify;
+		text-align: left;
 		line-height: 1.8vw;
 		animation-delay: .2s;
 	}
@@ -245,7 +245,7 @@
 	#solutions-choose > a > div > p{
 		font-size: 1.3vw;
 		line-height: 1.8vw;
-		text-align: justify;
+		text-align: left;
 	}
 }
 
@@ -295,7 +295,7 @@
 		background-color: #D97706;
 	}
 	.incoloy-point::before{
-		background-color: #eeeeee;
+		background-color: #1E293B;
 	}
 	.hastelloy-point::before{
 		background-color: #475569;
@@ -393,7 +393,7 @@
 	}
 	#des-div > p{
 		font-size: 4.5vw;
-		text-align: justify;
+		text-align: left;
 		line-height: 6vw;
 		animation-delay: .2s;
 	}
@@ -518,7 +518,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		margin: 0;
-		text-align: justify;
+		text-align: left;
 	}
 	.solutions-learn-more{
 		width: 45vw;

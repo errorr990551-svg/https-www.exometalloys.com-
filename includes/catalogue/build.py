@@ -1,7 +1,8 @@
 """Make the company brochure and the five product catalogues in exomet/catalog/.
 
 Run: python3 includes/catalogue/build.py [folder for the PDFs]
-Sizes come from SIZES below. Alloys and standards come from the website's product pages, and contact details from includes/db.php.
+Sizes come from SIZES below. Alloys and standards come from the website's product pages, and company details from includes/db.php.
+Phone numbers and email addresses stay out of the PDFs: visitors get them after sending the form.
 """
 import html
 import re
@@ -122,11 +123,8 @@ def alloy_table(group):
 
 CONTACT = f'''<section class="contact"><h2>Contact</h2><div class="three"><dl>
 <dt>Contact person</dt><dd>{e(S["contact_person"])}</dd>
-<dt>WhatsApp</dt><dd>{e(S["phone"])}</dd>
-<dt>Mobile and landline</dt><dd>{e(S["phone2"])}<br>+91 22 66394468</dd></dl><dl>
-<dt>Email</dt><dd>{e(S["email"])}<br>{e(S["email2"])}</dd>
-<dt>Website</dt><dd>www.exometalloys.com</dd>
 <dt>Working hours</dt><dd>{e(S["hours"])}</dd></dl><dl>
+<dt>Prices, phone and WhatsApp</dt><dd>Short form on<br><a href="https://www.exometalloys.com/contact-us">exometalloys.com/contact-us</a></dd></dl><dl>
 <dt>Office</dt><dd>{e(S["address"])}</dd>
 <dt>Works and warehouse</dt><dd>{e(S["works_address"])}</dd></dl></div></section>'''
 
@@ -176,7 +174,8 @@ svg{display:block;width:11mm;height:11mm}
 .dims span{display:block;font-size:8.2pt;color:#475569}
 h3.group{margin-top:4mm}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 10mm}
-.three{display:grid;grid-template-columns:auto auto 1fr;gap:0 9mm;font-size:9.2pt;line-height:1.42}
+a{color:inherit}
+.three{display:grid;grid-template-columns:auto auto 1fr;gap:0 7mm;font-size:9.2pt;line-height:1.42}
 .contact h2{margin-top:6mm}
 .contact dd{margin-bottom:1.5mm}
 ul,ol{margin:0;padding-left:5mm}
@@ -237,12 +236,12 @@ const { chromium } = require('playwright');
   for (const [src, pdf] of JSON.parse(process.argv[1])) {
     await p.goto('file://' + src); await p.evaluate(() => document.fonts.ready);
     await p.pdf({ path: pdf, format: 'A4', printBackground: true, displayHeaderFooter: true, headerTemplate: '<span></span>', tagged: true, outline: true,
-      footerTemplate: '<div style="width:100%;padding:0 15mm;display:flex;justify-content:space-between;font:7.5pt Inter,sans-serif;color:#475569"><span>EXOMET ALLOYS &nbsp;|&nbsp; www.exometalloys.com &nbsp;|&nbsp; WhatsApp PHONE</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
+      footerTemplate: '<div style="width:100%;padding:0 15mm;display:flex;justify-content:space-between;font:7.5pt Inter,sans-serif;color:#475569"><span>EXOMET ALLOYS &nbsp;|&nbsp; www.exometalloys.com/contact-us</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>',
       margin: { top: '14mm', bottom: '14mm', left: '15mm', right: '15mm' } });
   }
   await b.close();
 })();
-'''.replace('PHONE', S['phone'])
+'''
 
 if __name__ == '__main__':
     import json

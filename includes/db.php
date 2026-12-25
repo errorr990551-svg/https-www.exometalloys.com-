@@ -65,7 +65,7 @@ final class ExometDB
 
         // Create tables and defaults once, not on every page view
         $version = (int) $pdo->query('PRAGMA user_version')->fetchColumn();
-        if ($version < 2 || getenv('EXOMET_ADMIN_PASSWORD') !== false) {
+        if ($version < 3 || getenv('EXOMET_ADMIN_PASSWORD') !== false) {
             self::initSchema($pdo);
             if ($version === 1) {
                 $stmt = $pdo->prepare('UPDATE settings SET s_val = :new WHERE s_key = :k AND s_val = :old');
@@ -73,7 +73,10 @@ final class ExometDB
                     $stmt->execute([':new' => EX_SETTINGS[$k], ':k' => $k, ':old' => $old]);
                 }
             }
-            $pdo->exec('PRAGMA user_version = 2');
+            if (!in_array('company', array_column($pdo->query('PRAGMA table_info(inquiries)')->fetchAll(), 'name'), true)) {
+                $pdo->exec("ALTER TABLE inquiries ADD COLUMN company TEXT NOT NULL DEFAULT ''");
+            }
+            $pdo->exec('PRAGMA user_version = 3');
         }
         self::$pdo = $pdo;
         return $pdo;
@@ -106,6 +109,7 @@ final class ExometDB
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 name TEXT NOT NULL,
                 email TEXT NOT NULL,
+                company TEXT NOT NULL DEFAULT '',
                 phone TEXT NOT NULL DEFAULT '',
                 grade TEXT NOT NULL DEFAULT '',
                 product TEXT NOT NULL DEFAULT '',

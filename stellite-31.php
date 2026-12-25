@@ -21,8 +21,8 @@
         <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-stellite.css?v=e11c2b43"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-stellite.css?v=d61eb7a8"/>
         <link rel="stylesheet" href="exomet/chemical-stellite.css?v=ba65b845"/>
         <style type="text/css">
             :root{
@@ -41,7 +41,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/stellite-31", "url": "https://www.exometalloys.com/stellite-31", "name": "Stellite 31", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/stellite-31#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/grades/stellite-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/stellite-31#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/stellite-31#article", "headline": "Stellite 31 Technical Overview", "about": {"@type": "Thing", "name": "Stellite 31"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/stellite-31"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/grades/stellite-1.webp"}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/stellite-31#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Stellite", "item": "https://www.exometalloys.com/stellite"}, {"@type": "ListItem", "position": 4, "name": "Stellite 31", "item": "https://www.exometalloys.com/stellite-31"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -72,16 +72,16 @@
                 <div id="main-title">
                     <div>UNS R30031</div>
                     <h1>
-                        <span class="h1-1"><img src="exomet/image/grades/a-3.svg" alt="stellite" width="284" height="284"><span>S</span>tellite Alloy</span><br>
+                        <span class="h1-1">Stellite Alloy</span><br>
                         <span class="h1-2">31</span>
                     </h1>
-                    <div>UNS R30031</div>
+                    <div>EN 10204 3.1</div>
                 </div>
                 <ol id="breadol" aria-label="Breadcrumb">
                     <li><a href="/"><b>Home</b></a></li>
                     <li><a href="/grades"><b>Grades</b></a></li>
                     <li><a href="/stellite"><b>Stellite</b></a></li>
-                    <li class="bread-li"><img src="exomet/image/grades/a.svg" alt="stellite" width="284" height="284"><span>S</span>tellite 31</li>
+                    <li class="bread-li">Stellite 31</li>
                 </ol>
                 <div id="button-div">
                     <div id="contactbutton" class="click-event">
@@ -89,7 +89,7 @@
                         <p>Request Technical Quote</p>
                     </div>
                     <div id="learn-button">
-                        <div id="learn-button-1">Learn about <span id="learn-stellite"><img src="exomet/image/grades/a-3.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31</div>
+                        <div id="learn-button-1">Learn about <span id="learn-stellite">Stellite</span> 31</div>
                         <div id="learn-button-2">
                             <div>Products Available</div>
                             <div>Introduction</div>
@@ -167,7 +167,7 @@
             </section>
             <section id="intro-page">
                 <div>
-                    <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 Introduction</span></h2>
+                    <h2 class="grade-h2"><span>Stellite 31 Introduction</span></h2>
                     <div id="basic-info">
                         <div class="type-div">
                             <img class="type-svg" src="exomet/image/media/solid-solution-strengthened-alloy.svg" alt="logo of solid solution strengthened alloy" loading="lazy" width="71" height="71">
@@ -201,15 +201,15 @@
                         </div>
                     </div>
                     <h3>Overview</h3>
-                    <p>EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 Products.</p>
-                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 is a cobalt-base, high-temperature superalloy having high tensile and creep properties. It is superior in stress-rupture properties to many alloys commercially available, especially at 1700°F (926°C) and 1800°F (980°C).</p>
-                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 is resistant to oxidizing and reducing atmospheres up to 2100°F (1150°C). It has excellent resistance to thermal and mechanical shock. Due to its high temperature properties, <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 is often used in gas turbine engines in areas subject to hot gas erosion, as well as furnace working tools that require a combination of mechanical integrity and hot wear resistance.</p>
+                    <p>EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Stellite 31 Products.</p>
+                    <p>Stellite 31 is a cobalt-base, high-temperature superalloy having high tensile and creep properties. It is superior in stress-rupture properties to many alloys commercially available, especially at 1700°F (926°C) and 1800°F (980°C).</p>
+                    <p>Stellite 31 is resistant to oxidizing and reducing atmospheres up to 2100°F (1150°C). It has excellent resistance to thermal and mechanical shock. Due to its high temperature properties, Stellite 31 is often used in gas turbine engines in areas subject to hot gas erosion, as well as furnace working tools that require a combination of mechanical integrity and hot wear resistance.</p>
                     <h3>Corrosion Resistance</h3>
-                    <p><span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 is resistant to both oxidizing and reducing gases up to 2100°F (1150°C) and hence prevents scaling of gas turbine components. This alloy has excellent resistance to nitric and phosphorus acids, and at room temperature to sulfuric acid. <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 is superior to <span class="intro-stellite"><img src="exomet/image/grades/a.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 6 in hydrochloric acid. Exposure test coupons should be used to verify performance when possible due to variations resulting from temperature, pH concentrations, and contamination.</p>
+                    <p>Stellite 31 is resistant to both oxidizing and reducing gases up to 2100°F (1150°C) and hence prevents scaling of gas turbine components. This alloy has excellent resistance to nitric and phosphorus acids, and at room temperature to sulfuric acid. Stellite 31 is superior to Stellite 6 in hydrochloric acid. Exposure test coupons should be used to verify performance when possible due to variations resulting from temperature, pH concentrations, and contamination.</p>
                 </div>
             </section>
             <section id="chemical-composition">
-                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 Chemical Composition</span></h2>
+                <h2 class="grade-h2"><span>Stellite 31 Chemical Composition</span></h2>
                 <div class="chemicalc" id="G31">
                     <div><div class="Si"></div></div>
                     <div><div class="C"></div></div>
@@ -315,14 +315,14 @@
                 </div>
             </section>
             <section id="solution-page">
-                <h2 class="grade-h2"><span><span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> 31 Applications</span></h2>
+                <h2 class="grade-h2"><span>Stellite 31 Applications</span></h2>
                 <div id="solution-container">                    
                     <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/aerospace"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99"><h3>Aerospace</h3></a><a href="/chemical-processing"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy" width="99" height="99"><h3>Chemical Processing</h3></a><a href="/electrical-resistance"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy" width="99" height="99"><h3>Electrical Resistance</h3></a><a href="/oil-gas"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy" width="99" height="99"><h3>Oil & Gas</h3></a><a href="/petro-processing"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy" width="99" height="99"><h3>Petro Processing</h3></a><a href="/power-generation"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy" width="99" height="99"><h3>Power Generation</h3></a><a href="/thermal-processing"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy" width="99" height="99"><h3>Thermal Processing</h3></a><a href="/welding-products"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/welding-products-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy" width="99" height="99"><h3>Welding Products</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
                 <div id="alloypage">
-                    <h2 class="grade-h2"><span>More <span id="more-stellite"><img src="exomet/image/grades/a-2.svg" alt="stellite" loading="lazy" width="284" height="284"><span>S</span>tellite</span> Grades +</span></h2>
+                    <h2 class="grade-h2"><span>More Stellite Grades +</span></h2>
                     <div class="gradeframe1" id="gradeframe1">
                         <a class="gradebar" href="/stellite-1" target="_blank">
                             <p class="gradename">1</p>
@@ -503,54 +503,8 @@
                 </div>                
             </section>
         </main>
-
-        
-
-        <aside id="float-form">
-    <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
-    </div>
-    <div id="floatcontact" class="floatcontact1">
-        <div id="floatcross"></div>
-        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-            <div class="short-input">
-                <label class="label" for="aside-email">Your E-mail:</label>
-                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
-            </div>
-            <div class="short-input">
-                <label class="label" for="aside-subject">Subject:</label>
-                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
-            </div>
-            <div class="long-input">
-                <label class="label" for="aside-content">Your Request:</label>
-                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
-            </div>
-            <div id="aside-submit">
-                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
-                <p id="errorMessage2">&emsp;</p>
-            </div>
-        </form>
-        <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
-        </ul>
-    </div>
-</aside>
-
-
-<aside id="input-copy">
-    <input type="text" value="info@exometalloys.com" aria-label="Email address">
-</aside>
-
-
-
-
-
-
-
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-stellite.js?v=8e35791f"></script>
-        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-stellite.js?v=994ba0e2"></script>
+        <script src="exomet/nav.js?v=56591bc9"></script>
 </body>
 
 </html>

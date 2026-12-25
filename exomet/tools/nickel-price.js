@@ -8,7 +8,7 @@ let backWordArr = ["12 Months", "6 Months", "30 Days", "8 Days", "2 Years"];
 for (let i = 0; i < btn.length; i++) {
     btn[i].addEventListener("click", function(){
         for (let j = 0; j < btn.length; j++) {
-            btn[j].setAttribute("style", "background-color: #aaa;");
+            btn[j].setAttribute("style", "background-color: #64748B;");
             square[j].setAttribute("style", "pointer-events: none; opacity: 0;");
             circle[j].setAttribute("style", "pointer-events: none; opacity: 0;");
         }

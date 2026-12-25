@@ -99,7 +99,7 @@
 		font-size: 1.3vw;
 		line-height: 2vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 	#overview{
 		animation-delay: .1s;
@@ -184,7 +184,7 @@
 		font-size: 1.3vw;
 		line-height: 2vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#vision{
@@ -239,7 +239,7 @@
 		font-size: 1.3vw;
 		line-height: 2vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#values{
@@ -291,7 +291,7 @@
 	#values > div > p{
 		font-size: 1.3vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 		line-height: 2vw;
 	}
 
@@ -399,7 +399,7 @@
 		font-size: 1.2vw;
 		line-height: 1.8vw;
 		padding-top: 2vw;
-		text-align: justify;
+		text-align: left;
 		height: 9vw;
 	}
 	#wcu-body > div{
@@ -523,7 +523,7 @@
 		font-size: 1.3vw;
 		line-height: 2vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	.story-2{
@@ -577,7 +577,7 @@
 		font-size: 1.3vw;
 		line-height: 2vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 }
 
@@ -694,7 +694,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 	#overview{		
 		animation-delay: .1s;
@@ -776,7 +776,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#vision{
@@ -828,7 +828,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#values{
@@ -879,7 +879,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 
 	#wcu-head {
@@ -992,7 +992,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		padding-top: 6vw;
-		text-align: justify;
+		text-align: left;
 	}
 	#wcu-body > div{
 		width: 80vw;
@@ -1095,7 +1095,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 	#story-1 > div::before{
 		content: "1";
@@ -1158,7 +1158,7 @@
 		font-size: 4.5vw;
 		line-height: 6vw;
 		color: #333333;
-		text-align: justify;
+		text-align: left;
 	}
 	.story-2 > div::before{
 		content: "2";

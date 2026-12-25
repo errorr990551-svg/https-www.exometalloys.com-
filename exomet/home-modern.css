@@ -1097,7 +1097,7 @@ img {
   align-items: center;
 }
 
-.quote-grid > div:not(.panel-box) h2 {
+.quote-grid > div:not(.panel-box, .quote-form) h2 {
   color: #FFFFFF;
   font-size: clamp(1.9rem, 3vw, 2.5rem);
   margin-bottom: 16px;
@@ -1127,8 +1127,11 @@ img {
 
 .quote-form h2, .quote-form h3 {
   margin-bottom: 18px;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
+  color: #0F172A;
 }
+.quote-grid .exq-box p { margin-bottom: 10px; color: #475569; }
+@media (max-width: 1024px) { .quote-grid .quote-form { order: -1; } }
 
 .form-row {
   display: grid;

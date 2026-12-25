@@ -9,7 +9,7 @@
         <link rel="canonical" href="https://www.exometalloys.com/metal-price">
         <meta name="keywords" content="Metal Price">
         <meta name="author" content="EXOMET ALLOYS">
-        <meta name="description" content="Here you can see the latest metal prices and trends in metal prices, the comparison of metal prices and the distribution of metal prices.">
+        <meta name="description" content="Nickel, molybdenum, niobium and cobalt price history in RMB per ton for the two years up to April 2026. Ask EXOMET ALLOYS for a price based on today's market.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
         <meta property="og:title" content="Metal Price — EXOMET ALLOYS">
@@ -17,11 +17,11 @@
         <meta property="og:url" content="https://www.exometalloys.com/metal-price">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/newsletter.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="Here you can see the latest metal prices and trends in metal prices, the comparison of metal prices and the distribution of metal prices.">
+        <meta property="og:description" content="Nickel, molybdenum, niobium and cobalt price history in RMB per ton for the two years up to April 2026. Ask EXOMET ALLOYS for a price based on today's market.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/metal-price.css?v=ac2c21c7"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/metal-price.css?v=ec3407cf"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/metal-price", "url": "https://www.exometalloys.com/metal-price", "name": "Metal Price", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/metal-price#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/metal-price#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -55,6 +55,7 @@
                     <li><a href="/tools"><b>Tools</b></a></li>
                     <li>Metal Price</li>
                 </ol>
+                <p id="price-day">Prices on 20 April 2026, in RMB per ton</p>
             </section>
             <section id="newspage">
                 <a class="news-price" href="/nickel-price">
@@ -64,10 +65,10 @@
                     </div>
                     <h2>Nickel Price</h2>
                     <p class="current-price">RMB
-                        <span style="color: #111827">
+                        <span style="color: #0F172A">
                             145000                        </span> / Ton
                     </p>
-                    <p class="price-lm">Load More</p>
+                    <p class="price-lm">See Price History</p>
                 </a>
                 <a class="news-price" href="/molybdenum-price">
                     <div id="price-table">
@@ -76,10 +77,10 @@
                     </div>
                     <h2>Molybdenum Price</h2>
                     <p class="current-price">RMB
-                        <span style="color: #B7C8B5">
+                        <span style="color: #0F172A">
                             547000                        </span> / Ton
                     </p>
-                    <p class="price-lm">Load More</p>
+                    <p class="price-lm">See Price History</p>
                 </a>
                 <a class="news-price" href="/niobium-price">
                     <div id="price-table">
@@ -88,10 +89,10 @@
                     </div>
                     <h2>Niobium Price</h2>
                     <p class="current-price">RMB
-                        <span style="color: #B9314F">
+                        <span style="color: #0F172A">
                             700000                        </span> / Ton
                     </p>
-                    <p class="price-lm">Load More</p>
+                    <p class="price-lm">See Price History</p>
                 </a>
                 <a class="news-price" href="/cobalt-price">
                     <div id="price-table">
@@ -100,60 +101,15 @@
                     </div>
                     <h2>Cobalt Price</h2>
                     <p class="current-price">RMB
-                        <span style="color: #7FB285">
+                        <span style="color: #0F172A">
                             416500                        </span> / Ton
                     </p>
-                    <p class="price-lm">Load More</p>
+                    <p class="price-lm">See Price History</p>
                 </a>
             </section>
         </main>
-
-
-        <aside id="float-form">
-    <div id="floatbutton" class="click-event">
-        <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" width="76" height="76">
-    </div>
-    <div id="floatcontact" class="floatcontact1">
-        <div id="floatcross"></div>
-        <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-            <div class="short-input">
-                <label class="label" for="aside-email">Your E-mail:</label>
-                <input id="aside-email" type="text" name="email" class="form1" tabindex="1" placeholder="Please input your E-mail">
-            </div>
-            <div class="short-input">
-                <label class="label" for="aside-subject">Subject:</label>
-                <input id="aside-subject" type="text" name="subject" class="form1" tabindex="2" placeholder="Please input the project name">
-            </div>
-            <div class="long-input">
-                <label class="label" for="aside-content">Your Request:</label>
-                <textarea id="aside-content" type="text" name="body" class="form2" tabindex="3" placeholder="Please tell us the following information: &#10;Grade (such as Monel 400, Inconel 600, Incoloy 800, Hastelloy C-276, etc.); &#10;Product form (Pipe, Bar, Sheet, Plate, Wire or Others); &#10;Size & Quantity."></textarea>
-            </div>
-            <div id="aside-submit">
-                <input type="submit" name="submit" value="Submit" id="submit2" tabindex="4">
-                <p id="errorMessage2">&emsp;</p>
-            </div>
-        </form>
-        <ul id="floatinformation">
-            <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" width="76" height="76"><div class="contact-div">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></div><div class="copy-button"></div><div class="copy-text">✔ E-mail has been Copied</div></li>
-            <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" width="76" height="76"><div class="contact-div">WhatsApp: +91 7666666522</div></li>
-            <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76"><div class="contact-div">Tel: 022 66394468</div></li>
-        </ul>
-    </div>
-</aside>
-
-
-<aside id="input-copy">
-    <input type="text" value="info@exometalloys.com" aria-label="Email address">
-</aside>
-
-
-
-
-
-
-
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/niobium-price.js?v=92da5427"></script>
-        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/tools/niobium-price.js?v=032f7aa1"></script>
+        <script src="exomet/nav.js?v=56591bc9"></script>
 </body>
 
 </html>

@@ -19,10 +19,10 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of Hastelloy alloy C-2000 fittings. Here you can find any pipe fitting dimensions and any grades you are looking for.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=3337212b"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=9cada4e3"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=2a7b70cf"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=43a852e5"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=962f930c"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy-c-2000-fittings", "url": "https://www.exometalloys.com/hastelloy-c-2000-fittings", "name": "Hastelloy C-2000 Fittings", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-fittings#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/elbow/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-2000-fittings#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-2000-fittings#supply", "name": "Hastelloy C-2000 Fittings Supply", "serviceType": "Manufacture and supply of Hastelloy C-2000 Fittings", "url": "https://www.exometalloys.com/hastelloy-c-2000-fittings", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-2000-fittings#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-2000", "item": "https://www.exometalloys.com/hastelloy-c-2000"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy C-2000 Fittings", "item": "https://www.exometalloys.com/hastelloy-c-2000-fittings"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -212,46 +212,10 @@
 
         
 
-        <aside id="float-form">
-            <div id="floatbutton" class="click-event">
-                <img id="floatlogo" src="exomet/image/emaillogo.svg" alt="press and contact us" loading="lazy" width="76" height="76">
-            </div>
-            <div id="floatcontact" class="floatcontact1">
-                <div id="floatcross"></div>
-                <form id="floatform" method="post" action="https://www.exometalloys.com/exomet/email.php" name="sendmail">
-                    <div>
-                        <label class="label" for="aside-email">Your E-mail:</label>
-                        <input id="aside-email" type="text" name="email" class="form1" tabindex="5">
-                    </div>
-                    <div>
-                        <label class="label" for="aside-subject">Subject:</label>
-                        <input id="aside-subject" type="text" name="subject" class="form1" tabindex="5">
-                    </div>
-                    <div>
-                        <label class="label" for="aside-content">Your Request:</label>
-                        <textarea id="aside-content" type="text" name="body" class="form2" tabindex="6"></textarea>
-                    </div>
-                    <div id="aside-submit">
-                        <input type="submit" name="submit" value="Submit" id="submit2" tabindex="10">
-                        <p id="errorMessage2">&emsp;</p>
-                    </div>
-                </form>
-                <ul id="floatinformation">
-                    <li id="tel"><img class="contactslogo" src="exomet/image/tellogo.svg" alt="telephone of EXOMET ALLOYS" loading="lazy" width="76" height="76">WhatsApp: +91 7666666522</li>
-                    <li id="email"><img class="contactslogo" src="exomet/image/emaillogo-2.svg" alt="email EXOMET ALLOYS" loading="lazy" width="76" height="76">E-mail: <a href="mailto:info@exometalloys.com">info@exometalloys.com</a></li>
-                    <li id="fax"><img class="contactslogo" src="exomet/image/faxlogo.svg" alt="fax EXOMET ALLOYS" loading="lazy" width="76" height="76">Tel: 022 66394468</li>
-                </ul>
-            </div>
-        </aside>
-
-
-
-
-
         <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
         <?php include __DIR__ . '/footer.php'; ?>
-        <script src="exomet/products/detail/products.js?v=1ca33a8c"></script>
-        <script src="exomet/nav.js?v=f9fa5563"></script>
+        <script src="exomet/products/detail/products.js?v=293a4526"></script>
+        <script src="exomet/nav.js?v=56591bc9"></script>
 </body>
 
 </html>

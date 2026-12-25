@@ -1,25 +1,38 @@
 (function () {
-  var popup = document.getElementById('exQuotePopup');
-  if (!popup || !popup.showModal) return;
-  var form = document.getElementById('exQuoteForm');
-  var title = document.getElementById('exQuoteTitle');
-  var error = popup.querySelector('.exq-error');
-  var submit = form.querySelector('.exq-submit');
-  var whatsapp = popup.querySelector('.exq-wa');
-  var done = popup.querySelector('.exq-done');
-  var fields = form.elements;
-  var KEY = 'exQuotePopupUntil';
-  var AUTO_DELAY = 25000; // open by itself after 25 seconds
   var DAY = 86400000;
+  var AUTO_DELAY = 25000; // the popup opens by itself after 25 seconds
+  var popup = document.getElementById('exQuotePopup');
+  var canOpen = popup && popup.showModal;
 
-  function snooze(days) {
-    try { localStorage.setItem(KEY, String(Date.now() + days * DAY)); } catch (e) {}
-  }
-  function snoozed() {
-    try { return Number(localStorage.getItem(KEY) || 0) > Date.now(); } catch (e) { return true; }
+  /* ---------- Contact lock: phone, WhatsApp and email appear only after the form is sent ---------- */
+  var contact = null; // for example {landline: ['tel:...', '022 ...']}, sent by submit-quote.php
+
+  function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+  function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+
+  function showContact(chatText) {
+    document.querySelectorAll('[data-contact]').forEach(function (a) {
+      var c = contact[a.getAttribute('data-contact')];
+      var extra = a.closest('[data-extra]');
+      if (extra) extra.hidden = !c;
+      if (!c) { if (!extra) a.hidden = true; return; }
+      a.href = c[0];
+      if (a.getAttribute('data-contact') === 'whatsapp') {
+        a.target = '_blank';
+        a.rel = 'noopener';
+        if (chatText && a.hasAttribute('data-chat')) a.href += '?text=' + encodeURIComponent(chatText);
+      }
+      var text = a.querySelector('[data-text]');
+      if (text) text.textContent = text.getAttribute('data-text').replace('{}', c[1]);
+    });
   }
 
-  // Fill in the grade and product from the page address, for example /inconel-625-flange
+  try {
+    var saved = JSON.parse(stored('exContact') || 'null');
+    if (saved && saved.until > Date.now()) { contact = saved.contact; showContact(); }
+  } catch (e) {}
+
+  /* ---------- What the page is about, for example /inconel-625-flange. It is added to the inquiry ---------- */
   var PRODUCTS = {
     'seamless-pipe-tube': 'Seamless Pipe & Tube',
     'welded-pipe-tube': 'Welded Pipe & Tube',
@@ -32,9 +45,9 @@
     'forgings': 'Forgings',
     'fasteners|valves|gaskets': 'Fasteners, Valves & Gaskets',
     'services': 'Cutting or Machining',
-    'pipes': '' // covers several of the choices
+    'pipes': 'Pipes & Tubes'
   };
-  function fillFromPage() {
+  var page = (function () {
     var name = location.pathname.replace(/^\/|\/$/g, '').toLowerCase();
     var product = '';
     Object.keys(PRODUCTS).some(function (ends) {
@@ -43,78 +56,124 @@
       return m;
     });
     var g = name.match(/^(monel|inconel|incoloy|hastelloy|stellite)-(.+)$/);
-    if (g && !fields.grade.value) fields.grade.value = g[1].charAt(0).toUpperCase() + g[1].slice(1) + ' ' + g[2].toUpperCase();
-    if (!fields.product.value) fields.product.value = product;
-  }
+    return { grade: g ? g[1].charAt(0).toUpperCase() + g[1].slice(1) + ' ' + g[2].toUpperCase() : '', product: product };
+  })();
 
-  function open(byVisitor) {
+  var asked = ''; // the product whose own button was pressed, for example "Flanges" on /inconel-625
+
+  /* ---------- The form, in the popup and on the contact page ---------- */
+  document.querySelectorAll('.exq-box').forEach(function (box) {
+    var form = box.querySelector('.exq-form');
+    var done = box.querySelector('.exq-done');
+    var error = box.querySelector('.exq-error');
+    var submit = box.querySelector('.exq-submit');
+    var fields = form.elements;
+    var hint = fields.message.placeholder;
+
+    function check() {
+      var digits = fields.phone.value.replace(/\D/g, '').length;
+      fields.phone.setCustomValidity(!fields.phone.value || (digits >= 7 && digits <= 15) ? '' : 'Please enter a full phone number with country code, for example +91 98765 43210.');
+      fields.email.setCustomValidity(!fields.email.value || /^[^\s@]+@[^\s@]+\.[^\s@.]{2,}$/.test(fields.email.value.trim()) ? '' : 'Please enter a full email address, for example name@company.com.');
+    }
+    form.addEventListener('input', check);
+
+    box.start = function () {
+      form.hidden = false;
+      done.hidden = true;
+      error.textContent = '';
+      var about = (page.grade + ' ' + (asked || page.product)).trim();
+      fields.message.placeholder = about ? about + ': size, quantity and delivery country' : hint;
+    };
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (submit.disabled) return;
+      var data = new FormData(form);
+      data.append('grade', page.grade);
+      data.append('product', asked || page.product);
+      data.append('page_url', location.href);
+      submit.disabled = true;
+      submit.textContent = 'Sending...';
+      error.textContent = '';
+      fetch('/submit-quote.php', { method: 'POST', body: data })
+        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          if (r.contact) {
+            contact = r.contact;
+            store('exContact', JSON.stringify({ until: Date.now() + 90 * DAY, contact: contact }));
+            showContact('Hello EXOMET ALLOYS, I am ' + fields.name.value.trim() + ' from ' + fields.company.value.trim() + '.\n' + fields.message.value.trim().slice(0, 1200));
+          }
+          if (!r.ok && !r.contact) { error.textContent = r.error || 'Something went wrong. Please try again.'; return; }
+          done.querySelector('h3').textContent = r.ok ? 'Request sent' : 'Please contact us directly';
+          done.querySelector('p').textContent = r.message || r.error;
+          form.hidden = true;
+          done.hidden = false;
+          done.querySelector('h3').focus();
+          if (r.ok) form.reset();
+        })
+        .catch(function () { error.textContent = 'Could not send. Please check your internet connection and try again.'; })
+        .then(function () { submit.disabled = false; submit.textContent = 'Send Request'; });
+    });
+  });
+
+  /* ---------- The popup ---------- */
+  if (!canOpen) return; // very old browsers: the buttons lead to the contact page
+  var title = document.getElementById('exQuoteTitle');
+  var lead = document.getElementById('exQuoteLead');
+  var box = popup.querySelector('.exq-box');
+  var texts = {
+    quote: [title.textContent, lead.textContent],
+    whatsapp: ['Chat on WhatsApp', 'Please fill in this short form first. The WhatsApp button appears right after you send it.'],
+    phone: ['See Our Phone Number', 'Please fill in this short form first. Our number appears right after you send it.'],
+    email: ['See Our Email Address', 'Please fill in this short form first. Our email address appears right after you send it.']
+  };
+
+  function open(reason, byVisitor) {
     if (popup.open) return;
-    form.hidden = false;
-    done.hidden = true;
-    error.textContent = '';
-    fillFromPage();
+    var t = texts[reason] || texts.quote;
+    title.textContent = t[0];
+    lead.textContent = t[1];
+    box.start();
     popup.showModal();
     // Start typing at once on a computer. On a phone this would push the keyboard over the form.
-    (byVisitor && matchMedia('(hover: hover)').matches ? fields.name : title).focus();
-    snooze(1); // do not open by itself again for a day
+    (byVisitor && matchMedia('(hover: hover)').matches ? box.querySelector('[name=name]') : title).focus();
+    store('exQuotePopupUntil', String(Date.now() + DAY)); // do not open by itself again for a day
   }
-  window.exOpenQuote = function () { open(true); };
+  window.exOpenQuote = function () { open('quote', true); };
 
-  function close() { popup.close(); }
-  popup.querySelector('.exq-close').addEventListener('click', close);
-  popup.querySelector('.exq-ok').addEventListener('click', close);
-  popup.addEventListener('mousedown', function (e) { if (e.target === popup) close(); });
+  popup.querySelector('.exq-close').addEventListener('click', function () { popup.close(); });
+  popup.addEventListener('mousedown', function (e) { if (e.target === popup) popup.close(); });
 
-  // Every quote or contact button opens the popup
+  // Every quote or contact button opens the popup. So do the phone, WhatsApp and email links while they are locked.
   document.addEventListener('click', function (e) {
-    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-    var b = e.target.closest('.js-open-quote, .ex-btn-quote, .click-event');
-    if (!b || b.id === 'floatbutton') return;
+    var link = e.target.closest('[data-contact]');
+    if (link && contact) return;
+    var b = link || e.target.closest('.js-open-quote, .ex-btn-quote, .click-event');
+    if (!b || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     e.stopPropagation();
-    open(true);
+    var name = b.matches('.contactbutton-2') && b.parentNode.querySelector('.products-main > p');
+    asked = name ? name.textContent.replace(/\s+/g, ' ').trim() : '';
+    if (page.grade && asked.toLowerCase().indexOf(page.grade.toLowerCase()) === 0) asked = asked.slice(page.grade.length).trim();
+    var key = link ? link.getAttribute('data-contact') : 'quote';
+    open(/^(phone2|landline)$/.test(key) ? 'phone' : key, true);
   }, true);
 
-  if (location.hash === '#quote-section') open(true);
+  // On most pages the quote buttons are plain boxes, so make them work with the keyboard too
+  document.querySelectorAll('div.click-event').forEach(function (b) { b.tabIndex = 0; b.setAttribute('role', 'button'); if (!b.textContent.trim()) b.setAttribute('aria-label', 'Get a quote'); });
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('div.click-event')) { e.preventDefault(); e.target.click(); }
+  });
+  document.querySelectorAll('#m-p, #p-p, .table-container2, .process-choose, #mat-select').forEach(function (b) { b.tabIndex = 0; });
 
+  if (location.hash === '#quote-section') open('quote', true);
+
+  function snoozed() { return contact || Number(stored('exQuotePopupUntil') || 0) > Date.now(); }
   if (!snoozed()) {
     setTimeout(function auto() {
       var a = document.activeElement;
       if (document.hidden || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { setTimeout(auto, 10000); return; }
-      if (!snoozed()) open(false);
+      if (!snoozed()) open('quote', false);
     }, AUTO_DELAY);
   }
-
-  // WhatsApp opens with whatever the visitor has already typed
-  whatsapp.addEventListener('click', function () {
-    var lines = ['Hello EXOMET ALLOYS, I would like a quote.'];
-    [['Name', 'name'], ['Alloy grade', 'grade'], ['Product', 'product'], ['Details', 'message']].forEach(function (f) {
-      var v = fields[f[1]].value.trim();
-      if (v) lines.push(f[0] + ': ' + v);
-    });
-    whatsapp.href = 'https://wa.me/917666666522?text=' + encodeURIComponent(lines.join('\n').slice(0, 1500));
-  });
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!form.reportValidity()) return;
-    var data = new FormData(form);
-    data.append('page_url', location.href);
-    submit.disabled = true;
-    submit.textContent = 'Sending...';
-    error.textContent = '';
-    fetch('/submit-quote.php', { method: 'POST', body: data })
-      .then(function (r) { return r.json(); })
-      .then(function (r) {
-        if (!r.ok) { error.textContent = r.error || 'Something went wrong. Please try again.'; return; }
-        done.querySelector('p').textContent = r.message;
-        form.hidden = true;
-        done.hidden = false;
-        done.querySelector('h3').focus();
-        form.reset();
-        snooze(90);
-      })
-      .catch(function () { error.textContent = 'Could not send. Please check your connection, or use WhatsApp below.'; })
-      .then(function () { submit.disabled = false; submit.textContent = 'Send Request'; });
-  });
 })();

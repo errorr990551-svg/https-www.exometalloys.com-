@@ -726,18 +726,7 @@
 		position: relative;
 	}
 	#back-word{
-		position: absolute;
-		left: 0;
-		top: 0;
-		width: 100vw;
-		height: 38vw;
-		text-align: center;
-		line-height: 38vw;
-		font-size: 20vw;
-		color: #eee;
-		font-weight: bold;
-		pointer-events: none;
-		animation-delay: 0.3s;
+		display: none;
 	}
 	#price-table{
 		width: 100vw;
@@ -1037,7 +1026,7 @@
 		position: absolute;
 		top: 0vw;
 		justify-content: center;
-		transform: translate(18vw, 50vw) scale(2.5);
+		transform: translate(18vw, 50vw) scale(2.1);
 		transform-origin: left;
 	}
 	#con-1 > .price{
@@ -1294,3 +1283,5 @@
 
 
 
+
+.time:not([style]):not(:first-child){ background-color: #64748B; }

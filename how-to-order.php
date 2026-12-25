@@ -27,7 +27,7 @@ ex_page_top([
 ?>
 <h2>Four steps</h2>
 <ol>
-  <li><strong>Send your list.</strong> Use the quote form, <a href="https://wa.me/917666666522" target="_blank" rel="noopener">WhatsApp</a> or <a href="/contact-us">email</a>.</li>
+  <li><strong>Send your list.</strong> Fill in the <a href="/contact-us" class="js-open-quote">quote form</a>. You can then also reach us by phone, <a href="/contact-us" data-contact="whatsapp">WhatsApp</a> or email.</li>
   <li><strong>Get a quote.</strong> It covers the price, the delivery time and the delivery terms.</li>
   <li><strong>Confirm the order.</strong> Tell us about any extra test or inspection now, because it is hard to add later.</li>
   <li><strong>Receive the goods.</strong> We check the chemistry, pack the material and send it with its certificate.</li>

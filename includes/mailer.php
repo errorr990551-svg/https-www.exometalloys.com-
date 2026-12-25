@@ -103,7 +103,7 @@ function ex_email_inquiry(array $q): void
 {
     $about = trim($q['grade'] . ' ' . $q['product']);
     $html = ex_mail_html('New Website Inquiry / Quote Request', [
-        'Name' => $q['name'], 'Email' => $q['email'], 'Phone' => $q['phone'] !== '' ? $q['phone'] : 'Not provided',
+        'Name' => $q['name'], 'Company' => $q['company'], 'Email' => $q['email'], 'Phone' => $q['phone'],
         'Alloy grade' => $q['grade'], 'Product' => $q['product'], 'Page' => $q['page_url'],
     ], $q['message']);
     ex_note_mail_result(ex_send_mail($about !== '' ? "New RFQ: $about - {$q['name']}" : "New Website Inquiry from {$q['name']}", $html, $q['email']));
