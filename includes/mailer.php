@@ -2,24 +2,20 @@
 declare(strict_types=1);
 
 /**
- * Sends the inquiry emails through Resend (resend.com), from the shared address
- * no-reply@inquiry.errorr.in. The API key is saved in the admin panel, never in the code.
+ * Sends the inquiry emails like the other sites: a Cloudflare Worker (backend/) passes them to
+ * Resend, which sends from no-reply@inquiry.errorr.in. The Resend key is a secret in Cloudflare.
+ * Each request is signed with data/mail.key, so nobody else can send through the Worker.
  */
-const EX_MAIL_FROM = 'EXOMET ALLOYS <no-reply@inquiry.errorr.in>';
+const EX_MAIL_WORKER = 'https://exomet.errorr990551.workers.dev/';
 
 /** Send an email. Returns '' when Resend accepted it, or the reason in plain words. */
-function ex_send_mail(string $subject, string $html, string $replyTo = '', ?string $key = null): string
+function ex_send_mail(string $subject, string $html, string $replyTo = ''): string
 {
-    $key ??= ex_resend_key();
     $to = ex_addresses('inquiry_emails');
-    if ($key === '') {
-        return 'The Resend API key is not set.';
-    }
     if (!$to) {
         return 'There is no address under "Send Inquiries To".';
     }
     $mail = [
-        'from'    => EX_MAIL_FROM,
         'to'      => $to,
         'subject' => mb_substr(trim((string) preg_replace('/\s+/u', ' ', $subject)), 0, 200),
         'html'    => $html,
@@ -28,41 +24,45 @@ function ex_send_mail(string $subject, string $html, string $replyTo = '', ?stri
     if ($cc) {
         $mail['cc'] = $cc;
     }
-    [$status, $error] = ex_resend($key, $replyTo !== '' ? $mail + ['reply_to' => $replyTo] : $mail);
+    [$status, $error] = ex_mail_worker($replyTo !== '' ? $mail + ['reply_to' => $replyTo] : $mail);
     if ($status === 422 && $replyTo !== '') {
         // Resend may refuse the customer's address. The inquiry still goes out, only without "Reply"
-        [$status, $error] = ex_resend($key, $mail);
+        [$status, $error] = ex_mail_worker($mail);
     }
     return $error;
 }
 
-/** One request to Resend. Returns the HTTP status and '' or the reason it failed. */
-function ex_resend(string $key, array $mail): array
+/** One signed request to the Worker. Returns the HTTP status and '' or the reason it failed. */
+function ex_mail_worker(array $mail): array
 {
-    $curl = curl_init('https://api.resend.com/emails');
+    $body = json_encode($mail, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR);
+    $time = (string) time();
+    $key = openssl_pkey_get_private((string) @file_get_contents(dirname(__DIR__) . '/data/mail.key'));
+    if (!$key || !openssl_sign("$time.$body", $signature, $key, OPENSSL_ALGO_SHA256)) {
+        return [0, 'The signing key data/mail.key is missing on the server.'];
+    }
+    $curl = curl_init(EX_MAIL_WORKER);
     curl_setopt_array($curl, [
         CURLOPT_POST           => true,
         CURLOPT_RETURNTRANSFER => true,
         CURLOPT_CONNECTTIMEOUT => 6,
         CURLOPT_TIMEOUT        => 12,
-        CURLOPT_HTTPHEADER     => ['Authorization: Bearer ' . $key, 'Content-Type: application/json', 'User-Agent: website-inquiries/1.0'],
-        CURLOPT_POSTFIELDS     => json_encode($mail, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE | JSON_THROW_ON_ERROR),
+        CURLOPT_HTTPHEADER     => ['Content-Type: application/json', 'X-Time: ' . $time, 'X-Signature: ' . base64_encode($signature)],
+        CURLOPT_POSTFIELDS     => $body,
     ]);
     $answer = curl_exec($curl);
     $status = (int) curl_getinfo($curl, CURLINFO_RESPONSE_CODE);
     if ($answer === false) {
-        return [0, 'Could not connect to Resend: ' . curl_error($curl)];
+        return [0, 'Could not connect to the Cloudflare Worker: ' . curl_error($curl)];
     }
     $data = json_decode((string) $answer, true);
     if ($status >= 200 && $status < 300 && !empty($data['id'])) {
         return [$status, ''];
     }
-    return [$status, "Resend did not accept the email ($status): " . mb_substr((string) ($data['message'] ?? 'no reason given'), 0, 300)];
-}
-
-function ex_resend_key(): string
-{
-    return (string) ExometDB::conn()->query("SELECT s_val FROM settings WHERE s_key = 'resend_key'")->fetchColumn();
+    if ($status === 404 && !is_array($data)) {
+        return [$status, 'The Cloudflare Worker "exomet" is not set up yet.'];
+    }
+    return [$status, "The email was not accepted ($status): " . mb_substr((string) ($data['message'] ?? 'no reason given'), 0, 300)];
 }
 
 /** A comma-separated list of addresses from the admin panel. */

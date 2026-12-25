@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "exomet",
+  "main": "index.js",
+  "compatibility_date": "2024-09-23",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  // Values added in the Cloudflare dashboard survive a new deploy
+  "keep_vars": true,
+  "vars": {
+    // Not a secret: it can only check the website's signature, not make one
+    "SITE_PUBLIC_KEY": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwt0OtrVS96xuMbENtiq1j84JrKLdNjyvSrb9OWj4HAgdZmzxFPtQN7dK9pmEs5tLoUfWvCUtUuZJy7AcT3w/TKgGgAV+aAgp8oTW+q1+FkxWlWbet7XwGej2Qx89i6LJlke1O6KHedbAIcMJVb1GLSq+V3o6qIAv0hcFEUoc923MybzzbLrniaOqCjLkJ1U9irrqA8lRePQPkB2SC2V5pUdo2t1sjCAobsQAppPiSOc8hFrwxADxhp5Av9DEH02F/UobT3kNgeYYy0i/hnfoTJkUtViOS0SlM+k+N8fJ74jGAFVdoxkJ3/yW5sGXXx0v9M6HOfq/hcI8KJjFavAnIQIDAQAB"
+  }
+}

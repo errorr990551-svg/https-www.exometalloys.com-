@@ -9,3 +9,7 @@
 *.sql
 .env*
 *.log
+
+# Cloudflare Worker tools
+node_modules/
+.wrangler/

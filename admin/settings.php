@@ -22,16 +22,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
             $msg = 'Site settings saved and applied to header.php, footer.php, and index.php!';
         } elseif ($action === 'mail') {
-            $key = trim((string) ($_POST['resend_key'] ?? '')) ?: ex_resend_key();
-            $problem = preg_match('/^re_[A-Za-z0-9_]{10,200}$/', $key) !== 1
-                ? 'Please enter the Resend API key. It starts with re_.'
-                : ex_send_mail('Test email from exometalloys.com', ex_mail_html('Test email', [], "This is a test. The website can send you emails.\nNew inquiries will arrive at this address."), '', $key);
+            $problem = ex_send_mail('Test email from exometalloys.com', ex_mail_html('Test email', [], "This is a test. The website can send you emails.\nNew inquiries will arrive at this address."));
+            ex_note_mail_result($problem);
             if ($problem !== '') {
-                $err = $problem . ' Nothing was changed.';
+                $err = $problem;
             } else {
-                $pdo->prepare("INSERT INTO settings (s_key, s_val) VALUES ('resend_key', :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val")->execute([':v' => $key]);
-                ex_note_mail_result('');
-                $msg = 'Saved. A test email was sent to ' . implode(', ', array_unique([...ex_addresses('inquiry_emails'), ...ex_addresses('inquiry_cc')])) . '. Please check that it arrived, also in the spam folder.';
+                $msg = 'A test email was sent to ' . implode(', ', array_unique([...ex_addresses('inquiry_emails'), ...ex_addresses('inquiry_cc')])) . '. Please check that it arrived, also in the spam folder.';
             }
         } elseif ($action === 'password') {
             $newPass = (string) ($_POST['new_password'] ?? '');
@@ -49,7 +45,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $s = ExometDB::getSettings();
-$hasKey = ex_resend_key() !== '';
 ex_admin_header('Site Settings', 'settings');
 ?>
 <?php if ($msg): ?><div class="alert alert-ok"><?= ex_h($msg) ?></div><?php endif; ?>
@@ -86,14 +81,11 @@ ex_admin_header('Site Settings', 'settings');
 
 <div class="card" id="mail">
   <h2>Email for Inquiries</h2>
-  <p style="max-width:620px; margin-bottom:18px;"><?= $hasKey
-      ? 'New inquiries are emailed through Resend.'
-      : '<strong>Not set up yet, so inquiries are only saved here and not emailed.</strong> Paste the Resend API key to turn emails on.' ?></p>
-  <form method="post" style="max-width:420px;">
+  <p style="max-width:620px; margin-bottom:18px;">New inquiries are emailed to the addresses above under "Send Inquiries To" and "Also Send a Copy To". The Resend key is saved in Cloudflare, in the Worker "exomet".</p>
+  <form method="post">
     <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
     <input type="hidden" name="action" value="mail" />
-    <div class="fg"><label for="resend_key">Resend API Key<?= $hasKey ? ' (leave empty to keep the saved one)' : '' ?></label><input type="password" id="resend_key" name="resend_key" autocomplete="new-password" placeholder="re_..." /></div>
-    <button type="submit" class="btn btn-primary">Save and Send a Test Email</button>
+    <button type="submit" class="btn btn-primary">Send a Test Email</button>
   </form>
 </div>
 

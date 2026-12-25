@@ -99,7 +99,7 @@ function ex_admin_header(string $pageTitle, string $activeNav): void
     </div>
     <?php
     $mailError = ExometDB::getSettings()['mail_error'] ?? '';
-    if ($mailError !== '') {
+    if ($mailError !== '' && ($_POST['action'] ?? '') !== 'mail') {
         echo '<div class="alert alert-err">The last inquiry could not be emailed. It is saved under Quote Inquiries. Reason: '
             . ex_h($mailError) . ' <a href="settings.php#mail" style="color:inherit;">Check the email settings</a></div>';
     }

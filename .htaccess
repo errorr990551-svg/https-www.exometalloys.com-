@@ -6,7 +6,7 @@ ErrorDocument 404 /Error.php
   RewriteEngine On
 
   # Block direct web access to SQLite database, PHP includes & Git files
-  RewriteRule ^(data|includes|\.git)(/|$) - [F,L]
+  RewriteRule ^(data|includes|backend|\.git)(/|$) - [F,L]
 
   # One main address: https://www.exometalloys.com
   RewriteCond %{HTTP_HOST} ^exometalloys\.com$ [NC]

@@ -192,8 +192,7 @@ final class ExometDB
 
     public static function getSettings(): array
     {
-        // The Resend key stays out of here, because public pages use this list
-        $rows = self::conn()->query("SELECT s_key, s_val FROM settings WHERE s_key <> 'resend_key'")->fetchAll();
+        $rows = self::conn()->query('SELECT s_key, s_val FROM settings')->fetchAll();
         $out = EX_SETTINGS;
         foreach ($rows as $r) {
             $out[$r['s_key']] = $r['s_val'];
