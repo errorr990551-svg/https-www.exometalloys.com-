@@ -2,6 +2,7 @@
 declare(strict_types=1);
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/layout.php';
+require_once dirname(__DIR__) . '/includes/mailer.php';
 ex_require_admin();
 
 $pdo = ExometDB::conn();
@@ -20,6 +21,32 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $stmt->execute([':k' => $k, ':v' => trim((string) ($_POST[$k] ?? ''))]);
             }
             $msg = 'Site settings saved and applied to header.php, footer.php, and index.php!';
+        } elseif ($action === 'mail') {
+            $old = ex_mailbox();
+            $box = ['host' => trim((string) ($_POST['smtp_host'] ?? '')) ?: 'smtp.hostinger.com', 'user' => trim((string) ($_POST['smtp_user'] ?? '')), 'pass' => (string) ($_POST['smtp_pass'] ?? '')];
+            // Keep the saved password only for the same mailbox on the same server
+            if ($box['pass'] === '' && $box['host'] === $old['host'] && $box['user'] === $old['user']) {
+                $box['pass'] = $old['pass'];
+            }
+            if (!preg_match('/^[a-z0-9.-]+(:\d{2,5})?$/i', $box['host']) || !filter_var($box['user'], FILTER_VALIDATE_EMAIL)) {
+                $err = 'Please enter a valid mailbox address and mail server.';
+            } elseif ($box['pass'] === '') {
+                $err = 'Please enter the password of this mailbox.';
+            } elseif (!($to = ex_inquiry_addresses())) {
+                $err = 'Please fill in "Send Inquiries To" above first.';
+            } else {
+                $problem = ex_send_mail($to, 'Test email from your website', "This is a test. Your website can send you emails.\n\nNew inquiries will arrive at this address.\n", '', $box);
+                if ($problem !== '') {
+                    $err = $problem . ' Nothing was changed.';
+                } else {
+                    $stmt = $pdo->prepare('INSERT INTO settings (s_key, s_val) VALUES (:k, :v) ON CONFLICT(s_key) DO UPDATE SET s_val = excluded.s_val');
+                    foreach ($box as $k => $v) {
+                        $stmt->execute([':k' => 'smtp_' . $k, ':v' => $v]);
+                    }
+                    ex_note_mail_result('');
+                    $msg = 'Saved. A test email was sent to ' . implode(' and ', $to) . '. Please check that it arrived, also in the spam folder.';
+                }
+            }
         } elseif ($action === 'password') {
             $newPass = (string) ($_POST['new_password'] ?? '');
             if (strlen($newPass) < 8) {
@@ -36,6 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 $s = ExometDB::getSettings();
+$mailbox = ex_mailbox();
 ex_admin_header('Site Settings', 'settings');
 ?>
 <?php if ($msg): ?><div class="alert alert-ok"><?= ex_h($msg) ?></div><?php endif; ?>
@@ -66,6 +94,20 @@ ex_admin_header('Site Settings', 'settings');
     <div class="fg"><label>Homepage SEO Title</label><input type="text" name="seo_title" value="<?= ex_h($s['seo_title'] ?? '') ?>" /></div>
     <div class="fg"><label>Homepage SEO Meta Description</label><textarea name="seo_description" rows="2"><?= ex_h($s['seo_description'] ?? '') ?></textarea></div>
     <button type="submit" class="btn btn-primary">Save Settings</button>
+  </form>
+</div>
+
+<div class="card" id="mail">
+  <h2>Email for Inquiries</h2>
+  <p style="max-width:620px; margin-bottom:18px;">The website sends new inquiries through this mailbox. Use the same address and password you use to read its email.
+    <?= $mailbox['user'] === '' ? '<strong>Not set up yet, so inquiries are only saved here and not emailed.</strong>' : 'Now sending from <strong>' . ex_h($mailbox['user']) . '</strong>.' ?></p>
+  <form method="post" style="max-width:420px;">
+    <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
+    <input type="hidden" name="action" value="mail" />
+    <div class="fg"><label for="smtp_user">Mailbox Address</label><input type="email" id="smtp_user" name="smtp_user" value="<?= ex_h($mailbox['user'] ?: 'info@exometalloys.com') ?>" autocomplete="off" required /></div>
+    <div class="fg"><label for="smtp_pass">Mailbox Password<?= $mailbox['pass'] !== '' ? ' (leave empty to keep the saved one)' : '' ?></label><input type="password" id="smtp_pass" name="smtp_pass" autocomplete="new-password" /></div>
+    <div class="fg"><label for="smtp_host">Mail Server (leave as it is for Hostinger mailboxes)</label><input type="text" id="smtp_host" name="smtp_host" value="<?= ex_h($mailbox['host']) ?>" required /></div>
+    <button type="submit" class="btn btn-primary">Save and Send a Test Email</button>
   </form>
 </div>
 

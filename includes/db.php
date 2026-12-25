@@ -191,7 +191,8 @@ final class ExometDB
 
     public static function getSettings(): array
     {
-        $rows = self::conn()->query('SELECT s_key, s_val FROM settings')->fetchAll();
+        // The mailbox password stays out of here, because public pages use this list
+        $rows = self::conn()->query("SELECT s_key, s_val FROM settings WHERE s_key <> 'smtp_pass'")->fetchAll();
         $out = EX_SETTINGS;
         foreach ($rows as $r) {
             $out[$r['s_key']] = $r['s_val'];
@@ -237,38 +238,4 @@ function ex_tel(string $number): string
 {
     $digits = (string) preg_replace('/[^0-9+]/', '', $number);
     return str_starts_with($digits, '0') ? '+91' . substr($digits, 1) : $digits;
-}
-
-/** Email a new inquiry to everyone listed under "Send inquiries to" in the admin panel. */
-function ex_email_inquiry(array $q): bool
-{
-    $settings = ExometDB::getSettings();
-    $to = array_filter(array_map('trim', explode(',', $settings['inquiry_emails'])), fn($e) => filter_var($e, FILTER_VALIDATE_EMAIL) !== false);
-    if (!$to) {
-        return false;
-    }
-    $line = fn(string $s): string => trim((string) preg_replace('/[\r\n]+/', ' ', $s));
-    $about = implode(' ', array_filter([$line($q['grade']), $line($q['product'])]));
-    $subject = 'Website inquiry from ' . $line($q['name']) . ($about !== '' ? ': ' . $about : '');
-    $body = "Name: {$line($q['name'])}\nEmail: {$q['email']}\nPhone: {$line($q['phone'])}\nAlloy grade: {$line($q['grade'])}\n"
-        . "Product: {$line($q['product'])}\n\nMessage:\n{$q['message']}\n\nSent from page: {$line($q['page_url'])}\n\n"
-        . "Reply to this email to answer the customer. All inquiries are also saved in the admin panel of the website.\n";
-    $from = filter_var($settings['email'], FILTER_VALIDATE_EMAIL) && str_ends_with(strtolower($settings['email']), '@exometalloys.com') ? $settings['email'] : 'info@exometalloys.com';
-    $sent = @mail(
-        implode(', ', $to),
-        mb_encode_mimeheader(mb_substr($subject, 0, 150), 'UTF-8', 'B', "\r\n"),
-        str_replace("\n", "\r\n", str_replace("\r\n", "\n", $body)),
-        [
-            'From' => 'EXOMET ALLOYS website <' . $from . '>',
-            'Reply-To' => $q['email'],
-            'MIME-Version' => '1.0',
-            'Content-Type' => 'text/plain; charset=UTF-8',
-            'Content-Transfer-Encoding' => '8bit',
-        ],
-        '-f' . $from
-    );
-    if (!$sent) {
-        error_log('EXOMET: inquiry email could not be sent');
-    }
-    return $sent;
 }
