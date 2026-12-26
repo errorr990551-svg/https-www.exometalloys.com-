@@ -102,6 +102,13 @@ function ex_table(array $head, array $rows): void
     echo "</tbody></table></div>\n";
 }
 
+/** The quote button that ends a buying guide (includes/guides). */
+function ex_guide_cta(string $button): void
+{
+    echo '<div class="ex-guide-cta"><button type="button" class="js-open-quote">' . ex_h($button) . '</button>'
+        . '<p>From 1 kg to bulk. EN 10204 3.1 certificate with every order. Price within 24 hours. <a href="/how-to-order">How to order</a></p></div>' . "\n";
+}
+
 function ex_page_bottom(): void
 {
     global $exSettings;

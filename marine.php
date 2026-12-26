@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Marine Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Marine Nickel Alloys in Bulk: Monel, 625 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/marine">
     	<meta name="keywords" content="Marine, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="At EXOMET ALLOYS, we provide solid solution strengthened alloy as the material for the ship's hull. At the same time, precipitation strengthened alloys are used as practical materials for fasteners in seawater.">
+    	<meta name="description" content="Bulk nickel alloys for shipyards and offshore: Monel 400, K-500, Inconel 625 and 926 for shafts, seawater pipe and scrubbers, with class inspection.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Marine">
+        <meta property="og:title" content="Marine Nickel Alloys in Bulk: Monel, 625 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/marine">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/marine.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="At EXOMET ALLOYS, we provide solid solution strengthened alloy as the material for the ship's hull. At the same time, precipitation strengthened alloys are used as practical materials for fasteners in seawater.">
+        <meta property="og:description" content="Bulk nickel alloys for shipyards and offshore: Monel 400, K-500, Inconel 625 and 926 for shafts, seawater pipe and scrubbers, with class inspection.">
         <link rel="preload" as="image" href="/exomet/image/solutions/marine-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/marine.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/marine", "url": "https://www.exometalloys.com/marine", "name": "Marine", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/marine#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/marine#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Marine", "item": "https://www.exometalloys.com/marine"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/marine", "description": "Bulk nickel alloys for shipyards and offshore: Monel 400, K-500, Inconel 625 and 926 for shafts, seawater pipe and scrubbers, with class inspection.", "url": "https://www.exometalloys.com/marine", "name": "Marine", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/marine#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/marine#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Marine", "item": "https://www.exometalloys.com/marine"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -97,8 +97,9 @@
                     <li>Marine</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">In the shipbuilding industry and other marine industries, the most important issue is how to deal with the corrosion of flowing seawater. Nickel alloy is a perfect solution, especially MONEL alloy can reduce the corrosion rate to almost negligible. At EXOMET ALLOYS, we provide solid solution strengthened alloy as the material for the ship's hull. At the same time, precipitation strengthened alloys are used as practical materials for fasteners in seawater.</p>
+                <p id="solutions-description">Hulls are built from steel or aluminium. Nickel alloys go where seawater, load and movement meet: shafts, pumps, valves, seawater pipe, bellows and exhaust scrubbers. This page helps yards and offshore builders order them in quantity.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/marine.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">

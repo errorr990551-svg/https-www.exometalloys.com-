@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Power Generation Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Power Plant Nickel Alloys in Bulk: 617, 690 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/power-generation">
     	<meta name="keywords" content="Power Generation, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="In addition to the extreme high temperature inside the nuclear reactor, there is also a very harsh radiological environment. This makes nickel alloys an irreplaceable role in the composition of nuclear reactors.">
+    	<meta name="description" content="Bulk nickel alloy tube, bar and plate for boilers, turbines, condensers and nuclear plants. What a tube list needs, ASME and IBR papers, outage orders.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Power Generation">
+        <meta property="og:title" content="Power Plant Nickel Alloys in Bulk: 617, 690 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/power-generation">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/power-generation.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="In addition to the extreme high temperature inside the nuclear reactor, there is also a very harsh radiological environment. This makes nickel alloys an irreplaceable role in the composition of nuclear reactors.">
+        <meta property="og:description" content="Bulk nickel alloy tube, bar and plate for boilers, turbines, condensers and nuclear plants. What a tube list needs, ASME and IBR papers, outage orders.">
         <link rel="preload" as="image" href="/exomet/image/solutions/power-generation-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/power-generation.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/power-generation", "url": "https://www.exometalloys.com/power-generation", "name": "Power Generation", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/power-generation#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/power-generation#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Power Generation", "item": "https://www.exometalloys.com/power-generation"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/power-generation", "description": "Bulk nickel alloy tube, bar and plate for boilers, turbines, condensers and nuclear plants. What a tube list needs, ASME and IBR papers, outage orders.", "url": "https://www.exometalloys.com/power-generation", "name": "Power Generation", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/power-generation#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/power-generation#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Power Generation", "item": "https://www.exometalloys.com/power-generation"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -96,8 +96,9 @@
                     <li>Power Generation</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">The power industry includes hydropower, coal power, gas power, and nuclear power. In addition to hydropower, other power generation methods require the support of high-temperature materials. Among them, nuclear power is one of the most widely used power generation methods of superalloys. In addition to the extreme high temperature inside the nuclear reactor, there is also a very harsh radiological environment. This makes nickel alloys an irreplaceable role in the composition of nuclear reactors.</p>
+                <p id="solutions-description">Power plants buy nickel alloys in two ways: thousands of tubes for a planned outage, or a few bars for an urgent repair. We quote both. This page covers the alloy for each part, what a tube list must show, and the boiler papers to ask for.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/power-generation.php'; ?>
             <section id="grade-section">
                 <div id="inconel-div">
                     <div class="grade-div-1">

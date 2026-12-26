@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel -- Grades & Products</title>
+    	<title>Nickel 200 &amp; 201 Bulk Supplier — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/pure-nickel">
     	<meta name="keywords" content="Nickel, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified nickel Products.">
+    	<meta name="description" content="Buy Nickel 200, 201 and 270 in bulk: pipe, sheet, strip and bar. Which grade suits hot caustic, how the price is built, and tips for battery strip buyers.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel -- Technical Overview & Data Sheet">
+        <meta property="og:title" content="Nickel 200 &amp; 201 Bulk Supplier — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/pure-nickel">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified nickel Products.">
+        <meta property="og:description" content="Buy Nickel 200, 201 and 270 in bulk: pipe, sheet, strip and bar. Which grade suits hot caustic, how the price is built, and tips for battery strip buyers.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
@@ -27,8 +27,8 @@
                 --color: #566172;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/pure-nickel", "url": "https://www.exometalloys.com/pure-nickel", "name": "Pure Nickel", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/pure-nickel#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/pure-nickel#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Pure Nickel", "item": "https://www.exometalloys.com/pure-nickel"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/pure-nickel", "description": "Buy Nickel 200, 201 and 270 in bulk: pipe, sheet, strip and bar. Which grade suits hot caustic, how the price is built, and tips for battery strip buyers.", "url": "https://www.exometalloys.com/pure-nickel", "name": "Pure Nickel", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/pure-nickel#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/pure-nickel#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Pure Nickel", "item": "https://www.exometalloys.com/pure-nickel"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -63,7 +63,7 @@
                             <li><a href="/grades"><b>Grades</b></a></li>
                             <li>Nickel</li>
                         </ol>
-                        <p class="main-p">EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nickel Products.</p>
+                        <p class="main-p">Nickel 200, 201 and 270 as pipe, sheet, strip, bar and wire for caustic plants, battery makers and electroplaters.</p>
                         <div class="contactbutton click-event">
                             <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
                             <p>Request Technical Quote</p>
@@ -111,6 +111,7 @@
                     </div>
                 </div>
             </section>
+            <?php include __DIR__ . '/includes/guides/pure-nickel.php'; ?>
 
 
             <section id="products-page" class="products-page-1">

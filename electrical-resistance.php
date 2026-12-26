@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Electrical Resistance Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Heater Sheath Alloys in Bulk: 800, 600 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/electrical-resistance">
     	<meta name="keywords" content="Electrical Resistance, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS specializes in providing high-quality nickel-chromium alloy products for resistance furnace components.">
+    	<meta name="description" content="Bulk sheath tube and strip for heating element makers: Incoloy 800, 832, 825 and Inconel 600, 601. Tube or strip, common faults and metres per tonne.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Electrical Resistance">
+        <meta property="og:title" content="Heater Sheath Alloys in Bulk: 800, 600 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/electrical-resistance">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/electrical-resistance.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS specializes in providing high-quality nickel-chromium alloy products for resistance furnace components.">
+        <meta property="og:description" content="Bulk sheath tube and strip for heating element makers: Incoloy 800, 832, 825 and Inconel 600, 601. Tube or strip, common faults and metres per tonne.">
         <link rel="preload" as="image" href="/exomet/image/solutions/electrical-resistance-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/electrical-resistance.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/electrical-resistance", "url": "https://www.exometalloys.com/electrical-resistance", "name": "Electrical Resistance", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/electrical-resistance#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/electrical-resistance#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Electrical Resistance", "item": "https://www.exometalloys.com/electrical-resistance"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/electrical-resistance", "description": "Bulk sheath tube and strip for heating element makers: Incoloy 800, 832, 825 and Inconel 600, 601. Tube or strip, common faults and metres per tonne.", "url": "https://www.exometalloys.com/electrical-resistance", "name": "Electrical Resistance", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/electrical-resistance#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/electrical-resistance#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Electrical Resistance", "item": "https://www.exometalloys.com/electrical-resistance"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -95,8 +95,9 @@
                     <li>Electrical Resistance</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">Resistance furnace is a heating furnace generate heat by pass current through the resistance wire or resistance band / strip. Among them, electric heating elements are required to have high heat resistance, high temperature strength, very low temperature coefficient of resistance and good chemical stability. Therefore, the common heating elements are nickel-chromium alloys or nickel-chromium-iron alloys (such as INCONEL and INCOLOY). EXOMET ALLOYS specializes in providing high-quality nickel-chromium alloy products for resistance furnace components.</p>
+                <p id="solutions-description">Makers of heating elements buy sheath alloy by the tonne and use it by the metre. Pick the alloy by where the heater works, then fix the tube or strip details below, because most losses in production come from those and not from the grade.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/electrical-resistance.php'; ?>
             <section id="grade-section">
                 <div id="inconel-div">
                     <div class="grade-div-1">

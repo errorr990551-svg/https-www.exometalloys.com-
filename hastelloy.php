@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Hastelloy Nickel Alloy -- Grades & Products</title>
+    	<title>Hastelloy Bulk Supplier: C-276, C-22, B-3 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/hastelloy">
     	<meta name="keywords" content="Hastelloy, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Hastelloy Alloy Products.">
+    	<meta name="description" content="Buy Hastelloy C-276, C-22, B-3 and X in bulk. What each letter means, C-276 against C-22, and notes for project buyers of sheet, pipe and fittings.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Hastelloy Nickel Alloy -- Technical Overview & Data Sheet">
+        <meta property="og:title" content="Hastelloy Bulk Supplier: C-276, C-22, B-3 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/hastelloy">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Hastelloy Alloy Products.">
+        <meta property="og:description" content="Buy Hastelloy C-276, C-22, B-3 and X in bulk. What each letter means, C-276 against C-22, and notes for project buyers of sheet, pipe and fittings.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
@@ -27,8 +27,8 @@
                 --color: #475569;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy", "url": "https://www.exometalloys.com/hastelloy", "name": "Hastelloy Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy Alloys", "item": "https://www.exometalloys.com/hastelloy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy", "description": "Buy Hastelloy C-276, C-22, B-3 and X in bulk. What each letter means, C-276 against C-22, and notes for project buyers of sheet, pipe and fittings.", "url": "https://www.exometalloys.com/hastelloy", "name": "Hastelloy Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy Alloys", "item": "https://www.exometalloys.com/hastelloy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -63,7 +63,7 @@
                             <li><a href="/grades"><b>Grades</b></a></li>
                             <li>Hastelloy</li>
                         </ol>
-                        <p class="main-p">EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Hastelloy Alloy Products.</p>
+                        <p class="main-p">Hastelloy sheet, pipe, bar, fittings and welding wire for chemical projects. Every piece gets a chemistry check before it leaves.</p>
                         <div class="contactbutton click-event">
                             <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
                             <p>Request Technical Quote</p>
@@ -365,6 +365,7 @@
                     </div>
                 </div>
             </section>
+            <?php include __DIR__ . '/includes/guides/hastelloy.php'; ?>
 
 
             <section id="products-page" class="products-page-1">

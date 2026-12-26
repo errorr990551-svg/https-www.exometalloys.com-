@@ -21,7 +21,7 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/nickel-price.css?v=4dc26830"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-price", "url": "https://www.exometalloys.com/nickel-price", "name": "Nickel Price", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-price#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-price#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price"}, {"@type": "ListItem", "position": 4, "name": "Nickel Price", "item": "https://www.exometalloys.com/nickel-price"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

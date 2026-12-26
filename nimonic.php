@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nimonic -- Grades & Products</title>
+    	<title>Nimonic Bulk Supplier: 80A, 90, 75 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/nimonic">
     	<meta name="keywords" content="Nimonic, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nimonic Alloy Products.">
+    	<meta name="description" content="Buy Nimonic 75, 80A, 90, 105, 263 and 901 in bulk. British, UNS and W.Nr. numbers side by side, conditions, and ways to keep the cost of an order down.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nimonic -- Technical Overview & Data Sheet">
+        <meta property="og:title" content="Nimonic Bulk Supplier: 80A, 90, 75 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nimonic">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nimonic Alloy Products.">
+        <meta property="og:description" content="Buy Nimonic 75, 80A, 90, 105, 263 and 901 in bulk. British, UNS and W.Nr. numbers side by side, conditions, and ways to keep the cost of an order down.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
@@ -27,8 +27,8 @@
                 --color: #7D8D7C;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nimonic", "url": "https://www.exometalloys.com/nimonic", "name": "Nimonic Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nimonic#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nimonic#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Nimonic Alloys", "item": "https://www.exometalloys.com/nimonic"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nimonic", "description": "Buy Nimonic 75, 80A, 90, 105, 263 and 901 in bulk. British, UNS and W.Nr. numbers side by side, conditions, and ways to keep the cost of an order down.", "url": "https://www.exometalloys.com/nimonic", "name": "Nimonic Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nimonic#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nimonic#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Nimonic Alloys", "item": "https://www.exometalloys.com/nimonic"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -63,7 +63,7 @@
                             <li><a href="/grades"><b>Grades</b></a></li>
                             <li>Nimonic</li>
                         </ol>
-                        <p class="main-p">EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nimonic Alloy Products.</p>
+                        <p class="main-p">Nimonic bar, sheet, wire and forgings for turbine, valve and furnace parts. Give us the old British number if that is what your drawing shows.</p>
                         <div class="contactbutton click-event">
                             <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
                             <p>Request Technical Quote</p>
@@ -292,6 +292,7 @@
                     </div>
                 </div>
             </section>
+            <?php include __DIR__ . '/includes/guides/nimonic.php'; ?>
 
 
             <section id="products-page" class="products-page-1">

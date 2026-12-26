@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Aerospace Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Aerospace Nickel Alloys in Bulk: 718, 625 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/aerospace">
     	<meta name="keywords" content="Aerospace, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS provides solid solution strengthened superalloys for engine containers and high-strength precipitation strengthened superalloys for engine blades in the aerospace industry.">
+    	<meta name="description" content="Bulk nickel alloys for aerospace buyers: 718, 625, X-750, A-286 and Hastelloy X with AMS numbers, melting route, approvals and planning a production run.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Aerospace">
+        <meta property="og:title" content="Aerospace Nickel Alloys in Bulk: 718, 625 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/aerospace">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/aerospace.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS provides solid solution strengthened superalloys for engine containers and high-strength precipitation strengthened superalloys for engine blades in the aerospace industry.">
+        <meta property="og:description" content="Bulk nickel alloys for aerospace buyers: 718, 625, X-750, A-286 and Hastelloy X with AMS numbers, melting route, approvals and planning a production run.">
         <link rel="preload" as="image" href="/exomet/image/solutions/aerospace-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/aerospace.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/aerospace", "url": "https://www.exometalloys.com/aerospace", "name": "Aerospace", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/aerospace#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/aerospace#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Aerospace", "item": "https://www.exometalloys.com/aerospace"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/aerospace", "description": "Bulk nickel alloys for aerospace buyers: 718, 625, X-750, A-286 and Hastelloy X with AMS numbers, melting route, approvals and planning a production run.", "url": "https://www.exometalloys.com/aerospace", "name": "Aerospace", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/aerospace#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/aerospace#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Aerospace", "item": "https://www.exometalloys.com/aerospace"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -96,8 +96,9 @@
                     <li>Aerospace</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">Aerospace is the industry where nickel alloys are most widely used. In aerospace engines, it is not an easy task to ensure that various components can work normally at different temperatures and in different environments. Nickel alloy is currently the most suitable material with excellent corrosion resistance and excellent mechanical properties at high temperatures. EXOMET ALLOYS provides solid solution strengthened superalloys for engine containers and high-strength precipitation strengthened superalloys for engine blades.</p>
+                <p id="solutions-description">Engine shops and part makers buy nickel alloys by AMS number, not by trade name. This page matches each part to its grade and number, and lists what a flight-part order must say. Orders start at 1 kg for trials and run up to full production lots.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/aerospace.php'; ?>
             <section id="grade-section">
                 <div id="inconel-div">
                     <div class="grade-div-1">

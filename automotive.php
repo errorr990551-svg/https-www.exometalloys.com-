@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Automotive Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Automotive Nickel Alloys in Bulk: Strip, Bar — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/automotive">
     	<meta name="keywords" content="Automotive, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="With the development of the automobile industry, more and more automobile production uses nickel alloys to improve the performance of automobiles. EXOMET ALLOYS produces high-performance nickel alloys to meet these needs.">
+    	<meta name="description" content="Bulk nickel alloy strip, bar and tube for exhaust, turbo, valve and sensor makers. Coil details, moving from sample to series, and customer paperwork.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Automotive">
+        <meta property="og:title" content="Automotive Nickel Alloys in Bulk: Strip, Bar — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/automotive">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/automotive.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="With the development of the automobile industry, more and more automobile production uses nickel alloys to improve the performance of automobiles. EXOMET ALLOYS produces high-performance nickel alloys to meet these needs.">
+        <meta property="og:description" content="Bulk nickel alloy strip, bar and tube for exhaust, turbo, valve and sensor makers. Coil details, moving from sample to series, and customer paperwork.">
         <link rel="preload" as="image" href="/exomet/image/solutions/automotive-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/automotive.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/automotive", "url": "https://www.exometalloys.com/automotive", "name": "Automotive", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/automotive#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/automotive#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Automotive", "item": "https://www.exometalloys.com/automotive"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/automotive", "description": "Bulk nickel alloy strip, bar and tube for exhaust, turbo, valve and sensor makers. Coil details, moving from sample to series, and customer paperwork.", "url": "https://www.exometalloys.com/automotive", "name": "Automotive", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/automotive#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/automotive#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Automotive", "item": "https://www.exometalloys.com/automotive"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -97,8 +97,9 @@
                     <li>Automotive</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">Similar to aerospace applications. With the development of the automobile industry, more and more automobile production uses nickel alloys to improve the performance of automobiles. Nowadays, superalloys are widely used in auto parts such as turbochargers, exhaust valves, ignition prechamber, exhaust gas cleaner fastener, nozzles & etc. EXOMET ALLOYS produces high-performance nickel alloys to meet these needs.</p>
+                <p id="solutions-description">Exhaust, turbocharger and sensor makers use nickel alloys in thin sections and very large counts. A good purchase therefore depends on coil size, tolerance and repeat supply as much as on the grade. Here is what to settle before you place a series order.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/automotive.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">

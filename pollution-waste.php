@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Pollution & Waste Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>FGD &amp; Scrubber Alloys in Bulk: C-276, 926 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/pollution-waste">
     	<meta name="keywords" content="Pollution & Waste, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="The nickel alloys we manufacture have superior high-temperature corrosion resistance, and provide guaranteed solutions for waste treatment">
+    	<meta name="description" content="Bulk alloy sheet, pipe and wire for flue gas scrubbers, ducts and waste incinerators. Alloy for each zone, tonnes for a lining job, and order advice.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Pollution & Waste">
+        <meta property="og:title" content="FGD &amp; Scrubber Alloys in Bulk: C-276, 926 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/pollution-waste">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/pollution-waste.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="The nickel alloys we manufacture have superior high-temperature corrosion resistance, and provide guaranteed solutions for waste treatment">
+        <meta property="og:description" content="Bulk alloy sheet, pipe and wire for flue gas scrubbers, ducts and waste incinerators. Alloy for each zone, tonnes for a lining job, and order advice.">
         <link rel="preload" as="image" href="/exomet/image/solutions/pollution-waste-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/pollution-waste.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/pollution-waste", "url": "https://www.exometalloys.com/pollution-waste", "name": "Pollution & Waste", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/pollution-waste#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/pollution-waste#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Pollution & Waste", "item": "https://www.exometalloys.com/pollution-waste"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/pollution-waste", "description": "Bulk alloy sheet, pipe and wire for flue gas scrubbers, ducts and waste incinerators. Alloy for each zone, tonnes for a lining job, and order advice.", "url": "https://www.exometalloys.com/pollution-waste", "name": "Pollution & Waste", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/pollution-waste#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/pollution-waste#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Pollution & Waste", "item": "https://www.exometalloys.com/pollution-waste"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -96,8 +96,9 @@
                     <li>Pollution & Waste</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">The waste in the industrial production process is generally treated by incineration. The temperature during incineration is extremely high and some waste materials are extremely corrosive. The nickel alloys we manufacture have superior high-temperature corrosion resistance, and provide guaranteed solutions for waste treatment in petroleum refining, natural gas processing, pharmaceutical, medical and other industries.</p>
+                <p id="solutions-description">Flue gas cleaning needs thin alloy sheet by the tonne. The gas is hot, wet, salty and acid in different places, so one grade seldom suits the whole system. Use the table to split your order by zone, then estimate the weight.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/pollution-waste.php'; ?>
             <section id="grade-section">
                 <div id="inconel-div">
                     <div class="grade-div-1">

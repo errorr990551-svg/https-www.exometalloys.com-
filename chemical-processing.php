@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Chemical Processing Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Chemical Plant Alloys in Bulk: C-276, 400 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/chemical-processing">
     	<meta name="keywords" content="Chemical Processing, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS provides a variety of high-performance nickel alloys to meet the needs of our customers in the chemical industry.">
+    	<meta name="description" content="Bulk nickel alloys for chemical plants, sorted by acid. Hastelloy, Monel, Incoloy and nickel pipe, plate and fittings, with advice for shutdown orders.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Chemical Processing">
+        <meta property="og:title" content="Chemical Plant Alloys in Bulk: C-276, 400 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/chemical-processing">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/chemical-processing.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS provides a variety of high-performance nickel alloys to meet the needs of our customers in the chemical industry.">
+        <meta property="og:description" content="Bulk nickel alloys for chemical plants, sorted by acid. Hastelloy, Monel, Incoloy and nickel pipe, plate and fittings, with advice for shutdown orders.">
         <link rel="preload" as="image" href="/exomet/image/solutions/chemical-processing-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/chemical-processing.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/chemical-processing", "url": "https://www.exometalloys.com/chemical-processing", "name": "Chemical Processing", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/chemical-processing#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/chemical-processing#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Chemical Processing", "item": "https://www.exometalloys.com/chemical-processing"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/chemical-processing", "description": "Bulk nickel alloys for chemical plants, sorted by acid. Hastelloy, Monel, Incoloy and nickel pipe, plate and fittings, with advice for shutdown orders.", "url": "https://www.exometalloys.com/chemical-processing", "name": "Chemical Processing", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/chemical-processing#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/chemical-processing#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Chemical Processing", "item": "https://www.exometalloys.com/chemical-processing"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -97,8 +97,9 @@
                     <li>Chemical Processing</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">In the chemical industry, various chemical reactions need to be carried out in containers. Of course, different chemical reactions require different temperatures. The nickel alloy can not only resist the corrosion of various chemical substances, but also have good mechanical strength at both low and high temperatures. Therefore, it is the most commonly used material in the chemical industry. EXOMET ALLOYS provides a variety of high-performance nickel alloys to meet the needs of our customers in the chemical industry.</p>
+                <p id="solutions-description">In a chemical plant, the liquid chooses the metal. The table below goes from acid to alloy, and the notes after it are for buyers who have a whole line or a shutdown to supply. We quote pipe, plate, fittings, flanges and welding wire on one list.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/chemical-processing.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">

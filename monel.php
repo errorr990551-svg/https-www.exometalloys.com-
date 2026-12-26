@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Monel Nickel Alloy -- Grades & Products</title>
+    	<title>Monel Bulk Supplier: 400, K-500, R-405 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/monel">
     	<meta name="keywords" content="Monel, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel Alloy Products.">
+    	<meta name="description" content="Buy Monel 400, K-500 and R-405 in bulk: pipe, plate, bar, forgings and fittings. Grade table, ASTM numbers, weights and a sample enquiry for buyers.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Monel Nickel Alloy -- Technical Overview & Data Sheet">
+        <meta property="og:title" content="Monel Bulk Supplier: 400, K-500, R-405 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/monel">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel Alloy Products.">
+        <meta property="og:description" content="Buy Monel 400, K-500 and R-405 in bulk: pipe, plate, bar, forgings and fittings. Grade table, ASTM numbers, weights and a sample enquiry for buyers.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
@@ -27,8 +27,8 @@
                 --color: #334155;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/monel", "url": "https://www.exometalloys.com/monel", "name": "Monel Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel Alloys", "item": "https://www.exometalloys.com/monel"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/monel", "description": "Buy Monel 400, K-500 and R-405 in bulk: pipe, plate, bar, forgings and fittings. Grade table, ASTM numbers, weights and a sample enquiry for buyers.", "url": "https://www.exometalloys.com/monel", "name": "Monel Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel Alloys", "item": "https://www.exometalloys.com/monel"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -63,7 +63,7 @@
                             <li><a href="/grades"><b>Grades</b></a></li>
                             <li>Monel</li>
                         </ol>
-                        <p class="main-p">EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Monel Alloy Products.</p>
+                        <p class="main-p">Monel pipe, plate, bar, forgings, fittings and wire for projects, workshops and stockists. Send your full list and get one quote for all of it.</p>
                         <div class="contactbutton click-event">
                             <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
                             <p>Request Technical Quote</p>
@@ -153,6 +153,7 @@
                     </div>
                 </div>
             </section>
+            <?php include __DIR__ . '/includes/guides/monel.php'; ?>
 
 
             <section id="products-page" class="products-page-1">

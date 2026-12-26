@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Electric & Telecom Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Monel 401 &amp; 404 for Electronics in Bulk — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/electric-telecom">
     	<meta name="keywords" content="Electric & Telecom, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="In order to meet the demand of electronic components, EXOMET ALLOYS can provide precision nickel alloy wires as welding wires for electronic components.">
+    	<meta name="description" content="Monel 401, Monel 404, nickel strip and Invar in bulk for electronics makers. Spools, coils, temper, resistivity and permeability tests, and packing.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Electric & Telecom">
+        <meta property="og:title" content="Monel 401 &amp; 404 for Electronics in Bulk — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/electric-telecom">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/electric-telecom.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="In order to meet the demand of electronic components, EXOMET ALLOYS can provide precision nickel alloy wires as welding wires for electronic components.">
+        <meta property="og:description" content="Monel 401, Monel 404, nickel strip and Invar in bulk for electronics makers. Spools, coils, temper, resistivity and permeability tests, and packing.">
         <link rel="preload" as="image" href="/exomet/image/solutions/electric-telecom-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/electric-telecom.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/electric-telecom", "url": "https://www.exometalloys.com/electric-telecom", "name": "Electric & Telecom", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/electric-telecom#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/electric-telecom#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Electric & Telecom", "item": "https://www.exometalloys.com/electric-telecom"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/electric-telecom", "description": "Monel 401, Monel 404, nickel strip and Invar in bulk for electronics makers. Spools, coils, temper, resistivity and permeability tests, and packing.", "url": "https://www.exometalloys.com/electric-telecom", "name": "Electric & Telecom", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/electric-telecom#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/electric-telecom#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Electric & Telecom", "item": "https://www.exometalloys.com/electric-telecom"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -95,8 +95,9 @@
                     <li>Electric & Telecom</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">With the development of technology, the demand for electronic components is increasing. In order to meet this demand, EXOMET ALLOYS can provide precision nickel alloy wires as welding wires for electronic components. For welding materials for electronic components, good brazing properties and low Curie temperature are very important indicators. Therefore, among the materials we produce, MONEL alloys 401 and 404 are perfect choices for soldering materials.</p>
+                <p id="solutions-description">Makers of resistors, vacuum parts, battery packs and connectors buy small sections in very long lengths. The alloy is only half of the order. Spool, temper, surface and special tests decide whether it runs on your machines.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/electric-telecom.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">

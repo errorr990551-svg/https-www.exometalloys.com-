@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Oil & Gas Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Oil &amp; Gas Nickel Alloys in Bulk: 718, 825 — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/oil-gas">
     	<meta name="keywords" content="Oil & Gas, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS provides high-performance nickel alloy raw materials with excellent high-temperature corrosion resistance and high-temperature stress resistance for oil & gas industry.">
+    	<meta name="description" content="Bulk nickel alloys for oil and gas: 718, 725, 825, 925, 625 and K-500 by part, with API and NACE notes, tender and order stages, and inspection.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Oil & Gas">
+        <meta property="og:title" content="Oil &amp; Gas Nickel Alloys in Bulk: 718, 825 — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/oil-gas">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/oil-gas.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS provides high-performance nickel alloy raw materials with excellent high-temperature corrosion resistance and high-temperature stress resistance for oil & gas industry.">
+        <meta property="og:description" content="Bulk nickel alloys for oil and gas: 718, 725, 825, 925, 625 and K-500 by part, with API and NACE notes, tender and order stages, and inspection.">
         <link rel="preload" as="image" href="/exomet/image/solutions/oil-gas-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/oil-gas.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/oil-gas", "url": "https://www.exometalloys.com/oil-gas", "name": "Oil & Gas", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/oil-gas#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/oil-gas#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Oil & Gas", "item": "https://www.exometalloys.com/oil-gas"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/oil-gas", "description": "Bulk nickel alloys for oil and gas: 718, 725, 825, 925, 625 and K-500 by part, with API and NACE notes, tender and order stages, and inspection.", "url": "https://www.exometalloys.com/oil-gas", "name": "Oil & Gas", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/oil-gas#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/oil-gas#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Oil & Gas", "item": "https://www.exometalloys.com/oil-gas"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -97,8 +97,9 @@
                     <li>Oil & Gas</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">The oil is excavated from thousands of meters deep underground, where there is abnormally high temperature and pressure. In addition, the environment in some oil fields is very harsh, which can cause severe corrosion to metals. EXOMET ALLOYS provides high-performance nickel alloy raw materials with excellent high-temperature corrosion resistance and high-temperature stress resistance. After being processed into casing and mandrel for drilling, it can be fully qualified for the oil exploitation environment.</p>
+                <p id="solutions-description">Oilfield buyers need the right alloy in the right condition, with papers that pass inspection. Below you will find the usual alloy and standard for each part, what to write for sour service, and ways to lower the cost of a large bar order.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/oil-gas.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">

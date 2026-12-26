@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nitronic -- Grades & Products</title>
+    	<title>Nitronic 50 &amp; 60 Bulk Supplier — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/nitronic">
     	<meta name="keywords" content="Nitronic, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nitronic Alloy Products.">
+    	<meta name="description" content="Buy Nitronic 50 and Nitronic 60 in bulk. Compare strength, galling resistance, ASTM numbers and bolting grades, and see what to write on a large order.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nitronic -- Technical Overview & Data Sheet">
+        <meta property="og:title" content="Nitronic 50 &amp; 60 Bulk Supplier — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/nitronic">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nitronic Alloy Products.">
+        <meta property="og:description" content="Buy Nitronic 50 and Nitronic 60 in bulk. Compare strength, galling resistance, ASTM numbers and bolting grades, and see what to write on a large order.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
@@ -27,8 +27,8 @@
                 --color: #948989;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nitronic", "url": "https://www.exometalloys.com/nitronic", "name": "Nitronic Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nitronic#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nitronic#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Nitronic Alloys", "item": "https://www.exometalloys.com/nitronic"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nitronic", "description": "Buy Nitronic 50 and Nitronic 60 in bulk. Compare strength, galling resistance, ASTM numbers and bolting grades, and see what to write on a large order.", "url": "https://www.exometalloys.com/nitronic", "name": "Nitronic Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nitronic#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nitronic#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Nitronic Alloys", "item": "https://www.exometalloys.com/nitronic"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -63,7 +63,7 @@
                             <li><a href="/grades"><b>Grades</b></a></li>
                             <li>Nitronic</li>
                         </ol>
-                        <p class="main-p">EXOMET ALLOYS (Mumbai, India) manufactures and supplies certified Nitronic Alloy Products.</p>
+                        <p class="main-p">Nitronic 50 and 60 bar, shafts and bolting for marine, pump and valve makers. Ground bar and cut lengths on request.</p>
                         <div class="contactbutton click-event">
                             <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
                             <p>Request Technical Quote</p>
@@ -104,6 +104,7 @@
                     </div>
                 </div>
             </section>
+            <?php include __DIR__ . '/includes/guides/nitronic.php'; ?>
 
 
             <section id="products-page" class="products-page-1">

@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Thermal Processing Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Furnace Alloys in Bulk: 601, 330, 800H — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/thermal-processing">
     	<meta name="keywords" content="Thermal Processing, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS provides high-performance nickel alloy products and selects alloys with the best high-temperature creep strength to match the different demand of heat treatment">
+    	<meta name="description" content="Bulk furnace alloys for heat treaters: Inconel 601, 602CA, Incoloy 330 and 800HT for baskets, muffles, belts and radiant tubes. Choose by atmosphere.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Thermal Processing">
+        <meta property="og:title" content="Furnace Alloys in Bulk: 601, 330, 800H — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/thermal-processing">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/thermal-processing.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS provides high-performance nickel alloy products and selects alloys with the best high-temperature creep strength to match the different demand of heat treatment">
+        <meta property="og:description" content="Bulk furnace alloys for heat treaters: Inconel 601, 602CA, Incoloy 330 and 800HT for baskets, muffles, belts and radiant tubes. Choose by atmosphere.">
         <link rel="preload" as="image" href="/exomet/image/solutions/thermal-processing-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/thermal-processing.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -36,8 +36,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/thermal-processing", "url": "https://www.exometalloys.com/thermal-processing", "name": "Thermal Processing", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/thermal-processing#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/thermal-processing#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Thermal Processing", "item": "https://www.exometalloys.com/thermal-processing"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/thermal-processing", "description": "Bulk furnace alloys for heat treaters: Inconel 601, 602CA, Incoloy 330 and 800HT for baskets, muffles, belts and radiant tubes. Choose by atmosphere.", "url": "https://www.exometalloys.com/thermal-processing", "name": "Thermal Processing", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/thermal-processing#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/thermal-processing#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Thermal Processing", "item": "https://www.exometalloys.com/thermal-processing"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -96,8 +96,9 @@
                     <li>Thermal Processing</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">Different metal heat treatment requires different heat treatment temperature and heat treatment time. This requires that the furnace material can withstand different degrees of high temperature for a long time without high temperature creep. EXOMET ALLOYS provides high-performance nickel alloy products and selects alloys with the best high-temperature creep strength to match this demand. Our materials have been verified by various practices and can perfectly cope with various heat treatment methods. </p>
+                <p id="solutions-description">Trays, baskets, muffles and belts wear out, so heat treaters buy the same alloys again and again. The right grade depends on the gas inside the furnace. Choose by atmosphere here, then check how your old parts failed before you repeat the order.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/thermal-processing.php'; ?>
             <section id="grade-section">
                 <div id="inconel-div">
                     <div class="grade-div-1">

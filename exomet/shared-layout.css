@@ -539,3 +539,38 @@ footer.ex-site-footer::after {
 #current-price, #current-price > span, .circle-0 .value span { color: #334155 !important; }
 #con-1 .price { opacity: 1 !important; }
 h1 #small-h, #small-h { color: #475569; }
+
+/* Buying guides on the alloy family and industry pages (includes/guides) */
+.ex-guide { max-width: 1080px; margin: 0 auto; padding: 32px 24px 56px; box-sizing: border-box; font: 400 17px/1.65 Inter, 'Segoe UI', sans-serif; color: #1E293B; text-align: left; }
+#grade-section + .ex-guide { padding-top: 64px; }
+.ex-guide * { box-sizing: border-box; }
+.ex-guide h2 { margin: 0 0 14px; padding: 0; font: 700 clamp(25px, 3vw, 32px)/1.22 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-align: left; text-wrap: balance; }
+.ex-guide h3 { margin: 36px 0 10px; padding: 0; font: 700 21px/1.35 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-wrap: balance; }
+.ex-guide p { max-width: 720px; margin: 0 0 14px; font: inherit; color: inherit; text-align: left; }
+.ex-guide :is(ul, ol) { display: block; max-width: 720px; margin: 0 0 16px; padding-left: 22px; }
+.ex-guide ul { list-style: disc; }
+.ex-guide ol { list-style: decimal; }
+.ex-guide li { display: list-item; margin: 0 0 8px; padding: 0; font: inherit; color: inherit; }
+.ex-guide a { color: #1D4ED8; text-decoration: underline; text-underline-offset: 2px; }
+.ex-guide a:hover { color: #B45309; }
+.ex-guide .xi-scroll { margin: 16px 0 20px; overflow-x: auto; border: 1px solid #CBD5E1; border-radius: 10px; }
+.ex-guide table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
+.ex-guide :is(th, td) { padding: 12px 16px; border-bottom: 1px solid #E2E8F0; text-align: left; vertical-align: top; font-weight: 400; }
+.ex-guide thead th { background: #F1F5F9; font-size: 14px; font-weight: 700; color: #334155; }
+.ex-guide tbody th { font-weight: 600; color: #0F172A; }
+.ex-guide table a { white-space: nowrap; }
+.ex-guide tbody tr:last-child > * { border-bottom: 0; }
+.ex-guide .xi-wide table { min-width: 680px; }
+.ex-guide .ex-guide-eg { padding: 16px 20px; border: 1px solid #FDE68A; border-radius: 10px; background: #FFFBEB; }
+.ex-guide-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 34px; padding: 24px; border-radius: 12px; background: #0F172A; }
+.ex-guide-cta button { min-height: 48px; padding: 12px 24px; border: 0; border-radius: 10px; background: #B45309; color: #fff; font: 700 16px/1.25 Inter, 'Segoe UI', sans-serif; cursor: pointer; }
+.ex-guide-cta button:hover { background: #92400E; }
+.ex-guide-cta p { flex: 1 1 320px; margin: 0; font-size: 15px; color: #CBD5E1; }
+.ex-guide-cta a, .ex-guide-cta a:hover { color: #FBBF24; white-space: nowrap; }
+.ex-guide :is(a, button, .xi-scroll):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+@media (max-width: 600px) {
+  .ex-guide, #grade-section + .ex-guide { padding: 24px 18px 40px; }
+  .ex-guide table { font-size: 15px; }
+  .ex-guide :is(th, td) { padding: 10px 11px; }
+  .ex-guide-cta button { width: 100%; }
+}

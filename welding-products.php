@@ -5,19 +5,19 @@
 <head>
        
     	<meta charset="utf-8">
-    	<title>Nickel Alloy / Superalloy for Welding Products Applications (Monel, Inconel, Incoloy & Hastelloy)</title>
+    	<title>Nickel Alloy Welding Wire &amp; Rods in Bulk — EXOMET ALLOYS</title>
         <link rel="canonical" href="https://www.exometalloys.com/welding-products">
     	<meta name="keywords" content="Welding Products, Nickel Alloy">
     	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS produces nickel alloy welding materials corresponding to nickel alloy products. Our filler metals and welding electrodes are produced in strict accordance with AWS A5.14 and AWS A5.11 standards.">
+    	<meta name="description" content="Bulk nickel alloy welding wire, TIG rods and electrodes. AWS numbers for each base metal, quantity estimate, spool sizes, heat control and packing.">
         <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
         <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy / Superalloy (Monel, Inconel, Incoloy & Hastelloy) Applications for Welding Products">
+        <meta property="og:title" content="Nickel Alloy Welding Wire &amp; Rods in Bulk — EXOMET ALLOYS">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.exometalloys.com/welding-products">
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/welding-products.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS produces nickel alloy welding materials corresponding to nickel alloy products. Our filler metals and welding electrodes are produced in strict accordance with AWS A5.14 and AWS A5.11 standards.">
+        <meta property="og:description" content="Bulk nickel alloy welding wire, TIG rods and electrodes. AWS numbers for each base metal, quantity estimate, spool sizes, heat control and packing.">
         <link rel="preload" as="image" href="/exomet/image/solutions/welding-products-mobile.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
         <link rel="preload" as="image" href="/exomet/image/solutions/welding-products.webp?v=2026" media="(min-width: 600.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
@@ -52,8 +52,8 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=f8d6aac8"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/welding-products", "url": "https://www.exometalloys.com/welding-products", "name": "Welding Products", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/welding-products#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/welding-products#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Welding Products", "item": "https://www.exometalloys.com/welding-products"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=42e4fdcf"/>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/welding-products", "description": "Bulk nickel alloy welding wire, TIG rods and electrodes. AWS numbers for each base metal, quantity estimate, spool sizes, heat control and packing.", "url": "https://www.exometalloys.com/welding-products", "name": "Welding Products", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/welding-products#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/welding-products#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Welding Products", "item": "https://www.exometalloys.com/welding-products"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
 
@@ -113,8 +113,9 @@
                     <li>Welding Products</li>
                 </ol>
                 <div class="point point-1"></div>
-                <p id="solutions-description">EXOMET ALLOYS produces nickel alloy welding materials corresponding to nickel alloy products. Our filler metals and welding electrodes are produced in strict accordance with AWS A5.14 and AWS A5.11 standards. And according to the standard requirements, the chemical composition of the material is fine-tuned to ensure the performance of the weld. In addition, we also provide filler metals and welding electrodes of world-renowned brands (such as Special Metals, Haynes, VDM, etc.) for you to choose from.</p>
+                <p id="solutions-description">Welding wire is a small line on a project budget, yet a wrong or late box stops every welder on site. Use the table to match wire to base metal, then work out the weight, the packing and the number of heats before you send the order.</p>
             </section>
+            <?php include __DIR__ . '/includes/guides/welding-products.php'; ?>
             <section id="grade-section">
                 <div id="monel-div">
                     <div class="grade-div-1">
