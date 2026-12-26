@@ -467,7 +467,7 @@
                     </div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Nitronic">Nitronic 60</div>
-                        <div class="grade-density">7.92</div>
+                        <div class="grade-density">7.62</div>
                     </div>
                     <div class="grade-button button">
                         <div class="grade-name" data-cls="Precision">Precision 4J36</div>
