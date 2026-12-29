@@ -21,9 +21,9 @@
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-welding-rods-5-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-5-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-5-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-5-1000.webp 1000w" imagesizes="45vw" media="(max-width: 1024px)" fetchpriority="high">
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-wire-spools-5-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-5-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-5-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-5-1000.webp 1000w" imagesizes="30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=acbfc53f"/>
-        <link rel="stylesheet" href="exomet/chemical-3.css?v=9e667131"/>
+        <link rel="stylesheet" href="exomet/chemical-3.css?v=fbd35aac"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/weldingelectrodedrawing1.svg");

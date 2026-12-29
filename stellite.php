@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Buy Stellite castings, wear parts, 6B sheet and welding rod in batches. Hardness table, cast or rolled, and what changes the price of a batch.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=89711a0a"/>
         <link rel="stylesheet" href="exomet/chemical-stellite.css?v=4b2ad28d"/>
         <style type="text/css">

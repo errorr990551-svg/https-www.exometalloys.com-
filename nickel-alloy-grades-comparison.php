@@ -18,7 +18,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=bed27874"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>

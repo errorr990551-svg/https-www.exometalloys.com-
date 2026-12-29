@@ -148,18 +148,6 @@
 	width: 10%;
 	transition: all 0.3s;
 }
-.Ag{
-	background-color: #c0c0c0;
-	cursor: pointer;
-	width: 10%;
-	transition: all 0.3s;
-}
-.Bi{
-	background-color: #3A2449;
-	cursor: pointer;
-	width: 10%;
-	transition: all 0.3s;
-}
 .Fe{
 	background-color: #aaa;
 	cursor: pointer;
@@ -188,7 +176,7 @@
 
 
 @media screen and (max-width: 1024px) {
-.C::after, .Si::after, .Mn::after, .P::after, .S::after, .Ni::after, .Cr::after, .Mo::after, .Ti::after, .Nb::after, .Ce::after, .Cu::after, .W::after, .Ta::after, .Al::after, .N::after, .Fe::after, .Co::after, .B::after, .V::after, .Zr::after, .RE::after, .Y2O3::after, .La::after, .Pb::after, .Mg::after, .Other::after, .Ag::after, .Bi::after{
+.C::after, .Si::after, .Mn::after, .P::after, .S::after, .Ni::after, .Cr::after, .Mo::after, .Ti::after, .Nb::after, .Ce::after, .Cu::after, .W::after, .Ta::after, .Al::after, .N::after, .Fe::after, .Co::after, .B::after, .V::after, .Zr::after, .RE::after, .Y2O3::after, .La::after, .Pb::after, .Mg::after, .Other::after{
 	content: "";
 	position: absolute;
 	top: max(-3.8vw, -17.48px);
@@ -234,37 +222,6 @@
 	width: 5.8%;
 }
 	
-#GK-500 .C{
-	width: 2.8%;
-}
-#GK-500 .Mn{
-	width: 6.4%;
-}
-#GK-500 .Fe{
-	width: 7%;
-}
-#GK-500 .P{
-	width: 1.5%;
-}
-#GK-500 .S{
-	width: 1.35%;
-}
-#GK-500 .Si{
-	width: 5.8%;
-}
-#GK-500 .Cu{
-	width: 29%;
-}
-#GK-500 .Ni{
-	width: 49.75%;
-}
-#GK-500 .Al{
-	width: 8.2%;
-}
-#GK-500 .Ti{
-	width: 4.2%;
-}
-	
 #G600 .C{
 	width: 2.2%;
 }
@@ -300,37 +257,6 @@
 }
 #G600 .Ta{
 	width: 3.35%;
-}
-	
-#G601 .C{
-	width: 2.2%;
-}
-#G601 .Mn{
-	width: 5.8%;
-}
-#G601 .Fe{
-	width: 19.5%;
-}
-#G601 .P{
-	width: 1.5%;
-}
-#G601 .S{
-	width: 1.35%;
-}
-#G601 .Si{
-	width: 3.8%;
-}
-#G601 .Cu{
-	width: 5.8%;
-}
-#G601 .Ni{
-	width: 46.75%;
-}
-#G601 .Al{
-	width: 5.8%;
-}
-#G601 .Cr{
-	width: 28%;
 }
 
 
@@ -529,255 +455,6 @@
 }
 #G690 .Mo{
 	width: 3.8%;
-}
-	
-#G693 .C{
-	width: 2.4%;
-}
-#G693 .Mn{
-	width: 5.8%;
-}
-#G693 .Fe{
-	width: 9.4%;
-}
-#G693 .P{
-	width: 1.5%;
-}
-#G693 .S{
-	width: 1.3%;
-}
-#G693 .Si{
-	width: 3.8%;
-}
-#G693 .Cu{
-	width: 3.8%;
-}
-#G693 .Ni{
-	width: 45.75%;
-}
-#G693 .Al{
-	width: 8.2%;
-}
-#G693 .Ti{
-	width: 5.8%;
-}
-#G693 .Cr{
-	width: 31%;
-}
-#G693 .Nb{
-	width: 3.2%;
-}
-#G693 .Ta{
-	width: 3.2%;
-}
-	
-#G718 .C{
-	width: 2%;
-}
-#G718 .Mn{
-	width: 3.2%;
-}
-#G718 .Fe{
-	width: 24.5%;
-}
-#G718 .P{
-	width: 1.35%;
-}
-#G718 .S{
-	width: 1.35%;
-}
-#G718 .Si{
-	width: 3.2%;
-}
-#G718 .Cu{
-	width: 3%;
-}
-#G718 .Ni{
-	width: 42.75%;
-}
-#G718 .Al{
-	width: 3.8%;
-}
-#G718 .Ti{
-	width: 5.2%;
-}
-#G718 .Cr{
-	width: 26%;
-}
-#G718 .Nb{
-	width: 5.3%;
-}
-#G718 .Ta{
-	width: 5.3%;
-}
-#G718 .Mo{
-	width: 8.2%;
-}
-	
-#G725 .C{
-	width: 1.5%;
-}
-#G725 .Mn{
-	width: 3.2%;
-}
-#G725 .Fe{
-	width: 14.2%;
-}
-#G725 .P{
-	width: 1.35%;
-}
-#G725 .S{
-	width: 1.3%;
-}
-#G725 .Si{
-	width: 2.6%;
-}
-#G725 .Ni{
-	width: 45%;
-}
-#G725 .Al{
-	width: 3.2%;
-}
-#G725 .Ti{
-	width: 5.8%;
-}
-#G725 .Cr{
-	width: 26.75%;
-}
-#G725 .Nb{
-	width: 4.1%;
-}
-#G725 .Ta{
-	width: 4.1%;
-}
-#G725 .Mo{
-	width: 14.2%;
-}
-	
-#G740H .C{
-	width: 1.5%;
-}
-#G740H .Mn{
-	width: 5.8%;
-}
-#G740H .Fe{
-	width: 8.2%;
-}
-#G740H .P{
-	width: 1.5%;
-}
-#G740H .S{
-	width: 1.35%;
-}
-#G740H .Si{
-	width: 5.8%;
-}
-#G740H .Cu{
-	width: 3.8%;
-}
-#G740H .Ni{
-	width: 38.75%;
-}
-#G740H .Co{
-	width: 25.5%;
-}
-#G740H .Al{
-	width: 5.8%;
-}
-#G740H .Ti{
-	width: 6.4%;
-}
-#G740H .Cr{
-	width: 28.75%;
-}
-#G740H .Nb{
-	width: 3.2%;
-}
-#G740H .Ta{
-	width: 3.2%;
-}
-#G740H .Mo{
-	width: 7%;
-}
-	
-#G825 .C{
-	width: 1.7%;
-}
-#G825 .Mn{
-	width: 5.8%;
-}
-#G825 .Fe{
-	width: 27.5%;
-}
-#G825 .P{
-	width: 1.5%;
-}
-#G825 .S{
-	width: 1.5%;
-}
-#G825 .Si{
-	width: 3.8%;
-}
-#G825 .Cu{
-	width: 7%;
-}
-#G825 .Ni{
-	width: 37.5%;
-}
-#G825 .Al{
-	width: 2.6%;
-}
-#G825 .Ti{
-	width: 5.2%;
-}
-#G825 .Cr{
-	width: 27.25%;
-}
-#G825 .Mo{
-	width: 8.2%;
-}
-	
-#G945X .C{
-	width: 1.4%;
-}
-#G945X .Mn{
-	width: 5.8%;
-}
-#G945X .Fe{
-	width: 23%;
-}
-#G945X .P{
-	width: 1.5%;
-}
-#G945X .S{
-	width: 1.35%;
-}
-#G945X .Si{
-	width: 3.8%;
-}
-#G945X .Cu{
-	width: 7%;
-}
-#G945X .Ni{
-	width: 41.5%;
-}
-#G945X .Al{
-	width: 3.2%;
-}
-#G945X .Ti{
-	width: 6.4%;
-}
-#G945X .Cr{
-	width: 27%;
-}
-#G945X .Nb{
-	width: 4.4%;
-}
-#G945X .Ta{
-	width: 4.4%;
-}
-#G945X .Mo{
-	width: 8.8%;
 }
 	
 #GB .C{
@@ -1186,46 +863,6 @@
 	width: 4.2%;
 }
 	
-#GW .C{
-	width: 2.2%;
-}
-#GW .Mn{
-	width: 5.8%;
-}
-#GW .Fe{
-	width: 11.2%;
-}
-#GW .P{
-	width: 1.6%;
-}
-#GW .S{
-	width: 1.5%;
-}
-#GW .Si{
-	width: 5.8%;
-}
-#GW .Cu{
-	width: 3.8%;
-}
-#GW .Ni{
-	width: 45.5%;
-}
-#GW .Co{
-	width: 7.6%;
-}
-#GW .Cr{
-	width: 10.6%;
-}
-#GW .Mo{
-	width: 28.75%;
-}
-#GW .V{
-	width: 4.2%;
-}
-#GW .W{
-	width: 5.8%;
-}
-	
 #GX .C{
 	width: 2.2%;
 }
@@ -1295,37 +932,6 @@
 }
 #G400 .Ti::after{
 	content: "Ti ≤ 1.0%";
-}
-
-#GK-500 .C::after{
-	content: "C ≤ 0.25%";
-}
-#GK-500 .Mn::after{
-	content: "Mn ≤ 1.5%";
-}
-#GK-500 .Fe::after{
-	content: "Fe ≤ 2.0%";
-}
-#GK-500 .P::after{
-	content: "P ≤ 0.03%";
-}
-#GK-500 .S::after{
-	content: "S ≤ 0.015%";
-}
-#GK-500 .Si::after{
-	content: "Si ≤ 1.00%";
-}
-#GK-500 .Cu::after{
-	content: "Cu: 20.2% ~ 30.0%";
-}
-#GK-500 .Ni::after{
-	content: "Ni: 63% ~ 70%";
-}
-#GK-500 .Al::after{
-	content: "Al: 2.0% ~ 4.0%";
-}
-#GK-500 .Ti::after{
-	content: "Ti: 0.25% ~ 1.00%";
 }
 
 #G600 .C::after{
@@ -1400,37 +1006,6 @@
 }
 #G602CA .Cr::after{
 	content: "Cr: 24.0% ~ 26.0%";
-}
-
-#G601 .C::after{
-	content: "C ≤ 0.10%";
-}
-#G601 .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#G601 .Fe::after{
-	content: "Fe: 7.7% ~ 17.4%";
-}
-#G601 .P::after{
-	content: "P ≤ 0.03%";
-}
-#G601 .S::after{
-	content: "S ≤ 0.015%";
-}
-#G601 .Si::after{
-	content: "Si ≤ 0.50%";
-}
-#G601 .Cu::after{
-	content: "Cu ≤ 1.0%";
-}
-#G601 .Ni::after{
-	content: "Ni: 58.0% ~ 63.0%";
-}
-#G601 .Al::after{
-	content: "Al: 1.0% ~ 1.7%";
-}
-#G601 .Cr::after{
-	content: "Cr: 21.0% ~ 25.0%";
 }
 
 #G617 .C::after{
@@ -1597,255 +1172,6 @@
 }
 #G690 .Mo::after{
 	content: "Mo ≤ 0.5%";
-}
-
-#G693 .C::after{
-	content: "C ≤ 0.15%";
-}
-#G693 .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#G693 .Fe::after{
-	content: "Fe: 2.5% ~ 6.0%";
-}
-#G693 .P::after{
-	content: "P ≤ 0.03%";
-}
-#G693 .S::after{
-	content: "S ≤ 0.01%";
-}
-#G693 .Si::after{
-	content: "Si ≤ 0.5%";
-}
-#G693 .Cu::after{
-	content: "Cu ≤ 0.5%";
-}
-#G693 .Ni::after{
-	content: "Ni: 53.3% ~ 64.3%";
-}
-#G693 .Al::after{
-	content: "Al: 2.5% ~ 4.0%";
-}
-#G693 .Ti::after{
-	content: "Ti ≤ 1.0%";
-}
-#G693 .Cr::after{
-	content: "Cr: 27.0% ~ 31.0%";
-}
-#G693 .Nb::after{
-	content: "Nb + Ta: 0.5% ~ 2.5%";
-}
-#G693 .Ta::after{
-	content: "Nb + Ta: 0.5% ~ 2.5%";
-}
-
-#G718 .C::after{
-	content: "C ≤ 0.08%";
-}
-#G718 .Mn::after{
-	content: "Mn ≤ 0.35%";
-}
-#G718 .Fe::after{
-	content: "Fe: 12.1% ~ 23.5%";
-}
-#G718 .P::after{
-	content: "P ≤ 0.015%";
-}
-#G718 .S::after{
-	content: "S ≤ 0.015%";
-}
-#G718 .Si::after{
-	content: "Si ≤ 0.35%";
-}
-#G718 .Cu::after{
-	content: "Cu ≤ 0.30%";
-}
-#G718 .Ni::after{
-	content: "Ni: 50.0% ~ 55.0%";
-}
-#G718 .Al::after{
-	content: "Al: 0.20% ~ 0.80%";
-}
-#G718 .Ti::after{
-	content: "Ti: 0.65% ~ 1.15%";
-}
-#G718 .Cr::after{
-	content: "Cr: 17.0% ~ 21.0%";
-}
-#G718 .Nb::after{
-	content: "Nb + Ta: 4.75% ~ 5.50%";
-}
-#G718 .Ta::after{
-	content: "Nb + Ta: 4.75% ~ 5.50%";
-}
-#G718 .Mo::after{
-	content: "Mo: 2.80% ~ 3.30%";
-}
-
-#G725 .C::after{
-	content: "C ≤ 0.03%";
-}
-#G725 .Mn::after{
-	content: "Mn ≤ 0.35%";
-}
-#G725 .Fe::after{
-	content: "Fe: 2.3% ~ 14.3%";
-}
-#G725 .P::after{
-	content: "P ≤ 0.015%";
-}
-#G725 .S::after{
-	content: "S ≤ 0.01%";
-}
-#G725 .Si::after{
-	content: "Si ≤ 0.20%";
-}
-#G725 .Ni::after{
-	content: "Ni: 55.0% ~ 59.0%";
-}
-#G725 .Al::after{
-	content: "Al ≤ 0.35%";
-}
-#G725 .Ti::after{
-	content: "Ti: 1.0% ~ 1.7%";
-}
-#G725 .Cr::after{
-	content: "Cr: 19.0% ~ 22.5%";
-}
-#G725 .Nb::after{
-	content: "Nb + Ta: 2.75% ~ 4.00%";
-}
-#G725 .Ta::after{
-	content: "Nb + Ta: 2.75% ~ 4.00%";
-}
-#G725 .Mo::after{
-	content: "Mo: 7.0% ~ 9.5%";
-}
-
-#G740H .C::after{
-	content: "C: 0.01% ~ 0.06%";
-}
-#G740H .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#G740H .Fe::after{
-	content: "Fe ≤ 3.0%";
-}
-#G740H .P::after{
-	content: "P ≤ 0.03%";
-}
-#G740H .S::after{
-	content: "S ≤ 0.015%";
-}
-#G740H .Si::after{
-	content: "Si ≤ 1.0%";
-}
-#G740H .Cu::after{
-	content: "Cu ≤ 0.50%";
-}
-#G740H .Ni::after{
-	content: "Ni: 37.0% ~ 52.1%";
-}
-#G740H .Co::after{
-	content: "Co: 15.0% ~ 22.9%";
-}
-#G740H .Al::after{
-	content: "Al: 0.5% ~ 2.0%";
-}
-#G740H .Ti::after{
-	content: "Ti: 0.8% ~ 2.5%";
-}
-#G740H .Cr::after{
-	content: "Cr: 23.5% ~ 25.5%";
-}
-#G740H .Nb::after{
-	content: "Nb + Ta: 0.5% ~ 2.5%";
-}
-#G740H .Ta::after{
-	content: "Nb + Ta: 0.5% ~ 2.5%";
-}
-#G740H .Mo::after{
-	content: "Mo ≤ 2.0%";
-}
-
-#G825 .C::after{
-	content: "C ≤ 0.05%";
-}
-#G825 .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#G825 .Fe::after{
-	content: "Fe ≥ 22.0%";
-}
-#G825 .P::after{
-	content: "P ≤ 0.03%";
-}
-#G825 .S::after{
-	content: "S ≤ 0.03%";
-}
-#G825 .Si::after{
-	content: "Si ≤ 0.50%";
-}
-#G825 .Cu::after{
-	content: "Cu: 1.5% ~ 3.0%";
-}
-#G825 .Ni::after{
-	content: "Ni: 38.0% ~ 46.0%";
-}
-#G825 .Al::after{
-	content: "Al ≤ 0.20%";
-}
-#G825 .Ti::after{
-	content: "Ti: 0.6% ~ 1.2%";
-}
-#G825 .Cr::after{
-	content: "Cr: 19.5% ~ 23.5%";
-}
-#G825 .Mo::after{
-	content: "Mo: 2.5% ~ 3.5%";
-}
-
-#G945X .C::after{
-	content: "C: 0.005% ~ 0.040%";
-}
-#G945X .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#G945X .Fe::after{
-	content: "Fe: 5.8% ~ 26.4%";
-}
-#G945X .P::after{
-	content: "P ≤ 0.03%";
-}
-#G945X .S::after{
-	content: "S ≤ 0.015%";
-}
-#G945X .Si::after{
-	content: "Si ≤ 0.5%";
-}
-#G945X .Cu::after{
-	content: "Cu: 1.5% ~ 3.0%";
-}
-#G945X .Ni::after{
-	content: "Ni: 45.0% ~ 55.0%";
-}
-#G945X .Al::after{
-	content: "Al: 0.01% ~ 0.70%";
-}
-#G945X .Ti::after{
-	content: "Ti: 0.5% ~ 2.5%";
-}
-#G945X .Cr::after{
-	content: "Cr: 19.5% ~ 23.0%";
-}
-#G945X .Nb::after{
-	content: "Nb + Ta: 2.5% ~ 4.5%";
-}
-#G945X .Ta::after{
-	content: "Nb + Ta: 2.5% ~ 4.5%";
-}
-#G945X .Mo::after{
-	content: "Mo: 3.0% ~ 4.0%";
 }
 
 #GB .C::after{
@@ -2255,47 +1581,6 @@
 	content: "W ≤ 0.60%";
 }
 
-
-#GW .C::after{
-	content: "C ≤ 0.12%";
-}
-#GW .Mn::after{
-	content: "Mn ≤ 1.0%";
-}
-#GW .Fe::after{
-	content: "Fe: 4.0% ~ 7.0%";
-}
-#GW .P::after{
-	content: "P ≤ 0.04%";
-}
-#GW .S::after{
-	content: "S ≤ 0.03%";
-}
-#GW .Si::after{
-	content: "Si ≤ 1.0%";
-}
-#GW .Cu::after{
-	content: "Cu ≤ 0.50%";
-}
-#GW .Ni::after{
-	content: "Ni: 54.2% ~ 62.2%";
-}
-#GW .Co::after{
-	content: "Co ≤ 2.5%";
-}
-#GW .Cr::after{
-	content: "Cr: 4.0% ~ 6.0%";
-}
-#GW .Mo::after{
-	content: "Mo: 23.0% ~ 26.0%";
-}
-#GW .V::after{
-	content: "V ≤ 0.60%";
-}
-#GW .W::after{
-	content: "W ≤ 1.0%";
-}
-
 #GX .C::after{
 	content: "C: 0.05% ~ 0.15%";
 }
@@ -2346,11 +1631,6 @@
 	50% {content: "N04060";}
 	100% {content: "ENiCu-7";}
 }
-#GK-500::after{
-	animation: GK-500 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-}
 @keyframes GK-500{
 	0% {content: "ENiCu-8";}
 	50% {content: "N05500";}
@@ -2365,11 +1645,6 @@
 	0% {content: "ENiCrFe-3";}
 	50% {content: "N06082";}
 	100% {content: "ENiCrFe-3";}
-}
-#G601::after{
-	animation: G601 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
 }
 @keyframes G601{
 	0% {content: "ENiCrFe-11";}
@@ -2426,60 +1701,30 @@
 	50% {content: "N06052";}
 	100% {content: "ENiCrFe-7";}
 }
-#G693::after{
-	animation: G693 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-}
 @keyframes G693{
 	0% {content: "ENiCrFeAl-1";}
 	50% {content: "N06693";}
 	100% {content: "ENiCrFeAl-1";}
-}
-#G718::after{
-	animation: G718 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
 }
 @keyframes G718{
 	0% {content: "ENiFeCr-2";}
 	50% {content: "N07718";}
 	100% {content: "ENiFeCr-2";}
 }
-#G725::after{
-	animation: G725 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-}
 @keyframes G725{
 	0% {content: "ENiCrMo-15";}
 	50% {content: "N07725";}
 	100% {content: "ENiCrMo-15";}
-}
-#G740H::after{
-	animation: G740H 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
 }
 @keyframes G740H{
 	0% {content: "ENiCrCo-1";}
 	50% {content: "N07740";}
 	100% {content: "ENiCrCo-1";}
 }
-#G825::after{
-	animation: G825 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
-}
 @keyframes G825{
 	0% {content: "ENiFeCr-1";}
 	50% {content: "N08825";}
 	100% {content: "ENiFeCr-1";}
-}
-#G945X::after{
-	animation: G945X 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
 }
 @keyframes G945X{
 	0% {content: "ENiFeCr-3";}
@@ -2585,11 +1830,6 @@
 	0% {content: "ENiCrMo-22";}
 	50% {content: "N06035";}
 	100% {content: "ENiCrMo-22";}
-}
-#GW::after{
-	animation: GW 5s;
-	animation-timing-function: linear;
-	animation-iteration-count: infinite;
 }
 @keyframes GW{
 	0% {content: "ENiMo-3";}

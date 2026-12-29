@@ -13,7 +13,7 @@ $exSettings = ExometDB::getSettings();
   <meta name="description" content="Intellectual property, trademark ownership, and technical data disclaimer for EXOMET ALLOYS." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
   <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20" />
-  <link rel="stylesheet" href="exomet/home-modern.css?v=09cd6e5e" />
+  <link rel="stylesheet" href="exomet/home-modern.css?v=45eb6e35" />
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/disclaimer", "url": "https://www.exometalloys.com/disclaimer", "name": "Legal & Trademark Disclaimer", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/disclaimer#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/disclaimer#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Legal & Trademark Disclaimer", "item": "https://www.exometalloys.com/disclaimer"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 <body>

@@ -21,7 +21,7 @@
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-strip-coil-1-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-1-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-1-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-1-1000.webp 1000w" imagesizes="45vw" media="(max-width: 1024px)" fetchpriority="high">
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-strip-coil-4-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-4-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-4-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-4-1000.webp 1000w, exomet/image/photos/nickel-alloy-strip-coil-4-1200.webp 1200w" imagesizes="30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=2cdb23c5"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-capillary-tube.css?v=81848b3c"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>

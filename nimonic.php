@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Buy Nimonic 75, 80A, 90, 105, 263 and 901 in bulk. British, UNS and W.Nr. numbers side by side, conditions, and ways to keep the cost of an order down.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=89711a0a"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">

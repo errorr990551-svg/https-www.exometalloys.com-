@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="EXOMET ALLOYS supplies full range of nickel alloy sheets. Here you can find any sheet dimensions and any grades you are looking for.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/products.css?v=6c41e19a"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>

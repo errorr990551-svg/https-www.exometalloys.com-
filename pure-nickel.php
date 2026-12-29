@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Buy Nickel 200, 201 and 270 in bulk: pipe, sheet, strip and bar. Which grade suits hot caustic, how the price is built, and tips for battery strip buyers.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=89711a0a"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">

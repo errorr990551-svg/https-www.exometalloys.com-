@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Buy Hastelloy C-276, C-22, B-3 and X in bulk. What each letter means, C-276 against C-22, and notes for project buyers of sheet, pipe and fittings.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=89711a0a"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">

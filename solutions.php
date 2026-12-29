@@ -19,7 +19,7 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="As a professional nickel alloy supplier in Mumbai, India, EXOMET ALLOYS provides high-performance nickel alloys for all walks of life.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/solutions.css?v=0dfd5799"/>
         <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>

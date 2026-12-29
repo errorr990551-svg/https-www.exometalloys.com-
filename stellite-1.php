@@ -21,8 +21,8 @@
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-flanges-12-320.webp 320w, exomet/image/photos/nickel-alloy-flanges-12-500.webp 500w" imagesizes="45vw" media="(max-width: 1024px)" fetchpriority="high">
         <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-strip-coil-9-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-9-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-9-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-9-1000.webp 1000w, exomet/image/photos/nickel-alloy-strip-coil-9-1200.webp 1200w" imagesizes="30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-stellite.css?v=18e39fff"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-stellite.css?v=88e56cb1"/>
         <link rel="stylesheet" href="exomet/chemical-stellite.css?v=4b2ad28d"/>
         <style type="text/css">
             :root{

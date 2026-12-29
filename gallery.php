@@ -19,8 +19,8 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Here you can see the photos of nickel alloy materials.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/nav.css?v=2865406c"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <!--<link rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/-->
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/gallery.css?v=5ce89bbc"/>
         <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ImageGallery", "@id": "https://www.exometalloys.com/gallery", "url": "https://www.exometalloys.com/gallery", "name": "Gallery", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/gallery#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/new-img-5.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/gallery#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Gallery", "item": "https://www.exometalloys.com/gallery"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>

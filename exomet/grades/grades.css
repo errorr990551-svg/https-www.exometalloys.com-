@@ -104,12 +104,6 @@
 .cu-n-line{
 	background: linear-gradient(180deg, #D5AD71, #3B8EA5);
 }
-.ni-co-line{
-	background: linear-gradient(180deg, #111827, #7FB285);
-}
-.co-fe-line{
-	background: linear-gradient(180deg, #7FB285, #aaa);
-}
 .fe-co-line{
 	background: linear-gradient(180deg, #aaa, #7FB285);
 }
@@ -236,49 +230,12 @@
 		top: 0vw;
 		right: -1.1vw;		
 	}
-	#main-cta{
-		width: 100vw;
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		padding: 5vh 0;
-		font-size: 1.3vw;
-		line-height: 2vw;
-		text-align: left;
-	}
-	#main-cta > p{
-		display: block;
-		width: 25vw;
-	}
 	.point{
 		width: 1vw;
 		height: 1vw;
 		border-radius: 1vw;
 		background-color: white;
 		position: relative;
-	}
-	.point-1{
-		margin: 0 3vw;
-	}
-	.point-1::before{
-		content: "";
-		width: .2vw;
-		height: 3vw;
-		border-radius: 1vw;
-		background-color: white;
-		position: absolute;
-		left: .4vw;
-		top: -3.5vw;
-	}
-	.point-1::after{
-		content: "";
-		width: .2vw;
-		height: 3vw;
-		border-radius: 1vw;
-		background-color: white;
-		position: absolute;
-		left: .4vw;
-		top: 1.5vw;
 	}
 	#button-div{
 		width: 100vw;
@@ -400,20 +357,6 @@
 		line-height: 2vw;
 	}
 
-	#choose-btn{
-		width: 90vw;
-		height: 5vw;
-		border-radius: 5vw;
-		background-color: #eeeeee;
-		position: sticky;
-		left: 5vw;
-		top: 6vw;
-		z-index: 10;
-		box-shadow: 0.5vw 0.5vw 2vw #999;
-		display: flex;
-		justify-content: center;
-	}
-
 
 	#products-page{
 		width: 100vw;
@@ -427,47 +370,6 @@
 	}
 	.products-page-2{
 		height: 43vw;
-	}
-
-	.products-h2{
-		width: 100vw;
-		padding: 5vw 0 8vw 0;
-		text-align: center;
-		position: relative;
-	}
-	.products-h2 > span{
-		color: #333333;
-		height: 3vw;
-		position: relative;
-		line-height: 3vw;
-		font-size: 3.8vw;
-		z-index: 1;
-	}
-	.products-h2::before{
-		content: "";
-		display: block;
-		width: 63vw;
-		height: 10vw;
-		background-color: #eeeeee;
-		transform: skew(-15deg) translate(0, 0);
-		position: absolute;
-		top: .5vw;
-		left: 0vw;
-		opacity: .5;
-		animation: ta 1s backwards;
-	}
-	.products-h2::after{
-		content: "";
-		display: block;
-		width: 63vw;
-		height: 10vw;
-		background-color: #eeeeee;
-		transform: skew(-15deg) translate(0, 0);
-		position: absolute;
-		bottom: 3.5vw;
-		right: 0vw;
-		opacity: .5;
-		animation: tb 1s backwards;
 	}
 	#products-page > div{
 		width: 100vw;
@@ -894,9 +796,6 @@
 		left: 0;
 		bottom: 0;
 	}
-	#c-c{
-		padding-bottom: 2vw;
-	}
 	#data-sheet > div > h3{
 		width: 100vw;
 		font-size: 2vw;
@@ -904,16 +803,6 @@
 		color: #333333;
 		margin: 0;
 		padding: 3.5vw 0;
-		text-shadow: .5vw .5vw .6vw #666;
-	}
-	#data-sheet caption{
-		width: 90vw;
-		font-size: 1.8vw;
-		text-align: center;
-		color: #333333;
-		margin: 0;
-		padding: 3vw 0 2vw 0;
-		font-weight: bold;
 		text-shadow: .5vw .5vw .6vw #666;
 	}
 	#data-sheet th{
@@ -1092,16 +981,6 @@
 		margin: 0;
 		transform: translate(-.1vw, 0) skew(15deg);
 	}
-	.chemeicalp-2{
-		width: 100%;
-		text-align: left;
-		font-size: 0.9vw;
-		line-height: 0;
-		color: white;
-		padding-top: 0.8vw;
-		margin: 0 0 0 1vw;
-		transform: translate(-.1vw, 0) skew(15deg);
-	}
 
 	.gradebar{
 		width: 42vw;
@@ -1136,28 +1015,6 @@
 		left: 1vw;
 		text-decoration: underline;
 	}
-	.gradename2{
-		display: block;
-		font-size: 1.4vw;
-		font-weight: bold;
-		width: 6vw;
-		padding: 0;
-		margin: 0;
-		line-height: 0;
-		position: relative;
-		top: -1vw;
-	}
-	.gradename3{
-		display: block;
-		font-size: 1.15vw;
-		font-weight: bold;
-		width: 6vw;
-		padding: 0;
-		margin: 0;
-		line-height: 0;
-		position: relative;
-		top: -1vw;
-	}
 	.chemical{
 		display: flex;
 		flex-wrap: wrap;
@@ -1181,9 +1038,6 @@
 	.hastelloy-chemical{
 		background: linear-gradient(90deg, #475569, transparent);
 	}
-	.other-chemical{
-		background: linear-gradient(90deg, #888, transparent);
-	}
 	.chemical div{
 		border-style: none;
 		height: 1.6vw;
@@ -1206,36 +1060,7 @@
 		color: #666666;
 		transform: skew(15deg);
 	}
-	.grade-class{
-		width: 25vw;
-		height: 3vw;
-		transform: skew(-15deg);
-		margin: 2vw 25vw;
-		text-align: center;
-		align-self: flex-start;
-	}
-	.grade-class > h3{
-		font-size: 2vw;
-		line-height: 3vw;
-		color: #fff;
-		transform: skew(15deg);
-	}
-	.monel-class{
-		background-color: #334155;
-	}
-	.inconel-class{
-		background-color: #D97706;
-	}
-	.incoloy-class{
-		background-color: #1E293B;
-	}
-	.hastelloy-class{
-		background-color: #475569;
-	}
-	.other-class{
-		background-color: #888;
-	}
-	.chemical > div::after, .chemical2 > div::after{
+	.chemical > div::after{
 		content: "";
 		position: absolute;
 		top: -1.8vw;
@@ -1247,7 +1072,7 @@
 		transform: skew(15deg);
 		opacity: 0;
 	}
-	.chemical > div:hover::after, .chemical2 > div:hover::after{
+	.chemical > div:hover::after{
 		opacity: 1;
 	}
 
@@ -1255,84 +1080,6 @@
 	#media-page{
 		overflow: hidden;
 		position: relative;
-	}
-	#media-latest > .point{
-		margin: 2vw 16vw;
-	}
-	.media-blog{
-		width: 90vw;
-		height: 15vw;
-		position: relative;
-		margin: 1vw 5vw;
-	}
-	.media-blog::before{
-		content: "";
-		width: 9vw;
-		height: 18vw;
-		background-color: #eeeeee;
-		position: absolute;
-		left: 80vw;
-		top: -1.5vw;
-		transform: skew(-15deg) scale(1, 1);
-		opacity: .5;
-		transform-origin: right;
-		transition: all .2s;
-	}
-	.media-blog:hover::before{
-		transform: skew(-15deg) scale(8, 1);
-	}
-	.media-blog > a{
-		width: 95vw;
-		height: 15vw;
-		position: absolute;
-		left: 0vw;
-		top: 0;
-	}
-	.media-blog > a > img{
-		height: 15vw;
-		position: absolute;
-		left: 0;
-		top: 0;
-		border-radius: 1vw;
-	}
-	.media-blog > a > h3{
-		font-size: 2.5vw;
-		width: 65vw;
-		margin: 0;
-		line-height: 2vw;
-		position: absolute;
-		left: 25vw;
-		top: 1vw;
-	}
-	.media-p{
-		font-size: 1.3vw;
-		width: 50vw;
-		line-height: 1.9vw;
-		position: absolute;
-		left: 25vw;
-		top: 4.5vw;
-		text-align: left;
-	}
-	.media-time{
-		font-size: 1vw;
-		line-height: 2vw;
-		position: absolute;
-		right: 10vw;
-		top: 13vw;
-	}
-	.media-div{
-		font-size: 1.2vw;
-		width: 10vw;
-		height: 2vw;
-		color: #111827;
-		border: solid .2vw #111827;
-		border-radius: 2vw;
-		line-height: 2vw;
-		position: absolute;
-		text-align: center;
-		left: 25vw;
-		top: 12vw;
-		font-weight: bold;
 	}
 
 	#basic-info{
@@ -2120,49 +1867,12 @@
 		top: 0vw;
 		right: -3.3vw;		
 	}
-	#main-cta{
-		width: 100vw;
-		display: flex;
-		justify-content: center;
-		align-items: center;
-		padding: 5vh 0;
-		font-size: min(1.3vw, 5.98px);
-		line-height: min(2vw, 9.2px);
-		text-align: left;
-	}
-	#main-cta > p{
-		display: block;
-		width: min(25vw, 115px);
-	}
 	.point{
 		width: min(3vw, 13.8px);
 		height: min(3vw, 13.8px);
 		border-radius: min(3vw, 13.8px);
 		background-color: white;
 		position: relative;
-	}
-	.point-1{
-		margin: 0 3vw;
-	}
-	.point-1::before{
-		content: "";
-		width: min(0.2vw, 0.92px);
-		height: min(3vw, 13.8px);
-		border-radius: min(1vw, 4.6px);
-		background-color: white;
-		position: absolute;
-		left: .4vw;
-		top: max(-3.5vw, -16.1px);
-	}
-	.point-1::after{
-		content: "";
-		width: min(0.2vw, 0.92px);
-		height: min(3vw, 13.8px);
-		border-radius: min(1vw, 4.6px);
-		background-color: white;
-		position: absolute;
-		left: .4vw;
-		top: min(1.5vw, 6.9px);
 	}
 	#button-div{	
 		position: relative;	
@@ -2553,9 +2263,6 @@
 		left: 0;
 		bottom: 0;
 	}
-	#c-c{
-		padding-bottom: min(2vw, 9.2px);
-	}
 	#data-sheet > div > h3{
 		width: 100vw;
 		font-size: min(6vw, 27.6px);
@@ -2725,16 +2432,6 @@
 		margin: 0;
 		transform: translate(-.3vw, 0) skew(15deg);
 	}
-	.chemeicalp-2{
-		width: 100%;
-		text-align: left;
-		font-size: min(2.7vw, 12.42px);
-		line-height: 0;
-		color: white;
-		padding-top: min(2.4vw, 11.04px);
-		margin: 0 0 0 3vw;
-		transform: translate(-.3vw, 0) skew(15deg);
-	}
 
 	.gradebar{
 		width: 80vw;
@@ -2746,7 +2443,7 @@
 		border-radius: min(5vw, 23px);
 		box-shadow: min(1vw, 4.6px) min(1vw, 4.6px) min(2vw, 9.2px) #ddd;
 	}
-	.gradename, .gradename2, .gradename3{
+	.gradename{
 		display: block;
 		font-size: min(4.8vw, 22.08px);
 		font-weight: bold;
@@ -2793,38 +2490,6 @@
 		color: #666666;
 		transform: skew(15deg);
 	}
-	.grade-class{
-		width: 50vw;
-		height: min(9vw, 41.4px);
-		background-color: #666666;
-		transform: skew(-15deg);
-		margin: min(4vw, 18.4px) 12.5vw;
-	}
-	.grade-class > h3{
-		font-size: min(6vw, 27.6px);
-		line-height: min(9vw, 41.4px);
-		color: #fff;
-		transform: skew(15deg);
-		text-align: center;
-	}
-	.monel-class{
-		background-color: #334155;
-	}
-	.inconel-class{
-		background-color: #D97706;
-	}
-	.incoloy-class{
-		background-color: #1E293B;
-	}
-	.hastelloy-class{
-		background-color: #475569;
-	}
-	.nickel-class{
-		background-color: white;
-	}
-	.other-class{
-		background-color: #888;
-	}
 
 
 
@@ -2832,75 +2497,6 @@
 		overflow: hidden;
 		position: relative;
 		background: #fff;
-	}
-	#media-latest > .point{
-		margin-left: 5vw;
-	}
-	#media-latest > .point::after{
-		content: "";
-		height: min(0.3vw, 1.38px);
-		width: 80vw;
-		background: #111827;
-		position: absolute;
-		left: 6vw;
-		top: min(1.3vw, 5.98px);
-		border-radius: min(3vw, 13.8px);
-	}
-	.media-blog{
-		width: 100vw;
-		position: relative;
-		margin: min(5vw, 23px) 0;
-		overflow: hidden;
-	}
-	.media-blog > a{
-		display: block;
-		width: 90vw;
-		height: 100%;
-		position: relative;
-		margin: 0 5vw;
-		display: flex;
-		flex-wrap: wrap;
-		justify-content: space-between;
-	}
-	.media-blog > a > img{
-		width: 90vw;
-		height: 60vw;
-		position: relative;
-		border-radius: min(3vw, 13.8px);
-		left: 0;
-		top: 0;
-	}
-	.media-blog > a > h3{
-		font-size: min(7.5vw, 34.5px);
-		width: 85vw;
-		margin: min(3vw, 13.8px) 2.5vw;
-		line-height: min(9vw, 41.4px);
-	}
-	.media-p{
-		font-size: min(4.5vw, 20.7px);
-		width: 85vw;
-		margin: 0 2.5vw;
-		line-height: min(6vw, 27.6px);
-		text-align: left;
-	}
-	.media-time{
-		width: 30vw;
-		height: min(9.6vw, 44.16px);
-		font-size: min(4vw, 18.4px);
-		line-height: min(9.6vw, 44.16px);
-		margin: min(5vw, 23px) 2.5vw;
-	}
-	.media-div{
-		font-size: min(4.8vw, 22.08px);
-		width: 40vw;
-		height: min(8vw, 36.8px);
-		border: solid min(0.8vw, 3.68px) #111827;
-		border-radius: min(8vw, 36.8px);
-		line-height: min(8vw, 36.8px);
-		text-align: center;
-		font-weight: bold;
-		margin: min(5vw, 23px) 2.5vw;
-		color: #111827;
 	}
 
 	#basic-info{
