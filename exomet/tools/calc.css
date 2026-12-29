@@ -1244,14 +1244,6 @@
 	}
 }
 
-
-
-
-
-
-
-
-
 /* On phones and tablets the header must not cover the first line of the material and product lists */
 @media screen and (max-width: 1024px) {
 	#mat-select, #pro-select{
@@ -1262,7 +1254,35 @@
 		padding-top: 124px;
 		padding-bottom: 56px;
 	}
+	#pro-select{
+		overflow-y: auto;
+		align-content: safe center;
+		padding-left: 4vw;
+		padding-right: 4vw;
+	}
+	#pro-select > h2{
+		position: static;
+		width: 100%;
+		padding: 0 0 min(3vw, 13.8px) 0;
+	}
+	#pro-select > div, .pro-name{
+		width: min(36vw, 165.6px);
+	}
+	#pro-select > div{
+		height: min(36vw, 165.6px);
+		margin: min(3vw, 13.8px);
+	}
+	#pro-select > div > :first-child{
+		left: 0;
+		right: 0;
+		margin-left: auto;
+		margin-right: auto;
+		max-width: 76%;
+	}
 }
 @media screen and (min-width: 600px) and (max-width: 1024px) {
 	#mat-select, #pro-select{ padding-top: 165px; }
+}
+@media screen and (min-width: 600px) and (max-width: 1024px) and (max-height: 500px) {
+	#mat-select, #pro-select{ padding-top: 124px; }
 }

@@ -586,7 +586,7 @@ h1 #small-h, #small-h { color: #475569; }
 .ex-guide-cta button { min-height: 48px; padding: 12px 24px; border: 0; border-radius: 10px; background: #B45309; color: #fff; font: 700 16px/1.25 Inter, 'Segoe UI', sans-serif; cursor: pointer; }
 .ex-guide-cta button:hover { background: #92400E; }
 .ex-guide-cta p { flex: 1 1 320px; margin: 0; font-size: 15px; color: #CBD5E1; }
-.ex-guide-cta a, .ex-guide-cta a:hover { color: #FBBF24; white-space: nowrap; }
+.ex-guide-cta a, .ex-guide-cta a:hover { color: #FBBF24; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
 .ex-guide :is(a, button, .xi-scroll):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
 /* Questions and answers above the footer (includes/faqs) */
 .ex-faqs { position: relative; clear: both; max-width: 1080px; margin: 0 auto; padding: 40px 24px 56px; box-sizing: border-box; font: 400 17px/1.65 Inter, 'Segoe UI', sans-serif; color: #1E293B; text-align: left; }

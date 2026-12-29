@@ -515,3 +515,8 @@ img { max-width: 100%; display: block; }
 
 .m-product-intro .m-also { margin-top: 18px; font-size: 14.5px; line-height: 1.65; }
 .m-also a { color: #1D4ED8; }
+
+/* Tablets: the five facts under the banner need the icon above the text */
+@media (min-width: 769px) and (max-width: 1100px) {
+  .m-cap-item { flex-direction: column; align-items: flex-start; gap: 8px; }
+}

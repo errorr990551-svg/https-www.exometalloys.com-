@@ -19,8 +19,8 @@
         <meta property="og:description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/calc.css?v=1b2cf558"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=8cefbdba"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/calc.css?v=89054b82"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "url": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "name": "Nickel Alloy Weight Calculator", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Weight Calculator", "item": "https://www.exometalloys.com/nickel-alloy-weight-calculator"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -616,7 +616,7 @@
         </main>
 
 
-        <aside id="bookmark" class="">
+        <aside id="bookmark" class="" aria-label="Bookmark this page">
             <div id="bookmark-des">
                 <div>Is This Page Useful?</div>
                 <div>Add to Bookmark</div>

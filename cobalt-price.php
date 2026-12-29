@@ -21,7 +21,7 @@
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
         <link id="maincss" rel="stylesheet" href="exomet/tools/cobalt-price.css?v=5698b36f"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=8cefbdba"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/cobalt-price", "url": "https://www.exometalloys.com/cobalt-price", "name": "Cobalt Price", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/cobalt-price#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/cobalt-price#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Metal Price", "item": "https://www.exometalloys.com/metal-price"}, {"@type": "ListItem", "position": 4, "name": "Cobalt Price", "item": "https://www.exometalloys.com/cobalt-price"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

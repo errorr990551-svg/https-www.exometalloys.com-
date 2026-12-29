@@ -27,7 +27,7 @@
                 --color: #909570;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=8cefbdba"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/stellite", "description": "Buy Stellite castings, wear parts, 6B sheet and welding rod in batches. Hardness table, cast or rolled, and what changes the price of a batch.", "url": "https://www.exometalloys.com/stellite", "name": "Stellite Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/stellite#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/grades/stellite-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/stellite#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Stellite Alloys", "item": "https://www.exometalloys.com/stellite"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

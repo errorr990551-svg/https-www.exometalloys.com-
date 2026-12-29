@@ -93,8 +93,18 @@ function rank() {
 		bar[bar.length - 3].style.overflow = "hidden";
 		bar[bar.length - 4].style.overflow = "hidden";
 	}
-	console.log(elementWidth);
 }
+
+// Phones and tablets show two grades: leave out the elements that neither of them contains
+function hideEmptyRows() {
+	let two = window.matchMedia("(max-width: 1024px)").matches;
+	let shown = [...chemical].slice(0, 2).filter(c => c.id);
+	for (let j = 0; j < chemical[0].children.length; j++) {
+		let used = shown.some(c => /\w/.test(getComputedStyle(c.children[j].querySelector(".element"), "::after").content.replace(/^(none|normal)$/, "")));
+		chemical.forEach(c => { c.children[j].style.display = two && !used ? "none" : ""; });
+	}
+}
+window.addEventListener("resize", hideEmptyRows);
 
 //布局
 rank();
@@ -129,6 +139,7 @@ for (let i = 0; i < gradeButton.length; i++) {
 			compPage.style.opacity = "1";
 			compPage.style.pointerEvents = "inherit";
 			rank();
+			hideEmptyRows();
 		}, 300);
 		setTimeout(function(){
 			loading.style.opacity = "0";
