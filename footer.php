@@ -122,6 +122,8 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
   </a>
 </div>
 
+<!-- Fetch the next page while the visitor is still about to tap its link -->
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/admin*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/submit-quote*"}}]},"eagerness":"moderate"}]}</script>
 <script>
 (function(){
   var btn = document.getElementById('exMobileToggle');

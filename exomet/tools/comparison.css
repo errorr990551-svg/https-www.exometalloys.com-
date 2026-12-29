@@ -731,3 +731,12 @@
 		100%{transform: rotate(360deg);}
 	}
 }
+
+/* Phones and tablets: until a grade is chosen, show only the title and the two buttons, not an empty chart */
+@media screen and (max-width: 1024px) {
+	#comp-page:not(:has(.chemical[id])) { min-height: 0; height: min(110vw, 480px); }
+	#comp-page:not(:has(.chemical[id])) #gr-table { display: none; }
+	#tips { height: auto; top: min(34vw, 156px); }
+	#tip { height: auto; }
+	#tips > h1 { height: auto; top: min(48vw, 190px); }
+}

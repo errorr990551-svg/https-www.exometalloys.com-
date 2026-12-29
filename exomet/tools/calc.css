@@ -1252,14 +1252,17 @@
 
 
 
-/* On phones the header must not cover the first line of the material and product lists */
-@media screen and (max-width: 860px) {
+/* On phones and tablets the header must not cover the first line of the material and product lists */
+@media screen and (max-width: 1024px) {
 	#mat-select, #pro-select{
 		z-index: 1;
 		top: 0;
 		height: 100%;
 		box-sizing: border-box;
-		padding-top: 118px;
+		padding-top: 124px;
 		padding-bottom: 56px;
 	}
+}
+@media screen and (min-width: 600px) and (max-width: 1024px) {
+	#mat-select, #pro-select{ padding-top: 165px; }
 }

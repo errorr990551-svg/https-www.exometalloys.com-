@@ -1286,3 +1286,10 @@ main > * { margin-left: auto !important; margin-right: auto !important; }
 
 
 .time{ color: #0F172A !important; }
+
+/* The price bars were white on white. Tablets show the chart at the size of a large phone, so --vw stops growing there. */
+#pricepage { --vw: 1vw; }
+#price-table > div > .price { background-color: #64748B; }
+#price-table > div > .price:hover, #price-table > div > .price:last-child { background-color: #B45309; }
+#con-1 > .price { transform-origin: left center; }
+@media screen and (min-width: 560.02px) and (max-width: 1024px) { #pricepage { --vw: 5.6px; } }
