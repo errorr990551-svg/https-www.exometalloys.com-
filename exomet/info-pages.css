@@ -40,6 +40,9 @@
 .xi-cards span { display: block; padding: 12px 16px 14px; font-size: 14.5px; color: #475569; }
 .xi-cards strong { display: block; font-size: 17px; color: #0F172A; }
 .xi-wide table { min-width: 680px; }
+.xi-grades a, .xi td a:is([href$='-filler-metal'], [href$='-strip']) { white-space: nowrap; } /* alloy names and welding codes stay on one line */
+.xi-body .ex-guide-cta p { max-width: none; margin: 0; }
+.xi main .ex-guide-cta a { color: #FBBF24; }
 @media (max-width: 600px) {
   .xi table { font-size: 15px; }
   .xi :is(th, td) { padding: 10px 11px; }

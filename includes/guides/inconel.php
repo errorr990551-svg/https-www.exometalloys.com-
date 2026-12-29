@@ -18,7 +18,7 @@
 <h3>Standards by form</h3>
 <?php ex_table(['Form', '600 and 601', '625', '718'], [
     ['Seamless pipe and tube', 'ASTM B167', 'ASTM B444', 'ASTM B983'],
-    ['Plate, sheet, strip', 'ASTM B168', 'ASTM B443', 'ASTM B670'],
+    ['Plate, sheet, <a href="/inconel-strip">strip</a>', 'ASTM B168', 'ASTM B443', 'ASTM B670'],
     ['Bar', 'ASTM B166', 'ASTM B446', 'ASTM B637'],
     ['Forgings', 'ASTM B564 (600)', 'ASTM B564', 'ASTM B637'],
     ['Welding wire', 'ERNiCr-3 (600), ERNiCrFe-11 (601)', 'ERNiCrMo-3', 'ERNiFeCr-2'],

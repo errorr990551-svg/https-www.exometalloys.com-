@@ -37,7 +37,7 @@ ex_page_top([
 <h2>How we check material</h2>
 <ul>
   <li>The chemistry of all material is checked before dispatch (100% PMI testing).</li>
-  <li>Every lot gets hydrostatic, ultrasonic and eddy current testing.</li>
+  <li>Every lot gets <a href="/hydrostatic-testing">hydrostatic</a>, ultrasonic and <a href="/eddy-current-testing">eddy current</a> testing.</li>
   <li>Every product comes with an EN 10204 3.1 mill test certificate.</li>
   <li>TUV, SGS, Lloyd's Register, Bureau Veritas and DNV inspections can be arranged.</li>
 </ul>

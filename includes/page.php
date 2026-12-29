@@ -10,7 +10,7 @@ function ex_asset(string $path): string
 
 /**
  * Start an information page: head, menu and heading.
- * $page: type (schema.org page type, optional), slug, name (short, for the breadcrumb), title, description, h1, lead (may hold links), faq (question => answer).
+ * $page: type (schema.org page type, optional), slug, parent ([name, slug] of the page above it, optional), name (short, for the breadcrumb), title, description, h1, lead (may hold links), faq (question => answer).
  */
 function ex_page_top(array $page): void
 {
@@ -18,13 +18,19 @@ function ex_page_top(array $page): void
     $exSettings = ExometDB::getSettings();
     $url = 'https://www.exometalloys.com/' . $page['slug'];
     $site = 'https://www.exometalloys.com/';
+    $crumbs = [['Home', $site]];
+    if (isset($page['parent'])) {
+        $crumbs[] = [$page['parent'][0], $site . $page['parent'][1]];
+    }
+    $crumbs[] = [$page['name'], $url];
     $graph = [
         ['@type' => $page['type'] ?? 'WebPage', '@id' => $url, 'url' => $url, 'name' => $page['h1'], 'description' => $page['description'], 'inLanguage' => 'en',
             'isPartOf' => ['@id' => $site . '#website'], 'publisher' => ['@id' => $site . '#organization'], 'breadcrumb' => ['@id' => $url . '#breadcrumb']],
-        ['@type' => 'BreadcrumbList', '@id' => $url . '#breadcrumb', 'itemListElement' => [
-            ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $site],
-            ['@type' => 'ListItem', 'position' => 2, 'name' => $page['name'], 'item' => $url],
-        ]],
+        ['@type' => 'BreadcrumbList', '@id' => $url . '#breadcrumb', 'itemListElement' => array_map(
+            fn(int $i, array $c): array => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $c[0], 'item' => $c[1]],
+            array_keys($crumbs),
+            $crumbs
+        )],
         ['@type' => 'WebSite', '@id' => $site . '#website', 'name' => 'EXOMET ALLOYS', 'url' => $site, 'publisher' => ['@id' => $site . '#organization']],
         ['@type' => 'Organization', '@id' => $site . '#organization', 'name' => 'EXOMET ALLOYS', 'url' => $site],
     ];
@@ -60,7 +66,7 @@ function ex_page_top(array $page): void
   <main>
   <div class="xi-hero">
     <div class="xi-wrap">
-      <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page"><?= ex_h($page['name']) ?></span></nav>
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <?php if (isset($page['parent'])): ?><a href="/<?= ex_h($page['parent'][1]) ?>"><?= ex_h($page['parent'][0]) ?></a> <span aria-hidden="true">/</span> <?php endif; ?><span aria-current="page"><?= ex_h($page['name']) ?></span></nav>
       <h1><?= ex_h($page['h1']) ?></h1>
       <p><?= $page['lead'] ?></p>
       <div class="xi-actions">

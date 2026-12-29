@@ -16,7 +16,7 @@
     ['Chromium', 'About 16%', 'About 22%'],
     ['Molybdenum', 'About 16%', 'About 13%'],
     ['Stronger in', 'Reducing acids such as hydrochloric', 'Oxidising mixtures and pitting'],
-    ['Welding wire', 'ERNiCrMo-4', 'ERNiCrMo-10'],
+    ['<a href="/hastelloy-wire">Welding wire</a>', 'ERNiCrMo-4', 'ERNiCrMo-10'],
 ]); ?>
 <p>Both grades share the same ASTM numbers: B575 for plate, B622 for seamless pipe, B619 for welded pipe and B574 for bar. A wrong delivery can therefore look right on paper. Write the UNS number on every line of your purchase order. We check the chemistry of every piece with PMI before dispatch.</p>
 <h3>Notes for project buyers</h3>

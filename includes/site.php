@@ -26,12 +26,63 @@ const EX_PRODUCTS = [
 /** Old page names that do not follow a pattern. */
 const EX_RENAMED = [
     'index' => '',
+    'media' => 'tools',
     'satellite' => 'stellite',
     'pipe-tube' => 'gallery-pipes',
     'pipe-fitting' => 'gallery-fittings',
     'bar-rod' => 'gallery-bars',
     'sheet-coil' => 'gallery-sheets',
     'wire' => 'gallery-wires',
+];
+
+/**
+ * Articles of the old website (/exomet/media/media-140/media.html) that people still find in Google => the page that covers the subject now.
+ * Articles without a matching page are left out on purpose: they show "Page not found".
+ */
+const EX_OLD_ARTICLES = [
+    'eddy-current-testing' => [138, 140],
+    'hydrostatic-testing' => [136],
+    'services' => [115, 135],
+    'forgings' => [110],
+    'nickel-alloy-plate' => [25],
+    'nickel-alloy-wire' => [58],
+    'monel' => [26, 64],
+    'monel-400' => [3],
+    'monel-400-round-bar-rod' => [59],
+    'valves' => [17],
+    'inconel' => [11, 27, 33, 44, 79],
+    'inconel-600-round-bar-rod' => [66],
+    'inconel-600-seamless-pipe-tube' => [103],
+    'inconel-625' => [16, 77],
+    'inconel-625-seamless-pipe-tube' => [60],
+    'inconel-625-sheet' => [69],
+    'inconel-718-sheet' => [62],
+    'incoloy' => [10, 28, 47, 51],
+    'incoloy-800' => [8],
+    'incoloy-800-seamless-pipe-tube' => [97],
+    'hastelloy' => [12, 15, 48, 91, 102, 109, 123],
+    'hastelloy-c-276-seamless-pipe-tube' => [78],
+    'hastelloy-c-276-sheet' => [63],
+    'hastelloy-x' => [19],
+    'stellite' => [73, 116],
+    'nickel-alloy-grades-comparison' => [6, 13, 18, 20, 21, 34, 35, 36, 37, 38, 53, 54, 56, 57, 61, 65, 70, 76, 80, 81, 82, 93, 95, 101, 104, 106, 137],
+    'grades' => [32, 71, 72],
+    'aerospace' => [5],
+    'automotive' => [75],
+    'electric-telecom' => [107],
+    'marine' => [22],
+    'oil-gas' => [24],
+    'power-generation' => [74],
+    'thermal-processing' => [108, 141],
+];
+
+/** The old website's lists of articles => the page that takes their place. */
+const EX_OLD_ARTICLE_LISTS = [
+    'alloy-knowledge' => 'grades',
+    'applications' => 'solutions',
+    'chemical-element' => 'nickel-alloy-grades-comparison',
+    'leads' => 'grades',
+    'metal-technology' => 'services',
 ];
 
 function ex_page_exists(string $slug): bool
@@ -60,6 +111,17 @@ function ex_grades(): array
  */
 function ex_find_page(string $path): ?string
 {
+    if (preg_match('~^/(?:exomet/media/)?media-(\d+)(?:/media)?(?:\.html|\.php)?/?$~', $path, $m)) {
+        foreach (EX_OLD_ARTICLES as $slug => $numbers) {
+            if (in_array((int) $m[1], $numbers, true)) {
+                return '/' . $slug;
+            }
+        }
+        return null;
+    }
+    if (preg_match('~^/exomet/media/([a-z-]+)(?:/|/index\.html)?$~', $path, $m)) {
+        return isset(EX_OLD_ARTICLE_LISTS[$m[1]]) ? '/' . EX_OLD_ARTICLE_LISTS[$m[1]] : null;
+    }
     if (!preg_match('~^/(?:exomet/(?:(?:grades|products|solutions|tools|gallery)/)?)?([A-Za-z0-9-]+)(?:\.php|\.html)?/?$~', $path, $m)) {
         return null;
     }
@@ -118,10 +180,18 @@ function ex_related_links(): void
     if (count($sameType) < 12) {
         $sameType += array_slice($others, 0, 12 - count($sameType), true);
     }
+    $familyType = strtolower($family) . '-' . $type;
+    if (ex_page_exists($familyType)) {
+        $sameType["/$familyType"] = 'All ' . $family . ' ' . $types[$type];
+    }
     $sameType["/nickel-alloy-$type"] = 'All ' . $types[$type] . ' Alloys';
+    $groups = [['More ' . $name . ' Products', $sameGrade], [$types[$type] . ' in Other Alloys', $sameType]];
+    if (isset(EX_PRODUCTS['pipes'][1][$type])) {
+        $groups[] = ['How Pipe and Tube Is Tested', ['/hydrostatic-testing' => 'Hydrostatic Testing', '/eddy-current-testing' => 'Eddy Current Testing']];
+    }
 
     echo '<div class="ex-related" role="navigation" aria-label="Related products">';
-    foreach ([['More ' . $name . ' Products', $sameGrade], [$types[$type] . ' in Other Alloys', $sameType]] as [$title, $links]) {
+    foreach ($groups as [$title, $links]) {
         echo '<h2>' . htmlspecialchars($title) . '</h2><ul>';
         foreach ($links as $href => $label) {
             echo '<li><a href="' . $href . '">' . htmlspecialchars($label) . '</a></li>';

@@ -27,13 +27,18 @@ Each alloy page gives its composition, standards, physical and mechanical proper
 - [Pipes](https://www.exometalloys.com/nickel-alloy-pipes): [Seamless Pipe & Tube](https://www.exometalloys.com/nickel-alloy-seamless-pipe-tube), [Welded Pipe & Tube](https://www.exometalloys.com/nickel-alloy-welded-pipe-tube), [Capillary Tube](https://www.exometalloys.com/nickel-alloy-capillary-tube), [Coil Tube](https://www.exometalloys.com/nickel-alloy-coil-tube), [Thick-Walled Pipe](https://www.exometalloys.com/nickel-alloy-thick-walled-pipe)
 - [Fittings](https://www.exometalloys.com/nickel-alloy-fittings): [Elbow](https://www.exometalloys.com/nickel-alloy-elbow), [Flange](https://www.exometalloys.com/nickel-alloy-flange), [Reducer](https://www.exometalloys.com/nickel-alloy-reducer), [Tee](https://www.exometalloys.com/nickel-alloy-tee), [Pipe Cap](https://www.exometalloys.com/nickel-alloy-pipe-cap)
 - [Bars](https://www.exometalloys.com/nickel-alloy-bars): [Round Bar & Rod](https://www.exometalloys.com/nickel-alloy-round-bar-rod), [Flat Bar](https://www.exometalloys.com/nickel-alloy-flat-bar), [Square Bar](https://www.exometalloys.com/nickel-alloy-square-bar), [Hexagon Bar](https://www.exometalloys.com/nickel-alloy-hexagon-bar)
-- [Sheets](https://www.exometalloys.com/nickel-alloy-sheets): [Sheet](https://www.exometalloys.com/nickel-alloy-sheet), [Plate](https://www.exometalloys.com/nickel-alloy-plate), [Coil](https://www.exometalloys.com/nickel-alloy-coil), [Strip](https://www.exometalloys.com/nickel-alloy-strip)
-- [Wires](https://www.exometalloys.com/nickel-alloy-wires): [Wire](https://www.exometalloys.com/nickel-alloy-wire), [Wire Rod](https://www.exometalloys.com/nickel-alloy-wire-rod), [Filler Metal](https://www.exometalloys.com/nickel-alloy-filler-metal), [Welding Electrode](https://www.exometalloys.com/nickel-alloy-welding-electrode)
+- [Sheets](https://www.exometalloys.com/nickel-alloy-sheets): [Sheet](https://www.exometalloys.com/nickel-alloy-sheet), [Plate](https://www.exometalloys.com/nickel-alloy-plate), [Coil](https://www.exometalloys.com/nickel-alloy-coil), [Strip](https://www.exometalloys.com/nickel-alloy-strip), [Inconel Strip](https://www.exometalloys.com/inconel-strip), [Incoloy Strip](https://www.exometalloys.com/incoloy-strip)
+- [Wires](https://www.exometalloys.com/nickel-alloy-wires): [Wire](https://www.exometalloys.com/nickel-alloy-wire), [Hastelloy Wire](https://www.exometalloys.com/hastelloy-wire), [Wire Rod](https://www.exometalloys.com/nickel-alloy-wire-rod), [Filler Metal](https://www.exometalloys.com/nickel-alloy-filler-metal), [Welding Electrode](https://www.exometalloys.com/nickel-alloy-welding-electrode)
 - [Forgings](https://www.exometalloys.com/forgings)
 - [Fasteners](https://www.exometalloys.com/fasteners)
 - [Valves](https://www.exometalloys.com/valves)
 - [Gaskets](https://www.exometalloys.com/gaskets)
 - [Stainless, duplex, titanium and copper-nickel](https://www.exometalloys.com/other-metals)
+
+## Testing
+
+- [Hydrostatic testing](https://www.exometalloys.com/hydrostatic-testing)
+- [Eddy current testing](https://www.exometalloys.com/eddy-current-testing)
 
 ## Industries
 
