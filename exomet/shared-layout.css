@@ -410,6 +410,24 @@ footer.ex-site-footer::after {
   .ex-top-bar-inner { justify-content: center; padding: 8px 0; }
 }
 @media (max-width: 860px) { .ex-footer-grid { grid-template-columns: 1fr; } }
+/* Tablets and big phones: footer columns side by side, so the page end is not one long list */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .ex-footer-grid { grid-template-columns: repeat(3, 1fr); gap: 32px 28px; }
+  .ex-footer-brand { grid-column: 1 / -1; }
+  .ex-footer-brand p { max-width: 60ch; }
+  .spec-h::before { width: 138px; height: 138px; left: calc(50% - 69px); }
+  /* Industries under each alloy: three round pictures in a row */
+  :is(#solution-container, #solution-container-2) { justify-content: center; }
+  :is(#solution-container, #solution-container-2) > a:nth-child(n) { width: 29vw; height: 29vw; transform: none; }
+  :is(#solution-container, #solution-container-2) .solutions-photo { width: 29vw; }
+  :is(#solution-container, #solution-container-2) > a > h3 { width: 25vw; font-size: 19px; line-height: 1.25; }
+}
+/* Fingers need room: links on touch screens get a taller tap area */
+@media (max-width: 1024px) {
+  .ex-top-contact a { display: inline-block; padding: 5px 0; }
+  .ex-footer-col ul a, .ex-footer-bottom a { display: inline-block; padding: 4px 0; }
+  .xi-hero nav a, #breadol a { display: inline-block; padding: 9px 5px; margin: -9px -5px; }
+}
 /* Small laptops: a tighter menu, so that it stays on one line */
 .ex-nav-link { white-space: nowrap; }
 @media (min-width: 1025px) and (max-width: 1240px) {
@@ -485,14 +503,14 @@ footer.ex-site-footer::after {
 #data-sheet .tolerence-table, #technical-sheet-1 .tolerence-table { border: 1px solid #CBD5E1; border-collapse: collapse; background: #fff; color: #1E293B; }
 :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { padding: .55em .7em; border: 1px solid #CBD5E1; text-align: center; }
 :is(#data-sheet, #technical-sheet-1) .tolerence-table th { background: #EEF2F7; color: #0F172A; }
-@media (max-width: 600px) {
+@media (max-width: 1024px) {
   :is(#data-sheet, #technical-sheet-1) .tolerence-table { width: max-content !important; min-width: 90vw; max-width: 900px; left: 0; margin: 0 5vw; padding: 0; }
   :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { font-size: 14px; line-height: 1.4; }
 }
 
 /* Product pages: the specifications lie on a solid panel, and on phones the photo stays above them */
 #specifications-features-1::before { background-color: #EDEDED !important; }
-@media (max-width: 600px) {
+@media (max-width: 1024px) {
   #specifications-features-1 > #specifications-features-2 { position: relative; top: auto; }
   #specifications-features-1 > #specifications-features-3 { padding-bottom: 12vw; }
   /* Grade panels are wider than the screen, so keep each alloy name in view */
@@ -503,7 +521,7 @@ footer.ex-site-footer::after {
 
 /* Grade pages: the size of the title follows the width as well as the height of the screen,
    and the photos beside it leave room for the numbers. .long = names with 4 letters or more. */
-@media (min-width: 601px) {
+@media (min-width: 1025px) {
   body:has(#main-page > #main-title) { --u: min(1vh, 1vw); --half: 47; }
   body:has(#main-page > #main-title.long) { --u: min(1vh, .8vw); --half: 62; }
   body:has(#main-page > #main-title)::before, body:has(#main-page > #main-title)::after { background-size: max(0px, min(38vh, calc(50vw - var(--half) * var(--u)))); }
@@ -530,7 +548,7 @@ footer.ex-site-footer::after {
 .popular { opacity: 1 !important; }
 
 /* Phones: a dark layer behind the white process drawings, and room for the price button text */
-@media (max-width: 600px) {
+@media (max-width: 1024px) {
   #process-formula-1 { background-image: linear-gradient(rgba(15, 23, 42, .78), rgba(15, 23, 42, .78)), url(image/products/process-mobile.webp) !important; }
 }
 .price-lm { width: fit-content !important; margin-left: auto !important; margin-right: auto !important; padding-left: 1em !important; padding-right: 1em !important; white-space: nowrap; }

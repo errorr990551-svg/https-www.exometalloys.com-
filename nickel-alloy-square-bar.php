@@ -18,14 +18,14 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Nickel alloy square bar: side 2 to 200 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 600px) 70vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 1024px) 70vw, 30vw" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/square-bar/img4.webp?v=2026" imagesrcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" imagesizes="(max-width: 1024px) 70vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=33505dcd"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=2cdb23c5"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-square-bar.css?v=89181375"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar", "url": "https://www.exometalloys.com/nickel-alloy-square-bar", "name": "Nickel Alloy Square Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-square-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/square-bar/img4.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-square-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar#supply", "name": "Nickel Alloy Square Bar Supply", "serviceType": "Manufacture and supply of Nickel Alloy Square Bar", "url": "https://www.exometalloys.com/nickel-alloy-square-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-square-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Square Bar", "item": "https://www.exometalloys.com/nickel-alloy-square-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -113,14 +113,14 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/square-bar/img4.webp?v=2026" srcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" sizes="(max-width: 600px) 70vw, 30vw" alt="Mumbai, India — Incoloy square bar supplier" loading="lazy" width="1200" height="900">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/square-bar/main-photo-2.webp?v=2026" srcset="exomet/image/products/square-bar/main-photo-2-500.webp?v=2026 500w, exomet/image/products/square-bar/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy square bar manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/square-bar/img4.webp?v=2026" srcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" sizes="(max-width: 1024px) 70vw, 30vw" alt="Mumbai, India — Incoloy square bar supplier" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/square-bar/main-photo-2.webp?v=2026" srcset="exomet/image/products/square-bar/main-photo-2-500.webp?v=2026 500w, exomet/image/products/square-bar/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy square bar manufacturer" loading="lazy" width="1000" height="662">
                     <img class="main-photo" id="mainphoto3" src="exomet/image/products/square-bar/img8.webp?v=2026" alt="Monel sand blasted square bar stock in Mumbai, India" loading="lazy" width="800" height="440">
                     <img class="main-photo" id="mainphoto4" src="exomet/image/products/square-bar/img7.webp?v=2026" alt="Inconel square bar from big mill Mumbai, India" loading="lazy" width="800" height="533">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/square-bar/img6.webp?v=2026" srcset="exomet/image/products/square-bar/img6-500.webp?v=2026 500w, exomet/image/products/square-bar/img6.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy square bar manufacturer EXOMET ALLOYS" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/square-bar/img6.webp?v=2026" srcset="exomet/image/products/square-bar/img6-500.webp?v=2026 500w, exomet/image/products/square-bar/img6.webp?v=2026 1200w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Incoloy square bar manufacturer EXOMET ALLOYS" loading="lazy" width="1200" height="900">
                 </div>
                 <div id="main-photo-2">
-                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/square-bar/img4.webp?v=2026" srcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" sizes="(max-width: 600px) 70vw, 30vw" alt="Mumbai, India — Incoloy square bar supplier" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto11" src="exomet/image/products/square-bar/img4.webp?v=2026" srcset="exomet/image/products/square-bar/img4-500.webp?v=2026 500w, exomet/image/products/square-bar/img4.webp?v=2026 1200w" sizes="(max-width: 1024px) 70vw, 30vw" alt="Mumbai, India — Incoloy square bar supplier" loading="lazy" width="1200" height="900">
                     <img class="main-photo" id="mainphoto22" src="exomet/image/products/square-bar/main-photo-small-2.webp?v=2026" alt="EXOMET ALLOYS Hastelloy square bar manufacturer" loading="lazy" width="500" height="331">
                     <img class="main-photo" id="mainphoto33" src="exomet/image/products/square-bar/main-photo-small-3.webp?v=2026" alt="Monel sand blasted square bar stock in Mumbai, India" loading="lazy" width="500" height="333">
                     <img class="main-photo" id="mainphoto44" src="exomet/image/products/square-bar/main-photo-small-4.webp?v=2026" alt="Inconel square bar from big mill Mumbai, India" loading="lazy" width="500" height="331">
@@ -1383,7 +1383,7 @@
                 </div>
             </section>
         </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/products-all.js?v=ade7104c"></script>
 </body>
 

@@ -43,7 +43,7 @@
 	100%{opacity: 1; transform: scale(1);}
 }
 
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 
 
 	#main-page{
@@ -1513,7 +1513,7 @@
 
 
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1024px) {
 
 	main{
 		width: 100vw;
@@ -1528,15 +1528,15 @@
 	}
 	#title-bread > h1{
 		color: #333333;
-		font-size: 18vw;
+		font-size: min(18vw, 82.8px);
 		animation: maintext 1s forwards;
 		animation-delay: 0s;
 		text-align: center;
-		line-height: 12vw;
+		line-height: min(12vw, 55.2px);
 	}
 	#title-bread > h1 > span{
 		color: #666666;
-		font-size: 7.5vw;
+		font-size: min(7.5vw, 34.5px);
 	}
 
 
@@ -1550,15 +1550,15 @@
 	    list-style: none;
 	    position: relative;
 	    padding-left: 20vw;
-	    margin-top: 8vw;
+	    margin-top: min(8vw, 36.8px);
 	    z-index: 1;
 	}
 	#breadol li{
-	    font-size: 3.6vw;
+	    font-size: min(3.6vw, 16.56px);
 	    color: #333333;
-	    line-height: 3vw;
+	    line-height: min(3vw, 13.8px);
 	    display: flex;
-	    margin: 1vw 0;
+	    margin: min(1vw, 4.6px) 0;
 	}
 	#breadol li a{
 	    color: #333333;
@@ -1569,8 +1569,8 @@
 	#breadol li a::after{
 		content: "";
 		display: block;
-		width: .6vw;
-		height: 3vw;
+		width: min(0.6vw, 2.76px);
+		height: min(3vw, 13.8px);
 		background-color: #333333;
 		transform: skew(-15deg);
 		position: absolute;
@@ -1583,23 +1583,23 @@
 	#contactbutton{
 		border-radius: 75vw;
 		width: 75vw;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
 		background: #111827;
-		box-shadow: 1.5vw 1.5vw 3vw #666;
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(3vw, 13.8px) #666;
 		cursor: pointer;
 		transition: all 0.5s;
 		transform: translate(0, 0);
 		opacity: 1;
 		overflow: hidden;
-		margin: 2vw 2.5vw;
+		margin: min(2vw, 9.2px) 2.5vw;
 		animation-delay: 1s;
 	}
 	#contactbutton:hover{
 		transform: translate(0, -0.5vw);
 	}
 	#contactbutton img{
-		width: 12vw;
+		width: min(12vw, 55.2px);
 		position: absolute;
 		top: 0vw;
 		left: 4.5vw;
@@ -1607,19 +1607,19 @@
 	#contactbutton p{
 		position: absolute;
 		font-weight: bold;
-		font-size: 5.4vw;
+		font-size: min(5.4vw, 24.84px);
 		color: #fff;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 		left: 18vw;
 		display: block;
 		width: 60vw;
-		line-height: 6vw;
+		line-height: min(6vw, 27.6px);
 	}
 
 	#detail-description{
 		width: 80vw;
 		position: relative;
-		margin: 10vw 0;
+		margin: min(10vw, 46px) 0;
 	}
 	#detail-description::before{
 		content: "";
@@ -1627,7 +1627,7 @@
 		height: 100%;
 		position: absolute;
 		left: -5vw;
-		top: -6vw;
+		top: max(-6vw, -27.6px);
 		background-color: #eeeeee;
 		z-index: -1;
 		transform: skew(-15deg);
@@ -1639,7 +1639,7 @@
 		height: 100%;
 		position: absolute;
 		right: -5vw;
-		bottom: -6vw;
+		bottom: max(-6vw, -27.6px);
 		background-color: #eeeeee;
 		z-index: -1;
 		transform: skew(-15deg);
@@ -1647,34 +1647,34 @@
 	}
 	#detail-description > p{
 		width: 80vw;
-		font-size: 4.5vw;
-		line-height: 6vw;
-		margin: 1.5vw 0;
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(6vw, 27.6px);
+		margin: min(1.5vw, 6.9px) 0;
 		text-align: left;
 	}
 	.grade-point{
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
-		margin: 3.5vw 0;
+		margin: min(3.5vw, 16.1px) 0;
 	}
 	.grade-point > a{
-		width: 20vw;
-		font-size: 4.5vw;
+		width: min(20vw, 92px);
+		font-size: min(4.5vw, 20.7px);
 		margin: 0 2vw;
-		line-height: 9vw;
+		line-height: min(9vw, 41.4px);
 		font-weight: bold;
 		position: relative;
 		padding-left: 4.5vw;
 	}
 	.grade-point > a::before{
 		content: "";
-		width: 3vw;
-		height: 3vw;
-		border-radius: 3vw;
+		width: min(3vw, 13.8px);
+		height: min(3vw, 13.8px);
+		border-radius: min(3vw, 13.8px);
 		position: absolute;
 		left: 0;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 	}
 
 
@@ -1682,7 +1682,7 @@
 
 	#choose-page{
 		width: 100vw;
-		padding: 5vw 0;
+		padding: min(5vw, 23px) 0;
 		position: relative;
 	}
 	#choose-div{
@@ -1702,27 +1702,27 @@
 		content: "";
 		width: 100vw;
 		height: 80vw;
-		box-shadow: 0vw 0vw 2vw #333;
+		box-shadow: 0vw 0vw min(2vw, 9.2px) #333;
 		position: relative;
 		background: #333;
-		margin: 5vw 0;
+		margin: min(5vw, 23px) 0;
 		transform: skew(-15deg);
 		transition: all .3s;
 		flex-shrink: 0;
-		border-left: solid 4vw #333;
+		border-left: solid min(4vw, 18.4px) #333;
 	}
 	.products-frame{
 		width: 100vw;
 		height: 80vw;
 		overflow: hidden;
-		box-shadow: 0vw 0vw 2vw #333;
+		box-shadow: 0vw 0vw min(2vw, 9.2px) #333;
 		position: relative;
 		background: #fff;
-		margin: 5vw 0;
+		margin: min(5vw, 23px) 0;
 		transform: skew(-15deg);
 		transition: all .3s;
 		flex-shrink: 0;
-		border-left: solid 4vw #333;
+		border-left: solid min(4vw, 18.4px) #333;
 	}
 	.products-frame > a{
 		width: 100vw;
@@ -1746,34 +1746,34 @@
 		z-index: -1;
 	}
 	.products-frame h2{		
-		font-size: 9vw;
+		font-size: min(9vw, 41.4px);
 		color: #fff;
-		line-height: 10vw;
+		line-height: min(10vw, 46px);
 		text-align: center;
 		width: 70vw;
-		margin: 3vw 7vw;
+		margin: min(3vw, 13.8px) 7vw;
 		position: relative;
 	}
 	.products-frame h2 > span{
-		font-size: 6vw;
+		font-size: min(6vw, 27.6px);
 		color: #eee;
 	}
 	#pro-dot{
 		width: 100vw;
 		position: absolute;
 		left: 0;
-		bottom: 15vw;
+		bottom: min(15vw, 69px);
 		pointer-events: none;
 		display: flex;
 		justify-content: center;
 		z-index: 2;
 	}
 	#pro-dot > div{
-		width: 2vw;
-		height: 2vw;
+		width: min(2vw, 9.2px);
+		height: min(2vw, 9.2px);
 		background-color: white;
-		margin: 2vw;
-		border-radius: 2vw;
+		margin: min(2vw, 9.2px) 2vw;
+		border-radius: min(2vw, 9.2px);
 		opacity: .5;
 		transition: opacity .2s;
 	}
@@ -1785,23 +1785,23 @@
 	}
 	.m-d-1{
 		width: 45vw;
-		height: 9vw;
-		border: solid 1vw #fff;
+		height: min(9vw, 41.4px);
+		border: solid min(1vw, 4.6px) #fff;
 		color: #fff;
-		border-radius: 15vw;
-		line-height: 9vw;
+		border-radius: min(15vw, 69px);
+		line-height: min(9vw, 41.4px);
 		text-align: center;
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		font-weight: bold;
-		margin: 3vw 19.5vw 6vw 19.5vw;
+		margin: min(3vw, 13.8px) 19.5vw min(6vw, 27.6px) 19.5vw;
 		position: relative;
 	}
 	.choose-logo-1{
-		width: 11vw;
+		width: min(11vw, 50.6px);
 		filter: brightness(10);
 		position: absolute;
 		right: 5vw;
-		top: 5vw;
+		top: min(5vw, 23px);
 	}
 
 
@@ -1813,28 +1813,28 @@
 	}
 	#grades-page > h2{
 		width: 90vw;
-		padding: 15vw 5vw;
+		padding: min(15vw, 69px) 5vw;
 		text-align: center;
 		position: relative;
 		overflow: hidden;
 	}
 	#grades-page > h2 > span{
 		color: #333333;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
-		line-height: 12vw;
-		font-size: 12vw;
+		line-height: min(12vw, 55.2px);
+		font-size: min(12vw, 55.2px);
 		z-index: 1;
 	}
 	#grades-page > h2::before{
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		left: -5vw;
 		opacity: .5;
 		animation: ta 1s backwards;
@@ -1843,11 +1843,11 @@
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		right: -5vw;
 		opacity: .5;
 		animation: tb 1s backwards;
@@ -1856,7 +1856,7 @@
 
 
 	#alloypage-out{
-		padding: 5vw 0 15vw 0;
+		padding: min(5vw, 23px) 0 min(15vw, 69px) 0;
 		width: 100vw;
 		overflow: scroll;
 		-webkit-overflow-scrolling: touch;
@@ -1902,8 +1902,8 @@
 		flex-wrap: wrap;
 		background-color: rgba(230, 230, 230, 0.9);
 		margin: 0;
-		padding: 6vw 0 12vw 0;
-		border-radius: 6vw;
+		padding: min(6vw, 27.6px) 0 min(12vw, 55.2px) 0;
+		border-radius: min(6vw, 27.6px);
 		position: relative;
     	transition: all 0.5s;
     	align-items: center;
@@ -1911,20 +1911,20 @@
 	.chemeicalp{
 		width: 100%;
 		text-align: center;
-		font-size: 2.7vw;
+		font-size: min(2.7vw, 12.42px);
 		line-height: 0;
 		color: white;
-		padding-top: 2.4vw;
+		padding-top: min(2.4vw, 11.04px);
 		margin: 0;
 		transform: translate(-.3vw, 0) skew(15deg);
 	}
 	.chemeicalp-2{
 		width: 100%;
 		text-align: left;
-		font-size: 2.7vw;
+		font-size: min(2.7vw, 12.42px);
 		line-height: 0;
 		color: white;
-		padding-top: 2.4vw;
+		padding-top: min(2.4vw, 11.04px);
 		margin: 0 0 0 3vw;
 		transform: translate(-.3vw, 0) skew(15deg);
 	}
@@ -1932,19 +1932,19 @@
 	.gradebar{
 		width: 75vw;
 		transition: all 0.3s;
-		margin: 2vw 5vw;
+		margin: min(2vw, 9.2px) 5vw;
 	}
 	.gradename, .gradename2, .gradename3{
 		display: block;
-		font-size: 4.8vw;
+		font-size: min(4.8vw, 22.08px);
 		font-weight: bold;
 		width: 50vw;
-		height: 6vw;
+		height: min(6vw, 27.6px);
 		padding: 0;
 		margin: 0;
-		line-height: 4.8vw;
+		line-height: min(4.8vw, 22.08px);
 		position: relative;
-		top: -0.7vw; 
+		top: max(-0.7vw, -3.22px); 
 		text-align: left;
 	}
 	.chemical{
@@ -1952,7 +1952,7 @@
 		flex-wrap: wrap;
 		position: relative;
 		width: 75vw;
-		top: -0.7vw;
+		top: max(-0.7vw, -3.22px);
 		background: linear-gradient(90deg, #111827, transparent);
 		padding: 0;
 		margin: 0;
@@ -1960,36 +1960,36 @@
 	}
 	.chemical div{
 		border-style: none;
-		height: 4.8vw;
+		height: min(4.8vw, 22.08px);
 		padding: 0;
 		margin: 0;
 	}
 	.chemical::after{
 		content: "";
 		position: absolute;
-		top: -6vw;
+		top: max(-6vw, -27.6px);
 		right: 2vw;
 		background-color: #dddddd;
-		border-radius: 6vw;
-		padding: 1.5vw;
-		width: 15vw;
-		height: 1.5vw;
-		font-size: 2.7vw;
+		border-radius: min(6vw, 27.6px);
+		padding: min(1.5vw, 6.9px) 1.5vw;
+		width: min(15vw, 69px);
+		height: min(1.5vw, 6.9px);
+		font-size: min(2.7vw, 12.42px);
 		text-align: center;
-		line-height: 1.8vw;
+		line-height: min(1.8vw, 8.28px);
 		color: #666666;
 		transform: skew(15deg);
 	}
 	.grade-class{
 		width: 100vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background-color: #666666;
 		transform: skew(-15deg);
-		margin: 4vw 12.5vw;
+		margin: min(4vw, 18.4px) 12.5vw;
 	}
 	.grade-class > h3{
-		font-size: 6vw;
-		line-height: 9vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(9vw, 41.4px);
 		color: #fff;
 		transform: skew(15deg);
 		text-align: center;
@@ -2018,33 +2018,33 @@
 		position: relative;
 		width: 100vw;
 		overflow: hidden;
-		padding: 0vw 0 10vw 0;
+		padding: 0vw 0 min(10vw, 46px) 0;
 		background-color: white;
 	}
 	#gallery-page > h2{
 		width: 90vw;
-		padding: 15vw 5vw;
+		padding: min(15vw, 69px) 5vw;
 		text-align: center;
 		position: relative;
 		overflow: hidden;
 	}
 	#gallery-page > h2 > span{
 		color: #333333;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
-		line-height: 12vw;
-		font-size: 12vw;
+		line-height: min(12vw, 55.2px);
+		font-size: min(12vw, 55.2px);
 		z-index: 1;
 	}
 	#gallery-page > h2::before{
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		left: -5vw;
 		opacity: .5;
 		animation: ta 1s backwards;
@@ -2053,11 +2053,11 @@
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		right: -5vw;
 		opacity: .5;
 		animation: tb 1s backwards;
@@ -2068,7 +2068,7 @@
 		height: 80vw;
 		overflow: hidden;
 		display: block;
-		margin: 3vw 0;
+		margin: min(3vw, 13.8px) 0;
 	}
 	.gallery-1{
 		width: 123vw;
@@ -2082,8 +2082,8 @@
 	.gallery-1 img{
 		width: 30vw;
 		display: block;
-		border-radius: 3vw;
-		margin: 1vw;
+		border-radius: min(3vw, 13.8px);
+		margin: min(1vw, 4.6px) 1vw;
 	}
 
 
@@ -2095,35 +2095,35 @@
 		overflow-x:scroll; 
 		-webkit-overflow-scrolling: touch;
 		margin: 0;
-		padding: 0 0 15vw 0;
+		padding: 0 0 min(15vw, 69px) 0;
 	}
 	#products-page::-webkit-scrollbar{
 		display: none;
 	}
 	.products-h2{
 		width: 90vw;
-		padding: 15vw 5vw;
+		padding: min(15vw, 69px) 5vw;
 		text-align: center;
 		position: relative;
 		overflow: hidden;
 	}
 	.products-h2 > span{
 		color: #333333;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
-		line-height: 12vw;
-		font-size: 12vw;
+		line-height: min(12vw, 55.2px);
+		font-size: min(12vw, 55.2px);
 		z-index: 1;
 	}
 	.products-h2::before{
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		left: -5vw;
 		opacity: .5;
 		animation: ta 1s backwards;
@@ -2132,11 +2132,11 @@
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 9vw;
+		top: min(9vw, 41.4px);
 		right: -5vw;
 		opacity: .5;
 		animation: tb 1s backwards;
@@ -2150,20 +2150,20 @@
 	}
 	#card-frame > div{
 		width: 320vw;
-		padding: 3vw 5vw 6vw 5vw;
+		padding: min(3vw, 13.8px) 5vw min(6vw, 27.6px) 5vw;
 		display: flex;
 		justify-content: space-between;
 	}
 	.products-card{
 		width: 60vw;
-		border-radius: 6vw;
-		box-shadow: 1.5vw 1.5vw 6vw #666;
+		border-radius: min(6vw, 27.6px);
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(6vw, 27.6px) #666;
 		overflow: hidden;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		margin: 2.5vw 0;
-		padding-bottom: 5vw;
+		margin: min(2.5vw, 11.5px) 0;
+		padding-bottom: min(5vw, 23px);
 		background-color: #f6f6f6;
 	}
 	.products-card:nth-of-type(1), .products-card:nth-of-type(5){		
@@ -2183,31 +2183,31 @@
 	}
 	.products-main img{
 		width: 56vw;
-		margin: 2vw;
-		border-radius: 4vw;
+		margin: min(2vw, 9.2px) 2vw;
+		border-radius: min(4vw, 18.4px);
 	}
 	.products-main > p{
 		width: 60vw;
-		font-size: 12vw;
+		font-size: min(12vw, 55.2px);
 		font-weight: bold;
 		text-align: center;
-		line-height: 9vw;
+		line-height: min(9vw, 41.4px);
 		transform: translate(0, -1vw);
 	}
 	.products-main > p > span{
-		font-size: 6vw;
+		font-size: min(6vw, 27.6px);
 		color: #666666;
 	}
 	.products-main > div{
 		width: 48.4vw;
-		height: 10.4vw;
-		border: solid .8vw #333;
-		border-radius: 15vw;
-		line-height: 10vw;
+		height: min(10.4vw, 47.84px);
+		border: solid min(0.8vw, 3.68px) #333;
+		border-radius: min(15vw, 69px);
+		line-height: min(10vw, 46px);
 		text-align: center;
-		font-size: 5vw;
+		font-size: min(5vw, 23px);
 		font-weight: bold;
-		margin: 6vw 5vw 0 5vw;
+		margin: min(6vw, 27.6px) 5vw 0 5vw;
 	}
 	.contactbutton-2{
 		display: none;

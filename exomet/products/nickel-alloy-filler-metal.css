@@ -53,7 +53,7 @@
 #specifications-features-2{
     background-image: url("../image/products/filler-metal/model.webp");
 }
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 	.chemical::after{
 		content: "";
 		position: absolute;

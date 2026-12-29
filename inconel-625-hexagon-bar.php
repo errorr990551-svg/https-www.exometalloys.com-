@@ -18,20 +18,20 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Inconel 625 hexagon bar (UNS N06625): across flats 3 to 180 mm, length 0.5 to 6 m. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/hexagon-bar/img5.webp?v=2026" imagesrcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=aa9f1b3a"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=acbfc53f"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-hexagon-bar.css?v=723e4bec"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/hexagonbardrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/hexagonbardrawing2.svg");
                 --process1: url("/exomet/image/products/process2/hexagonbarprocesssolution1.svg");--process2: url("/exomet/image/products/process2/hexagonbarprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-625-hexagon-bar", "url": "https://www.exometalloys.com/inconel-625-hexagon-bar", "name": "Inconel 625 Hexagon Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-625-hexagon-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/hexagon-bar/img5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-625-hexagon-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-625-hexagon-bar#supply", "name": "Inconel 625 Hexagon Bar Supply", "serviceType": "Manufacture and supply of Inconel 625 Hexagon Bar", "url": "https://www.exometalloys.com/inconel-625-hexagon-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-625-hexagon-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 625", "item": "https://www.exometalloys.com/inconel-625"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/inconel-625-bars"}, {"@type": "ListItem", "position": 4, "name": "Inconel 625 Hexagon Bar", "item": "https://www.exometalloys.com/inconel-625-hexagon-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -101,11 +101,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/hexagon-bar/img5.webp?v=2026" srcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Inconel 625 hexagon bar supplier" loading="lazy" width="1200" height="900">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.webp?v=2026" srcset="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 625 hexagon bar manufacturer" loading="lazy" width="1000" height="665">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.webp?v=2026" srcset="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 625 hexagon bar stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/hexagon-bar/main-photo-4.webp?v=2026" srcset="exomet/image/products/hexagon-bar/main-photo-4-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 625 hexagon bar from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/hexagon-bar/main-photo-5.webp?v=2026" srcset="exomet/image/products/hexagon-bar/main-photo-5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Inconel 625 hexagon bar manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="665">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/hexagon-bar/img5.webp?v=2026" srcset="exomet/image/products/hexagon-bar/img5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/img5.webp?v=2026 1200w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Inconel 625 hexagon bar supplier" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.webp?v=2026" srcset="exomet/image/products/hexagon-bar/nickel-alloy-hex-bar-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/nickel-alloy-hex-bar.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 625 hexagon bar manufacturer" loading="lazy" width="1000" height="665">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.webp?v=2026" srcset="exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/nickel-alloys-forged-hex-bar.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 625 hexagon bar stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/hexagon-bar/main-photo-4.webp?v=2026" srcset="exomet/image/products/hexagon-bar/main-photo-4-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 625 hexagon bar from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/hexagon-bar/main-photo-5.webp?v=2026" srcset="exomet/image/products/hexagon-bar/main-photo-5-500.webp?v=2026 500w, exomet/image/products/hexagon-bar/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Inconel 625 hexagon bar manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="665">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/hexagon-bar/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 625 hexagon bar supplier" loading="lazy" width="500" height="333">
@@ -272,7 +272,7 @@
         
 
         <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/detail/products-detail.js?v=1f115eeb"></script>
 </body>
 

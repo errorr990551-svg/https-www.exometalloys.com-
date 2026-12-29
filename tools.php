@@ -19,10 +19,10 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Useful Tools for Nickel Alloy Products and Grades">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/nav.css?v=be911de0"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools.css?v=7ef67f2a"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <!--<link rel="stylesheet" href="exomet/nav.css?v=2865406c"/-->
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools.css?v=e43e0a20"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/tools", "url": "https://www.exometalloys.com/tools", "name": "Tools", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/tools#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/tools#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -88,7 +88,7 @@
                 </a>
             </section>
         </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
 </body>
 
 </html>

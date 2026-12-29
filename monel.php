@@ -19,15 +19,15 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Buy Monel 400, K-500 and R-405 in bulk: pipe, plate, bar, forgings and fittings. Grade table, ASTM numbers, weights and a sample enquiry for buyers.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=38a775a3"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades-class-all.css?v=89711a0a"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --color: #334155;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/monel", "description": "Buy Monel 400, K-500 and R-405 in bulk: pipe, plate, bar, forgings and fittings. Grade table, ASTM numbers, weights and a sample enquiry for buyers.", "url": "https://www.exometalloys.com/monel", "name": "Monel Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel Alloys", "item": "https://www.exometalloys.com/monel"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -163,8 +163,8 @@
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-pipes">
                                 <picture>
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
+                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                    <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
                                 </picture>
                                 <p><span>Monel</span> <br>Pipes</p>
                                 <div>Learn More</div>
@@ -200,8 +200,8 @@
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-fittings">
                                 <picture>
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 35vw, 20vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="662">
+                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                    <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 20vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="662">
                                 </picture>
                                 <p><span>Monel</span> <br>Fittings</p>
                                 <div>Learn More</div>
@@ -237,8 +237,8 @@
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-bars">
                                 <picture>
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
-                                    <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 600px) 55vw, 20vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
+                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
+                                    <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 55vw, 20vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
                                 </picture>
                                 <p><span>Monel</span> <br>Bars</p>
                                 <div>Learn More</div>
@@ -270,8 +270,8 @@
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-sheets">
                                 <picture>
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 600px) 35vw, 20vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
+                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                    <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 20vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
                                 </picture>
                                 <p><span>Monel</span> <br>Sheets</p>
                                 <div>Learn More</div>
@@ -303,8 +303,8 @@
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-wires">
                                 <picture>
-                                    <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 600px) 35vw, 20vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
+                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                    <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 20vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
                                 </picture>
                                 <p><span>Monel</span> <br>Wires</p>
                                 <div>Learn More</div>
@@ -338,7 +338,7 @@
             </section>
         </main>
         <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades-class-all.js?v=bcf0470e"></script>
-        <script src="exomet/nav.js?v=56591bc9"></script>
+        <script src="exomet/nav.js?v=ed3dd442"></script>
 </body>
 
 </html>

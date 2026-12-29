@@ -59,7 +59,7 @@
 #fold2{
 	display: none;
 }
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 	.chemical::after{
 		content: "";
 		position: absolute;

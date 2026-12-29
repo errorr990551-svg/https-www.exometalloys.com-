@@ -18,14 +18,14 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Nickel alloy welding electrodes: diameter 2 to 5 mm. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/img11.webp?v=2026" imagesrcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/welding-electrode/img11.webp?v=2026" imagesrcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=33505dcd"/>
-        <link rel="stylesheet" href="exomet/products/nickel-alloy-welding-electrode.css?v=2c80e3f8"/>
-        <link rel="stylesheet" href="exomet/chemical-3.css?v=7fb12d01"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=2cdb23c5"/>
+        <link rel="stylesheet" href="exomet/products/nickel-alloy-welding-electrode.css?v=a374cadc"/>
+        <link rel="stylesheet" href="exomet/chemical-3.css?v=9e667131"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "name": "Nickel Alloy Welding Electrode", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welding-electrode/img11.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#supply", "name": "Nickel Alloy Welding Electrode Supply", "serviceType": "Manufacture and supply of Nickel Alloy Welding Electrode", "url": "https://www.exometalloys.com/nickel-alloy-welding-electrode", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-welding-electrode#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Wires", "item": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Welding Electrode", "item": "https://www.exometalloys.com/nickel-alloy-welding-electrode"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -119,11 +119,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.webp?v=2026" srcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy wire supplier" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.webp?v=2026" srcset="exomet/image/products/welding-electrode/img12-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img12.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.webp?v=2026" srcset="exomet/image/products/welding-electrode/main-photo-3-500.webp?v=2026 500w, exomet/image/products/welding-electrode/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.webp?v=2026" srcset="exomet/image/solutions/welding-products-500.webp?v=2026 500w, exomet/image/solutions/welding-products.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel wire from big mill Mumbai, India" loading="lazy" width="1200" height="900">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" srcset="exomet/image/products/welding-electrode/img10-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img10.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/welding-electrode/img11.webp?v=2026" srcset="exomet/image/products/welding-electrode/img11-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img11.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Incoloy wire supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/welding-electrode/img12.webp?v=2026" srcset="exomet/image/products/welding-electrode/img12-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img12.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy wire manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/welding-electrode/main-photo-3.webp?v=2026" srcset="exomet/image/products/welding-electrode/main-photo-3-500.webp?v=2026 500w, exomet/image/products/welding-electrode/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Monel sand blasted wire stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/solutions/welding-products.webp?v=2026" srcset="exomet/image/solutions/welding-products-500.webp?v=2026 500w, exomet/image/solutions/welding-products.webp?v=2026 1200w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel wire from big mill Mumbai, India" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/welding-electrode/img10.webp?v=2026" srcset="exomet/image/products/welding-electrode/img10-500.webp?v=2026 500w, exomet/image/products/welding-electrode/img10.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Incoloy wire manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/welding-electrode/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy wire supplier" loading="lazy" width="500" height="333">
@@ -812,7 +812,7 @@
                 </div>
             </section>
         </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/products-all.js?v=ade7104c"></script>
 </body>
 

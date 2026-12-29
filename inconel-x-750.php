@@ -19,12 +19,12 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="INCONEL® alloy X-750 (UNS N07750 / W.Nr. 2.4669) is a precipitation-hardenable nickel-chromium alloy used for its corrosion and oxidation resistance and high strength at temperatures to 1300°F.">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=963a89a0"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=799dd726"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --width1: 85vw;
@@ -34,7 +34,7 @@
                 --color: #D97706;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-x-750", "url": "https://www.exometalloys.com/inconel-x-750", "name": "Inconel X-750", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-x-750#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-x-750#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/inconel-x-750#article", "headline": "Inconel X-750 Technical Overview", "about": {"@type": "Thing", "name": "Inconel X-750"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/inconel-x-750"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-x-750#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Inconel", "item": "https://www.exometalloys.com/inconel"}, {"@type": "ListItem", "position": 4, "name": "Inconel X-750", "item": "https://www.exometalloys.com/inconel-x-750"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -102,8 +102,8 @@
                     <div class="products-card">
                         <a class="products-main" href="/inconel-x-750-pipes">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
+                                <source media="(max-width: 1024px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
                             </picture>
                             <p><span>Inconel X-750</span> <br>Pipes</p>
                             <div>Learn More</div>
@@ -139,8 +139,8 @@
                     <div class="products-card">
                         <a class="products-main" href="/inconel-x-750-fittings">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 10vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="662">
+                                <source media="(max-width: 1024px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 10vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Inconel X-750</span> <br>Fittings</p>
                             <div>Learn More</div>
@@ -176,8 +176,8 @@
                     <div class="products-card">
                         <a class="products-main" href="/inconel-x-750-bars">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
-                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 15vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
+                                <source media="(max-width: 1024px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
+                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 15vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Inconel X-750</span> <br>Bars</p>
                             <div>Learn More</div>
@@ -209,8 +209,8 @@
                     <div class="products-card">
                         <a class="products-main" href="/inconel-x-750-sheets">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 10vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
+                                <source media="(max-width: 1024px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 10vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Inconel X-750</span> <br>Sheets</p>
                             <div>Learn More</div>
@@ -242,8 +242,8 @@
                     <div class="products-card">
                         <a class="products-main" href="/inconel-x-750-wires">
                             <picture>
-                                <source media="(max-width: 600px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 10vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
+                                <source media="(max-width: 1024px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
+                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 10vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Inconel X-750</span> <br>Wires</p>
                             <div>Learn More</div>
@@ -334,39 +334,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Inconel X-750 pipe cap" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Inconel X-750 welded pipe" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Inconel X-750 square bar" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Inconel X-750 pipe cap" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Inconel X-750 welded pipe" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Inconel X-750 square bar" loading="lazy" width="500" height="333"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Inconel X-750 coil tube" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Inconel X-750 filler metal" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Inconel X-750 thick-walled pipe" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Inconel X-750 coil tube" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Inconel X-750 filler metal" loading="lazy" width="407" height="270"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Inconel X-750 thick-walled pipe" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Inconel X-750 welding electrode" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Inconel X-750 flange" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Inconel X-750 capillary tube" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Inconel X-750 welding electrode" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Inconel X-750 flange" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Inconel X-750 capillary tube" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026" width="500" height="332"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Inconel X-750 seamless pipe" loading="lazy" width="500" height="332"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Inconel X-750 sheet" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Inconel X-750 round bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026" width="500" height="332"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Inconel X-750 seamless pipe" loading="lazy" width="500" height="332"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Inconel X-750 sheet" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Inconel X-750 round bar" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Inconel X-750 elbow" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Inconel X-750 wire" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Inconel X-750 flat bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Inconel X-750 elbow" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Inconel X-750 wire" loading="lazy" width="407" height="270"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Inconel X-750 flat bar" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Inconel X-750 strip" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Inconel X-750 plate" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Inconel X-750 coil" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Inconel X-750 strip" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Inconel X-750 plate" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Inconel X-750 coil" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Inconel X-750 reducer" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Inconel X-750 hexagon bar" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Inconel X-750 tee" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Inconel X-750 reducer" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Inconel X-750 hexagon bar" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Inconel X-750 tee" loading="lazy" width="500" height="331"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -681,7 +681,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Inconel X-750 Applications</span></h2>
                 <div id="solution-container">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/aerospace"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99"><h3>Aerospace</h3></a><a href="/automotive"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/automotive-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy" width="99" height="99"><h3>Automotive</h3></a><a href="/oil-gas"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy" width="99" height="99"><h3>Oil & Gas</h3></a><a href="/petro-processing"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy" width="99" height="99"><h3>Petro Processing</h3></a><a href="/power-generation"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy" width="99" height="99"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/aerospace"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99"><h3>Aerospace</h3></a><a href="/automotive"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/automotive-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy" width="99" height="99"><h3>Automotive</h3></a><a href="/oil-gas"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy" width="99" height="99"><h3>Oil & Gas</h3></a><a href="/petro-processing"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy" width="99" height="99"><h3>Petro Processing</h3></a><a href="/power-generation"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy" width="99" height="99"><h3>Power Generation</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
@@ -1052,7 +1052,7 @@
             </section>
         </main>
         <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=994ba0e2"></script>
-        <script src="exomet/nav.js?v=56591bc9"></script>
+        <script src="exomet/nav.js?v=ed3dd442"></script>
 </body>
 
 </html>

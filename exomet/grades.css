@@ -6,7 +6,7 @@
 	0%{opacity: 0; transform: scale(2);}
 	100%{opacity: 1; transform: scale(1);}
 }
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 
 	main{
 		padding-top: 0.5vw;
@@ -271,10 +271,10 @@
 
 
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1024px) {
 
 	main{
-		padding-bottom: 8vw;
+		padding-bottom: min(8vw, 36.8px);
 	}
 
 
@@ -338,23 +338,23 @@
 	.contactbutton{
 		border-radius: 75vw;
 		width: 75vw;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
 		background: #111827;
-		box-shadow: 1.5vw 1.5vw 3vw #666;
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(3vw, 13.8px) #666;
 		cursor: pointer;
 		transition: all 0.5s;
 		transform: translate(0, 0);
 		opacity: 1;
 		overflow: hidden;
-		margin: 5vw auto;
+		margin: min(5vw, 23px) auto;
 		animation-delay: .2s;
 	}
 	.contactbutton:hover{
 		transform: translate(0, -0.5vw);
 	}
 	.contactbutton img{
-		width: 12vw;
+		width: min(12vw, 55.2px);
 		position: absolute;
 		top: 0vw;
 		left: 4.5vw;
@@ -362,13 +362,13 @@
 	.contactbutton p{
 		position: absolute;
 		font-weight: bold;
-		font-size: 5.4vw;
+		font-size: min(5.4vw, 24.84px);
 		color: #fff;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 		left: 18vw;
 		display: block;
 		width: 60vw;
-		line-height: 6vw;
+		line-height: min(6vw, 27.6px);
 	}
 
 
@@ -377,12 +377,12 @@
 	    display: flex;
 	    flex-direction: column;
 	    align-items: center;
-	    padding: 12vw 0 0 0;
+	    padding: min(12vw, 55.2px) 0 0 0;
 	}
 	#pagepicture > h1{
 		display: block;
-		font-size: 9vw;
-		line-height: 11vw;
+		font-size: min(9vw, 41.4px);
+		line-height: min(11vw, 50.6px);
 		margin: 0;
 		width: 90vw;
 		text-align: center;
@@ -401,15 +401,15 @@
 	    position: relative;
 	    z-index: 1;
 	    padding: 0;
-	    margin: 3vw 0;
+	    margin: min(3vw, 13.8px) 0;
 		animation-delay: .1s;
 	}
 	#breadol li{
-	    font-size: 3.6vw;
+	    font-size: min(3.6vw, 16.56px);
 	    color: #333333;
-	    line-height: 3vw;
+	    line-height: min(3vw, 13.8px);
 	    display: flex;
-	    margin: 1vw 0;
+	    margin: min(1vw, 4.6px) 0;
 	}
 	#breadol li a{
 	    color: #333333;
@@ -420,8 +420,8 @@
 	#breadol li a::after{
 		content: "";
 		display: block;
-		width: .6vw;
-		height: 3vw;
+		width: min(0.6vw, 2.76px);
+		height: min(3vw, 13.8px);
 		background-color: #333333;
 		transform: skew(-15deg);
 		position: absolute;
@@ -435,7 +435,7 @@
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
-		padding: 10vw 0;
+		padding: min(10vw, 46px) 0;
 	}
 	.main-grades > a::before{
 		content: "";
@@ -443,7 +443,7 @@
 		height: 32vw;
 		background-color: #666666;
 		position: absolute;
-		top: 1vw;
+		top: min(1vw, 4.6px);
 		left: 40%;
 		transform-origin: center;
 		transform: skew(-15deg) scale(1, 1);
@@ -453,27 +453,27 @@
 	}
 	.main-grades > a{
 		width: 80vw;
-		margin: 6vw 2vw;
+		margin: min(6vw, 27.6px) 2vw;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
 		position: relative;
 	}
 	.main-grades > a > p{
-		font-size: 15vw;
+		font-size: min(15vw, 69px);
 		font-weight: bold;
 		text-align: center;
 		transition: all .2s;
 	}
 	.main-grades > a > div{
 		width: 45vw;
-		height: 9vw;
-		border: solid .8vw #eee;
-		line-height: 9vw;
+		height: min(9vw, 41.4px);
+		border: solid min(0.8vw, 3.68px) #eee;
+		line-height: min(9vw, 41.4px);
 		text-align: center;
-		font-size: 4.5vw;
-		margin: 2vw;
-		border-radius: 9vw;
+		font-size: min(4.5vw, 20.7px);
+		margin: min(2vw, 9.2px) 2vw;
+		border-radius: min(9vw, 41.4px);
 		transition: all .2s;
 	}
 	.main-grades > a:nth-child(1){

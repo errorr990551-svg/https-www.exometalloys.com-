@@ -18,19 +18,19 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Incoloy 25-6HN flanges (UNS N08367): NPS ½ to 48&quot;, SCH 5 to XXS, Class 150 to 2500. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/flange/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=aa9f1b3a"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=acbfc53f"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/flangedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/flangedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/flangeprocess1.svg");--process2: url("/exomet/image/products/process2/flangeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-25-6hn-flange", "url": "https://www.exometalloys.com/incoloy-25-6hn-flange", "name": "Incoloy 25-6HN Flange", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-flange#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flange/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-25-6hn-flange#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-25-6hn-flange#supply", "name": "Incoloy 25-6HN Flange Supply", "serviceType": "Manufacture and supply of Incoloy 25-6HN Flange", "url": "https://www.exometalloys.com/incoloy-25-6hn-flange", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-25-6hn-flange#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 25-6HN", "item": "https://www.exometalloys.com/incoloy-25-6hn"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/incoloy-25-6hn-fittings"}, {"@type": "ListItem", "position": 4, "name": "Incoloy 25-6HN Flange", "item": "https://www.exometalloys.com/incoloy-25-6hn-flange"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -99,11 +99,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/flange/main-photo-1.webp?v=2026" srcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy 25-6HN flange supplier" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/flange/main-photo-2.webp?v=2026" srcset="exomet/image/products/flange/main-photo-2-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Incoloy 25-6HN flange manufacturer" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/flange/main-photo-3.webp?v=2026" srcset="exomet/image/products/flange/main-photo-3-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Incoloy 25-6HN sand blasted flange stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/flange/main-photo-4.webp?v=2026" srcset="exomet/image/products/flange/main-photo-4-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Incoloy 25-6HN flange from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/flange/main-photo-5.webp?v=2026" srcset="exomet/image/products/flange/main-photo-5-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy 25-6HN flange manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/flange/main-photo-1.webp?v=2026" srcset="exomet/image/products/flange/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Incoloy 25-6HN flange supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/flange/main-photo-2.webp?v=2026" srcset="exomet/image/products/flange/main-photo-2-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Incoloy 25-6HN flange manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/flange/main-photo-3.webp?v=2026" srcset="exomet/image/products/flange/main-photo-3-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Incoloy 25-6HN sand blasted flange stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/flange/main-photo-4.webp?v=2026" srcset="exomet/image/products/flange/main-photo-4-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Incoloy 25-6HN flange from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/flange/main-photo-5.webp?v=2026" srcset="exomet/image/products/flange/main-photo-5-500.webp?v=2026 500w, exomet/image/products/flange/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Incoloy 25-6HN flange manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/flange/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy 25-6HN flange supplier" loading="lazy" width="500" height="331">
@@ -303,7 +303,7 @@
         
 
         <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/detail/products-detail.js?v=1f115eeb"></script>
 </body>
 

@@ -18,19 +18,19 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Inconel 602CA tees (UNS N06025): NPS ½ to 48&quot;, SCH 5 to XXS. EN 10204 3.1 certificate, orders from 1 kg. Exported from Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/tee/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=aa9f1b3a"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=acbfc53f"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/teedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/teedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/teeprocess1.svg");--process2: url("/exomet/image/products/process2/teeprocess2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-602ca-tee", "url": "https://www.exometalloys.com/inconel-602ca-tee", "name": "Inconel 602CA Tee", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-602ca-tee#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/tee/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-602ca-tee#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-602ca-tee#supply", "name": "Inconel 602CA Tee Supply", "serviceType": "Manufacture and supply of Inconel 602CA Tee", "url": "https://www.exometalloys.com/inconel-602ca-tee", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-602ca-tee#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 602CA", "item": "https://www.exometalloys.com/inconel-602ca"}, {"@type": "ListItem", "position": 3, "name": "Fittings", "item": "https://www.exometalloys.com/inconel-602ca-fittings"}, {"@type": "ListItem", "position": 4, "name": "Inconel 602CA Tee", "item": "https://www.exometalloys.com/inconel-602ca-tee"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -98,11 +98,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/tee/main-photo-1.webp?v=2026" srcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Inconel 602CA tee supplier" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/tee/main-photo-2.webp?v=2026" srcset="exomet/image/products/tee/main-photo-2-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 602CA tee manufacturer" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/tee/main-photo-3.webp?v=2026" srcset="exomet/image/products/tee/main-photo-3-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 602CA sand blasted tee stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/tee/main-photo-4.webp?v=2026" srcset="exomet/image/products/tee/main-photo-4-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 602CA tee from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/tee/main-photo-5.webp?v=2026" srcset="exomet/image/products/tee/main-photo-5-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Inconel 602CA tee manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/tee/main-photo-1.webp?v=2026" srcset="exomet/image/products/tee/main-photo-1-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Inconel 602CA tee supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/tee/main-photo-2.webp?v=2026" srcset="exomet/image/products/tee/main-photo-2-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 602CA tee manufacturer" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/tee/main-photo-3.webp?v=2026" srcset="exomet/image/products/tee/main-photo-3-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 602CA sand blasted tee stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/tee/main-photo-4.webp?v=2026" srcset="exomet/image/products/tee/main-photo-4-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 602CA tee from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/tee/main-photo-5.webp?v=2026" srcset="exomet/image/products/tee/main-photo-5-500.webp?v=2026 500w, exomet/image/products/tee/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Inconel 602CA tee manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/tee/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 602CA tee supplier" loading="lazy" width="500" height="331">
@@ -277,7 +277,7 @@
         
 
         <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/detail/products-detail.js?v=1f115eeb"></script>
 </body>
 

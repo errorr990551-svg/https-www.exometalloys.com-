@@ -8,7 +8,7 @@ let vh = document.body.clientHeight/100;
       screenWidth = screen.width;
       if (screenWidth > 1920) {
           size = 'L';
-      } else if (screenWidth < 600) {
+      } else if (screenWidth <= 1024) {
           size = 'Sm';
       }
   }

@@ -18,14 +18,14 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Nickel alloy flat bar: thickness 0.5 to 200 mm, width 1.5 to 250 mm, length 0.5 to 6 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=33505dcd"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=2cdb23c5"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-flat-bar.css?v=055da5b6"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar", "url": "https://www.exometalloys.com/nickel-alloy-flat-bar", "name": "Nickel Alloy Flat Bar", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/flat-bar/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#supply", "name": "Nickel Alloy Flat Bar Supply", "serviceType": "Manufacture and supply of Nickel Alloy Flat Bar", "url": "https://www.exometalloys.com/nickel-alloy-flat-bar", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-flat-bar#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Bars", "item": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Flat Bar", "item": "https://www.exometalloys.com/nickel-alloy-flat-bar"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -113,11 +113,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy flat bar supplier" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/flat-bar/main-photo-2.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-2-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy flat bar manufacturer" loading="lazy" width="1000" height="665">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/flat-bar/main-photo-3.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-3-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted flat bar stock in Mumbai, India" loading="lazy" width="1000" height="665">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel flat bar from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/ai/bars_flat.webp?v=2026" srcset="exomet/image/ai/bars_flat-500.webp?v=2026 500w, exomet/image/ai/bars_flat.webp?v=2026 1152w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy flat bar manufacturer EXOMET ALLOYS" loading="lazy" width="1152" height="864">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Incoloy flat bar supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/flat-bar/main-photo-2.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-2-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy flat bar manufacturer" loading="lazy" width="1000" height="665">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/flat-bar/main-photo-3.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-3-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Monel sand blasted flat bar stock in Mumbai, India" loading="lazy" width="1000" height="665">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" srcset="exomet/image/products/flat-bar/main-photo-1-500.webp?v=2026 500w, exomet/image/products/flat-bar/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel flat bar from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/ai/bars_flat.webp?v=2026" srcset="exomet/image/ai/bars_flat-500.webp?v=2026 500w, exomet/image/ai/bars_flat.webp?v=2026 1152w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Incoloy flat bar manufacturer EXOMET ALLOYS" loading="lazy" width="1152" height="864">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy flat bar supplier" loading="lazy" width="500" height="331">
@@ -1532,7 +1532,7 @@
                 </div>
             </section>
         </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/products-all.js?v=ade7104c"></script>
 </body>
 

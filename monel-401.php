@@ -18,12 +18,12 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="MONEL® nickel-copper alloy 401 (UNS N04401) is used primarily in specialized electrical and electronic applications.">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=963a89a0"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=799dd726"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --width1: 90vw;
@@ -32,16 +32,16 @@
                 --height: 2vw;
                 --color: #334155;
             }
-            @media screen and (max-width: 600px) {
+            @media screen and (max-width: 1024px) {
                 #solution-container-2{
-                    padding-bottom: 25vw;
+                    padding-bottom: min(25vw, 115px);
                 }
                 .products-detail-small{
                     width: 126vw;
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/monel-401", "url": "https://www.exometalloys.com/monel-401", "name": "Monel 401", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/monel-401#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/monel-401#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/monel-401#article", "headline": "Monel 401 Technical Overview", "about": {"@type": "Thing", "name": "Monel 401"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/monel-401"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/monel-401#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Monel", "item": "https://www.exometalloys.com/monel"}, {"@type": "ListItem", "position": 4, "name": "Monel 401", "item": "https://www.exometalloys.com/monel-401"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -107,7 +107,7 @@
                 <div class="products-card-small">
                     <div class="products-detail-small">
                         <a href="/monel-401-wire">
-                            <img class="img-small" src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 600px) 35vw, 10vw" alt="Nickel alloy products" width="1000" height="662">
+                            <img class="img-small" src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="Nickel alloy products" width="1000" height="662">
                             <p><span>Monel 401</span> <br>Wire</p>
                             <img class="logo-small" alt="monel 401 wire" src="exomet/image/logos/wireslogo.svg" width="99" height="99">
                             <div>Learn More</div>
@@ -176,39 +176,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Monel 401 pipe cap" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Monel 401 welded pipe" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Monel 401 square bar" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Monel 401 pipe cap" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Monel 401 welded pipe" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Monel 401 square bar" loading="lazy" width="500" height="333"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Monel 401 coil tube" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Monel 401 filler metal" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Monel 401 thick-walled pipe" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Monel 401 coil tube" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Monel 401 filler metal" loading="lazy" width="407" height="270"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Monel 401 thick-walled pipe" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Monel 401 welding electrode" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Monel 401 flange" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Monel 401 capillary tube" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Monel 401 welding electrode" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Monel 401 flange" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Monel 401 capillary tube" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026" width="500" height="332"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Monel 401 seamless pipe" loading="lazy" width="500" height="332"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Monel 401 sheet" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Monel 401 round bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026" width="500" height="332"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Monel 401 seamless pipe" loading="lazy" width="500" height="332"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Monel 401 sheet" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Monel 401 round bar" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Monel 401 elbow" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Monel 401 wire" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Monel 401 flat bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Monel 401 elbow" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Monel 401 wire" loading="lazy" width="407" height="270"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Monel 401 flat bar" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Monel 401 strip" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Monel 401 plate" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Monel 401 coil" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Monel 401 strip" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Monel 401 plate" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Monel 401 coil" loading="lazy" width="500" height="331"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Monel 401 reducer" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Monel 401 hexagon bar" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 600px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Monel 401 tee" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Monel 401 reducer" loading="lazy" width="500" height="331"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Monel 401 hexagon bar" loading="lazy" width="500" height="333"></picture>
+                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Monel 401 tee" loading="lazy" width="500" height="331"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -347,7 +347,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Monel 401 Applications</span></h2>
                 <div id="solution-container-2">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/electric-telecom"><picture><source media="(max-width: 600px)" srcset="exomet/image/solutions/electric-telecom-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/solutions/electric-telecom-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="electric-telecom logo" src="exomet/image/solutions/electric-telecom.svg" loading="lazy" width="99" height="99"><h3>Electric & Telecom</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/electric-telecom"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/electric-telecom-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/solutions/electric-telecom-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="electric-telecom logo" src="exomet/image/solutions/electric-telecom.svg" loading="lazy" width="99" height="99"><h3>Electric & Telecom</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">
@@ -437,7 +437,7 @@
             </section>
         </main>
         <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/grades/grades.js?v=994ba0e2"></script>
-        <script src="exomet/nav.js?v=56591bc9"></script>
+        <script src="exomet/nav.js?v=ed3dd442"></script>
 </body>
 
 </html>

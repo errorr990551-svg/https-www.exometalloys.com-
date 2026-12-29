@@ -18,14 +18,14 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Nickel alloy coil tube: OD 0.4 to 16 mm, wall 0.1 to 3 mm, length 50 to 1000 m. Monel, Inconel, Incoloy and Hastelloy, from 1 kg. Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/coil-tube/img2.webp?v=2026" imagesrcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=33505dcd"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/products-all.css?v=2cdb23c5"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-coil-tube.css?v=c385bfff"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube", "url": "https://www.exometalloys.com/nickel-alloy-coil-tube", "name": "Nickel Alloy Coil Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/coil-tube/img2.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#supply", "name": "Nickel Alloy Coil Tube Supply", "serviceType": "Manufacture and supply of Nickel Alloy Coil Tube", "url": "https://www.exometalloys.com/nickel-alloy-coil-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-coil-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.exometalloys.com/nickel-alloy"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "ListItem", "position": 4, "name": "Nickel Alloy Coil Tube", "item": "https://www.exometalloys.com/nickel-alloy-coil-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -112,11 +112,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/coil-tube/img2.webp?v=2026" srcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Incoloy coil tube supplier" loading="lazy" width="1200" height="900">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/main-photo-2.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-2-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy coil tube manufacturer" loading="lazy" width="1000" height="667">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/coil-tube/main-photo-3.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-3-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Monel sand blasted coil tube stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/coil-tube/main-photo-4.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-4-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel coil tube from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/coil-tube/main-photo-5.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-5-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Incoloy coil tube manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/coil-tube/img2.webp?v=2026" srcset="exomet/image/products/coil-tube/img2-500.webp?v=2026 500w, exomet/image/products/coil-tube/img2.webp?v=2026 1200w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Incoloy coil tube supplier" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/coil-tube/main-photo-2.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-2-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Hastelloy coil tube manufacturer" loading="lazy" width="1000" height="667">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/coil-tube/main-photo-3.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-3-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Monel sand blasted coil tube stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/coil-tube/main-photo-4.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-4-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel coil tube from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/coil-tube/main-photo-5.webp?v=2026" srcset="exomet/image/products/coil-tube/main-photo-5-500.webp?v=2026 500w, exomet/image/products/coil-tube/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Incoloy coil tube manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/coil-tube/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Incoloy coil tube supplier" loading="lazy" width="500" height="331">
@@ -1412,7 +1412,7 @@
                 </div>
             </section>
         </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/products-all.js?v=ade7104c"></script>
 </body>
 

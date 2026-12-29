@@ -18,20 +18,20 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Inconel 603XL welded pipe and tube: OD 6 to 200 mm, wall 0.35 to 6 mm, length 0.5 to 12 m. EN 10204 3.1 certificate, orders from 1 kg. Mumbai, India.">
-        <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 600px)" fetchpriority="high">
-        <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 600px) 60vw, 30vw" media="(min-width: 600.02px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" href="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" imagesrcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" imagesizes="(max-width: 1024px) 60vw, 30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=aa9f1b3a"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products-detail.css?v=acbfc53f"/>
         <link rel="stylesheet" href="exomet/products/nickel-alloy-welded-pipe-tube.css?v=67ce3564"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=c9893de7"/>
+        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
         <style type="text/css">
             :root{
                 --drawing1: url("/exomet/image/products/drawing/weldedpipedrawing1.svg");
                 --drawing2: url("/exomet/image/products/drawing/weldedpipedrawing2.svg");
                 --process1: url("/exomet/image/products/process2/weldedpipetubeprocesssolution1.svg");--process2: url("/exomet/image/products/process2/weldedpipetubeprocesssolution2.svg");            }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube", "url": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube", "name": "Inconel 603XL Welded Pipe & Tube", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/products/welded-pipe-tube/main-photo-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube#supply", "name": "Inconel 603XL Welded Pipe & Tube Supply", "serviceType": "Manufacture and supply of Inconel 603XL Welded Pipe & Tube", "url": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Inconel 603XL", "item": "https://www.exometalloys.com/inconel-603xl"}, {"@type": "ListItem", "position": 3, "name": "Pipes", "item": "https://www.exometalloys.com/inconel-603xl-pipes"}, {"@type": "ListItem", "position": 4, "name": "Inconel 603XL Welded Pipe & Tube", "item": "https://www.exometalloys.com/inconel-603xl-welded-pipe-tube"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -101,11 +101,11 @@
                     </div>
                 </div>
                 <div id="main-photo">
-                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Mumbai, India — Inconel 603XL welded pipe & tube supplier" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" srcset="exomet/image/products/thick-walled-pipe/img3-500.webp?v=2026 500w, exomet/image/products/thick-walled-pipe/img3.webp?v=2026 1200w" sizes="(max-width: 600px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 603XL welded pipe & tube manufacturer" loading="lazy" width="1200" height="900">
-                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/welded-pipe-tube/main-photo-3.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-3-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 603XL sand blasted welded pipe & tube stock in Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/welded-pipe-tube/main-photo-4.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-4-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Inconel 603XL welded pipe & tube from big mill Mumbai, India" loading="lazy" width="1000" height="662">
-                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/welded-pipe-tube/main-photo-5.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-5-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 600px) 60vw, 30vw" alt="Get factory price for sale from Inconel 603XL welded pipe & tube manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto1" src="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-1-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Mumbai, India — Inconel 603XL welded pipe & tube supplier" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto2" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" srcset="exomet/image/products/thick-walled-pipe/img3-500.webp?v=2026 500w, exomet/image/products/thick-walled-pipe/img3.webp?v=2026 1200w" sizes="(max-width: 1024px) 60vw, 30vw" alt="EXOMET ALLOYS Inconel 603XL welded pipe & tube manufacturer" loading="lazy" width="1200" height="900">
+                    <img class="main-photo" id="mainphoto3" src="exomet/image/products/welded-pipe-tube/main-photo-3.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-3-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 603XL sand blasted welded pipe & tube stock in Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto4" src="exomet/image/products/welded-pipe-tube/main-photo-4.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-4-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Inconel 603XL welded pipe & tube from big mill Mumbai, India" loading="lazy" width="1000" height="662">
+                    <img class="main-photo" id="mainphoto5" src="exomet/image/products/welded-pipe-tube/main-photo-5.webp?v=2026" srcset="exomet/image/products/welded-pipe-tube/main-photo-5-500.webp?v=2026 500w, exomet/image/products/welded-pipe-tube/main-photo-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 30vw" alt="Get factory price for sale from Inconel 603XL welded pipe & tube manufacturer EXOMET ALLOYS" loading="lazy" width="1000" height="662">
                 </div>
                 <div id="main-photo-2">
                     <img class="main-photo" id="mainphoto11" src="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" alt="Mumbai, India — Inconel 603XL welded pipe & tube supplier" loading="lazy" width="500" height="331">
@@ -320,7 +320,7 @@
         
 
         <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/products/detail/products-detail.js?v=1f115eeb"></script>
 </body>
 

@@ -507,6 +507,11 @@ img { max-width: 100%; display: block; }
   .m-quality-card { grid-template-columns: 1fr; }
   .mf-row { grid-template-columns: 1fr; }
 }
+@media (max-width: 480px) {
+  .m-cap-bar { padding: 16px 12px; gap: 14px 8px; }
+  .m-cap-item { gap: 8px; padding: 0; }
+  .m-cap-item > * { min-width: 0; }
+}
 
 .m-product-intro .m-also { margin-top: 18px; font-size: 14.5px; line-height: 1.65; }
 .m-also a { color: #1D4ED8; }

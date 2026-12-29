@@ -18,9 +18,9 @@
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Quickly Calculate the Nominal Pipe Size Schedule in Batches without Finding in the Chart or Table.">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=be911de0"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/pipe-schedule-calculator.css?v=03d3a4f1"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=1fcebef6"/>
+        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
+        <link id="maincss" rel="stylesheet" href="exomet/tools/pipe-schedule-calculator.css?v=ffe848dd"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/pipe-schedule-calculator", "url": "https://www.exometalloys.com/pipe-schedule-calculator", "name": "Pipe Schedule Calculator", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/pipe-schedule-calculator#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/pipe-schedule-calculator#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Pipe Schedule Calculator", "item": "https://www.exometalloys.com/pipe-schedule-calculator"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -610,7 +610,7 @@
                 <p>Request Technical Quote</p>
             </div>
         </aside>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=56591bc9"></script>
+        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
         <script src="exomet/tools/pipe-schedule-calculator.js?v=0354a08e"></script>
 </body>
 

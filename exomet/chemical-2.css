@@ -181,18 +181,18 @@
 
 
 
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 }
 
 
 
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1024px) {
 .C::after, .Si::after, .Mn::after, .P::after, .S::after, .Ni::after, .Cr::after, .Mo::after, .Ti::after, .Nb::after, .Ce::after, .Cu::after, .W::after, .Ta::after, .Al::after, .N::after, .Fe::after, .Co::after, .B::after, .V::after, .Zr::after, .RE::after, .Y::after, .Y2O3::after, .La::after, .Pb::after, .Mg::after, .Other::after, .Ag::after, .Bi::after{
 	content: "";
 	position: absolute;
-	top: -3.8vw;
-	font-size: 2.8vw;
+	top: max(-3.8vw, -17.48px);
+	font-size: min(2.8vw, 12.88px);
 	text-align: center;
 	width: 60vw;
 	left: 0;

@@ -119,7 +119,7 @@
 
 
 
-@media screen and (min-width: 600px) {
+@media screen and (min-width: 1024.02px) {
 	::-webkit-scrollbar-thumb{
 		background: var(--color);
 	}
@@ -2021,11 +2021,11 @@
 
 
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 1024px) {
 	#main-page{
 		width: 100vw;
 		position: relative;
-		padding-bottom: 3vw;
+		padding-bottom: min(3vw, 13.8px);
 		background: #fff;
 	}
 	#main-title{
@@ -2035,30 +2035,30 @@
 		flex-direction: column;
 		justify-content: center;
 		align-items: center;
-		padding: 10vw 0 0 0;
+		padding: min(10vw, 46px) 0 0 0;
 		position: relative;
 		z-index: 2;
 	}
 	#main-title > h1{
 		text-align: center;
-		line-height: 15vw;
-		margin: 2vw 0 8vw 0;
+		line-height: min(15vw, 69px);
+		margin: min(2vw, 9.2px) 0 min(8vw, 36.8px) 0;
 		order: 0;
 	}
 	#main-title > div{
 		order: 1;
-		margin: 1.5vw 0;
+		margin: min(1.5vw, 6.9px) 0;
 	}
 	.h1-1{
-		font-size: 8vw;
+		font-size: min(8vw, 36.8px);
 	}
 	.h1-2{
-		font-size: 25vw;
+		font-size: min(25vw, 115px);
 	}
 	#main-title > div{
-		font-size: 6vw;
-		line-height: 9vw;
-		height: 9vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(9vw, 41.4px);
+		height: min(9vw, 41.4px);
 		font-weight: bold;
 		width: 40vw;
 		text-align: center;
@@ -2067,24 +2067,24 @@
 	#main-title > div::before{
 		content: "";
 		width: 40vw;
-		height: 1vw;
+		height: min(1vw, 4.6px);
 		background-color: var(--color);
 		font-weight: bold;
 		transform: skew(-15deg);
 		position: absolute;
 		left: 0;
-		top: -2vw;
+		top: max(-2vw, -9.2px);
 	}
 	#main-title > div::after{
 		content: "";
 		width: 40vw;
-		height: 1vw;
+		height: min(1vw, 4.6px);
 		background-color: var(--color);
 		font-weight: bold;
 		transform: skew(-15deg);
 		position: absolute;
 		left: 0;
-		bottom: -2vw;
+		bottom: max(-2vw, -9.2px);
 	}
 	#breadol{
 	    width: 100vw;
@@ -2093,14 +2093,14 @@
 	    justify-content: center;
 	    list-style: none;
 	    position: relative;
-	    padding: 12vw 0 0 0;
+	    padding: min(12vw, 55.2px) 0 0 0;
 	    margin: 0;
 	    z-index: 2;
 	}
 	#breadol li{
-	    font-size: 3.6vw;
+	    font-size: min(3.6vw, 16.56px);
 	    color: #333333;
-	    line-height: 3vw;
+	    line-height: min(3vw, 13.8px);
 	    display: flex;
 	}
 	#breadol li a{
@@ -2112,8 +2112,8 @@
 	#breadol li a::after{
 		content: "";
 		display: block;
-		width: .6vw;
-		height: 3vw;
+		width: min(0.6vw, 2.76px);
+		height: min(3vw, 13.8px);
 		background-color: #333333;
 		transform: skew(-15deg);
 		position: absolute;
@@ -2126,18 +2126,18 @@
 		justify-content: center;
 		align-items: center;
 		padding: 5vh 0;
-		font-size: 1.3vw;
-		line-height: 2vw;
+		font-size: min(1.3vw, 5.98px);
+		line-height: min(2vw, 9.2px);
 		text-align: left;
 	}
 	#main-cta > p{
 		display: block;
-		width: 25vw;
+		width: min(25vw, 115px);
 	}
 	.point{
-		width: 3vw;
-		height: 3vw;
-		border-radius: 3vw;
+		width: min(3vw, 13.8px);
+		height: min(3vw, 13.8px);
+		border-radius: min(3vw, 13.8px);
 		background-color: white;
 		position: relative;
 	}
@@ -2146,23 +2146,23 @@
 	}
 	.point-1::before{
 		content: "";
-		width: .2vw;
-		height: 3vw;
-		border-radius: 1vw;
+		width: min(0.2vw, 0.92px);
+		height: min(3vw, 13.8px);
+		border-radius: min(1vw, 4.6px);
 		background-color: white;
 		position: absolute;
 		left: .4vw;
-		top: -3.5vw;
+		top: max(-3.5vw, -16.1px);
 	}
 	.point-1::after{
 		content: "";
-		width: .2vw;
-		height: 3vw;
-		border-radius: 1vw;
+		width: min(0.2vw, 0.92px);
+		height: min(3vw, 13.8px);
+		border-radius: min(1vw, 4.6px);
 		background-color: white;
 		position: absolute;
 		left: .4vw;
-		top: 1.5vw;
+		top: min(1.5vw, 6.9px);
 	}
 	#button-div{	
 		position: relative;	
@@ -2171,17 +2171,17 @@
 	}
 	#learn-button{
 		width: 73.5vw;
-		height: 10.5vw;
-		border-radius: 10.5vw;
-		border: solid .75vw var(--color);
+		height: min(10.5vw, 48.3px);
+		border-radius: min(10.5vw, 48.3px);
+		border: solid min(0.75vw, 3.45px) var(--color);
 		color: var(--color);
 		text-align: center;
 		font-weight: bold;
-		line-height: 10.5vw;
-		font-size: 4.8vw;
+		line-height: min(10.5vw, 48.3px);
+		font-size: min(4.8vw, 22.08px);
 		cursor: pointer;
 		margin: 0 1.5vw;
-		margin: 3.5vw 12.5vw 0 12.5vw;
+		margin: min(3.5vw, 16.1px) 12.5vw 0 12.5vw;
 	}
 	#learn-button-2{
 		display: none;
@@ -2189,22 +2189,22 @@
 	#contactbutton{
 		border-radius: 75vw;
 		width: 75vw;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
 		background: #111827;
-		box-shadow: 1.5vw 1.5vw 3vw #666;
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(3vw, 13.8px) #666;
 		cursor: pointer;
 		transition: all 0.5s;
 		transform: translate(0, 0);
 		opacity: 1;
 		overflow: hidden;
-		margin: 5vw 12.5vw 0 12.5vw;
+		margin: min(5vw, 23px) 12.5vw 0 12.5vw;
 	}
 	#contactbutton:hover{
 		transform: translate(0, -0.5vw);
 	}
 	#contactbutton img{
-		width: 12vw;
+		width: min(12vw, 55.2px);
 		position: absolute;
 		top: 0vw;
 		left: 4.5vw;
@@ -2212,13 +2212,13 @@
 	#contactbutton p{
 		position: absolute;
 		font-weight: bold;
-		font-size: 5.4vw;
+		font-size: min(5.4vw, 24.84px);
 		color: #fff;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 		left: 18vw;
 		display: block;
 		width: 60vw;
-		line-height: 6vw;
+		line-height: min(6vw, 27.6px);
 	}
 
 	
@@ -2229,7 +2229,7 @@
 		overflow-x:scroll; 
 		-webkit-overflow-scrolling: touch;
 		margin: 0;
-		padding: 3vw 0;
+		padding: min(3vw, 13.8px) 0;
 		background-color: white;
 	}
 	#products-page{
@@ -2241,20 +2241,20 @@
 	}
 	#products-page > div{
 		width: 320vw;
-		padding: 3vw 5vw 6vw 5vw;
+		padding: min(3vw, 13.8px) 5vw min(6vw, 27.6px) 5vw;
 		display: flex;
 		justify-content: space-between;
 	}
 	.products-card{
 		width: 60vw;
-		border-radius: 6vw;
-		box-shadow: 1.5vw 1.5vw 6vw #666;
+		border-radius: min(6vw, 27.6px);
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(6vw, 27.6px) #666;
 		overflow: hidden;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		margin: 2.5vw 0;
-		padding-bottom: 5vw;
+		margin: min(2.5vw, 11.5px) 0;
+		padding-bottom: min(5vw, 23px);
 		background-color: #f6f6f6;
 	}
 	.products-card:nth-of-type(1), .products-card:nth-of-type(5){		
@@ -2271,31 +2271,31 @@
 	}
 	.products-main img{
 		width: 56vw;
-		margin: 2vw;
-		border-radius: 4vw;
+		margin: min(2vw, 9.2px) 2vw;
+		border-radius: min(4vw, 18.4px);
 	}
 	.products-main > p{
 		width: 60vw;
-		font-size: 12vw;
+		font-size: min(12vw, 55.2px);
 		font-weight: bold;
 		text-align: center;
-		line-height: 9vw;
+		line-height: min(9vw, 41.4px);
 		transform: translate(0, -1vw);
 	}
 	.products-main > p > span{
-		font-size: 6vw;
+		font-size: min(6vw, 27.6px);
 		color: #666666;
 	}
 	.products-main > div{
 		width: 48.4vw;
-		height: 10.4vw;
-		border: solid .8vw #333;
-		border-radius: 15vw;
-		line-height: 10vw;
+		height: min(10.4vw, 47.84px);
+		border: solid min(0.8vw, 3.68px) #333;
+		border-radius: min(15vw, 69px);
+		line-height: min(10vw, 46px);
 		text-align: center;
-		font-size: 5vw;
+		font-size: min(5vw, 23px);
 		font-weight: bold;
-		margin: 6vw 5vw 0 5vw;
+		margin: min(6vw, 27.6px) 5vw 0 5vw;
 	}
 	.contactbutton-2{
 		display: none;
@@ -2312,7 +2312,7 @@
 		width: 100vw;
 		position: relative;
 		transition: all .5s;
-		padding: 8vw 0 10vw 0;
+		padding: min(8vw, 36.8px) 0 min(10vw, 46px) 0;
 		overflow: scroll;
 		-webkit-overflow-scrolling: touch;
 		background: #fff;
@@ -2327,94 +2327,94 @@
 	}
 	.products-detail-small{
 		display: flex;
-		border-radius: 6vw;
-		box-shadow: 1.5vw 1.5vw 6vw #999;
+		border-radius: min(6vw, 27.6px);
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(6vw, 27.6px) #999;
 		background: #eee;
-		padding: 2vw;
+		padding: min(2vw, 9.2px) 2vw;
 	}
 	.products-detail-small::after{
 		content: "";
 		width: 0;
-		padding: 3.5vw;
-		height: 1vw;
+		padding: min(3.5vw, 16.1px) 3.5vw;
+		height: min(1vw, 4.6px);
 		position: relative;
 	}
 	.products-detail-small > a{
 		position: relative;
 		width: 60vw;
 		background-color: white;
-		margin: 1.5vw;
+		margin: min(1.5vw, 6.9px) 1.5vw;
 		transition: background-color .2s;
-		border-radius: 3vw;
+		border-radius: min(3vw, 13.8px);
 		overflow: hidden;
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
 		align-items: center;
 		align-content: flex-start;
-		padding-bottom: 5vw;
+		padding-bottom: min(5vw, 23px);
 		flex-shrink: 0;
 	}
 	.img-small{
 		width: 60vw;
 		height: 40vw;
-		border-radius: 3vw;
+		border-radius: min(3vw, 13.8px);
 	}
 	.logo-small{
-		width: 9vw;
-		margin: 1.5vw;
+		width: min(9vw, 41.4px);
+		margin: min(1.5vw, 6.9px) 1.5vw;
 	}
 	.products-detail-small > a > p{
 		text-align: center;
 		width: 79vw;
-		padding: 2.5vw 0;
-		font-size: 10vw;
-		line-height: 10vw;
+		padding: min(2.5vw, 11.5px) 0;
+		font-size: min(10vw, 46px);
+		line-height: min(10vw, 46px);
 		font-weight: bold;
 		white-space: nowrap;
-		margin-bottom: 3vw;
+		margin-bottom: min(3vw, 13.8px);
 	}
 	.products-detail-small > a > p > span{
-		font-size: 6vw;
+		font-size: min(6vw, 27.6px);
 		color: #666666;
 	}
 	.products-detail-small > a > div{
 		width: 35vw;
-		height: 7.8vw;
-		border: solid .6vw #333;
-		border-radius: 15vw;
-		line-height: 7.8vw;
+		height: min(7.8vw, 35.88px);
+		border: solid min(0.6vw, 2.76px) #333;
+		border-radius: min(15vw, 69px);
+		line-height: min(7.8vw, 35.88px);
 		text-align: center;
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		font-weight: bold;
-		margin: 1.5vw 0;
+		margin: min(1.5vw, 6.9px) 0;
 	}
 
 	.grade-h2{
 		width: 90vw;
-		padding: 20vw 5vw 15vw 5vw;
+		padding: min(20vw, 92px) 5vw min(15vw, 69px) 5vw;
 		text-align: center;
 		position: relative;
 		overflow: hidden;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 	}
 	.grade-h2 > span{
 		color: #333333;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
-		line-height: 11vw;
-		font-size: 9vw;
+		line-height: min(11vw, 50.6px);
+		font-size: min(9vw, 41.4px);
 		z-index: 1;
 	}
 	.grade-h2::before{
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 14vw;
+		top: min(14vw, 64.4px);
 		left: -5vw;
 		opacity: .5;
 		animation: ta 1s backwards;
@@ -2423,11 +2423,11 @@
 		content: "";
 		display: block;
 		width: 30vw;
-		height: 25vw;
+		height: min(25vw, 115px);
 		background-color: #eeeeee;
 		transform: skew(-15deg) translate(0, 0);
 		position: absolute;
-		top: 14vw;
+		top: min(14vw, 64.4px);
 		right: -5vw;
 		opacity: .5;
 		animation: tb 1s backwards;
@@ -2439,75 +2439,75 @@
 	}
 	#intro-page h3{
 		width: 85vw;
-		font-size: 7vw;
-		line-height: 9vw;
-		margin: 6vw 7.5vw 3vw 7.5vw;
+		font-size: min(7vw, 32.2px);
+		line-height: min(9vw, 41.4px);
+		margin: min(6vw, 27.6px) 7.5vw min(3vw, 13.8px) 7.5vw;
 		position: relative;
 	}
 	#intro-page h3::before{
 		content: "";
-		width: 3vw;
-		height: 3vw;
-		border-radius: 3vw;
+		width: min(3vw, 13.8px);
+		height: min(3vw, 13.8px);
+		border-radius: min(3vw, 13.8px);
 		background-color: white;
 		position: absolute;
 		left: -5vw;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 	}
 	#intro-page p{
 		width: 85vw;
-		font-size: 4.5vw;
-		line-height: 6vw;
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(6vw, 27.6px);
 		text-align: left;
-		margin: 3vw 7.5vw;
+		margin: min(3vw, 13.8px) 7.5vw;
 	}
 	#intro-page ul{
 		width: 85vw;
-		font-size: 4.5vw;
-		line-height: 6vw;
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(6vw, 27.6px);
 		text-align: left;
-		margin: 3vw 7.5vw;
+		margin: min(3vw, 13.8px) 7.5vw;
 	}
 	#intro-page ul > li{
-		margin: 1vw 0;
+		margin: min(1vw, 4.6px) 0;
 	}
 	.chemicalc{		
-		padding: 4vw 0;
+		padding: min(4vw, 18.4px) 0;
 	}
 	.chemicalc::after{
 		display: none;
 	}
 	.chemicalc > div{
 		width: 85vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background-color: #eeeeee;
-		border-radius: 10vw;
+		border-radius: min(10vw, 46px);
 		overflow: hidden;
-		margin: 4vw 7.5vw;
+		margin: min(4vw, 18.4px) 7.5vw;
 	}
 	.chemicalc > div > div{
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		width: 0;
 		position: relative;
 	}
 	.chemicalc > div > div::after{
 		width: 80vw;
-		height: 9vw;
-		font-size: 4.5vw;
+		height: min(9vw, 41.4px);
+		font-size: min(4.5vw, 20.7px);
 		color: inherit;
 		position: absolute;
 		top: 0;
 		opacity: 1;
 		left: calc(100% + 3vw);
 		text-align: left;
-		line-height: 9vw;
+		line-height: min(9vw, 41.4px);
 		font-weight: bold;
 	}
 
 	table{
 	  	border-collapse: collapse;
 		border-style: solid;
-		border-width: .9vw 0;
+		border-width: min(0.9vw, 4.14px) 0;
 		border-color: #333333;
 		z-index: 1;
 	}
@@ -2515,25 +2515,25 @@
 		text-align: center;
 		color: #333333;
 		border-style: none;
-		text-shadow: 1.5vw 1.5vw 1.8vw #666;
-		font-size: 5vw;
+		text-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(1.8vw, 8.28px) #666;
+		font-size: min(5vw, 23px);
 	}
 	td{
 		text-align: center;
 		border-style: none;
 		color: #333333;
-		text-shadow: 1.5vw 1.5vw 1.8vw #666;
-		font-size: 4.5vw;
+		text-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(1.8vw, 8.28px) #666;
+		font-size: min(4.5vw, 20.7px);
 	}
 	tr{
 		border-style: solid;
-		border-width: .45vw 0;
+		border-width: min(0.45vw, 2.07px) 0;
 		border-color: #333333;
 	}
 	#data-sheet{
 		overflow: hidden;
 		position: relative;
-		padding: 3vw 0 10vw 0;
+		padding: min(3vw, 13.8px) 0 min(10vw, 46px) 0;
 	}
 	#data-sheet::before{
 		content: "";
@@ -2554,24 +2554,24 @@
 		bottom: 0;
 	}
 	#c-c{
-		padding-bottom: 2vw;
+		padding-bottom: min(2vw, 9.2px);
 	}
 	#data-sheet > div > h3{
 		width: 100vw;
-		font-size: 6vw;
+		font-size: min(6vw, 27.6px);
 		text-align: center;
 		color: #333333;
 		margin: 0;
-		padding: 10vw 0 5vw 0;
-		text-shadow: 1.5vw 1.5vw 1.8vw #666;
+		padding: min(10vw, 46px) 0 min(5vw, 23px) 0;
+		text-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(1.8vw, 8.28px) #666;
 	}
 	#data-sheet th{
-		font-size: 5vw;
-		padding: 1.5vw 0;
+		font-size: min(5vw, 23px);
+		padding: min(1.5vw, 6.9px) 0;
 	}
 	#data-sheet td{
-		font-size: 4.5vw;
-		padding: 1.5vw 0;
+		font-size: min(4.5vw, 20.7px);
+		padding: min(1.5vw, 6.9px) 0;
 	}
 	.tolerence-table{
 		color: white;
@@ -2624,7 +2624,7 @@
 		justify-content: center;
 		align-items: center;
 		position: relative;
-		margin: 1vw;
+		margin: min(1vw, 4.6px) 1vw;
 	}
 	#solution-container > a:nth-child(odd), #solution-container-2 > a:nth-child(odd){
 		transform: translate(2.5vw, 0);
@@ -2644,26 +2644,26 @@
 		transition: filter .2s;
 	}
 	.solutions-logo{
-		width: 9vw;
-		margin: 1.5vw;
+		width: min(9vw, 41.4px);
+		margin: min(1.5vw, 6.9px) 1.5vw;
 		background-color: white;
-		border-radius: 3vw;
-		border: solid .9vw #fff;
+		border-radius: min(3vw, 13.8px);
+		border: solid min(0.9vw, 4.14px) #fff;
 		z-index: 1;
 	}
 	#solution-container > a > h3, #solution-container-2 > a > h3{
 		width: 36vw;
 		color: #fff;
-		font-size: 6vw;
-		line-height: 6.5vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(6.5vw, 29.9px);
 		text-align: center;
 		z-index: 1;
-		margin: 1.5vw;
+		margin: min(1.5vw, 6.9px) 1.5vw;
 	}
 
 
 	#more-grades{
-		padding: 0 0 8vw 0;
+		padding: 0 0 min(8vw, 36.8px) 0;
 		background: #fff;
 	}
 	#alloypage > h3{
@@ -2671,21 +2671,21 @@
 		position: relative;
 		left: 0vw;
 		text-align: center;
-		font-size: 2vw;
-		height: 3vw;
-		margin: 0 0 3vw 0;
+		font-size: min(2vw, 9.2px);
+		height: min(3vw, 13.8px);
+		margin: 0 0 min(3vw, 13.8px) 0;
 	}
 	#alloypage > h3 > span{
 		color: #fff;
-		height: 3vw;
+		height: min(3vw, 13.8px);
 		position: relative;
-		line-height: 3vw;
+		line-height: min(3vw, 13.8px);
 	}
 	#alloypage > h3::before{
 		content: "";
 		display: block;
 		width: 80vw;
-		height: 3vw;
+		height: min(3vw, 13.8px);
 		background-color: #333333;
 		transform: skew(-15deg);
 		position: absolute;
@@ -2696,7 +2696,7 @@
 		position: relative;
     	transition: all 0.5s;
     	width: 100vw;
-    	padding-bottom: 10vw;
+    	padding-bottom: min(10vw, 46px);
     	overflow: hidden;
 		left: 0vw;
 		z-index: 2;
@@ -2709,7 +2709,7 @@
 		justify-content: center;
 		flex-wrap: wrap;
 		padding: 0 0 0 0;
-		border-radius: 6vw;
+		border-radius: min(6vw, 27.6px);
 		position: relative;
     	left: 0vw;
     	transition: all 0.5s;
@@ -2718,45 +2718,45 @@
 	.chemeicalp{
 		width: 100%;
 		text-align: center;
-		font-size: 2.7vw;
+		font-size: min(2.7vw, 12.42px);
 		line-height: 0;
 		color: white;
-		padding-top: 2.4vw;
+		padding-top: min(2.4vw, 11.04px);
 		margin: 0;
 		transform: translate(-.3vw, 0) skew(15deg);
 	}
 	.chemeicalp-2{
 		width: 100%;
 		text-align: left;
-		font-size: 2.7vw;
+		font-size: min(2.7vw, 12.42px);
 		line-height: 0;
 		color: white;
-		padding-top: 2.4vw;
+		padding-top: min(2.4vw, 11.04px);
 		margin: 0 0 0 3vw;
 		transform: translate(-.3vw, 0) skew(15deg);
 	}
 
 	.gradebar{
 		width: 80vw;
-		margin: 2vw 0;
+		margin: min(2vw, 9.2px) 0;
 		transition: all 0.3s;
 		background: #eee;
-		height: 20vw;
-		padding: 1.5vw 5vw;
-		border-radius: 5vw;
-		box-shadow: 1vw 1vw 2vw #ddd;
+		height: min(20vw, 92px);
+		padding: min(1.5vw, 6.9px) 5vw;
+		border-radius: min(5vw, 23px);
+		box-shadow: min(1vw, 4.6px) min(1vw, 4.6px) min(2vw, 9.2px) #ddd;
 	}
 	.gradename, .gradename2, .gradename3{
 		display: block;
-		font-size: 4.8vw;
+		font-size: min(4.8vw, 22.08px);
 		font-weight: bold;
 		width: 50vw;
-		height: 6vw;
+		height: min(6vw, 27.6px);
 		padding: 0;
 		margin: 0;
-		line-height: 4.8vw;
+		line-height: min(4.8vw, 22.08px);
 		position: relative;
-		top: 2vw; 
+		top: min(2vw, 9.2px); 
 		text-align: left;
 	}
 	.chemical{
@@ -2764,7 +2764,7 @@
 		flex-wrap: wrap;
 		position: relative;
 		width: 75vw;
-		top: 2.5vw;
+		top: min(2.5vw, 11.5px);
 		left: 2.5vw;
 		background: linear-gradient(90deg, #111827, transparent);
 		padding: 0;
@@ -2773,36 +2773,36 @@
 	}
 	.chemical div{
 		border-style: none;
-		height: 4.8vw;
+		height: min(4.8vw, 22.08px);
 		padding: 0;
 		margin: 0;
 	}
 	.chemical::after{
 		content: "";
 		position: absolute;
-		top: -6vw;
+		top: max(-6vw, -27.6px);
 		right: 2vw;
 		background-color: #dddddd;
-		border-radius: 6vw;
-		padding: 1.5vw;
-		width: 15vw;
-		height: 1.5vw;
-		font-size: 2.7vw;
+		border-radius: min(6vw, 27.6px);
+		padding: min(1.5vw, 6.9px) 1.5vw;
+		width: min(15vw, 69px);
+		height: min(1.5vw, 6.9px);
+		font-size: min(2.7vw, 12.42px);
 		text-align: center;
-		line-height: 1.8vw;
+		line-height: min(1.8vw, 8.28px);
 		color: #666666;
 		transform: skew(15deg);
 	}
 	.grade-class{
 		width: 50vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background-color: #666666;
 		transform: skew(-15deg);
-		margin: 4vw 12.5vw;
+		margin: min(4vw, 18.4px) 12.5vw;
 	}
 	.grade-class > h3{
-		font-size: 6vw;
-		line-height: 9vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(9vw, 41.4px);
 		color: #fff;
 		transform: skew(15deg);
 		text-align: center;
@@ -2838,18 +2838,18 @@
 	}
 	#media-latest > .point::after{
 		content: "";
-		height: .3vw;
+		height: min(0.3vw, 1.38px);
 		width: 80vw;
 		background: #111827;
 		position: absolute;
 		left: 6vw;
-		top: 1.3vw;
-		border-radius: 3vw;
+		top: min(1.3vw, 5.98px);
+		border-radius: min(3vw, 13.8px);
 	}
 	.media-blog{
 		width: 100vw;
 		position: relative;
-		margin: 5vw 0;
+		margin: min(5vw, 23px) 0;
 		overflow: hidden;
 	}
 	.media-blog > a{
@@ -2866,46 +2866,46 @@
 		width: 90vw;
 		height: 60vw;
 		position: relative;
-		border-radius: 3vw;
+		border-radius: min(3vw, 13.8px);
 		left: 0;
 		top: 0;
 	}
 	.media-blog > a > h3{
-		font-size: 7.5vw;
+		font-size: min(7.5vw, 34.5px);
 		width: 85vw;
-		margin: 3vw 2.5vw;
-		line-height: 9vw;
+		margin: min(3vw, 13.8px) 2.5vw;
+		line-height: min(9vw, 41.4px);
 	}
 	.media-p{
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		width: 85vw;
 		margin: 0 2.5vw;
-		line-height: 6vw;
+		line-height: min(6vw, 27.6px);
 		text-align: left;
 	}
 	.media-time{
 		width: 30vw;
-		height: 9.6vw;
-		font-size: 4vw;
-		line-height: 9.6vw;
-		margin: 5vw 2.5vw;
+		height: min(9.6vw, 44.16px);
+		font-size: min(4vw, 18.4px);
+		line-height: min(9.6vw, 44.16px);
+		margin: min(5vw, 23px) 2.5vw;
 	}
 	.media-div{
-		font-size: 4.8vw;
+		font-size: min(4.8vw, 22.08px);
 		width: 40vw;
-		height: 8vw;
-		border: solid .8vw #111827;
-		border-radius: 8vw;
-		line-height: 8vw;
+		height: min(8vw, 36.8px);
+		border: solid min(0.8vw, 3.68px) #111827;
+		border-radius: min(8vw, 36.8px);
+		line-height: min(8vw, 36.8px);
 		text-align: center;
 		font-weight: bold;
-		margin: 5vw 2.5vw;
+		margin: min(5vw, 23px) 2.5vw;
 		color: #111827;
 	}
 
 	#basic-info{
 		width: 90vw;
-		padding: 3vw 5vw 0 5vw;
+		padding: min(3vw, 13.8px) 5vw 0 5vw;
 		display: flex;
 		justify-content: center;
 		flex-direction: column;
@@ -2913,57 +2913,57 @@
 	}
 	.type-div{
 		width: 45vw;
-		height: 24vw;
+		height: min(24vw, 110.4px);
 		display: flex;
-		padding: 3vw 0;
+		padding: min(3vw, 13.8px) 0;
 		justify-content: center;
 		align-items: center;
 		flex-direction: column;
 	}
 	.type-svg{
-		width: 15vw;
-		height: 15vw;
+		width: min(15vw, 69px);
+		height: min(15vw, 69px);
 	}
 	.type-text{
-		height: 15vw;
-		font-size: 5.5vw!important;
-		line-height: 6vw!important;
+		height: min(15vw, 69px);
+		font-size: min(5.5vw, 25.3px)!important;
+		line-height: min(6vw, 27.6px)!important;
 		font-weight: bold;
 		color: #333333;
 		text-align: center!important;
 		width: 90vw;
 	}
 	.matrix{
-		width: 15vw;
+		width: min(15vw, 69px);
 		display: flex;
-		padding: 5vw 0;
+		padding: min(5vw, 23px) 0;
 		flex-direction: column;
 		justify-content: center;
 		align-items: center;
 	}
 	.ele-matrix{
 		width: 48vw;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		color: #fff;
 		text-align: center;
-		line-height: 12vw;
-		border-radius: 12vw;
-		font-size: 6vw;
+		line-height: min(12vw, 55.2px);
+		border-radius: min(12vw, 55.2px);
+		font-size: min(6vw, 27.6px);
 		font-weight: bold;
 	}
 	.ele-line{
-		width: 2vw;
-		height: 2vw;
+		width: min(2vw, 9.2px);
+		height: min(2vw, 9.2px);
 	}
 	.pro-div{
 		width: 90vw;
-		padding: 5vw;
+		padding: min(5vw, 23px) 5vw;
 		display: flex;
 		justify-content: center;
 		position: relative;
 	}
 	.pro-div > div{
-		width: 25vw;
+		width: min(25vw, 115px);
 		padding: 0 1vw;
 		display: flex;
 		flex-direction: column;
@@ -2971,30 +2971,30 @@
 		justify-content: flex-end;
 	}
 	.pro-div-1{
-		width: 25vw;
-		font-size: 4.5vw;
-		line-height: 5vw;
+		width: min(25vw, 115px);
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(5vw, 23px);
 		font-weight: bold;
 		text-align: center;
 	}
 	.pro-div-2{
-		width: 15vw;
+		width: min(15vw, 69px);
 		height: 50vw;
 		background: #eee;
-		border-radius: 3vw;
+		border-radius: min(3vw, 13.8px);
 		overflow: hidden;
-		margin: 3vw 2vw;
+		margin: min(3vw, 13.8px) 2vw;
 		position: relative;
 	}
 	.pro-div-3{
-		width: 25vw;
-		font-size: 9vw;
+		width: min(25vw, 115px);
+		font-size: min(9vw, 41.4px);
 		font-weight: bold;
 		text-align: center;
 	}
 	.pro-div-2::before{
 		content: "";
-		width: 15vw;	
+		width: min(15vw, 69px);	
 		position: absolute;
 		left: 0;
 		bottom: 0;	
@@ -3031,32 +3031,32 @@
 	}
 	#corrosion-type > h3{
 		width: 90vw;
-		font-size: 6vw;
-		line-height: 6vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(6vw, 27.6px);
 		text-align: center;
 		margin: 0;
-		padding: 6vw 0;
+		padding: min(6vw, 27.6px) 0;
 	}
 	#corrosion-type > div{
-		width: 20vw;
+		width: min(20vw, 92px);
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		margin-bottom: 2vw;
+		margin-bottom: min(2vw, 9.2px);
 	}
 	#corrosion-type > div > div{
-		width: 9vw;
-		height: 9vw;
-		border-radius: 18vw;
+		width: min(9vw, 41.4px);
+		height: min(9vw, 41.4px);
+		border-radius: min(18vw, 82.8px);
 		margin: 0;
 		opacity: .8;
 	}
 	#corrosion-type > div > p{
-		font-size: 3.6vw;
-		line-height: 4.5vw;
+		font-size: min(3.6vw, 16.56px);
+		line-height: min(4.5vw, 20.7px);
 		font-weight: bold;
 		text-align: center;
-		margin: 1.5vw 0;
+		margin: min(1.5vw, 6.9px) 0;
 		color: #666666;
 	}
 	.corrosion-high{
@@ -3080,32 +3080,32 @@
 	}
 	#high-temp-type > h3{
 		width: 90vw;
-		font-size: 6vw;
-		line-height: 6vw;
+		font-size: min(6vw, 27.6px);
+		line-height: min(6vw, 27.6px);
 		text-align: center;
 		margin: 0;
-		padding: 6vw 0;
+		padding: min(6vw, 27.6px) 0;
 	}
 	#high-temp-type > div{
-		width: 20vw;
+		width: min(20vw, 92px);
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		margin-bottom: 2vw;
+		margin-bottom: min(2vw, 9.2px);
 	}
 	#high-temp-type > div > div{
-		width: 9vw;
-		height: 9vw;
-		border-radius: 18vw;
+		width: min(9vw, 41.4px);
+		height: min(9vw, 41.4px);
+		border-radius: min(18vw, 82.8px);
 		margin: 0;
 		opacity: .8;
 	}
 	#high-temp-type > div > p{
-		font-size: 3.6vw;
-		line-height: 4.5vw;
+		font-size: min(3.6vw, 16.56px);
+		line-height: min(4.5vw, 20.7px);
 		font-weight: bold;
 		text-align: center;
-		margin: 1.5vw 0;
+		margin: min(1.5vw, 6.9px) 0;
 		color: #666666;
 	}
 	.high-temp-high{
@@ -3135,7 +3135,7 @@
 		height: 60vw;
 		width: 100vw;
 		cursor: pointer;
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		text-align: center;
 		color: #eeeeee;
 		font-weight: bold;
@@ -3145,10 +3145,10 @@
 	#fold div{
 		position: absolute;
 		width: 30vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background: #B45309;
-		border-radius: 6vw;
-		line-height: 8.7vw;
+		border-radius: min(6vw, 27.6px);
+		line-height: min(8.7vw, 40.02px);
 		left: 35vw;
 		top: 45vw;
 	}
@@ -3170,7 +3170,7 @@
 		height: 60vw;
 		width: 100vw;
 		cursor: pointer;
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		text-align: center;
 		color: #eeeeee;
 		font-weight: bold;
@@ -3180,10 +3180,10 @@
 	#fold3 div{
 		position: absolute;
 		width: 30vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background: #B45309;
-		border-radius: 6vw;
-		line-height: 8.7vw;
+		border-radius: min(6vw, 27.6px);
+		line-height: min(8.7vw, 40.02px);
 		left: 35vw;
 		top: 45vw;
 	}
@@ -3203,13 +3203,13 @@
 	}
 	#fold5{
 		position: absolute;
-		bottom: -1vw;
+		bottom: max(-1vw, -4.6px);
 		left: 0;
 		background: linear-gradient(rgba(255, 255, 255, 0) 20%, rgba(255, 255, 255, 0.5) 50%, rgba(255, 255, 255, 0.8) 70%, rgba(255, 255, 255, 0.9) 80%, rgba(255, 255, 255, 0.95) 90%, rgba(255, 255, 255, 1) 100%);
 		height: 60vw;
 		width: 100vw;
 		cursor: pointer;
-		font-size: 4.5vw;
+		font-size: min(4.5vw, 20.7px);
 		text-align: center;
 		color: #eeeeee;
 		font-weight: bold;
@@ -3219,10 +3219,10 @@
 	#fold5 div{
 		position: absolute;
 		width: 30vw;
-		height: 9vw;
+		height: min(9vw, 41.4px);
 		background: #B45309;
-		border-radius: 6vw;
-		line-height: 8.7vw;
+		border-radius: min(6vw, 27.6px);
+		line-height: min(8.7vw, 40.02px);
 		left: 35vw;
 		top: 45vw;
 	}
@@ -3240,22 +3240,22 @@
 	}
 	#standards-div > div, #standards-div-2 > div{
 		width: 80vw;
-		margin: 3vw 0;
+		margin: min(3vw, 13.8px) 0;
 		display: flex;
 		flex-direction: column;
 		align-items: center;
 	}
 	.standards-div-1, .standards-div-3{
-		font-size: 12vw;
-		line-height: 12vw;
+		font-size: min(12vw, 55.2px);
+		line-height: min(12vw, 55.2px);
 		font-weight: bold;
 		color: var(--color);
 		position: relative;
 		text-align: center;
-		padding-bottom: 2.5vw;
+		padding-bottom: min(2.5vw, 11.5px);
 	}
 	.standards-div-2, .standards-div-4{
-		font-size: 4.8vw;
+		font-size: min(4.8vw, 22.08px);
 		color: #333333;
 		background: #fff;
 		z-index: 1;
@@ -3265,10 +3265,10 @@
 	.standards-div-1::before{
 		content: "";
 		position: absolute;
-		top: 17.6vw;
+		top: min(17.6vw, 80.96px);
 		left: 0;
 		width: 100%;
-		height: .4vw;
+		height: min(0.4vw, 1.84px);
 		background: var(--color);
 	}	
 	.standards-div-3::before{
@@ -3277,7 +3277,7 @@
 		top: 29.5vw;
 		left: 0;
 		width: 100%;
-		height: .4vw;
+		height: min(0.4vw, 1.84px);
 		background: var(--color);
 	}	
 	#chemical-composition{
@@ -3285,7 +3285,7 @@
 	}
 	#gallery-page{
 		position: relative;
-		padding: 0 0 9vw 0;
+		padding: 0 0 min(9vw, 41.4px) 0;
 		width: 100vw;
 		overflow: hidden;
 		background-color: white;
@@ -3299,7 +3299,7 @@
 		height: 175vw;
 		overflow: hidden;
 		transform: translate(-10vw, 0);
-		margin: 6vw 0;
+		margin: min(6vw, 27.6px) 0;
 	}
 	.gallery-1{
 		position: relative;
@@ -3307,34 +3307,34 @@
 		animation-delay: .1s;
 		transform: translate(0, -15vw) rotate(15deg);
 		display: flex;
-		margin: .6vw 0;
+		margin: min(0.6vw, 2.76px) 0;
 	}
 	.gallery-1 img{
 		width: 40vw;
 		display: block;
-		margin: .8vw;
-		border-radius: 1vw;
+		margin: min(0.8vw, 3.68px) .8vw;
+		border-radius: min(1vw, 4.6px);
 	}
 	
 	#contactbutton2{
 		border-radius: 75vw;
 		width: 75vw;
-		height: 12vw;
+		height: min(12vw, 55.2px);
 		position: relative;
 		background: #111827;
-		box-shadow: 1.5vw 1.5vw 3vw #666;
+		box-shadow: min(1.5vw, 6.9px) min(1.5vw, 6.9px) min(3vw, 13.8px) #666;
 		cursor: pointer;
 		transition: all 0.5s;
 		transform: translate(0, 0);
 		opacity: 1;
 		overflow: hidden;
-		margin: 5vw 12.5vw 0 12.5vw;
+		margin: min(5vw, 23px) 12.5vw 0 12.5vw;
 	}
 	#contactbutton2:hover{
 		transform: translate(0, -0.5vw);
 	}
 	#contactbutton2 img{
-		width: 12vw;
+		width: min(12vw, 55.2px);
 		position: absolute;
 		top: 0vw;
 		left: 4.5vw;
@@ -3342,13 +3342,13 @@
 	#contactbutton2 p{
 		position: absolute;
 		font-weight: bold;
-		font-size: 5.4vw;
+		font-size: min(5.4vw, 24.84px);
 		color: #fff;
-		top: 3vw;
+		top: min(3vw, 13.8px);
 		left: 18vw;
 		display: block;
 		width: 60vw;
-		line-height: 6vw;
+		line-height: min(6vw, 27.6px);
 	}
 
 
@@ -3356,16 +3356,16 @@
 
 	#faq-page{
 		position: relative;
-		padding: 0 0 9vw 0;
+		padding: 0 0 min(9vw, 41.4px) 0;
 		width: 100vw;
 		overflow: hidden;
 		background-color: white;
 	}
 	#faq-content{
-		padding-top: 3vw;
+		padding-top: min(3vw, 13.8px);
 	}
 	.faq-frame{
-		margin-bottom: 1.5vw;
+		margin-bottom: min(1.5vw, 6.9px);
 		position: relative;
 		transition: all .2s;
 	}
@@ -3422,13 +3422,13 @@
 	.q-frame{
 		display: flex;
 		align-items: flex-end;
-		border-radius: 0 3vw 3vw 0;
+		border-radius: 0 min(3vw, 13.8px) min(3vw, 13.8px) 0;
 		cursor: pointer;
 		transition: all .2s;
 	}
 	.q-frame::before{
 		content: "";
-		width: 12.5vw;
+		width: min(12.5vw, 57.5px);
 		height: 100%;
 		position: absolute;
 		left: 0;
@@ -3437,18 +3437,18 @@
 	}
 	.q-frame::after{
 		content: "";
-		width: 12.5vw;
+		width: min(12.5vw, 57.5px);
 		height: 100%;
 		position: absolute;
 		left: 0;
 		top: 0;
-		border-radius: 0 3vw 3vw 0;
+		border-radius: 0 min(3vw, 13.8px) min(3vw, 13.8px) 0;
 		background-color: white;
 		transition: all .5s;
 		transition-delay: .2s;
 	}
 	.q-t{
-		font-size: 7.5vw;
+		font-size: min(7.5vw, 34.5px);
 		font-weight: bold;
 		padding-left: 3.5vw;
 		overflow: hidden;
@@ -3460,35 +3460,35 @@
 	}
 	.q-text{
 		width: 68vw;
-		font-size: 4.5vw;
-		line-height: 6vw;
-		padding: 3vw 8vw 3vw 5vw;
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(6vw, 27.6px);
+		padding: min(3vw, 13.8px) 8vw min(3vw, 13.8px) 5vw;
 		text-align: right;
 		font-weight: bold;
 		background-color: #eeeeee;
-		border-radius: 0 3vw 3vw 0;
+		border-radius: 0 min(3vw, 13.8px) min(3vw, 13.8px) 0;
 		user-select: none;
 	}
 	.q-line{
-		width: 12vw;
-		height: 12vw;
+		width: min(12vw, 55.2px);
+		height: min(12vw, 55.2px);
 		background-color: white;
-		border-radius: 12vw;
+		border-radius: min(12vw, 55.2px);
 		display: block;
 		transition: all .2s;
 	}
 	.q-line > div{
-		width: 4.5vw;
-		height: 1.5vw;
+		width: min(4.5vw, 20.7px);
+		height: min(1.5vw, 6.9px);
 		background-color: white;
 		position: absolute;
 		left: 3.75vw;
-		top: 5.25vw;
+		top: min(5.25vw, 24.15px);
 	}
 	.q-line > div::before{
 		content: "";
-		width: 4.5vw;
-		height: 1.5vw;
+		width: min(4.5vw, 20.7px);
+		height: min(1.5vw, 6.9px);
 		background-color: white;
 		position: absolute;
 		left: 0;
@@ -3506,16 +3506,16 @@
 		width: 50vw;
 		margin-left: -3.5vw;
 		margin-right: 6.5vw;
-		border-radius:  0 0 3vw 0;
+		border-radius:  0 0 min(3vw, 13.8px) 0;
 		transition: all .2s;
-		margin-bottom: 1.5vw;
+		margin-bottom: min(1.5vw, 6.9px);
 		display: block;
 		transition: all .2s;
 		transform-origin: 0, 0;
 	}
 	.a-t{
-		font-size: 10.5vw;
-		line-height: 15vw;
+		font-size: min(10.5vw, 48.3px);
+		line-height: min(15vw, 69px);
 		font-weight: bold;
 		position: absolute;
 		right: 0;
@@ -3523,31 +3523,31 @@
 	}
 	.a-t::before{
 		content: "";
-		width: 3vw;
-		height: 3vw;
-		border-radius: 3vw;
+		width: min(3vw, 13.8px);
+		height: min(3vw, 13.8px);
+		border-radius: min(3vw, 13.8px);
 		background-color: white;
 		position: absolute;
-		top: 6vw;
+		top: min(6vw, 27.6px);
 		left: -5vw;
 		transition: all .2s;
 	}
 	.a-t::after{
 		content: "";
-		width: 5vw;
-		height: .6vw;
+		width: min(5vw, 23px);
+		height: min(0.6vw, 2.76px);
 		background: #111827;
 		position: absolute;
-		top: 7.2vw;
+		top: min(7.2vw, 33.12px);
 		left: -9vw;
 		transition: all .2s;
 	}
 	.a-text{
 		width: 70vw;
-		font-size: 4.5vw;
-		line-height: 6vw;
+		font-size: min(4.5vw, 20.7px);
+		line-height: min(6vw, 27.6px);
 		color: #666666;
-		padding: 3vw 0 6vw 0;
+		padding: min(3vw, 13.8px) 0 min(6vw, 27.6px) 0;
 		transition: all .2s;
 		text-align: left;
 		transform-origin: 100%, 0;
