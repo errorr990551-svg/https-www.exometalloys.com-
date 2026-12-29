@@ -1,118 +1,36 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-        
-<head>
-       
-    	<meta charset="utf-8">
-    	<title>Hastelloy Alloy C-22 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/hastelloy-c-22-wires">
-    	<meta name="keywords" content="Wire, Wire Rod, Filler Metal, Welding Electrode, Hastelloy Alloy C-22">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS supplies full range of Hastelloy alloy C-22 wires. Here you can find any wire dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Hastelloy Alloy C-22 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/hastelloy-c-22-wires">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS supplies full range of Hastelloy alloy C-22 wires. Here you can find any wire dimensions and any grades you are looking for.">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=8f3ef07d"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy-c-22-wires", "url": "https://www.exometalloys.com/hastelloy-c-22-wires", "name": "Hastelloy C-22 Wires", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy-c-22-wires#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/hastelloy-c-22-wires#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/hastelloy-c-22-wires#supply", "name": "Hastelloy C-22 Wires Supply", "serviceType": "Manufacture and supply of Hastelloy C-22 Wires", "url": "https://www.exometalloys.com/hastelloy-c-22-wires", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy-c-22-wires#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Hastelloy C-22", "item": "https://www.exometalloys.com/hastelloy-c-22"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy C-22 Wires", "item": "https://www.exometalloys.com/hastelloy-c-22-wires"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
-
-
-
-
-
-    <body style="overflow: scroll; overflow-x: hidden;">
-
-        
-
-    	<?php include __DIR__ . '/header.php'; ?>        
-        
-
-
-
-
-
-
-
-
-
-
-
-        <main>
-            <section id="main-page">
-                <div id="title-bread">
-                    <h1><span>Hastelloy Alloy C-22</span> <br>Wires</h1>
-                    <ol id="breadol" aria-label="Breadcrumb">
-                        <li><a href="/"><b>Home</b></a></li>
-                        <li><a href="/hastelloy-c-22"><b>Hastelloy C-22</b></a></li>
-                        <li>Wires</li>
-                    </ol>
-                </div>
-                <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Hastelloy alloy supplier, EXOMET ALLOYS supplies different sizes of Hastelloy Alloy C-22 wires. HASTELLOY® C-22® alloy (UNS N06022) is one of the well-known and well-proven nickel-chromium-molybdenum materials, the chief attributes of which are resistance to both oxidizing and non-oxidizing chemicals, and protection from pitting, crevice attack, and stress corrosion cracking.</p>
-                </div>
-                <div id="contactbutton" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Hastelloy alloy C-22 wires by press the button" width="76" height="76">
-                    <p>Request Technical Quote</p>
-                </div>
-            </section>
-            <section id="choose-page">
-                <div id="pro-dot"><div></div><div></div><div></div><div></div></div>                <div id="choose-div">
-                    <div class="products-frame"><a href="/hastelloy-c-22-wire"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 125vw, 25vw" alt="nickel alloy wire" width="1000" height="665"></picture><img class="choose-logo-1" src="exomet/image/logos/wireslogo.svg" alt="nickel alloy wire" width="99" height="99"><h2><span>Hastelloy Alloy C-22</span> <br>Wire</h2><ul><li>• Diameter: 0.05 - 15mm</li><li>• Class: Spring wire, welding ...</li><li>• Features: Good corrosion ...</li><li>• Standards: ASTM B574 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-24"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="/hastelloy-c-22-wire-rod"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 23vw" alt="nickel alloy wire rod" loading="lazy" width="1000" height="662"></picture><img class="choose-logo-1" src="exomet/image/logos/wirerodlogo.svg" alt="nickel alloy wire rod" loading="lazy" width="99" height="99"><h2><span>Hastelloy Alloy C-22</span> <br>Wire Rod</h2><ul><li>• Diameter: 6 - 20mm</li><li>• State: Hot Rolled, Cold Drawn</li><li>• Weight: 100kg per roll</li><li>• Standards: ASTM B574 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-25"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="/hastelloy-c-22-filler-metal"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-fittings-2-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-2-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-2-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-2-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-2-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 23vw" alt="nickel alloy filler metal" loading="lazy" width="1000" height="662"></picture><img class="choose-logo-1" src="exomet/image/logos/fillermetallogo.svg" alt="nickel alloy filler metal" loading="lazy" width="99" height="99"><h2><span>Hastelloy Alloy C-22 (AWS A5.14 ERNiCrMo-10)</span> <br>Filler Metal</h2><ul><li>• Diameter: 0.5 - 6.4mm</li><li>• Main Grades: ERNiCrMo-10 ...</li><li>• Applications: Dissimilar ...</li><li>• Standards: AWS A5.14 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-27"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="/hastelloy-c-22-welding-electrode"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-wire-spools-5-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-5-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-5-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-5-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-5-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 23vw" alt="nickel alloy welding electrode" loading="lazy" width="1000" height="662"></picture><img class="choose-logo-1" src="exomet/image/logos/weldingelectrodelogo.svg" alt="nickel alloy welding electrode" loading="lazy" width="99" height="99"><h2><span>Hastelloy Alloy C-22 (AWS A5.11 ENiCrMo-10)</span> <br>Welding Electrode</h2><ul><li>• Diameter: 2.0 - 5.0mm</li><li>• Main Grades: ENiCrMo-10 ...</li><li>• Applications: Welding of ...</li><li>• Standards: AWS A5.11 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-28"></div></a><div class="s-e-1 click-event"></div></div>                </div>
-            </section>
-            <section id="grades-page">
-                <h2><span>Chemical Composition</span></h2>
-                <div class="chemicalc" id="GC-22">
-                    <div><div class="S"></div></div>
-                    <div><div class="Si"></div></div>
-                    <div><div class="C"></div></div>
-                    <div><div class="Mn"></div></div>
-                    <div><div class="P"></div></div>
-                    <div><div class="B"></div></div>
-                    <div><div class="N"></div></div>
-                    <div><div class="Zr"></div></div>
-                    <div><div class="RE"></div></div>
-                    <div><div class="Al"></div></div>
-                    <div><div class="Ti"></div></div>
-                    <div><div class="Co"></div></div>
-                    <div><div class="Nb"></div></div>
-                    <div><div class="Ta"></div></div>
-                    <div><div class="V"></div></div>
-                    <div><div class="W"></div></div>
-                    <div><div class="La"></div></div>
-                    <div><div class="Pb"></div></div>
-                    <div><div class="Mg"></div></div>
-                    <div><div class="Ce"></div></div>
-                    <div><div class="Cu"></div></div>
-                    <div><div class="Y"></div></div>
-                    <div><div class="Y2O3"></div></div>
-                    <div><div class="Fe"></div></div>
-                    <div><div class="Mo"></div></div>
-                    <div><div class="Cr"></div></div>
-                    <div><div class="Ni"></div></div>
-                </div>
-            </section>
-            <section id="gallery-page">
-                <h2><span>Gallery</span></h2>
-                <div id="gallery-page-2">
-                <div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-3-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-3-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-3-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-3-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-3-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-3-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-3-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-3-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-1-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-1-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-1-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-1-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-3-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-3-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-3-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-3-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-4-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-4-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-4-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-4-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-5-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-5-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-5-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-5-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-5-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div>                </div>
-            </section>
-        </main>
-
-        
-
-        <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products/detail/products.js?v=293a4526"></script>
-        <script src="exomet/nav.js?v=ed3dd442"></script>
-</body>
-
-</html>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
+ex_form_page([
+    'slug' => 'hastelloy-c-22-wires',
+    'grade' => 'hastelloy-c-22',
+    'name' => 'Hastelloy C-22 Wire',
+    'title' => 'Hastelloy C-22 Wire and ERNiCrMo-10 Welding Wire — EXOMET ALLOYS',
+    'description' => 'Hastelloy C-22 wire (N06022) for welding, mesh and springs. ERNiCrMo-10 MIG and TIG wire, sizes, metres per kilo and what to write on a bulk order.',
+    'h1' => 'Hastelloy C-22 Wire',
+    'lead' => 'Welding wire, mesh wire and spring wire in alloy C-22, for plants that handle chlorine and mixed acids.',
+    'text' => [
+        'Welding wire or plain wire' => '<p>Most C-22 wire is bought for welding, under the code ERNiCrMo-10. The same metal is drawn as plain wire for filters, demister pads and springs. Tell us which one you need, because the surface, the tolerance and the papers are different.</p>',
+        'Why fabricators weld other alloys with it' => '<p>C-22 wire has more chromium than C-276 wire, so the weld stands up better where the liquid contains oxygen or chlorine. Many shops use it on C-276 plate and on 6% molybdenum stainless steel, and so keep only one wire in stock. Your welding procedure must allow it.</p>',
+        'Mesh and demister pads' => '<ul><li>Give the wire diameter, the weave and the size of the pad.</li><li>Order soft, bright annealed wire. Hard wire breaks on knitting machines.</li><li>Ask for one heat per pad lot, so that the plant has one certificate to file.</li></ul>',
+    ],
+    'sizes' => [
+        'Plain wire' => '0.05 to 15 mm',
+        'MIG wire' => '0.5 to 1.6 mm on spools, ERNiCrMo-10',
+        'TIG rod' => '1.6 to 6.4 mm, cut straight',
+        'Wire rod' => '6 to 20 mm in coils',
+        'Chemistry' => 'UNS N06022',
+    ],
+    'weights' => [
+        'wire',
+        [
+            ['0.25 mm', 0.25],
+            ['0.5 mm', 0.5],
+            ['1.2 mm', 1.2],
+            ['1.6 mm', 1.6],
+            ['2.4 mm', 2.4],
+        ],
+    ],
+    'order' => 'ERNiCrMo-10 MIG wire, AWS A5.14, 1.2 mm, 15 kg spools, 900 kg from one heat. C-22 mesh wire, annealed, 0.28 mm, 250 kg on 10 kg spools. CIF Rotterdam.',
+    'more' => ['hastelloy-wire', 'Hastelloy wire'],
+]);

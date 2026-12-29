@@ -1,5 +1,0 @@
-# These pictures never change under the same name, so browsers may keep them for a year.
-<IfModule mod_expires.c>
-  ExpiresActive On
-  ExpiresByType image/webp "access plus 1 year"
-</IfModule>

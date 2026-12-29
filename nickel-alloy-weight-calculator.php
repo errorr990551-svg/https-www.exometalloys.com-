@@ -1,637 +1,100 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-    
-<head>
-       
-    	<meta charset="utf-8">
-    	<title>Weight Calculator for Nickel Alloys / Superalloys -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-weight-calculator">
-    	<meta name="keywords" content="EXOMET ALLOYS, Calculator">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Weight Calculator for Nickel Alloy / Superalloy -- EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-weight-calculator">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="Calculate the Weight of Nickel Alloy / Superalloy (Monel, Inconel, Incoloy, Hastelloy) Pipe, Bar, Sheet, Plate & Wire Now.">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/calc.css?v=89054b82"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "url": "https://www.exometalloys.com/nickel-alloy-weight-calculator", "name": "Nickel Alloy Weight Calculator", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-weight-calculator#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Weight Calculator", "item": "https://www.exometalloys.com/nickel-alloy-weight-calculator"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
 
+/** Pipe sizes to ASME B36.19M: size => [outside diameter, walls for schedule 5S, 10S, 40S and 80S] in mm. */
+const EX_PIPE_SIZES = [
+    '½' => [21.3, 1.65, 2.11, 2.77, 3.73], '¾' => [26.7, 1.65, 2.11, 2.87, 3.91], '1' => [33.4, 1.65, 2.77, 3.38, 4.55], '1¼' => [42.2, 1.65, 2.77, 3.56, 4.85],
+    '1½' => [48.3, 1.65, 2.77, 3.68, 5.08], '2' => [60.3, 1.65, 2.77, 3.91, 5.54], '2½' => [73.0, 2.11, 3.05, 5.16, 7.01], '3' => [88.9, 2.11, 3.05, 5.49, 7.62],
+    '4' => [114.3, 2.11, 3.05, 6.02, 8.56], '5' => [141.3, 2.77, 3.40, 6.55, 9.53], '6' => [168.3, 2.77, 3.40, 7.11, 10.97], '8' => [219.1, 2.77, 3.76, 8.18, 12.70],
+    '10' => [273.1, 3.40, 4.19, 9.27, 12.70], '12' => [323.9, 3.96, 4.57, 9.53, 12.70],
+];
+$exSchedules = ['5S', '10S', '40S', '80S'];
+/** Metals without their own page here: name => density. */
+$exOthers = ['Nickel 200 and 201' => 8.89, 'Nimonic 80A' => 8.19, 'Nimonic 90' => 8.18, 'Nitronic 50' => 7.88, 'Nitronic 60' => 7.62, 'Invar 36' => 8.1, 'Stainless 304' => 7.93, 'Stainless 316' => 7.98, 'Duplex 2205' => 7.8, 'Titanium Grade 2' => 4.51, 'Carbon steel' => 7.85];
 
+ex_page_top([
+    'type' => 'WebPage',
+    'slug' => 'nickel-alloy-weight-calculator',
+    'parent' => ['Tools', 'tools'],
+    'name' => 'Weight Calculator',
+    'title' => 'Nickel Alloy Weight Calculator: Pipe, Bar, Sheet, Wire — EXOMET ALLOYS',
+    'description' => 'Work out the weight of nickel alloy pipe, tube, bar, plate, strip and wire in 80 grades. With inch pipe sizes and schedules, piece count and total weight.',
+    'h1' => 'Nickel Alloy Weight Calculator',
+    'lead' => 'Choose the shape and alloy, enter the size, and read the weight per metre, per piece and for the whole order.',
+]);
+?>
+<form class="xi-calc" id="exCalc">
+  <div class="xi-calc-in">
+    <label>Shape
+      <select name="shape">
+        <option value="pipe">Pipe or tube</option>
+        <option value="round">Round bar or wire</option>
+        <option value="hex">Hexagon bar</option>
+        <option value="flat">Flat or square bar, strip</option>
+        <option value="sheet">Sheet or plate</option>
+        <option value="ring">Ring or disc</option>
+      </select>
+    </label>
+    <label>Alloy
+      <select name="density">
+        <?php foreach (EX_GRADES as $family => $codes): ?>
+        <optgroup label="<?= $family ?>">
+          <?php foreach ($codes as $code): ?><option value="<?= ex_grade_data()[strtolower("$family-$code")]['density'] ?>"<?= "$family $code" === 'Inconel 625' ? ' selected' : '' ?>><?= "$family $code" ?></option><?php endforeach; ?>
 
+        </optgroup>
+        <?php endforeach; ?>
+        <optgroup label="Other metals">
+          <?php foreach ($exOthers as $name => $density): ?><option value="<?= $density ?>"><?= $name ?></option><?php endforeach; ?>
 
+        </optgroup>
+      </select>
+    </label>
+    <label data-for="pipe" class="xi-calc-full">Inch pipe size (fills in the two boxes below)
+      <select name="nps">
+        <option value="">I will type the size</option>
+        <?php foreach (EX_PIPE_SIZES as $size => $dims): foreach ($exSchedules as $i => $schedule): ?><option value="<?= $dims[0] . '|' . $dims[$i + 1] ?>"><?= $size ?> inch, schedule <?= $schedule ?></option><?php endforeach; endforeach; ?>
 
-    <body style="overflow: scroll; overflow-x: hidden;">
+      </select>
+    </label>
+    <label data-for="pipe round ring"><span>Outside diameter</span> (mm)<input name="d" type="number" inputmode="decimal" min="0" step="any" value="60.3"></label>
+    <label data-for="pipe">Wall (mm)<input name="t" type="number" inputmode="decimal" min="0" step="any" value="3.91"></label>
+    <label data-for="hex">Across flats (mm)<input name="s" type="number" inputmode="decimal" min="0" step="any" value="27"></label>
+    <label data-for="ring">Inside diameter (mm), 0 for a disc<input name="i" type="number" inputmode="decimal" min="0" step="any" value="0"></label>
+    <label data-for="flat sheet">Width (mm)<input name="w" type="number" inputmode="decimal" min="0" step="any" value="1000"></label>
+    <label data-for="flat sheet ring">Thickness (mm)<input name="h" type="number" inputmode="decimal" min="0" step="any" value="3"></label>
+    <label data-for="pipe round hex flat sheet">Length of one piece (m)<input name="l" type="number" inputmode="decimal" min="0" step="any" value="6"></label>
+    <label>Pieces<input name="n" type="number" inputmode="numeric" min="1" step="1" value="10"></label>
+  </div>
+  <div class="xi-calc-out">
+    <p>Total weight</p>
+    <output id="exTotal">–</output>
+    <dl>
+      <div><dt id="exUnitName">Per metre</dt><dd id="exUnit">–</dd></div>
+      <div><dt>Per piece</dt><dd id="exPiece">–</dd></div>
+      <div id="exPerKgRow"><dt>Metres in one kilo</dt><dd id="exPerKg">–</dd></div>
+    </dl>
+    <button type="button" class="xi-btn" id="exCalcQuote">Get a price for this</button>
+  </div>
+</form>
+<p id="exCalcError" class="xi-note" role="alert" hidden></p>
+<noscript><p class="xi-note">The calculator needs JavaScript. Without it, use the formulas below.</p></noscript>
 
-        
-
-    	<?php include __DIR__ . '/header.php'; ?>        
-        
-
-
-
-
-
-
-
-
-
-        
-        <main>
-            <h1>Nickel Alloy Weight Calculator <br><span>(Monel, Inconel, Incoloy, Hastelloy)</span></h1>
-            <div id="mat">
-                <div id="mat-input">
-                    <div id="mat-title" class="input-text">Material</div>
-                    <div class="button" id="mat-button"></div>
-                </div>
-            </div>
-            <div id="pro">
-                <div id="pro-input">
-                    <div id="pro-title" class="input-text">Product</div>
-                    <div class="button" id="pro-button"></div>
-                </div>
-            </div>
-            <div id="mode">          
-                <div id="back-button">&ensp;Simple</div>      
-                <div class="batch-button">Batch&ensp;</div>
-            </div>
-            <div id="mat-select">
-                <h2>Please Select the Material</h2>
-                <div>
-                    <h3 style="color: #334155;">MONEL</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel 400</div>
-                        <div class="grade-density">8.80</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel 401</div>
-                        <div class="grade-density">8.91</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel 404</div>
-                        <div class="grade-density">8.91</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel R-405</div>
-                        <div class="grade-density">8.80</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel K-500</div>
-                        <div class="grade-density">8.44</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">Monel 502</div>
-                        <div class="grade-density">8.03</div>
-                    </div>
-                </div>
-                <div>
-                    <h3 style="color: #D97706;">INCONEL</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 600</div>
-                        <div class="grade-density">8.47</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 601</div>
-                        <div class="grade-density">8.11</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 601GC</div>
-                        <div class="grade-density">8.11</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 602CA</div>
-                        <div class="grade-density">7.93</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 603XL</div>
-                        <div class="grade-density">8.54</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 617</div>
-                        <div class="grade-density">8.36</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 625</div>
-                        <div class="grade-density">8.44</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 625LCF</div>
-                        <div class="grade-density">8.44</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 686</div>
-                        <div class="grade-density">8.73</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 690</div>
-                        <div class="grade-density">8.19</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 693</div>
-                        <div class="grade-density">7.77</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 706</div>
-                        <div class="grade-density">8.05</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 718</div>
-                        <div class="grade-density">8.19</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 718SPF</div>
-                        <div class="grade-density">8.19</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 725</div>
-                        <div class="grade-density">8.31</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 740H</div>
-                        <div class="grade-density">8.05</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel X-750</div>
-                        <div class="grade-density">8.28</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 751</div>
-                        <div class="grade-density">8.22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel MA754</div>
-                        <div class="grade-density">8.55</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel MA758</div>
-                        <div class="grade-density">8.14</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">Inconel 783</div>
-                        <div class="grade-density">7.81</div>
-                    </div>
-                </div>
-                <div>
-                    <h3 style="color: #1E293B;">INCOLOY</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 800</div>
-                        <div class="grade-density">7.94</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 800H</div>
-                        <div class="grade-density">7.94</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 800HT</div>
-                        <div class="grade-density">7.94</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 803</div>
-                        <div class="grade-density">7.86</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 825</div>
-                        <div class="grade-density">8.14</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 832</div>
-                        <div class="grade-density">7.75</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 864</div>
-                        <div class="grade-density">8.02</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 890</div>
-                        <div class="grade-density">7.94</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 903</div>
-                        <div class="grade-density">8.25</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 907</div>
-                        <div class="grade-density">8.33</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 908</div>
-                        <div class="grade-density">8.17</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 909</div>
-                        <div class="grade-density">8.19</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 925</div>
-                        <div class="grade-density">8.08</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 926</div>
-                        <div class="grade-density">8.03</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 945</div>
-                        <div class="grade-density">8.2</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 945X</div>
-                        <div class="grade-density">8.2</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy MA956</div>
-                        <div class="grade-density">7.25</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy A-286</div>
-                        <div class="grade-density">7.94</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 020</div>
-                        <div class="grade-density">8.08</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 028</div>
-                        <div class="grade-density">8.00</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy DS</div>
-                        <div class="grade-density">7.86</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 330</div>
-                        <div class="grade-density">8.08</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 25-6HN</div>
-                        <div class="grade-density">8.02</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">Incoloy 27-7MO</div>
-                        <div class="grade-density">8.02</div>
-                    </div>
-                </div>
-                <div>
-                    <h3 style="color: #475569;">HASTELLOY</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy B</div>
-                        <div class="grade-density">9.24</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy B-2</div>
-                        <div class="grade-density">9.22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy B-3</div>
-                        <div class="grade-density">9.22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C</div>
-                        <div class="grade-density">8.90</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C-4</div>
-                        <div class="grade-density">8.64</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C-22</div>
-                        <div class="grade-density">8.69</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C-22HS</div>
-                        <div class="grade-density">8.69</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C-276</div>
-                        <div class="grade-density">8.89</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy C-2000</div>
-                        <div class="grade-density">8.50</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy G-3</div>
-                        <div class="grade-density">8.14</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy G-30</div>
-                        <div class="grade-density">8.22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy G-35</div>
-                        <div class="grade-density">8.22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy N</div>
-                        <div class="grade-density">8.86</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy S</div>
-                        <div class="grade-density">8.75</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy W</div>
-                        <div class="grade-density">9.00</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">Hastelloy X</div>
-                        <div class="grade-density">8.22</div>
-                    </div>
-                </div>
-                <div>
-                    <h3 style="color: #909570;">STELLITE</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 1</div>
-                        <div class="grade-density">8.70</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 3</div>
-                        <div class="grade-density">8.70</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 4</div>
-                        <div class="grade-density">8.80</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 6</div>
-                        <div class="grade-density">8.44</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 6B</div>
-                        <div class="grade-density">8.39</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 6K</div>
-                        <div class="grade-density">8.39</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 12</div>
-                        <div class="grade-density">8.50</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 19</div>
-                        <div class="grade-density">8.36</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 20</div>
-                        <div class="grade-density">8.77</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 21</div>
-                        <div class="grade-density">8.33</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 31</div>
-                        <div class="grade-density">8.61</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 190</div>
-                        <div class="grade-density">8.66</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Stellite">Stellite 694</div>
-                        <div class="grade-density">9.00</div>
-                    </div>
-                </div>
-                <div>
-                    <h3 style="color: #666;">OTHERS</h3>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nickel">Nickel 200</div>
-                        <div class="grade-density">8.89</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nickel">Nickel 201</div>
-                        <div class="grade-density">8.89</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nickel">Nickel 270</div>
-                        <div class="grade-density">8.91</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 75</div>
-                        <div class="grade-density">8.37</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 80A</div>
-                        <div class="grade-density">8.19</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 81</div>
-                        <div class="grade-density">8.06</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 86</div>
-                        <div class="grade-density">8.54</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 90</div>
-                        <div class="grade-density">8.18</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 105</div>
-                        <div class="grade-density">8.01</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 115</div>
-                        <div class="grade-density">7.85</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 263</div>
-                        <div class="grade-density">8.36</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic 901</div>
-                        <div class="grade-density">8.14</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic PE11</div>
-                        <div class="grade-density">8.02</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic PE16</div>
-                        <div class="grade-density">8.00</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nimonic">Nimonic PK33</div>
-                        <div class="grade-density">8.21</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nitronic">Nitronic 50</div>
-                        <div class="grade-density">7.80</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Nitronic">Nitronic 60</div>
-                        <div class="grade-density">7.62</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Precision">Precision 4J36</div>
-                        <div class="grade-density">8.05</div>
-                    </div>
-                </div>
-            </div>
-            <div id="pro-select">
-                <h2>Please Select the Product</h2>
-                <div class="button pro-button">
-                    <div id="ill-1"></div>
-                    <div class="pro-name">Round Pipe</div>
-                </div>
-                <div class="button pro-button">
-                    <div id="ill-2"></div>
-                    <div class="pro-name">Round Bar</div>
-                </div>
-                <div class="button pro-button">
-                    <div id="ill-3"></div>
-                    <div class="pro-name">Flat Bar</div>
-                </div>
-                <div class="button pro-button">
-                    <div id="ill-4"></div>
-                    <div class="pro-name">Hexagon Bar</div>
-                </div>
-                <div class="button pro-button">
-                    <div id="ill-5"></div>
-                    <div class="pro-name">Square Bar</div>
-                </div>
-                <div class="button pro-button">
-                    <div id="ill-6"></div>
-                    <div class="pro-name">Sheet / Plate</div>
-                </div>
-            </div>
-            <div id="calc-form">
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Outside Diameter (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Wall Thickness (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (m)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Diameter (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (m)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Width (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Thickness (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (m)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Opposite Side (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (m)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Side Width (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (m)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <form class="calc-form">
-                    <input type="text" maxlength="12" placeholder="Thickness (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Width (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Length (mm)" class="input form-input">
-                    <input type="text" maxlength="12" placeholder="Amount (pcs)" class="input form-input amount">
-                    <div class="confirm-button button">GO</div>
-                    <div class="result result-kg">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">kg</div>
-                    </div>
-                    <div class="result result-ton">
-                        <div class="result-text">Result</div>
-                        <div class="result-unit">t</div>
-                        <div class="switch">Switch</div>
-                    </div>
-                    <p class="error">&emsp;</p>
-                </form>
-                <div id="batch-frame">
-                    <textarea id="data-input" class="input"></textarea>
-                    <textarea id="amount-input" class="input"></textarea>
-                    <div class="confirm-button-2 button">GO</div>
-                    <div id="weight-output"></div>
-                    <div id="amount-all">Result</div>
-                    <div id="weight-all">Result</div>
-                    <div id="unit-switch" class="button">kg</div>
-                    <p class="error" id="batch-error">&emsp;</p>
-                </div>
-            </div>
-        </main>
-
-
-        <aside id="bookmark" class="" aria-label="Bookmark this page">
-            <div id="bookmark-des">
-                <div>Is This Page Useful?</div>
-                <div>Add to Bookmark</div>
-            </div>
-        </aside>
-        <aside id="calc-cta" class="">
-            <div id="calc-contact-cross"></div>
-            <div id="calc-contact-text">Need Nickel Alloy Products?</div>
-            <div id="calc-contact-button" class="click-event">
-                <img src="exomet/image/emaillogo.svg" alt="you can contact us to get a free quote for nickel alloy products" loading="lazy" width="76" height="76">
-                <p>Request Technical Quote</p>
-            </div>
-        </aside>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
-        <script src="exomet/tools/calc.js?v=b3884bde"></script>
-</body>
-
-</html>
+<h2>The formulas</h2>
+<p>All sizes in mm and density in g/cm³. The result is kilos per metre.</p>
+<?php ex_table(['Shape', 'Formula', 'Example in Inconel 625 (8.44)'], [
+    ['Pipe and tube', '(outside diameter − wall) × wall × 0.0031416 × density', '60.3 × 3.91 mm: ' . ex_kg(ex_weight('pipe', 60.3, 3.91, 8.44))],
+    ['Round bar and wire', 'diameter × diameter × 0.0007854 × density', '50 mm: ' . ex_kg(ex_weight('round', 50, 0, 8.44))],
+    ['Hexagon bar', 'across flats × across flats × 0.000866 × density', '27 mm: ' . ex_kg(ex_weight('hex', 27, 0, 8.44))],
+    ['Flat, square, strip', 'width × thickness × density ÷ 1,000', '50 × 10 mm: ' . ex_kg(ex_weight('flat', 50, 10, 8.44))],
+    ['Sheet and plate', 'thickness × density, for one square metre', '10 mm: ' . ex_kg(ex_weight('sheet', 10, 0, 8.44))],
+]); ?>
+<h2>Inch pipe sizes and walls</h2>
+<p>Outside diameter and wall in mm, to ASME B36.19M. This is the standard for stainless and nickel alloy pipe.</p>
+<?php ex_table(['Size, inch', 'Outside diameter', 'Schedule 5S', 'Schedule 10S', 'Schedule 40S', 'Schedule 80S'], array_map(
+    fn(string $size, array $d): array => array_merge([$size], array_map(fn(float $v, int $i): string => number_format($v, $i ? 2 : 1), $d, array_keys($d))),
+    array_map('strval', array_keys(EX_PIPE_SIZES)),
+    EX_PIPE_SIZES
+)); ?>
+<script src="<?= ex_asset('exomet/weight-calculator.js') ?>" defer></script>
+<?php ex_page_end('nickel-alloy-weight-calculator', 'Send your list for a price');

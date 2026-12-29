@@ -1,94 +1,32 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-    
-<head>
-       
-    	<meta charset="utf-8">
-    	<title>Tools -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/tools">
-    	<meta name="keywords" content="EXOMET ALLOYS, Tools">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="Useful Tools for Nickel Alloy Products and Grades">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Tools -- EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/tools">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="Useful Tools for Nickel Alloy Products and Grades">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <!--<link rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/-->
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools.css?v=e43e0a20"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/tools", "url": "https://www.exometalloys.com/tools", "name": "Tools", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/tools#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/tools#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
-
-
-
-
-
-    <body style="overflow: scroll; overflow-x: hidden;">
-
-        
-
-    		<?php include __DIR__ . '/header.php'; ?>         
-        
-
-
-
-
-
-
-
-
-
-
-
-        <main>
-            <section id="g-head">
-                <h1><span>Tools</span></h1>
-                <ol id="breadol" aria-label="Breadcrumb">
-                    <li><a href="/"><b>Home</b></a></li>
-                    <li>Tools</li>
-                </ol>
-            </section>
-            <section id="g-choose">
-                <a class="g-choose button" href="/nickel-alloy-weight-calculator">
-                    <div>
-                        <img src="exomet/image/tools/calc.svg" alt="" width="57" height="57">
-                        <h2>Nickel Alloy Weight <br>Calculator</h2>
-                    </div>
-                </a>
-                <a class="g-choose button" href="/nickel-alloy-grades-comparison">
-                    <div>
-                        <img src="exomet/image/tools/comparison.svg" alt="" width="57" height="57">
-                        <h2>Nickel Alloy Grades <br>Comparison</h2>                     
-                    </div>
-                </a>
-                <a class="g-choose button" href="/pipe-schedule-calculator">
-                    <div>
-                        <img src="exomet/image/tools/sch.svg" alt="" width="57" height="57">
-                        <h2>Pipe Schedule <br>Calculator</h2>
-                    </div>
-                </a>
-                <a class="g-choose button" href="/alloy-unit-conversion">
-                    <div>
-                        <img src="exomet/image/tools/unit.svg" alt="" loading="lazy" width="57" height="57">
-                        <h2>Alloy & Steel <br>Unit Conversion</h2>
-                    </div>
-                </a>
-                <a class="g-choose button" href="/metal-price">
-                    <div>
-                        <img src="exomet/image/tools/price.svg" alt="" loading="lazy" width="57" height="57">
-                        <h2>Metal <br>Price</h2>
-                    </div>
-                </a>
-            </section>
-        </main>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
-</body>
-
-</html>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
+ex_page_top([
+    'type' => 'CollectionPage',
+    'slug' => 'tools',
+    'name' => 'Tools',
+    'title' => 'Tools for Buyers: Weight, Grade Comparison, Price Guide — EXOMET ALLOYS',
+    'description' => 'Free tools for alloy buyers: weight calculator for pipe, bar, sheet and wire, grade comparison for 80 alloys, a guide to nickel alloy prices and catalogues.',
+    'h1' => 'Tools for Buyers',
+    'lead' => 'Work out the weight, compare two grades and see what stands behind a price, before you send the enquiry.',
+]);
+ex_link_cards([
+    'nickel-alloy-weight-calculator' => ['Weight Calculator', 'Pipe, bar, sheet and wire in any alloy, with pipe sizes built in'],
+    'nickel-alloy-grades-comparison' => ['Grade Comparison', 'Two alloys next to each other, or all 80 in one table'],
+    'nickel-price' => ['How Prices Are Made', 'What moves the price of a nickel alloy'],
+    'catalogues' => ['Catalogues', 'PDF files with grades, sizes and standards'],
+    'how-to-order' => ['How to Order', 'What to send and what happens next'],
+    'grades' => ['List of Grades', 'Find an alloy by UNS or W.Nr. number'],
+]);
+?>
+<h2>Useful conversions</h2>
+<?php ex_table(['From', 'To', 'Do this'], [
+    ['Inches', 'Millimetres', '× 25.4'],
+    ['Feet', 'Metres', '× 0.3048'],
+    ['Pounds', 'Kilos', '× 0.4536'],
+    ['ksi (strength)', 'MPa', '× 6.895'],
+    ['psi (pressure)', 'bar', '÷ 14.5'],
+    ['°F', '°C', '− 32, then ÷ 1.8'],
+    ['lb/in³ (density)', 'g/cm³', '× 27.68'],
+]); ?>
+<?php ex_page_end('tools', 'Send your list for a price');

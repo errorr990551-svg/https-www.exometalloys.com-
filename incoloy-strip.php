@@ -21,19 +21,19 @@ ex_page_top([
 ?>
 <h2>Start with the job</h2>
 <?php ex_table(['Job', 'Grade to ask for', 'Usual standard'], [
-    ['Heater sheaths and hot parts below about 600 °C', '<a href="/incoloy-800-strip">800</a> (N08800)', 'ASTM B409'],
-    ['Parts that carry load above about 600 °C', '<a href="/incoloy-800h-strip">800H</a> (N08810) or <a href="/incoloy-800ht-strip">800HT</a> (N08811)', 'ASTM B409'],
-    ['Furnace belts, trays and muffles', '<a href="/incoloy-330-strip">330</a> (N08330)', 'ASTM B536'],
-    ['Sulphuric or phosphoric acid, sour gas', '<a href="/incoloy-825-strip">825</a> (N08825)', 'ASTM B424'],
-    ['Sulphuric acid plants', '<a href="/incoloy-020-strip">020</a> (N08020)', 'ASTM B463'],
-    ['Seawater and other salty water', '<a href="/incoloy-926-strip">926</a> (N08926) or <a href="/incoloy-25-6hn-strip">25-6HN</a> (N08367)', 'ASTM B625 or B688'],
+    ['Heater sheaths and hot parts below about 600 °C', '<a href="/incoloy-800">800</a> (N08800)', 'ASTM B409'],
+    ['Parts that carry load above about 600 °C', '<a href="/incoloy-800h">800H</a> (N08810) or <a href="/incoloy-800ht">800HT</a> (N08811)', 'ASTM B409'],
+    ['Furnace belts, trays and muffles', '<a href="/incoloy-330">330</a> (N08330)', 'ASTM B536'],
+    ['Sulphuric or phosphoric acid, sour gas', '<a href="/incoloy-825">825</a> (N08825)', 'ASTM B424'],
+    ['Sulphuric acid plants', '<a href="/incoloy-020">020</a> (N08020)', 'ASTM B463'],
+    ['Seawater and other salty water', '<a href="/incoloy-926">926</a> (N08926) or <a href="/incoloy-25-6hn">25-6HN</a> (N08367)', 'ASTM B625 or B688'],
     ['Flexible exhaust couplings', '<a href="/incoloy-864-strip">864</a> (S35135)', 'ASTM A240'],
-    ['Hot springs, clips and rings', '<a href="/incoloy-a-286-strip">A-286</a> (S66286)', 'AMS 5525'],
-    ['Oil and gas parts that need high strength', '<a href="/incoloy-925-strip">925</a> (N09925)', 'ASTM B872'],
+    ['Hot springs, clips and rings', '<a href="/incoloy-a-286">A-286</a> (S66286)', 'AMS 5525'],
+    ['Oil and gas parts that need high strength', '<a href="/incoloy-925">925</a> (N09925)', 'ASTM B872'],
     ['Superconductor cable jackets', '<a href="/incoloy-908-strip">908</a> (N09908)', 'ASTM B872'],
-    ['Parts that must hardly grow when heated', '<a href="/incoloy-903-strip">903</a> or <a href="/incoloy-909-strip">909</a>', 'Agree in the order'],
+    ['Parts that must hardly grow when heated', '<a href="/incoloy-903">903</a> or <a href="/incoloy-909">909</a>', 'Agree in the order'],
 ]); ?>
-<p class="xi-grades">We also supply <a href="/incoloy-028-strip">028</a>, <a href="/incoloy-27-7mo-strip">27-7MO</a>, <a href="/incoloy-803-strip">803</a>, <a href="/incoloy-832-strip">832</a>, <a href="/incoloy-890-strip">890</a> and <a href="/incoloy-ds-strip">DS</a>. The <a href="/incoloy">Incoloy guide</a> compares the alloys in other forms.</p>
+<p class="xi-grades">We also supply <a href="/incoloy-028">028</a>, <a href="/incoloy-27-7mo">27-7MO</a>, <a href="/incoloy-803">803</a>, <a href="/incoloy-832">832</a>, <a href="/incoloy-890">890</a> and <a href="/incoloy-ds">DS</a>. The <a href="/incoloy">Incoloy guide</a> compares the alloys in other forms.</p>
 
 <h2>800, 800H or 800HT?</h2>
 <p>All three share one basic recipe. The difference is how they behave when they stay hot under load.</p>

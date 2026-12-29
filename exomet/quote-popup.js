@@ -32,7 +32,7 @@
     if (saved && saved.until > Date.now()) { contact = saved.contact; showContact(); }
   } catch (e) {}
 
-  /* ---------- What the page is about, for example /inconel-625-flange. It is added to the inquiry ---------- */
+  /* ---------- What the page is about, for example /inconel-625-wires. It is added to the inquiry ---------- */
   var PRODUCTS = {
     'seamless-pipe-tube': 'Seamless Pipe & Tube',
     'welded-pipe-tube': 'Welded Pipe & Tube',
@@ -59,8 +59,6 @@
     return { grade: g ? g[1].charAt(0).toUpperCase() + g[1].slice(1) + ' ' + g[2].toUpperCase() : '', product: product };
   })();
 
-  var asked = ''; // the product whose own button was pressed, for example "Flanges" on /inconel-625
-
   /* ---------- The form, in the popup and on the contact page ---------- */
   document.querySelectorAll('.exq-box').forEach(function (box) {
     var form = box.querySelector('.exq-form');
@@ -81,7 +79,7 @@
       form.hidden = false;
       done.hidden = true;
       error.textContent = '';
-      var about = (page.grade + ' ' + (asked || page.product)).trim();
+      var about = (page.grade + ' ' + page.product).trim();
       fields.message.placeholder = about ? about + ': size, quantity and delivery country' : hint;
     };
 
@@ -90,7 +88,7 @@
       if (submit.disabled) return;
       var data = new FormData(form);
       data.append('grade', page.grade);
-      data.append('product', asked || page.product);
+      data.append('product', page.product);
       data.append('page_url', location.href);
       submit.disabled = true;
       submit.textContent = 'Sending...';
@@ -148,23 +146,13 @@
   document.addEventListener('click', function (e) {
     var link = e.target.closest('[data-contact]');
     if (link && contact) return;
-    var b = link || e.target.closest('.js-open-quote, .ex-btn-quote, .click-event');
+    var b = link || e.target.closest('.js-open-quote, .ex-btn-quote');
     if (!b || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     e.stopPropagation();
-    var name = b.matches('.contactbutton-2') && b.parentNode.querySelector('.products-main > p');
-    asked = name ? name.textContent.replace(/\s+/g, ' ').trim() : '';
-    if (page.grade && asked.toLowerCase().indexOf(page.grade.toLowerCase()) === 0) asked = asked.slice(page.grade.length).trim();
     var key = link ? link.getAttribute('data-contact') : 'quote';
     open(/^(phone2|landline)$/.test(key) ? 'phone' : key, true);
   }, true);
-
-  // On most pages the quote buttons are plain boxes, so make them work with the keyboard too
-  document.querySelectorAll('div.click-event').forEach(function (b) { b.tabIndex = 0; b.setAttribute('role', 'button'); if (!b.textContent.trim()) b.setAttribute('aria-label', 'Get a quote'); });
-  document.addEventListener('keydown', function (e) {
-    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('div.click-event')) { e.preventDefault(); e.target.click(); }
-  });
-  document.querySelectorAll('#m-p, #p-p, .table-container2, .process-choose, #mat-select').forEach(function (b) { b.tabIndex = 0; });
 
   if (location.hash === '#quote-section') open('quote', true);
 

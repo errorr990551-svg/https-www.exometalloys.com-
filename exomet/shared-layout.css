@@ -415,19 +415,13 @@ footer.ex-site-footer::after {
   .ex-footer-grid { grid-template-columns: repeat(3, 1fr); gap: 32px 28px; }
   .ex-footer-brand { grid-column: 1 / -1; }
   .ex-footer-brand p { max-width: 60ch; }
-  .spec-h::before { width: 138px; height: 138px; left: calc(50% - 69px); }
-  /* Industries under each alloy: three round pictures in a row */
-  :is(#solution-container, #solution-container-2) { justify-content: center; }
-  :is(#solution-container, #solution-container-2) > a:nth-child(n) { width: 29vw; height: 29vw; transform: none; }
-  :is(#solution-container, #solution-container-2) .solutions-photo { width: 29vw; }
-  :is(#solution-container, #solution-container-2) > a > h3 { width: 25vw; font-size: 19px; line-height: 1.25; }
 }
 /* Fingers need room: links on touch screens get a taller tap area */
 @media (max-width: 1024px) {
   .ex-top-contact a { display: inline-block; padding: 5px 0; }
   .ex-footer-col ul a, .ex-footer-bottom a { display: inline-block; padding: 4px 0; }
-  .xi-hero nav a, #breadol a { position: relative; }
-  .xi-hero nav a::before, #breadol a::before { content: ""; position: absolute; inset: -12px -6px; }
+  .xi-hero nav a { position: relative; }
+  .xi-hero nav a::before { content: ""; position: absolute; inset: -12px -6px; }
 }
 /* Small laptops: a tighter menu, so that it stays on one line */
 .ex-nav-link { white-space: nowrap; }
@@ -440,14 +434,6 @@ footer.ex-site-footer::after {
 
 /* The width and height on every <img> only reserve its shape while it loads. Page styles still set its size. */
 :where(img) { width: auto; height: auto; }
-
-/* Links to related products, above the footer */
-.ex-related { max-width: 1280px; margin: 0 auto; padding: 40px 24px 56px; box-sizing: border-box; font-family: Inter, 'Segoe UI', sans-serif; text-align: left; }
-.ex-related h2 { margin: 28px 0 14px; padding: 0; font-family: 'Plus Jakarta Sans', Inter, sans-serif; font-size: 20px; line-height: 1.3; font-weight: 700; color: #0F172A; }
-.ex-related ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.ex-related li { margin: 0; padding: 0; }
-.ex-related a { display: block; padding: 9px 14px; border: 1px solid #CBD5E1; border-radius: 8px; background: #fff; font-size: 14px; line-height: 1.4; color: #1E293B; text-decoration: none; }
-.ex-related a:hover, .ex-related a:focus-visible { border-color: #B45309; color: #B45309; }
 
 /* Facts above the footer, addresses, and the extra row in the Products menu */
 .ex-facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px 24px; margin: 0 0 44px !important; padding: 0 0 28px !important; border-bottom: 1px solid rgba(255, 255, 255, .14); list-style: none; }
@@ -487,82 +473,10 @@ footer.ex-site-footer::after {
 }
 @media print { .ex-bar { display: none; } }
 
-/* Buttons that open the quote form */
-.click-event { cursor: pointer; }
-.click-event:focus-visible { outline: 3px solid #D97706; outline-offset: 3px; }
-:is(#contactbutton, #contactbutton2, .contactbutton).click-event { display: flex; align-items: center; justify-content: center; gap: .5em; box-sizing: border-box; padding: 0 1em; }
-:is(#contactbutton, #contactbutton2, .contactbutton).click-event > :is(img, p) { position: static; flex: none; margin: 0; }
-:is(#contactbutton, #contactbutton2, .contactbutton).click-event > p { width: auto; line-height: 1.2; white-space: nowrap; }
-
-/* Element names inside the light parts of the composition bars */
-:is(.Cr, .Mo, .Ti, .Al, .Cu, .Ce, .S, .Si, .Fe, .Ni, .Co, .Mg) > .chemeicalp { color: #1E293B; }
-
-/* Data tables on grade and product pages: dark text on white. They used to lie on a photo. */
-#data-sheet, #technical-sheet-1 { background: #F8FAFC none !important; }
-#data-sheet::before, #data-sheet::after { content: none !important; }
-:is(#data-sheet, #technical-sheet-1) :is(h2, h2 > span, h3, caption) { color: #0F172A !important; text-shadow: none !important; }
-#data-sheet .tolerence-table, #technical-sheet-1 .tolerence-table { border: 1px solid #CBD5E1; border-collapse: collapse; background: #fff; color: #1E293B; }
-:is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { padding: .55em .7em; border: 1px solid #CBD5E1; text-align: center; }
-:is(#data-sheet, #technical-sheet-1) .tolerence-table th { background: #EEF2F7; color: #0F172A; }
-@media (max-width: 1024px) {
-  :is(#data-sheet, #technical-sheet-1) .tolerence-table { width: max-content !important; min-width: 90vw; max-width: 900px; left: 0; margin: 0 5vw; padding: 0; }
-  :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { font-size: 14px; line-height: 1.4; }
-}
-
-/* Product pages: the specifications lie on a solid panel, and on phones the photo stays above them */
-#specifications-features-1::before { background-color: #EDEDED !important; }
-@media (max-width: 1024px) {
-  #specifications-features-1 > #specifications-features-2 { position: relative; top: auto; }
-  #specifications-features-1 > #specifications-features-3 { padding-bottom: 12vw; }
-  /* Grade panels are wider than the screen, so keep each alloy name in view */
-  [id^="gradeframe"] > .grade-class { width: 72vw; margin: 4vw 98vw 4vw 5vw; }
-  #alloypage-out::before { content: "Swipe sideways for more grades \2192"; position: sticky; left: 0; display: block; padding: 0 0 10px; text-align: center; font: 600 14px/1.4 Inter, 'Segoe UI', sans-serif; color: #475569; }
-  main p { text-align: left; }
-}
-
-/* Grade pages: the size of the title follows the width as well as the height of the screen,
-   and the photos beside it leave room for the numbers. .long = names with 4 letters or more. */
-@media (min-width: 1025px) {
-  body:has(#main-page > #main-title) { --u: min(1vh, 1vw); --half: 47; }
-  body:has(#main-page > #main-title.long) { --u: min(1vh, .8vw); --half: 62; }
-  body:has(#main-page > #main-title)::before, body:has(#main-page > #main-title)::after { background-size: max(0px, min(38vh, calc(50vw - var(--half) * var(--u)))); }
-  #main-page > #main-title > h1 { line-height: calc(9 * var(--u)); padding: 0 calc(6 * var(--u)); }
-  #main-title .h1-1 { font-size: calc(4 * var(--u)); }
-  #main-title .h1-2 { font-size: calc(18 * var(--u)); white-space: nowrap; }
-  #main-page > #main-title > div { width: calc(25 * var(--u)); height: calc(5 * var(--u)); font-size: calc(4 * var(--u)); line-height: calc(5 * var(--u)); white-space: nowrap; }
-  #main-page > #main-title > div::before, #main-page > #main-title > div::after { width: 100%; }
-}
-/* No room for the photos on tablets, nor beside long names on small laptops */
-@media (max-width: 1024px) { body:has(#main-page > #main-title)::before, body:has(#main-page > #main-title)::after { display: none; } }
-@media (max-width: 1240px) { body:has(#main-page > #main-title.long)::before, body:has(#main-page > #main-title.long)::after { display: none; } }
-:is(#data-sheet, #technical-sheet-1) .tolerence-table, :is(#data-sheet, #technical-sheet-1) .tolerence-table :is(th, td) { text-shadow: none; box-shadow: none; }
-
-/* The moving shapes behind product pages stay behind the header and footer, and off on phones */
 .ex-top-bar, .ex-site-footer { position: relative; z-index: 2; }
-@media (max-width: 1024px) { #background-thing { display: none; } }
-
-/* Readable text colours on the older pages */
-#fold > div, #fold5 > div { color: #fff !important; }
-.pro-div-3 { color: #334155 !important; }
-:is(.cr-matrix, .mo-matrix, .al-matrix, .ti-matrix, .cu-matrix, .fe-matrix, .co-matrix, .ni-matrix) { color: #1E293B !important; }
-.inconel-point { color: #B45309 !important; }
-.popular { opacity: 1 !important; }
-
-/* Phones: a dark layer behind the white process drawings, and room for the price button text */
-@media (max-width: 1024px) {
-  #process-formula-1 { background-image: linear-gradient(rgba(15, 23, 42, .78), rgba(15, 23, 42, .78)), url(image/products/process-mobile.webp) !important; }
-}
-.price-lm { width: fit-content !important; margin-left: auto !important; margin-right: auto !important; padding-left: 1em !important; padding-right: 1em !important; white-space: nowrap; }
-
-/* Price pages and small headings: darker text */
-#current-price, #current-price > span, .circle-0 .value span { color: #334155 !important; }
-#con-1 .price { opacity: 1 !important; }
-h1 #small-h, #small-h { color: #475569; }
 
 /* Buying guides on the alloy family and industry pages (includes/guides) */
 .ex-guide { max-width: 1080px; margin: 0 auto; padding: 32px 24px 56px; box-sizing: border-box; font: 400 17px/1.65 Inter, 'Segoe UI', sans-serif; color: #1E293B; text-align: left; }
-#grade-section + .ex-guide { padding-top: 64px; }
-#grade-section:has(+ .ex-guide) .grade-div-2 { animation: none; } /* the grade bars would fly over the guide while the page opens */
 .ex-guide * { box-sizing: border-box; }
 .ex-guide h2 { margin: 0 0 14px; padding: 0; font: 700 clamp(25px, 3vw, 32px)/1.22 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-align: left; text-wrap: balance; }
 .ex-guide h3 { margin: 36px 0 10px; padding: 0; font: 700 21px/1.35 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-wrap: balance; }
@@ -603,7 +517,7 @@ h1 #small-h, #small-h { color: #475569; }
 .ex-faqs .xi-faq a:hover { color: #B45309; }
 .ex-faqs :is(a, button, summary):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
 @media (max-width: 600px) {
-  .ex-guide, #grade-section + .ex-guide { padding: 24px 18px 40px; }
+  .ex-guide { padding: 24px 18px 40px; }
   .ex-guide table { font-size: 15px; }
   .ex-guide :is(th, td) { padding: 10px 11px; }
   .ex-guide-cta button { width: 100%; }

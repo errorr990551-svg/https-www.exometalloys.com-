@@ -22,16 +22,16 @@ ex_page_top([
 <h2>Welding wire or plain wire?</h2>
 <p>Settle this first. Both can have the same diameter and almost the same chemistry, but they are sold to different standards. Welding wire has a code that your welding inspector will look for on the label.</p>
 <?php ex_table(['Grade', 'Welding wire code', 'Where the grade is used'], [
-    ['<a href="/hastelloy-c-276-wire">C-276</a> (N10276)', '<a href="/hastelloy-c-276-filler-metal">ERNiCrMo-4</a>', 'Strong acids with chlorides, scrubbers, sour gas'],
-    ['<a href="/hastelloy-c-22-wire">C-22</a> (N06022)', '<a href="/hastelloy-c-22-filler-metal">ERNiCrMo-10</a>', 'Mixed acids, chlorine, pharmaceutical plants'],
-    ['<a href="/hastelloy-c-2000-wire">C-2000</a> (N06200)', '<a href="/hastelloy-c-2000-filler-metal">ERNiCrMo-17</a>', 'Sulphuric and hydrochloric acid when conditions change'],
-    ['<a href="/hastelloy-c-4-wire">C-4</a> (N06455)', '<a href="/hastelloy-c-4-filler-metal">ERNiCrMo-7</a>', 'Welded parts in hot acid'],
-    ['<a href="/hastelloy-b-3-wire">B-3</a> (N10675)', '<a href="/hastelloy-b-3-filler-metal">ERNiMo-10</a>', 'Hydrochloric acid with no air or iron salts in it'],
-    ['<a href="/hastelloy-g-35-wire">G-35</a> (N06035)', '<a href="/hastelloy-g-35-filler-metal">ERNiCrMo-22</a>', 'Fertiliser plants making phosphoric acid'],
-    ['<a href="/hastelloy-x-wire">X</a> (N06002)', '<a href="/hastelloy-x-filler-metal">ERNiCrMo-2</a>', 'Hot gas: burners, furnace mesh, engine parts'],
-    ['<a href="/hastelloy-w-wire">W</a> (N10004)', '<a href="/hastelloy-w-filler-metal">ERNiMo-3</a>', 'Joining unlike metals, engine repair'],
+    ['<a href="/hastelloy-c-276">C-276</a> (N10276)', 'ERNiCrMo-4', 'Strong acids with chlorides, scrubbers, sour gas'],
+    ['<a href="/hastelloy-c-22-wires">C-22</a> (N06022)', 'ERNiCrMo-10', 'Mixed acids, chlorine, pharmaceutical plants'],
+    ['<a href="/hastelloy-c-2000">C-2000</a> (N06200)', 'ERNiCrMo-17', 'Sulphuric and hydrochloric acid when conditions change'],
+    ['<a href="/hastelloy-c-4">C-4</a> (N06455)', 'ERNiCrMo-7', 'Welded parts in hot acid'],
+    ['<a href="/hastelloy-b-3">B-3</a> (N10675)', 'ERNiMo-10', 'Hydrochloric acid with no air or iron salts in it'],
+    ['<a href="/hastelloy-g-35">G-35</a> (N06035)', 'ERNiCrMo-22', 'Fertiliser plants making phosphoric acid'],
+    ['<a href="/hastelloy-x">X</a> (N06002)', 'ERNiCrMo-2', 'Hot gas: burners, furnace mesh, engine parts'],
+    ['<a href="/hastelloy-w">W</a> (N10004)', 'ERNiMo-3', 'Joining unlike metals, engine repair'],
 ]); ?>
-<p class="xi-grades">We also supply <a href="/hastelloy-b-wire">B</a>, <a href="/hastelloy-b-2-wire">B-2</a>, <a href="/hastelloy-c-wire">C</a>, <a href="/hastelloy-c-22hs-wire">C-22HS</a>, <a href="/hastelloy-g-3-wire">G-3</a>, <a href="/hastelloy-g-30-wire">G-30</a>, <a href="/hastelloy-n-wire">N</a> and <a href="/hastelloy-s-wire">S</a> wire. For the alloys in other forms, see the <a href="/hastelloy">Hastelloy guide</a>.</p>
+<p class="xi-grades">We also supply <a href="/hastelloy-b">B</a>, <a href="/hastelloy-b-2">B-2</a>, <a href="/hastelloy-c">C</a>, <a href="/hastelloy-c-22hs">C-22HS</a>, <a href="/hastelloy-g-3">G-3</a>, <a href="/hastelloy-g-30">G-30</a>, <a href="/hastelloy-n">N</a> and <a href="/hastelloy-s">S</a> wire. For the alloys in other forms, see the <a href="/hastelloy">Hastelloy guide</a>.</p>
 
 <h2>Which standard to write on the order</h2>
 <ul>
@@ -64,7 +64,7 @@ ex_page_top([
 
 <h2>What moves the price</h2>
 <ul>
-  <li><strong>Molybdenum.</strong> C-276 holds about 16% and B-3 about 28%, so watch the <a href="/molybdenum-price">molybdenum price</a> as well as nickel.</li>
+  <li><strong>Molybdenum.</strong> C-276 holds about 16% and B-3 about 28%, so watch the <a href="/nickel-price">molybdenum price</a> as well as nickel.</li>
   <li><strong>Diameter.</strong> Fine wire goes through many more dies than thick wire.</li>
   <li><strong>Spools.</strong> One spool size for the whole order is cheaper to pack than several.</li>
   <li><strong>Heats.</strong> For a big welding job, ask for as few heats as possible. Each new heat can mean another test weld.</li>

@@ -1,5 +1,4 @@
-"""Read alloy names, numbers, standards and sizes from the website's own product pages."""
-import html
+"""Read alloy names, numbers and standards from the website's own data (includes/grades.php and includes/products.php)."""
 import json
 import re
 import subprocess
@@ -16,43 +15,26 @@ GROUPS = {
 }
 
 
-def text(fragment):
-    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', fragment))).strip()
-
-
-def read(slug):
-    path = ROOT / f'{slug}.php'
-    return path.read_text('utf-8', errors='replace') if path.exists() else None
-
-
-def standards(page):
-    """Standards listed on a product page, in page order."""
-    start = page.find('id="standard-page"')
-    if start < 0:
-        return []
-    block = page[start:page.find('</section>', start)]
-    block = re.sub(r'(?s)<p.*', '', block[block.find('</h2>'):])
-    return re.findall(r'(?:ASTM|ASME|AWS|AMS|SAE|ISO|DIN|EN|BS|MSS|GB)[ /A-Z]*[A-Z]?[\d.]+[A-Z]*\d*', text(block))
+def php(code):
+    out = subprocess.run(['php', '-r', f"require '{ROOT}/includes/alloy-pages.php'; echo json_encode({code});"], capture_output=True, text=True, check=True)
+    return json.loads(out.stdout)
 
 
 def alloys():
-    """One entry per grade: name, family, address, UNS and W.Nr. numbers, and the first standards for each product."""
-    index = (ROOT / 'index.md').read_text('utf-8')
+    """One entry per grade: name, family, address, UNS and W.Nr. numbers, and the standards for each product."""
+    names, data, products = php('[ex_grades(), ex_grade_data(), ex_product_data()]')
     out = []
-    for name, slug in re.findall(r'\[([^\]]+)\]\(https://www\.exometalloys\.com/([a-z0-9-]+)\)', index):
-        family = name.split()[0]
-        if family not in FAMILIES or '-' not in slug:
-            continue
-        head = text(re.search(r'(?s)<title>(.*?)</title>', read(slug))[1]) + ' ' + text(read(slug))[:3000]
-        uns = re.search(r'UNS ([A-Z]\d{5})', head)
-        wnr = re.search(r'<div>\s*W\.? ?Nr\.? ?(\d\.\d{4})', read(slug)) or re.search(r'W\.? ?Nr\.? ?(\d\.\d{4})', head)
-        products = {}
-        for forms in GROUPS.values():
-            for form, _ in forms:
-                page = read(f'{slug}-{form}')
-                if page:
-                    products[form] = standards(page)
-        out.append({'name': name, 'family': family, 'slug': slug, 'uns': uns and uns[1], 'wnr': wnr and wnr[1], 'products': products})
+    for slug, (name, family) in names.items():
+        grade = data[slug]
+        listed = {}
+        for form, product in products.items():
+            if 'standards' in product:
+                codes = [code for code, links in product['standards'] if f'"/{slug}"' in links]
+            else:
+                codes = [grade['standards'][f] for f in product['forms'] if f in grade['standards']]
+            if codes:
+                listed[form] = re.split(r', | and | or ', re.sub(r' \([^)]*\)', '', ', '.join(dict.fromkeys(codes))))
+        out.append({'name': name, 'family': family, 'slug': slug, 'uns': grade['uns'], 'wnr': grade['wnr'], 'products': listed})
     return out
 
 

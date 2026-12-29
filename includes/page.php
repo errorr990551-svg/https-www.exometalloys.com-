@@ -10,7 +10,8 @@ function ex_asset(string $path): string
 
 /**
  * Start an information page: head, menu and heading.
- * $page: type (schema.org page type, optional), slug, parent ([name, slug] of the page above it, optional), name (short, for the breadcrumb), title, description, h1, lead (may hold links), faq (question => answer).
+ * $page: type (schema.org page type, optional), slug, parent ([name, slug] of the page above it, optional), name (short, for the breadcrumb), title, description, h1, lead (may hold links), faq (question => answer),
+ * photo ([file in exomet/image/photos, description], optional), facts (label => value, optional): shown beside the heading.
  */
 function ex_page_top(array $page): void
 {
@@ -61,7 +62,8 @@ function ex_page_top(array $page): void
   <?php include dirname(__DIR__) . '/header.php'; ?>
   <main>
   <div class="xi-hero">
-    <div class="xi-wrap">
+    <div class="xi-wrap<?= isset($page['photo']) || !empty($page['facts']) ? ' xi-split' : '' ?>">
+      <div>
       <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <?php if (isset($page['parent'])): ?><a href="/<?= ex_h($page['parent'][1]) ?>"><?= ex_h($page['parent'][0]) ?></a> <span aria-hidden="true">/</span> <?php endif; ?><span aria-current="page"><?= ex_h($page['name']) ?></span></nav>
       <h1><?= ex_h($page['h1']) ?></h1>
       <p><?= $page['lead'] ?></p>
@@ -69,6 +71,12 @@ function ex_page_top(array $page): void
         <button type="button" class="xi-btn js-open-quote">Get a Quote</button>
         <a class="xi-btn xi-btn-line" href="/contact-us" data-contact="whatsapp"><span data-text="WhatsApp {}">Chat on WhatsApp</span></a>
       </div>
+      </div>
+<?php if (isset($page['photo'])): ?>
+      <div class="xi-photo"><?php ex_photo($page['photo'][0], $page['photo'][1], '(max-width: 860px) 92vw, 430px', true); ?></div>
+<?php elseif (!empty($page['facts'])): ?>
+      <dl class="xi-facts"><?php foreach ($page['facts'] as $label => $value): ?><div><dt><?= ex_h($label) ?></dt><dd><?= ex_h($value) ?></dd></div><?php endforeach; ?></dl>
+<?php endif; ?>
     </div>
   </div>
   <div class="xi-wrap xi-body">
@@ -104,7 +112,7 @@ function ex_faq_section(array $set): void
   <div class="ex-faqs-list">
 <?php ex_faq($set['faq']); ?>
   </div>
-<?php if (empty($GLOBALS['exCtaShown'])) { ex_guide_cta('Send your list for a price'); } ?>
+<?php if (empty($GLOBALS['exCtaShown'])) { ex_guide_cta($GLOBALS['exCtaText'] ?? 'Send your list for a price'); } ?>
 </section>
 <script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + ex_faq_schema($set['faq'], $url), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
 <?php

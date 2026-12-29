@@ -12,7 +12,7 @@ $exSettings = ExometDB::getSettings();
         <link rel="canonical" href="https://www.exometalloys.com/disclaimer">
   <meta name="description" content="Intellectual property, trademark ownership, and technical data disclaimer for EXOMET ALLOYS." />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=302a8eb2" />
   <link rel="stylesheet" href="exomet/home-modern.css?v=45eb6e35" />
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/disclaimer", "url": "https://www.exometalloys.com/disclaimer", "name": "Legal & Trademark Disclaimer", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/disclaimer#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/disclaimer#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Legal & Trademark Disclaimer", "item": "https://www.exometalloys.com/disclaimer"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
@@ -30,9 +30,9 @@ $exSettings = ExometDB::getSettings();
   <section class="section">
     <div class="container" style="max-width:880px;">
       <div class="panel-box" style="margin-bottom:24px;">
-        <h2>1. Independent Manufacturer &amp; Supplier Status</h2>
+        <h2>1. Independent Supplier</h2>
         <p style="color:#334155; margin-bottom:0;">
-          <strong>EXOMET ALLOYS</strong> is an independent manufacturer, stockist, and global exporter of nickel-based, copper-nickel, and specialty alloy mill products. EXOMET ALLOYS is not affiliated with, endorsed by, or an authorized distributor of Special Metals Corporation, Haynes International, Inc., Kennametal Inc., or any other third-party trademark holder unless explicitly stated in writing.
+          <strong>EXOMET ALLOYS</strong> is an independent supplier, stockist and exporter of nickel-based, copper-nickel, and specialty alloy mill products. EXOMET ALLOYS is not affiliated with, endorsed by, or an authorized distributor of Special Metals Corporation, Haynes International, Inc., Kennametal Inc., or any other third-party trademark holder unless explicitly stated in writing.
         </p>
       </div>
 

@@ -37,11 +37,10 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
           <li><a href="/nickel-alloy">&rsaquo; Products</a></li>
           <li><a href="/grades">&rsaquo; Alloy Grades</a></li>
           <li><a href="/solutions">&rsaquo; Industries</a></li>
-          <li><a href="/tools">&rsaquo; Resources</a></li>
+          <li><a href="/tools">&rsaquo; Tools</a></li>
           <li><a href="/how-to-order">&rsaquo; How to Order</a></li>
           <li><a href="/services">&rsaquo; Cutting &amp; Machining</a></li>
           <li><a href="/catalogues">&rsaquo; Catalogues</a></li>
-          <li><a href="/gallery">&rsaquo; Gallery</a></li>
           <li><a href="/contact-us">&rsaquo; Contact</a></li>
         </ul>
       </div>
@@ -131,13 +130,5 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
   if (btn && nav) {
     btn.addEventListener('click', function(){ nav.classList.toggle('open'); });
   }
-  // Connect all "Contact Now" / "Request Technical Quote" (.click-event) buttons across all pages to the contact page
-  document.addEventListener('click', function(e){
-    var el = e.target && e.target.closest ? e.target.closest('.click-event') : null;
-    if (el) {
-      e.preventDefault();
-      window.location.href = '/contact-us';
-    }
-  });
 })();
 </script>

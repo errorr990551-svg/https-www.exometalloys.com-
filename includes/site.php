@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 /**
  * How the site is organised: alloys, product types and page addresses.
- * Page files are named after their address: /monel-400-elbow is monel-400-elbow.php.
+ * Page files are named after their address: /monel-400 is monel-400.php.
  */
 
 const EX_GRADES = [
@@ -23,16 +23,61 @@ const EX_PRODUCTS = [
     'wires' => ['Wires', ['wire' => 'Wire', 'wire-rod' => 'Wire Rod', 'filler-metal' => 'Filler Metal', 'welding-electrode' => 'Welding Electrode']],
 ];
 
+/** Buying pages for one alloy in one form: alloy => [address => name]. */
+const EX_FORM_BUYING = [
+    'hastelloy-c' => ['hastelloy-c-plate' => 'Hastelloy C plate'],
+    'hastelloy-c-4' => ['hastelloy-c-4-pipes' => 'Hastelloy C-4 pipe'],
+    'hastelloy-c-22' => ['hastelloy-c-22-wires' => 'Hastelloy C-22 wire'],
+    'incoloy-800' => ['incoloy-800-wires' => 'Incoloy 800 wire'],
+    'incoloy-825' => ['incoloy-825-wires' => 'Incoloy 825 wire'],
+    'incoloy-864' => ['incoloy-864-strip' => 'Incoloy 864 strip'],
+    'incoloy-908' => ['incoloy-908-strip' => 'Incoloy 908 strip'],
+    'incoloy-ma956' => ['incoloy-ma956-wire' => 'Incoloy MA956 wire'],
+    'inconel-600' => ['inconel-600-wires' => 'Inconel 600 wire'],
+    'inconel-625' => ['inconel-625-wires' => 'Inconel 625 wire'],
+    'inconel-693' => ['inconel-693-wires' => 'Inconel 693 wire'],
+    'monel-400' => ['monel-400-fittings' => 'Monel 400 fittings'],
+    'monel-k-500' => ['monel-k-500-plate' => 'Monel K-500 plate'],
+];
+
+/** Industry pages: address => [name, one line for lists]. */
+const EX_INDUSTRIES = [
+    'oil-gas' => ['Oil and Gas', 'Hangers, packers, tubing and overlay for sour wells'],
+    'petro-processing' => ['Petrochemical', 'Furnace tubes, acid units and transfer lines'],
+    'chemical-processing' => ['Chemical Processing', 'Reactors, columns and pipe for strong acids'],
+    'power-generation' => ['Power Generation', 'Boiler tubes, headers, bolts and turbine parts'],
+    'marine' => ['Marine', 'Shafts, bolts and pipe for seawater'],
+    'aerospace' => ['Aerospace', 'Bar, sheet and wire to AMS standards'],
+    'automotive' => ['Automotive', 'Exhaust strip, valves and sensor parts'],
+    'pollution-waste' => ['Pollution Control and Waste', 'Scrubbers, ducts and incinerators'],
+    'thermal-processing' => ['Heat Treatment', 'Baskets, trays, belts and radiant tubes'],
+    'electrical-resistance' => ['Heating Elements', 'Sheath tube and strip for electric heaters'],
+    'electric-telecom' => ['Electrical and Telecom', 'Resistance wire and low-magnetic parts'],
+    'welding-products' => ['Welding Products', 'Wire, rod and electrodes by AWS code'],
+];
+
 /** Old page names that do not follow a pattern. */
 const EX_RENAMED = [
     'index' => '',
     'media' => 'tools',
     'satellite' => 'stellite',
-    'pipe-tube' => 'gallery-pipes',
-    'pipe-fitting' => 'gallery-fittings',
-    'bar-rod' => 'gallery-bars',
-    'sheet-coil' => 'gallery-sheets',
-    'wire' => 'gallery-wires',
+    'gallery' => 'nickel-alloy',
+    'gallery-pipes' => 'nickel-alloy-pipes',
+    'gallery-fittings' => 'nickel-alloy-fittings',
+    'gallery-bars' => 'nickel-alloy-bars',
+    'gallery-sheets' => 'nickel-alloy-sheets',
+    'gallery-wires' => 'nickel-alloy-wires',
+    'pipe-tube' => 'nickel-alloy-pipes',
+    'pipe-fitting' => 'nickel-alloy-fittings',
+    'bar-rod' => 'nickel-alloy-bars',
+    'sheet-coil' => 'nickel-alloy-sheets',
+    'wire' => 'nickel-alloy-wires',
+    'metal-price' => 'nickel-price',
+    'cobalt-price' => 'nickel-price',
+    'molybdenum-price' => 'nickel-price',
+    'niobium-price' => 'nickel-price',
+    'pipe-schedule-calculator' => 'nickel-alloy-weight-calculator',
+    'alloy-unit-conversion' => 'tools',
 ];
 
 /**
@@ -47,22 +92,16 @@ const EX_OLD_ARTICLES = [
     'nickel-alloy-plate' => [25],
     'nickel-alloy-wire' => [58],
     'monel' => [26, 64],
-    'monel-400' => [3],
-    'monel-400-round-bar-rod' => [59],
+    'monel-400' => [3, 59],
     'valves' => [17],
     'inconel' => [11, 27, 33, 44, 79],
-    'inconel-600-round-bar-rod' => [66],
-    'inconel-600-seamless-pipe-tube' => [103],
-    'inconel-625' => [16, 77],
-    'inconel-625-seamless-pipe-tube' => [60],
-    'inconel-625-sheet' => [69],
-    'inconel-718-sheet' => [62],
+    'inconel-600' => [66, 103],
+    'inconel-625' => [16, 60, 69, 77],
+    'inconel-718' => [62],
     'incoloy' => [10, 28, 47, 51],
-    'incoloy-800' => [8],
-    'incoloy-800-seamless-pipe-tube' => [97],
+    'incoloy-800' => [8, 97],
     'hastelloy' => [12, 15, 48, 91, 102, 109, 123],
-    'hastelloy-c-276-seamless-pipe-tube' => [78],
-    'hastelloy-c-276-sheet' => [63],
+    'hastelloy-c-276' => [63, 78],
     'hastelloy-x' => [19],
     'stellite' => [73, 116],
     'nickel-alloy-grades-comparison' => [6, 13, 18, 20, 21, 34, 35, 36, 37, 38, 53, 54, 56, 57, 61, 65, 70, 76, 80, 81, 82, 93, 95, 101, 104, 106, 137],
@@ -135,68 +174,33 @@ function ex_find_page(string $path): ?string
         }
     }
     $slug = preg_replace('/^((?:monel|inconel|incoloy|hastelloy)-.+)-nickel-alloy-/', '$1-', $name);
-    return ex_page_exists($slug) && !in_array($slug, ['header', 'footer', 'quote-popup', 'submit-quote'], true) ? '/' . $slug : null;
+    if (ex_page_exists($slug)) {
+        return in_array($slug, ['header', 'footer', 'quote-popup', 'submit-quote'], true) ? null : '/' . $slug;
+    }
+    return ex_old_product($slug);
 }
 
-/** Links from a product page to the same alloy in other forms, and the same form in other alloys. */
-function ex_related_links(): void
+/** The former pages for one alloy in one form, such as /inconel-718-flange => the page about that alloy. */
+function ex_old_product(string $slug): ?string
 {
-    $current = basename((string) ($_SERVER['SCRIPT_FILENAME'] ?? ''), '.php');
-    $types = [];
-    foreach (EX_PRODUCTS as $group => [$label, $items]) {
-        $types[$group] = $label;
-        $types += $items;
+    $groups = [];
+    foreach (EX_PRODUCTS as $group => [, $items]) {
+        $groups += [$group => $group] + array_fill_keys(array_keys($items), $group);
     }
-
     // Longest match first, so /hastelloy-c-22hs-pipes is C-22HS and not C-22 or C.
-    $grade = '';
-    foreach (ex_grades() as $slug => $info) {
-        if (str_starts_with($current, $slug . '-') && isset($types[substr($current, strlen($slug) + 1)]) && strlen($slug) > strlen($grade)) {
-            $grade = $slug;
+    $found = '';
+    foreach (array_keys(ex_grades()) as $grade) {
+        if (str_starts_with($slug, $grade . '-') && isset($groups[substr($slug, strlen($grade) + 1)]) && strlen($grade) > strlen($found)) {
+            $found = $grade;
         }
     }
-    if ($grade === '') {
-        return;
+    if ($found === '') {
+        return null;
     }
-    $type = substr($current, strlen($grade) + 1);
-    [$name, $family] = ex_grades()[$grade];
-
-    $sameGrade = ['/' . $grade => $name . ' Overview'];
-    foreach ($types as $slug => $label) {
-        if ($slug !== $type && ex_page_exists("$grade-$slug")) {
-            $sameGrade["/$grade-$slug"] = $label;
+    foreach (EX_FORM_BUYING[$found] ?? [] as $page => $name) {
+        if ($groups[substr($page, strlen($found) + 1)] === $groups[substr($slug, strlen($found) + 1)]) {
+            return '/' . $page;
         }
     }
-    $sameType = $others = [];
-    foreach (ex_grades() as $slug => [$otherName, $otherFamily]) {
-        if ($slug !== $grade && ex_page_exists("$slug-$type")) {
-            if ($otherFamily === $family) {
-                $sameType["/$slug-$type"] = $otherName;
-            } else {
-                $others["/$slug-$type"] = $otherName;
-            }
-        }
-    }
-    if (count($sameType) < 12) {
-        $sameType += array_slice($others, 0, 12 - count($sameType), true);
-    }
-    $familyType = strtolower($family) . '-' . $type;
-    if (ex_page_exists($familyType)) {
-        $sameType["/$familyType"] = 'All ' . $family . ' ' . $types[$type];
-    }
-    $sameType["/nickel-alloy-$type"] = 'All ' . $types[$type] . ' Alloys';
-    $groups = [['More ' . $name . ' Products', $sameGrade], [$types[$type] . ' in Other Alloys', $sameType]];
-    if (isset(EX_PRODUCTS['pipes'][1][$type])) {
-        $groups[] = ['How Pipe and Tube Is Tested', ['/hydrostatic-testing' => 'Hydrostatic Testing', '/eddy-current-testing' => 'Eddy Current Testing']];
-    }
-
-    echo '<div class="ex-related" role="navigation" aria-label="Related products">';
-    foreach ($groups as [$title, $links]) {
-        echo '<h2>' . htmlspecialchars($title) . '</h2><ul>';
-        foreach ($links as $href => $label) {
-            echo '<li><a href="' . $href . '">' . htmlspecialchars($label) . '</a></li>';
-        }
-        echo '</ul>';
-    }
-    echo '</div>';
+    return '/' . $found;
 }

@@ -20,7 +20,7 @@ http_response_code(404);
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <base href="/">
   <link rel="shortcut icon" href="exomet/favicon.ico">
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008">
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=302a8eb2">
   <style>
     body { margin: 0; }
     .nf { max-width: 760px; margin: 0 auto; padding: 96px 24px; text-align: center; font-family: 'Segoe UI', sans-serif; }

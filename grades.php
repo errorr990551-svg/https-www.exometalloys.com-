@@ -1,105 +1,33 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-    
-<head>
-    
-    	<meta charset="utf-8">
-    	<title>Nickel Alloy Grades Available -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/grades">
-    	<meta name="keywords" content="Grades, Nickel Alloy">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="This page shows all the nickel alloy grades available in EXOMET ALLOYS">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy Grades Available -- EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/grades">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="This page shows all the nickel alloy grades available in EXOMET ALLOYS">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/grades.css?v=caa815c9"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/grades", "url": "https://www.exometalloys.com/grades", "name": "Alloy Grades", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/grades#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/grades#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Alloy Grades", "item": "https://www.exometalloys.com/grades"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
-
-
-
-
-
-    <body style="overflow: scroll; overflow-x: hidden;">
-
-    
-
-    		<?php include __DIR__ . '/header.php'; ?>         
-        
-
-
-
-
-
-
-
-
-
-
-
-       
-        <main class="blur1">            
-            <section id="pagepicture">
-                <h1>Nickel Alloy Grades</h1>
-                <ol id="breadol" aria-label="Breadcrumb">
-                    <li><a href="/"><b>Home</b></a></li>
-                    <li>Grades</li>
-                </ol>
-                <div class="contactbutton click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us by press the button" width="76" height="76">
-                    <p>Request Technical Quote</p>
-                </div>
-            </section>
-            <section class="main-grades" id="main-grades">
-                <a class="monel-grade" href="/monel">
-                    <p>MONEL</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="inconel-grade" href="/inconel">
-                    <p>INCONEL</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="incoloy-grade" href="/incoloy">
-                    <p>INCOLOY</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="hastelloy-grade" href="/hastelloy">
-                    <p>HASTELLOY</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="nickel-grade" href="/pure-nickel">
-                    <p>NICKEL</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="nimonic-grade" href="/nimonic">
-                    <p>NIMONIC</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="nitronic-grade" href="/nitronic">
-                    <p>NITRONIC</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="precision-grade" href="/precision">
-                    <p>PRECISION</p>
-                    <div>Learn More</div>
-                </a>
-                <a class="stellite-grade" href="/stellite">
-                    <p>STELLITE</p>
-                    <div>Learn More</div>
-                </a>
-            </section>
-        </main>
-        <?php include __DIR__ . '/footer.php'; ?>
-        <script src="exomet/nav.js?v=ed3dd442"></script>
-</body>
-
-</html>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
+ex_page_top([
+    'type' => 'CollectionPage',
+    'slug' => 'grades',
+    'name' => 'Alloy Grades',
+    'title' => 'Alloy Grades: Monel, Inconel, Incoloy, Hastelloy, Stellite — EXOMET ALLOYS',
+    'description' => 'All 80 Monel, Inconel, Incoloy, Hastelloy and Stellite grades we supply, with UNS and W.Nr. numbers and usual jobs. Also Nimonic, Nitronic, pure nickel and Invar.',
+    'h1' => 'Alloy Grades',
+    'lead' => 'Find your alloy by name, UNS or W.Nr. number. Every grade has its own page with composition, standards, weights and buying notes.',
+]);
+?>
+<h2>Start from your problem</h2>
+<?php ex_table(['What the metal must survive', 'Look at first'], [
+    ['Seawater', '<a href="/monel-400">Monel 400</a>, <a href="/inconel-625">Inconel 625</a>, <a href="/incoloy-926">Incoloy 926</a>'],
+    ['Strong acids', '<a href="/hastelloy-c-276">Hastelloy C-276</a>, <a href="/hastelloy-b-3">Hastelloy B-3</a>, <a href="/incoloy-825">Incoloy 825</a>'],
+    ['Hot air up to 1,200 °C', '<a href="/inconel-601">Inconel 601</a>, <a href="/inconel-602ca">Inconel 602CA</a>'],
+    ['Pressure at red heat', '<a href="/incoloy-800ht">Incoloy 800HT</a>, <a href="/inconel-617">Inconel 617</a>'],
+    ['High load', '<a href="/inconel-718">Inconel 718</a>, <a href="/monel-k-500">Monel K-500</a>, <a href="/incoloy-925">Incoloy 925</a>'],
+    ['Rubbing and grit', '<a href="/stellite-6">Stellite 6</a>, <a href="/stellite-12">Stellite 12</a>'],
+]); ?>
+<p class="xi-links"><?php foreach (array_keys(EX_GRADES) as $family) { echo '<a href="#' . strtolower($family) . '">' . $family . '</a> '; } ?><a href="/nimonic">Nimonic</a> <a href="/nitronic">Nitronic</a> <a href="/pure-nickel">Pure nickel</a> <a href="/precision">Invar</a> <a href="/other-metals">Other metals</a></p>
+<?php
+foreach (array_keys(EX_GRADES) as $family) {
+    echo '<h2 id="' . strtolower($family) . '">' . $family . '</h2>';
+    ex_family_table($family);
+    echo '<p><a href="/' . strtolower($family) . '">How to choose and buy ' . $family . '</a></p>';
+}
+?>
+<h2>Trade names and numbers</h2>
+<p>Monel, Inconel and Incoloy are trademarks of Special Metals Corporation, Hastelloy is a trademark of Haynes International, and Stellite is a trademark of Kennametal. We are an independent supplier and use the names only to describe the alloy. On an order, write the UNS or W.Nr. number: it fixes the chemistry whoever made the metal.</p>
+<?php ex_page_end('grades', 'Get a price for your grade');

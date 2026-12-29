@@ -60,7 +60,7 @@ ex_page_top([
 <p>This is the depth where the current has dropped to 37% of its surface strength, worked out from the resistivity of each metal when it is not magnetic. A low frequency sees deeper, and a high frequency sees smaller flaws.</p>
 
 <h2>Monel 400 needs care</h2>
-<p>Monel 400 is slightly magnetic at around room temperature. This can add noise that hides a small crack. The usual answers are a strong magnet around the coil, or testing the tube while it is warm. If you buy <a href="/monel-400-seamless-pipe-tube">Monel 400 tube</a> for a heat exchanger, ask which one was used.</p>
+<p>Monel 400 is slightly magnetic at around room temperature. This can add noise that hides a small crack. The usual answers are a strong magnet around the coil, or testing the tube while it is warm. If you buy <a href="/monel-400">Monel 400 tube</a> for a heat exchanger, ask which one was used.</p>
 
 <h2>Standards to name in your order</h2>
 <?php ex_table(['Standard', 'Covers'], [

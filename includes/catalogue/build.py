@@ -1,7 +1,7 @@
 """Make the company brochure and the five product catalogues in exomet/catalog/.
 
 Run: python3 includes/catalogue/build.py [folder for the PDFs]
-Sizes come from SIZES below. Alloys and standards come from the website's product pages, and company details from includes/db.php.
+Sizes come from SIZES below. Alloys and standards come from includes/grades.php, and company details from includes/db.php.
 Phone numbers and email addresses stay out of the PDFs: visitors get them after sending the form.
 """
 import html
@@ -88,16 +88,10 @@ COLUMNS = {
 
 
 def cell(alloy, forms):
-    made = [f for f in forms if f in alloy['products']]
-    if not made:
+    codes = list(dict.fromkeys(c for f in forms for c in alloy['products'].get(f, [])))
+    if not codes:
         return '<span class="none">–</span>'
-    codes = alloy['products'][made[0]]
-    main = [c for c in codes if c.startswith(('ASTM', 'AWS')) and not c.endswith('M')][:3]
-    if main:
-        body = main[0].split()[0]
-        return e(body + ' ' + ', '.join(c.split(' ', 1)[1] for c in main))
-    codes = [re.sub(r'^(BS) ?(\d+) ?(NA\d+)?$', r'\1 \2 \3', c).strip() for c in codes]
-    return e(', '.join(codes[:2])) if codes else 'To your specification'
+    return e(re.sub(r'(ASTM \S+), ASTM ', r'\1, ', re.sub(r'(ASTM \S+), ASTM ', r'\1, ', ', '.join(codes[:3]))))
 
 
 def size_table(forms):

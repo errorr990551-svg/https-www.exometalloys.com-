@@ -1,440 +1,95 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-    
-<head>
-       
-    	<meta charset="utf-8">
-    	<title>Nickel Alloy Grades Comparison -- EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/nickel-alloy-grades-comparison">
-    	<meta name="keywords" content="EXOMET ALLOYS, Grades Comparison">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Nickel Alloy Grades Comparison -- EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/nickel-alloy-grades-comparison">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="Here You can Compare the chemical composition of Different Nickel Alloy Grades (Monel, Inconel, Incoloy, Hastelloy).">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="navcss" rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
-        <link id="maincss" rel="stylesheet" href="exomet/tools/comparison.css?v=ec26e72b"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "url": "https://www.exometalloys.com/nickel-alloy-grades-comparison", "name": "Nickel Alloy Grades Comparison", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nickel-alloy-grades-comparison#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.exometalloys.com/tools"}, {"@type": "ListItem", "position": 3, "name": "Nickel Alloy Grades Comparison", "item": "https://www.exometalloys.com/nickel-alloy-grades-comparison"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
 
+$exAll = ex_grades();
+$exPick = fn(string $field, string $else): string => is_string($_GET[$field] ?? null) && isset($exAll[$_GET[$field]]) ? $_GET[$field] : $else;
+$exA = $exPick('a', 'inconel-625');
+$exB = $exPick('b', 'hastelloy-c-276');
 
+/** Middle of a limit such as "20–23". null when the limit is no range. */
+function ex_middle(?string $limit): ?float
+{
+    return $limit !== null && preg_match('/^([\d.]+)–([\d.]+)/', $limit, $m) ? ((float) $m[1] + (float) $m[2]) / 2 : null;
+}
 
+function ex_pren(array $g): string
+{
+    $cr = ex_middle($g['chemistry']['Cr'] ?? null);
+    $mo = ex_middle($g['chemistry']['Mo'] ?? null);
+    // The score is made for alloys that rely on chromium.
+    return $cr === null || $cr < 12 || $mo === null || $g['kind'] === 'wear' ? '–' : (string) round($cr + 3.3 * $mo + 16 * (ex_middle($g['chemistry']['N'] ?? null) ?? 0));
+}
 
+function ex_grade_select(string $field, string $label, string $selected): void
+{
+    echo '<label>' . $label . '<select name="' . $field . '">';
+    foreach (EX_GRADES as $family => $codes) {
+        echo '<optgroup label="' . $family . '">';
+        foreach ($codes as $code) {
+            $slug = strtolower("$family-$code");
+            echo '<option value="' . $slug . '"' . ($slug === $selected ? ' selected' : '') . '>' . "$family $code" . '</option>';
+        }
+        echo '</optgroup>';
+    }
+    echo '</select></label>';
+}
 
-    <body style="overflow-x: hidden;">
-
-        
-
-    	<?php include __DIR__ . '/header.php'; ?>        
-        
-
-
-
-
-
-
-
-        <main>
-            <div id="mat-select">
-                <div>
-                    <div class="mat-title" style="color: #334155;">MONEL</div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">400</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">401</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">404</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">R-405</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">K-500</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Monel">502</div>
-                    </div>
-                </div>
-                <div>
-                    <div class="mat-title" style="color: #D97706;">INCONEL</div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">600</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">601</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">601GC</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">602CA</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">603XL</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">617</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">625</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">625LCF</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">686</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">690</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">693</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">706</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">718</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">718SPF</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">725</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">740H</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">X-750</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">751</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">MA754</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">MA758</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Inconel">783</div>
-                    </div>
-                </div>
-                <div>
-                    <div class="mat-title" style="color: #1E293B;">INCOLOY</div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">800</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">800H</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">800HT</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">803</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">825</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">832</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">864</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">890</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">903</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">907</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">908</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">909</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">925</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">926</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">945</div>                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">945X</div>                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">MA956</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">A-286</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">020</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">028</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">DS</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">330</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">25-6HN</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Incoloy">27-7MO</div>
-                    </div>
-                </div>
-                <div>
-                    <div class="mat-title" style="color: #475569;">HASTELLOY</div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">B</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">B-2</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">B-3</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C-4</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C-22</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C-22HS</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C-276</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">C-2000</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">G-3</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">G-30</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">G-35</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">N</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">S</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">W</div>
-                    </div>
-                    <div class="grade-button button">
-                        <div class="grade-name" data-cls="Hastelloy">X</div>
-                    </div>
-                </div>
-            </div>
-            <div id="comp-page">
-                <div id="gr-select">
-                    <div class="gr-plus button">+</div>
-                    <div class="vs">VS</div>
-                    <div class="gr-plus button">+</div>
-                    <div class="vs">VS</div>
-                    <div class="gr-plus button">+</div>
-                    <div class="vs">VS</div>
-                    <div class="gr-plus button">+</div>
-                    <div class="vs">VS</div>
-                    <div class="gr-plus button">+</div>
-                </div>
-                <div id="gr-table">
-                    <div>
-                        <div class="chemical">
-                            <div class="ele-frame"><div><div class="element S"><p class="chemeicalp">S</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Si"><p class="chemeicalp">Si</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element C"><p class="chemeicalp">C</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mn"><p class="chemeicalp">Mn</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element P"><p class="chemeicalp">P</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element B"><p class="chemeicalp">B</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element N"><p class="chemeicalp">N</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Zr"><p class="chemeicalp">Zr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element RE"><p class="chemeicalp">RE</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Al"><p class="chemeicalp">Al</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ti"><p class="chemeicalp">Ti</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Co"><p class="chemeicalp">Co</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Nb"><p class="chemeicalp">Nb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ta"><p class="chemeicalp">Ta</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element V"><p class="chemeicalp">V</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element W"><p class="chemeicalp">W</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element La"><p class="chemeicalp">La</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Pb"><p class="chemeicalp">Pb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mg"><p class="chemeicalp">Mg</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ce"><p class="chemeicalp">Ce</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cu"><p class="chemeicalp">Cu</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y"><p class="chemeicalp">Y</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y2O3"><p class="chemeicalp">Y2O3</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Fe"><p class="chemeicalp">Fe</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mo"><p class="chemeicalp">Mo</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cr"><p class="chemeicalp">Cr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ni"><p class="chemeicalp">Ni</p></div></div></div>
-                        </div>
-                        <div class="chemical">
-                            <div class="ele-frame"><div><div class="element S"><p class="chemeicalp">S</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Si"><p class="chemeicalp">Si</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element C"><p class="chemeicalp">C</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mn"><p class="chemeicalp">Mn</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element P"><p class="chemeicalp">P</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element B"><p class="chemeicalp">B</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element N"><p class="chemeicalp">N</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Zr"><p class="chemeicalp">Zr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element RE"><p class="chemeicalp">RE</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Al"><p class="chemeicalp">Al</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ti"><p class="chemeicalp">Ti</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Co"><p class="chemeicalp">Co</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Nb"><p class="chemeicalp">Nb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ta"><p class="chemeicalp">Ta</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element V"><p class="chemeicalp">V</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element W"><p class="chemeicalp">W</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element La"><p class="chemeicalp">La</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Pb"><p class="chemeicalp">Pb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mg"><p class="chemeicalp">Mg</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ce"><p class="chemeicalp">Ce</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cu"><p class="chemeicalp">Cu</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y"><p class="chemeicalp">Y</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y2O3"><p class="chemeicalp">Y2O3</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Fe"><p class="chemeicalp">Fe</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mo"><p class="chemeicalp">Mo</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cr"><p class="chemeicalp">Cr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ni"><p class="chemeicalp">Ni</p></div></div></div>
-                        </div>
-                        <div class="chemical">
-                            <div class="ele-frame"><div><div class="element S"><p class="chemeicalp">S</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Si"><p class="chemeicalp">Si</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element C"><p class="chemeicalp">C</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mn"><p class="chemeicalp">Mn</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element P"><p class="chemeicalp">P</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element B"><p class="chemeicalp">B</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element N"><p class="chemeicalp">N</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Zr"><p class="chemeicalp">Zr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element RE"><p class="chemeicalp">RE</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Al"><p class="chemeicalp">Al</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ti"><p class="chemeicalp">Ti</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Co"><p class="chemeicalp">Co</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Nb"><p class="chemeicalp">Nb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ta"><p class="chemeicalp">Ta</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element V"><p class="chemeicalp">V</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element W"><p class="chemeicalp">W</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element La"><p class="chemeicalp">La</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Pb"><p class="chemeicalp">Pb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mg"><p class="chemeicalp">Mg</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ce"><p class="chemeicalp">Ce</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cu"><p class="chemeicalp">Cu</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y"><p class="chemeicalp">Y</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y2O3"><p class="chemeicalp">Y2O3</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Fe"><p class="chemeicalp">Fe</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mo"><p class="chemeicalp">Mo</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cr"><p class="chemeicalp">Cr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ni"><p class="chemeicalp">Ni</p></div></div></div>
-                        </div>
-                        <div class="chemical">
-                            <div class="ele-frame"><div><div class="element S"><p class="chemeicalp">S</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Si"><p class="chemeicalp">Si</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element C"><p class="chemeicalp">C</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mn"><p class="chemeicalp">Mn</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element P"><p class="chemeicalp">P</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element B"><p class="chemeicalp">B</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element N"><p class="chemeicalp">N</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Zr"><p class="chemeicalp">Zr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element RE"><p class="chemeicalp">RE</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Al"><p class="chemeicalp">Al</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ti"><p class="chemeicalp">Ti</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Co"><p class="chemeicalp">Co</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Nb"><p class="chemeicalp">Nb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ta"><p class="chemeicalp">Ta</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element V"><p class="chemeicalp">V</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element W"><p class="chemeicalp">W</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element La"><p class="chemeicalp">La</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Pb"><p class="chemeicalp">Pb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mg"><p class="chemeicalp">Mg</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ce"><p class="chemeicalp">Ce</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cu"><p class="chemeicalp">Cu</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y"><p class="chemeicalp">Y</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y2O3"><p class="chemeicalp">Y2O3</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Fe"><p class="chemeicalp">Fe</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mo"><p class="chemeicalp">Mo</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cr"><p class="chemeicalp">Cr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ni"><p class="chemeicalp">Ni</p></div></div></div>
-                        </div>
-                        <div class="chemical">
-                            <div class="ele-frame"><div><div class="element S"><p class="chemeicalp">S</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Si"><p class="chemeicalp">Si</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element C"><p class="chemeicalp">C</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mn"><p class="chemeicalp">Mn</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element P"><p class="chemeicalp">P</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element B"><p class="chemeicalp">B</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element N"><p class="chemeicalp">N</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Zr"><p class="chemeicalp">Zr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element RE"><p class="chemeicalp">RE</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Al"><p class="chemeicalp">Al</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ti"><p class="chemeicalp">Ti</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Co"><p class="chemeicalp">Co</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Nb"><p class="chemeicalp">Nb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ta"><p class="chemeicalp">Ta</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element V"><p class="chemeicalp">V</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element W"><p class="chemeicalp">W</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element La"><p class="chemeicalp">La</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Pb"><p class="chemeicalp">Pb</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mg"><p class="chemeicalp">Mg</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ce"><p class="chemeicalp">Ce</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cu"><p class="chemeicalp">Cu</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y"><p class="chemeicalp">Y</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Y2O3"><p class="chemeicalp">Y2O3</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Fe"><p class="chemeicalp">Fe</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Mo"><p class="chemeicalp">Mo</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Cr"><p class="chemeicalp">Cr</p></div></div></div>
-                            <div class="ele-frame"><div><div class="element Ni"><p class="chemeicalp">Ni</p></div></div></div>
-                        </div>
-                    </div>                    
-                </div>
-                <div id="mouse"></div>
-                <div id="tips">
-                    <div class="arr">←</div>
-                    <div class="arr">←</div>
-                    <div class="arr">←</div>
-                    <div class="arr">←</div>
-                    <div class="arr">←</div>
-                    <h1>Nickel Alloy Grades Comparison <br><span>(Monel, Inconel, Incoloy, Hastelloy)</span></h1>
-                    <div id="tip">Click the Buttons to Choose the Grades</div>
-                </div>
-            </div>
-        </main>
-
-        <aside id="loading">
-            <div></div>
-        </aside>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/nav.js?v=ed3dd442"></script>
-        <script src="exomet/tools/comparison.js?v=024036c6"></script>
-</body>
-
-</html>
+ex_page_top([
+    'slug' => 'nickel-alloy-grades-comparison',
+    'parent' => ['Tools', 'tools'],
+    'name' => 'Grade Comparison',
+    'title' => 'Compare Nickel Alloys: Monel, Inconel, Incoloy, Hastelloy — EXOMET ALLOYS',
+    'description' => 'Compare two nickel alloys side by side: composition, density, strength, standards and pitting score for 80 Monel, Inconel, Incoloy, Hastelloy and Stellite grades.',
+    'h1' => 'Compare Two Alloys',
+    'lead' => 'Pick two grades and see composition, strength and standards next to each other.',
+]);
+$a = ex_grade_data()[$exA];
+$b = ex_grade_data()[$exB];
+?>
+<form class="xi-form" method="get" action="/nickel-alloy-grades-comparison">
+  <?php ex_grade_select('a', 'First alloy', $exA); ex_grade_select('b', 'Second alloy', $exB); ?>
+  <button type="submit" class="xi-btn">Compare</button>
+</form>
+<?php
+$rows = [
+    ['UNS number', $a['uns'] ?: '–', $b['uns'] ?: '–'],
+    ['W.Nr.', $a['wnr'] ?: '–', $b['wnr'] ?: '–'],
+    ['Density, g/cm³', ex_density($a), ex_density($b)],
+    ['Type', EX_KINDS[$a['kind']][0], EX_KINDS[$b['kind']][0]],
+];
+foreach (array_unique(array_merge(array_keys($a['chemistry']), array_keys($b['chemistry']))) as $el) {
+    $rows[] = [isset(EX_ELEMENTS[$el]) ? EX_ELEMENTS[$el] . ', %' : $el, ex_h($a['chemistry'][$el] ?? '–'), ex_h($b['chemistry'][$el] ?? '–')];
+}
+$rows[] = ['Pitting score (PREN)', ex_pren($a), ex_pren($b)];
+$strength = fn(array $g, int $i, string $unit): string => isset($g['strength']) ? $g['strength'][$i] . $unit : '–';
+$rows[] = ['Lowest tensile strength', $strength($a, 1, ' MPa'), $strength($b, 1, ' MPa')];
+$rows[] = ['Lowest yield strength', $strength($a, 2, ' MPa'), $strength($b, 2, ' MPa')];
+$rows[] = ['Strength measured on', $strength($a, 0, ''), $strength($b, 0, '')];
+$rows[] = ['Usual jobs', ex_h($a['use']), ex_h($b['use'])];
+echo '<h2>' . $exAll[$exA][0] . ' and ' . $exAll[$exB][0] . '</h2>';
+ex_table(['Property', $exAll[$exA][0], $exAll[$exB][0]], $rows);
+echo '<p>Full pages: <a href="/' . $exA . '">' . $exAll[$exA][0] . '</a> and <a href="/' . $exB . '">' . $exAll[$exB][0] . '</a>. A dash means that the standard sets no limit, or that we have no figure we trust.</p>';
+?>
+<h2>Pairs that buyers often compare</h2>
+<p class="xi-links"><?php
+foreach ([['inconel-600', 'inconel-601'], ['inconel-625', 'inconel-718'], ['inconel-625', 'incoloy-825'], ['incoloy-800h', 'incoloy-800ht'], ['incoloy-825', 'incoloy-925'], ['hastelloy-c-276', 'hastelloy-c-22'], ['monel-400', 'monel-k-500'], ['stellite-6', 'stellite-12']] as [$x, $y]) {
+    echo '<a rel="nofollow" href="/nickel-alloy-grades-comparison?a=' . $x . '&amp;b=' . $y . '">' . $exAll[$x][0] . ' / ' . $exAll[$y][0] . '</a> ';
+}
+?></p>
+<h2>How to read the numbers</h2>
+<ul>
+  <li><strong>Balance</strong> means that this element fills up the rest to 100%.</li>
+  <li><strong>PREN</strong> is chromium + 3.3 × molybdenum + 16 × nitrogen, worked out here from the middle of each range. It ranks resistance to pits in salty water. It says nothing about heat or strength, and it does not work for alloys with little chromium, such as Hastelloy B-3.</li>
+  <li><strong>Strength</strong> is the minimum in the standard for the form shown. Two alloys can be listed in different forms, so check the line below the figures.</li>
+</ul>
+<h2>All alloys in one table</h2>
+<?php
+$rows = [];
+foreach ($exAll as $slug => [$name]) {
+    $g = ex_grade_data()[$slug];
+    $c = $g['chemistry'];
+    $rows[] = ['<a href="/' . $slug . '">' . $name . '</a>', $g['uns'] ?: '–', ex_h($c['Ni'] ?? '–'), ex_h($c['Cr'] ?? '–'), ex_h($c['Mo'] ?? '–'), ex_h($c['Fe'] ?? '–'), ex_pren($g), ex_density($g)];
+}
+ex_table(['Alloy', 'UNS', 'Nickel %', 'Chromium %', 'Molybdenum %', 'Iron %', 'PREN', 'Density'], $rows);
+ex_page_end('nickel-alloy-grades-comparison', 'Price two grades side by side');

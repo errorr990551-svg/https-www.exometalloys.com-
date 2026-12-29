@@ -1,118 +1,34 @@
-<?php declare(strict_types=1); ?>
-<!DOCTYPE html>
-<html lang="en">
-        
-<head>
-       
-    	<meta charset="utf-8">
-    	<title>Incoloy Alloy 825 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS</title>
-        <link rel="canonical" href="https://www.exometalloys.com/incoloy-825-wires">
-    	<meta name="keywords" content="Wire, Wire Rod, Filler Metal, Welding Electrode, Incoloy Alloy 825">
-    	<meta name="author" content="EXOMET ALLOYS">
-    	<meta name="description" content="EXOMET ALLOYS supplies full range of Incoloy alloy 825 wires. Here you can find any wire dimensions and any grades you are looking for.">
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
-        <meta name="format-detection" content="telephone=no">
-        <meta property="og:title" content="Incoloy Alloy 825 Wires Supplier & Manufacturer in Mumbai — EXOMET ALLOYS">
-        <meta property="og:type" content="website">
-        <meta property="og:url" content="https://www.exometalloys.com/incoloy-825-wires">
-        <meta property="og:image" content="https://www.exometalloys.com/exomet/image/gallery/gallery-5.jpg">
-        <meta property="og:site_name" content="EXOMET ALLOYS">
-        <meta property="og:description" content="EXOMET ALLOYS supplies full range of Incoloy alloy 825 wires. Here you can find any wire dimensions and any grades you are looking for.">
-        <link rel="shortcut icon" href="exomet/favicon.ico"/>
-        <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=beb0aacc"/>
-        <link id="maincss" rel="stylesheet" href="exomet/products/detail/products.css?v=8f3ef07d"/>
-        <link rel="stylesheet" href="exomet/chemical.css?v=1c54089a"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=4ebc8008"/>
-        <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/incoloy-825-wires", "url": "https://www.exometalloys.com/incoloy-825-wires", "name": "Incoloy 825 Wires", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-825-wires#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-5.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-825-wires#supply"}}, {"@type": "Service", "@id": "https://www.exometalloys.com/incoloy-825-wires#supply", "name": "Incoloy 825 Wires Supply", "serviceType": "Manufacture and supply of Incoloy 825 Wires", "url": "https://www.exometalloys.com/incoloy-825-wires", "provider": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-825-wires#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Incoloy 825", "item": "https://www.exometalloys.com/incoloy-825"}, {"@type": "ListItem", "position": 3, "name": "Incoloy 825 Wires", "item": "https://www.exometalloys.com/incoloy-825-wires"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
-    </head>
-
-
-
-
-
-    <body style="overflow: scroll; overflow-x: hidden;">
-
-        
-
-    	<?php include __DIR__ . '/header.php'; ?>        
-        
-
-
-
-
-
-
-
-
-
-
-
-        <main>
-            <section id="main-page">
-                <div id="title-bread">
-                    <h1><span>Incoloy Alloy 825</span> <br>Wires</h1>
-                    <ol id="breadol" aria-label="Breadcrumb">
-                        <li><a href="/"><b>Home</b></a></li>
-                        <li><a href="/incoloy-825"><b>Incoloy 825</b></a></li>
-                        <li>Wires</li>
-                    </ol>
-                </div>
-                <div id="detail-description">
-                    <p>As a leading EXOMET ALLOYS Incoloy alloy supplier, EXOMET ALLOYS supplies different sizes of Incoloy Alloy 825 wires. INCOLOY® alloy 825 (UNS N08825 / W.Nr. 2.4858) is a nickel-iron-chromium alloy with additions of molybdenum, copper, and titanium. The alloy’s chemical composition is designed to provide exceptional resistance to many corrosive environments. The nickel content is sufficient for resistance to chloride-ion stress-corrosion cracking.</p>
-                </div>
-                <div id="contactbutton" class="click-event">
-                    <img src="exomet/image/emaillogo.svg" alt="you can contact us to buy Incoloy alloy 825 wires by press the button" width="76" height="76">
-                    <p>Request Technical Quote</p>
-                </div>
-            </section>
-            <section id="choose-page">
-                <div id="pro-dot"><div></div><div></div><div></div><div></div></div>                <div id="choose-div">
-                    <div class="products-frame"><a href="/incoloy-825-wire"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 125vw, 25vw" alt="nickel alloy wire" width="1000" height="665"></picture><img class="choose-logo-1" src="exomet/image/logos/wireslogo.svg" alt="nickel alloy wire" width="99" height="99"><h2><span>Incoloy Alloy 825</span> <br>Wire</h2><ul><li>• Diameter: 0.05 - 15mm</li><li>• Class: Spring wire, welding ...</li><li>• Features: Good corrosion ...</li><li>• Standards: ASTM B425 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-24"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="/incoloy-825-wire-rod"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 23vw" alt="nickel alloy wire rod" loading="lazy" width="1000" height="662"></picture><img class="choose-logo-1" src="exomet/image/logos/wirerodlogo.svg" alt="nickel alloy wire rod" loading="lazy" width="99" height="99"><h2><span>Incoloy Alloy 825</span> <br>Wire Rod</h2><ul><li>• Diameter: 6 - 20mm</li><li>• State: Hot Rolled, Cold Drawn</li><li>• Weight: 100kg per roll</li><li>• Standards: ASTM B425 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-25"></div></a><div class="s-e-1 click-event"></div></div><div class="products-frame"><a href="/incoloy-825-filler-metal"><picture class="choose-img"><img src="exomet/image/photos/nickel-alloy-fittings-2-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-2-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-2-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-2-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-2-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 23vw" alt="nickel alloy filler metal" loading="lazy" width="1000" height="662"></picture><img class="choose-logo-1" src="exomet/image/logos/fillermetallogo.svg" alt="nickel alloy filler metal" loading="lazy" width="99" height="99"><h2><span>Incoloy Alloy 825 (AWS A5.14 ERNiFeCr-1)</span> <br>Filler Metal</h2><ul><li>• Diameter: 0.5 - 6.4mm</li><li>• Main Grades: ERNiFeCr-1 ...</li><li>• Applications: Dissimilar ...</li><li>• Standards: AWS A5.14 ...</li></ul><div class="m-d-1">Learn More</div><div class="background-logo-27"></div></a><div class="s-e-1 click-event"></div></div>                </div>
-            </section>
-            <section id="grades-page">
-                <h2><span>Chemical Composition</span></h2>
-                <div class="chemicalc" id="G825">
-                    <div><div class="S"></div></div>
-                    <div><div class="Si"></div></div>
-                    <div><div class="C"></div></div>
-                    <div><div class="Mn"></div></div>
-                    <div><div class="P"></div></div>
-                    <div><div class="B"></div></div>
-                    <div><div class="N"></div></div>
-                    <div><div class="Zr"></div></div>
-                    <div><div class="RE"></div></div>
-                    <div><div class="Al"></div></div>
-                    <div><div class="Ti"></div></div>
-                    <div><div class="Co"></div></div>
-                    <div><div class="Nb"></div></div>
-                    <div><div class="Ta"></div></div>
-                    <div><div class="V"></div></div>
-                    <div><div class="W"></div></div>
-                    <div><div class="La"></div></div>
-                    <div><div class="Pb"></div></div>
-                    <div><div class="Mg"></div></div>
-                    <div><div class="Ce"></div></div>
-                    <div><div class="Cu"></div></div>
-                    <div><div class="Y"></div></div>
-                    <div><div class="Y2O3"></div></div>
-                    <div><div class="Fe"></div></div>
-                    <div><div class="Mo"></div></div>
-                    <div><div class="Cr"></div></div>
-                    <div><div class="Ni"></div></div>
-                </div>
-            </section>
-            <section id="gallery-page">
-                <h2><span>Gallery</span></h2>
-                <div id="gallery-page-2">
-                <div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy products" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-1-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-1-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-1-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-1-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-3-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-3-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-3-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-3-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-1-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-1-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-1-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-1-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-3-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-3-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-3-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-3-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-3-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-4-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-4-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-4-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-4-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-5-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-5-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-5-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-5-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-5-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy welding electrodes" loading="lazy" width="1000" height="662"></picture></div><div class="gallery-1"><picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-2-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-2-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-2-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-2-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-2-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="665"></picture><picture><img src="exomet/image/photos/nickel-alloy-wire-spools-4-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-4-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-4-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-4-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-4-1000.webp 1000w" sizes="(max-width: 1024px) 24vw, 20vw" alt="Nickel alloy wires and welding electrodes" loading="lazy" width="1000" height="662"></picture></div>                </div>
-            </section>
-        </main>
-
-        
-
-        <?php require_once __DIR__ . '/includes/site.php'; ex_related_links(); ?>
-        <?php include __DIR__ . '/footer.php'; ?>        <script src="exomet/products/detail/products.js?v=293a4526"></script>
-        <script src="exomet/nav.js?v=ed3dd442"></script>
-</body>
-
-</html>
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/includes/alloy-pages.php';
+ex_form_page([
+    'slug' => 'incoloy-825-wires',
+    'grade' => 'incoloy-825',
+    'name' => 'Incoloy 825 Wire',
+    'title' => 'Incoloy 825 Wire (N08825) for Mesh, Springs and Slickline — EXOMET ALLOYS',
+    'description' => 'Incoloy 825 wire for filters, mesh, springs and well service. ASTM B425, sizes 0.05 to 15 mm, metres per kilo and the welding wire used with alloy 825.',
+    'h1' => 'Incoloy 825 Wire',
+    'lead' => 'Corrosion-resisting wire for sour gas, sulphuric acid and seawater service.',
+    'text' => [
+        'Typical orders' => '<ul><li>Woven mesh and wedge wire for sand screens and filters</li><li>Springs and clips in acid pumps</li><li>Tie wire and lockwire on offshore equipment</li></ul>',
+        'Strength comes from drawing' => '<p>Heat treatment cannot harden 825, so the drawing plan sets the strength. Soft wire has a tensile strength of about 600 to 700 MPa. Hard-drawn wire can reach about twice that, but it bends less. Send the range you need and the smallest bend.</p>',
+        'Welding alloy 825' => '<p>The usual wire is ERNiCrMo-3, the 625 type. Its weld is stronger than the 825 around it and resists pitting better, so the seam is not the weak point. A matching wire, ERNiFeCr-1, exists for cases where the weld must have the same chemistry.</p>',
+    ],
+    'sizes' => [
+        'Drawn wire' => '0.05 to 15 mm, ASTM B425',
+        'Wire rod' => '6 to 20 mm in coils',
+        'Condition' => 'Annealed, or cold drawn to a tensile range',
+    ],
+    'weights' => [
+        'wire',
+        [
+            ['0.2 mm', 0.2],
+            ['0.5 mm', 0.5],
+            ['1.0 mm', 1],
+            ['2.0 mm', 2],
+            ['3.0 mm', 3],
+        ],
+    ],
+    'order' => 'Incoloy 825 wire, ASTM B425, annealed, 0.50 mm, on 10 kg spools, 700 kg, for woven filter mesh. By air to Oslo.',
+    'more' => ['nickel-alloy-wire', 'nickel alloy wire'],
+]);

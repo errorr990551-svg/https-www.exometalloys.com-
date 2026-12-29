@@ -194,13 +194,12 @@ $exSettings = ExometDB::getSettings();
         <a class="ex-nav-link" href="/tools">Resources <span class="ex-nav-caret">&#9662;</span></a>
         <div class="ex-mega-menu ex-mega-3">
           <div class="ex-mega-col">
-            <div class="ex-col-title">Engineering Tools</div>
+            <div class="ex-col-title">Tools for Buyers</div>
             <ul>
-              <li><a href="/nickel-alloy-weight-calculator">Alloy Weight Calculator</a></li>
-              <li><a href="/nickel-alloy-grades-comparison">Grades Comparison Matrix</a></li>
-              <li><a href="/pipe-schedule-calculator">Pipe Schedule Calculator</a></li>
-              <li><a href="/alloy-unit-conversion">Unit Conversion Tool</a></li>
-              <li><a href="/metal-price">Global Metal Benchmarks</a></li>
+              <li><a href="/nickel-alloy-weight-calculator">Weight Calculator</a></li>
+              <li><a href="/nickel-alloy-grades-comparison">Compare Two Alloys</a></li>
+              <li><a href="/nickel-price">How Prices Are Made</a></li>
+              <li><a href="/tools">All Tools</a></li>
             </ul>
           </div>
           <div class="ex-mega-col">
@@ -213,13 +212,12 @@ $exSettings = ExometDB::getSettings();
             </ul>
           </div>
           <div class="ex-mega-col">
-            <div class="ex-col-title">Media &amp; Gallery</div>
+            <div class="ex-col-title">Quality</div>
             <ul>
-              <li><a href="/gallery">Full Product Gallery</a></li>
-              <li><a href="/gallery-pipes">Pipes &amp; Tubes Photos</a></li>
-              <li><a href="/gallery-fittings">Fittings &amp; Flanges Photos</a></li>
-              <li><a href="/gallery-bars">Bars &amp; Rods Photos</a></li>
-              <li><a href="/gallery-sheets">Sheets &amp; Coils Photos</a></li>
+              <li><a href="/hydrostatic-testing">Hydrostatic Testing</a></li>
+              <li><a href="/eddy-current-testing">Eddy Current Testing</a></li>
+              <li><a href="/about-us">About Us</a></li>
+              <li><a href="/sitemap">All Pages</a></li>
             </ul>
           </div>
         </div>

@@ -2,14 +2,14 @@
 <section class="ex-guide">
 <h2>Which wire for which alloy</h2>
 <?php ex_table(['Base metal', 'TIG and MIG wire (AWS A5.14)', 'Coated electrode (AWS A5.11)'], [
-    ['Monel 400', '<a href="/monel-400-filler-metal">ERNiCu-7</a>', '<a href="/monel-400-welding-electrode">ENiCu-7</a>'],
-    ['Inconel 600, Incoloy 800', '<a href="/inconel-600-filler-metal">ERNiCr-3</a>', '<a href="/inconel-600-welding-electrode">ENiCrFe-3</a>'],
-    ['Inconel 625, Incoloy 825 and 926', '<a href="/inconel-625-filler-metal">ERNiCrMo-3</a>', '<a href="/inconel-625-welding-electrode">ENiCrMo-3</a>'],
-    ['Inconel 718', '<a href="/inconel-718-filler-metal">ERNiFeCr-2</a>', 'Not usual. Weld with TIG'],
-    ['Inconel 617, Incoloy 800HT', '<a href="/inconel-617-filler-metal">ERNiCrCoMo-1</a>', '<a href="/inconel-617-welding-electrode">ENiCrCoMo-1</a>'],
-    ['Hastelloy C-276', '<a href="/hastelloy-c-276-filler-metal">ERNiCrMo-4</a>', '<a href="/hastelloy-c-276-welding-electrode">ENiCrMo-4</a>'],
-    ['Hastelloy C-22', '<a href="/hastelloy-c-22-filler-metal">ERNiCrMo-10</a>', '<a href="/hastelloy-c-22-welding-electrode">ENiCrMo-10</a>'],
-    ['Hastelloy B-3', '<a href="/hastelloy-b-3-filler-metal">ERNiMo-10</a>', '<a href="/hastelloy-b-3-welding-electrode">ENiMo-10</a>'],
+    ['<a href="/monel-400">Monel 400</a>', 'ERNiCu-7', 'ENiCu-7'],
+    ['<a href="/inconel-600">Inconel 600</a>, <a href="/incoloy-800">Incoloy 800</a>', 'ERNiCr-3', 'ENiCrFe-3'],
+    ['<a href="/inconel-625">Inconel 625</a>, <a href="/incoloy-825">Incoloy 825</a> and 926', 'ERNiCrMo-3', 'ENiCrMo-3'],
+    ['<a href="/inconel-718">Inconel 718</a>', 'ERNiFeCr-2', 'Not usual. Weld with TIG'],
+    ['<a href="/inconel-617">Inconel 617</a>, <a href="/incoloy-800ht">Incoloy 800HT</a>', 'ERNiCrCoMo-1', 'ENiCrCoMo-1'],
+    ['<a href="/hastelloy-c-276">Hastelloy C-276</a>', 'ERNiCrMo-4', 'ENiCrMo-4'],
+    ['<a href="/hastelloy-c-22">Hastelloy C-22</a>', 'ERNiCrMo-10', 'ENiCrMo-10'],
+    ['<a href="/hastelloy-b-3">Hastelloy B-3</a>', 'ERNiMo-10', 'ENiMo-10'],
     ['Nickel 200 and 201', 'ERNi-1', 'ENi-1'],
 ]); ?>
 <p>To join a nickel alloy to carbon steel or stainless steel, buyers usually stock two wires: ERNiCr-3 for hot service and ERNiCrMo-3 for corrosion. Your welding procedure has the final say.</p>

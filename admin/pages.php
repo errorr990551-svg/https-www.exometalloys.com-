@@ -8,6 +8,18 @@ $rootDir = dirname(__DIR__);
 $msg = '';
 $err = '';
 
+/** Title and description as they stand in a page file: patterns for HTML pages, then for pages that use ex_page_top(). null when the page builds its title from the alloy data. */
+function ex_seo_patterns(string $source): ?array
+{
+    if (stripos($source, '<title>') !== false && !str_contains($source, '<title><?')) {
+        return ['title' => '/(<title>)(.*?)(<\/title>)/is', 'description' => '/(<meta\s+name="description"\s+content=")([^"]*)(")/i', 'php' => false];
+    }
+    if (preg_match("/^    'title' => '/m", $source)) {
+        return ['title' => "/^(    'title' => ')((?:[^'\\\\]|\\\\.)*)(',)/m", 'description' => "/^(    'description' => ')((?:[^'\\\\]|\\\\.)*)(',)/m", 'php' => true];
+    }
+    return null;
+}
+
 // Handle SEO title / meta description edit for a root .php page
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && ex_verify_csrf($_POST['csrf'] ?? null)) {
     $file = basename((string) ($_POST['file'] ?? ''));
@@ -16,13 +28,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ex_verify_csrf($_POST['csrf'] ?? nu
     $target = $rootDir . DIRECTORY_SEPARATOR . $file;
 
     if (str_ends_with($file, '.php') && is_file($target) && !in_array($file, ['header.php', 'footer.php', 'submit-quote.php', 'quote-popup.php'], true)) {
-        $content = file_get_contents($target);
-        if ($content !== false) {
-            if ($title !== '') {
-                $content = preg_replace('/<title>.*?<\/title>/is', '<title>' . ex_h($title) . '</title>', $content, 1) ?? $content;
-            }
-            if ($desc !== '') {
-                $content = preg_replace('/<meta\s+name=["\']description["\']\s+content=["\'][^"\']*["\']\s*\/?>/i', '<meta name="description" content="' . ex_h($desc) . '">', $content, 1) ?? $content;
+        $content = (string) file_get_contents($target);
+        $patterns = ex_seo_patterns($content);
+        if ($patterns === null) {
+            $err = "The title of {$file} is made from the alloy data, so it cannot be changed here.";
+        } else {
+            foreach (['title' => $title, 'description' => $desc] as $part => $text) {
+                if ($text !== '') {
+                    $text = $patterns['php'] ? addcslashes($text, "'\\") : ex_h($text);
+                    $content = preg_replace_callback($patterns[$part], static fn(array $m): string => $m[1] . $text . $m[3], $content, 1) ?? $content;
+                }
             }
             file_put_contents($target, $content);
             $msg = "Updated SEO metadata for {$file}.";
@@ -51,18 +66,19 @@ ex_admin_header('PHP Pages Manager', 'pages');
 <?php if ($msg): ?><div class="alert alert-ok"><?= ex_h($msg) ?></div><?php endif; ?>
 <?php if ($err): ?><div class="alert alert-err"><?= ex_h($err) ?></div><?php endif; ?>
 
-<?php if ($editFile !== '' && is_file($rootDir . '/' . $editFile) && str_ends_with($editFile, '.php')):
-  $raw = (string) file_get_contents($rootDir . '/' . $editFile);
-  preg_match('/<title>(.*?)<\/title>/is', $raw, $tm);
-  preg_match('/<meta\s+name=["\']description["\']\s+content=["\']([^"\']*)["\']/i', $raw, $dm);
+<?php if ($editFile !== '' && is_file($rootDir . '/' . $editFile) && str_ends_with($editFile, '.php') && ($patterns = ex_seo_patterns($raw = (string) file_get_contents($rootDir . '/' . $editFile)))):
+  $current = static function (string $part) use ($patterns, $raw): string {
+      preg_match($patterns[$part], $raw, $m);
+      return $patterns['php'] ? stripslashes($m[2] ?? '') : html_entity_decode($m[2] ?? '', ENT_QUOTES);
+  };
 ?>
   <div class="card">
     <h2>Edit SEO Metadata: <?= ex_h($editFile) ?></h2>
     <form method="post">
       <input type="hidden" name="csrf" value="<?= ex_h(ex_csrf_token()) ?>" />
       <input type="hidden" name="file" value="<?= ex_h($editFile) ?>" />
-      <div class="fg"><label>Page &lt;title&gt;</label><input type="text" name="page_title" value="<?= ex_h(html_entity_decode($tm[1] ?? '', ENT_QUOTES)) ?>" /></div>
-      <div class="fg"><label>Meta Description</label><textarea name="meta_desc" rows="3"><?= ex_h(html_entity_decode($dm[1] ?? '', ENT_QUOTES)) ?></textarea></div>
+      <div class="fg"><label>Page &lt;title&gt;</label><input type="text" name="page_title" value="<?= ex_h($current('title')) ?>" /></div>
+      <div class="fg"><label>Meta Description</label><textarea name="meta_desc" rows="3"><?= ex_h($current('description')) ?></textarea></div>
       <div style="display:flex; gap:10px;">
         <button type="submit" class="btn btn-primary">Save Page SEO</button>
         <a href="pages.php" class="btn btn-danger">Cancel</a>
@@ -91,7 +107,7 @@ ex_admin_header('PHP Pages Manager', 'pages');
           <td><strong><?= ex_h($f) ?></strong></td>
           <td style="display:flex; gap:8px;">
             <a href="../<?= ex_h($f) ?>" target="_blank" class="btn btn-primary btn-sm">Open Live</a>
-            <a href="pages.php?edit=<?= urlencode($f) ?>" class="btn btn-gold btn-sm">Edit SEO</a>
+            <?php if (ex_seo_patterns((string) file_get_contents($rootDir . '/' . $f))): ?><a href="pages.php?edit=<?= urlencode($f) ?>" class="btn btn-gold btn-sm">Edit SEO</a><?php endif; ?>
           </td>
         </tr>
       <?php endforeach; ?>
