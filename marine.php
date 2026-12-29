@@ -18,8 +18,8 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/solutions/marine.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="Bulk nickel alloys for shipyards and offshore: Monel 400, K-500, Inconel 625 and 926 for shafts, seawater pipe and scrubbers, with class inspection.">
-        <link rel="preload" as="image" href="/exomet/image/solutions/marine-mobile.webp?v=2026" media="(max-width: 1024px)" fetchpriority="high">
-        <link rel="preload" as="image" href="/exomet/image/solutions/marine.webp?v=2026" media="(min-width: 1024.02px)" fetchpriority="high">
+        <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-round-bars-11-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-11-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-11-666.webp 666w" imagesizes="45vw" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-heat-exchanger-3-320.webp 320w, exomet/image/photos/nickel-alloy-heat-exchanger-3-500.webp 500w, exomet/image/photos/nickel-alloy-heat-exchanger-3-720.webp 720w, exomet/image/photos/nickel-alloy-heat-exchanger-3-1000.webp 1000w, exomet/image/photos/nickel-alloy-heat-exchanger-3-1200.webp 1200w" imagesizes="30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
         <link id="maincss" rel="stylesheet" href="exomet/solutions/solutions-all.css?v=9ea9530b"/>
@@ -36,7 +36,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/marine", "description": "Bulk nickel alloys for shipyards and offshore: Monel 400, K-500, Inconel 625 and 926 for shafts, seawater pipe and scrubbers, with class inspection.", "url": "https://www.exometalloys.com/marine", "name": "Marine", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/marine#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/marine#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Industries", "item": "https://www.exometalloys.com/solutions"}, {"@type": "ListItem", "position": 3, "name": "Marine", "item": "https://www.exometalloys.com/marine"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -437,7 +437,7 @@
                     <div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-pipes">
-                                <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="photo of nickel alloy pipes" loading="lazy" width="1000" height="662">
+                                <img src="exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-rack-1-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-rack-1-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-rack-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="photo of nickel alloy pipes" loading="lazy" width="1000" height="665">
                                 <p><span>Nickel Alloy</span> <br>Pipes</p>
                                 <div>Learn More</div>
                             </a>
@@ -471,7 +471,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-fittings">
-                                <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="photo of nickel alloy fittings" loading="lazy" width="1000" height="662">
+                                <img src="exomet/image/photos/nickel-alloy-fittings-1-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-1-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-1-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-1-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="photo of nickel alloy fittings" loading="lazy" width="1000" height="665">
                                 <p><span>Nickel Alloy</span> <br>Fittings</p>
                                 <div>Learn More</div>
                             </a>
@@ -505,7 +505,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-bars">
-                                <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="photo of nickel alloy bars" loading="lazy" width="1000" height="662">
+                                <img src="exomet/image/photos/nickel-alloy-square-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="photo of nickel alloy bars" loading="lazy" width="1000" height="665">
                                 <p><span>Nickel Alloy</span> <br>Bars</p>
                                 <div>Learn More</div>
                             </a>
@@ -535,7 +535,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-sheets">
-                                <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="photo of nickel alloy sheets" loading="lazy" width="1000" height="662">
+                                <img src="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp" srcset="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-320.webp 320w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp 500w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-720.webp 720w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="photo of nickel alloy sheets" loading="lazy" width="1000" height="662">
                                 <p><span>Nickel Alloy</span> <br>Sheets</p>
                                 <div>Learn More</div>
                             </a>
@@ -565,7 +565,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-wires">
-                                <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="photo of nickel alloy wires" loading="lazy" width="1000" height="662">
+                                <img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="photo of nickel alloy wires" loading="lazy" width="1000" height="665">
                                 <p><span>Nickel Alloy</span> <br>Wires</p>
                                 <div>Learn More</div>
                             </a>
@@ -601,97 +601,73 @@
                 <div id="solution-container">
                     <div>
                         <a href="/aerospace">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="aerospace photo" src="exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-7-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-7-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99">
                             <h3>Aerospace</h3>
                         </a>
                         <a href="/automotive">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/automotive-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="automotive photo" src="exomet/image/solutions/automotive-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="automotive photo" src="exomet/image/photos/nickel-alloy-heat-exchanger-1-500.webp" srcset="exomet/image/photos/nickel-alloy-heat-exchanger-1-320.webp 320w, exomet/image/photos/nickel-alloy-heat-exchanger-1-500.webp 500w, exomet/image/photos/nickel-alloy-heat-exchanger-1-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="automotive logo" src="exomet/image/solutions/automotive.svg" loading="lazy" width="99" height="99">
                             <h3>Automotive</h3>
                         </a>
                         <a href="/chemical-processing">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/chemical-processing-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/solutions/chemical-processing-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="chemical-processing photo" src="exomet/image/photos/nickel-alloy-plates-6-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-6-320.webp 320w, exomet/image/photos/nickel-alloy-plates-6-500.webp 500w, exomet/image/photos/nickel-alloy-plates-6-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="chemical-processing logo" src="exomet/image/solutions/chemical-processing.svg" loading="lazy" width="99" height="99">
                             <h3>Chemical Processing</h3>
                         </a>
                         <a href="/electrical-resistance">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/electrical-resistance-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/solutions/electrical-resistance-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="electrical-resistance photo" src="exomet/image/photos/nickel-alloy-machined-parts-1-500.webp" srcset="exomet/image/photos/nickel-alloy-machined-parts-1-320.webp 320w, exomet/image/photos/nickel-alloy-machined-parts-1-500.webp 500w, exomet/image/photos/nickel-alloy-machined-parts-1-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="electrical-resistance logo" src="exomet/image/solutions/electrical-resistance.svg" loading="lazy" width="99" height="99">
                             <h3>Electrical Resistance</h3>
                         </a>
                         <a href="/electric-telecom">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/electric-telecom-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/solutions/electric-telecom-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="electric-telecom photo" src="exomet/image/photos/nickel-alloy-fittings-10-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-10-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-10-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-10-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="electric-telecom logo" src="exomet/image/solutions/electric-telecom.svg" loading="lazy" width="99" height="99">
                             <h3>Electric & Telecom</h3>
                         </a>
                         <a href="/marine">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/marine-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="marine photo" src="exomet/image/solutions/marine-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="marine photo" src="exomet/image/photos/nickel-alloy-tubes-and-sheet-8-500.webp" srcset="exomet/image/photos/nickel-alloy-tubes-and-sheet-8-320.webp 320w, exomet/image/photos/nickel-alloy-tubes-and-sheet-8-500.webp 500w, exomet/image/photos/nickel-alloy-tubes-and-sheet-8-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="marine logo" src="exomet/image/solutions/marine.svg" loading="lazy" width="99" height="99">
                             <h3>Marine</h3>
                         </a>
                         <a href="/oil-gas">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/oil-gas-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="oil-gas photo" src="exomet/image/solutions/oil-gas-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="oil-gas photo" src="exomet/image/photos/nickel-alloy-round-bars-8-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-8-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-8-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-8-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="oil-gas logo" src="exomet/image/solutions/oil-gas.svg" loading="lazy" width="99" height="99">
                             <h3>Oil & Gas</h3>
                         </a>
                         <a href="/petro-processing">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/petro-processing-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="petro-processing photo" src="exomet/image/solutions/petro-processing-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="petro-processing photo" src="exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-7-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-7-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="petro-processing logo" src="exomet/image/solutions/petro-processing.svg" loading="lazy" width="99" height="99">
                             <h3>Petro Processing</h3>
                         </a>
                         <a href="/pollution-waste">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/pollution-waste-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/solutions/pollution-waste-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="pollution-waste photo" src="exomet/image/photos/nickel-alloy-heat-exchanger-1-500.webp" srcset="exomet/image/photos/nickel-alloy-heat-exchanger-1-320.webp 320w, exomet/image/photos/nickel-alloy-heat-exchanger-1-500.webp 500w, exomet/image/photos/nickel-alloy-heat-exchanger-1-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="pollution-waste logo" src="exomet/image/solutions/pollution-waste.svg" loading="lazy" width="99" height="99">
                             <h3>Pollution & Waste</h3>
                         </a>
                         <a href="/power-generation">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/power-generation-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="power-generation photo" src="exomet/image/solutions/power-generation-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="power-generation photo" src="exomet/image/photos/nickel-alloy-plates-6-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-6-320.webp 320w, exomet/image/photos/nickel-alloy-plates-6-500.webp 500w, exomet/image/photos/nickel-alloy-plates-6-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="power-generation logo" src="exomet/image/solutions/power-generation.svg" loading="lazy" width="99" height="99">
                             <h3>Power Generation</h3>
                         </a>
                         <a href="/thermal-processing">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/thermal-processing-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/solutions/thermal-processing-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="thermal-processing photo" src="exomet/image/photos/nickel-alloy-fittings-10-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-10-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-10-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-10-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="thermal-processing logo" src="exomet/image/solutions/thermal-processing.svg" loading="lazy" width="99" height="99">
                             <h3>Thermal Processing</h3>
                         </a>
                         <a href="/welding-products">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/solutions/welding-products-small-mobile.webp?v=2026" width="500" height="500">
-                                <img class="solutions-photo" alt="welding-products photo" src="exomet/image/solutions/welding-products-small.webp?v=2026" loading="lazy" width="667" height="667">
+                            <picture><img class="solutions-photo" alt="welding-products photo" src="exomet/image/photos/nickel-alloy-machined-parts-1-500.webp" srcset="exomet/image/photos/nickel-alloy-machined-parts-1-320.webp 320w, exomet/image/photos/nickel-alloy-machined-parts-1-500.webp 500w, exomet/image/photos/nickel-alloy-machined-parts-1-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667">
                             </picture>
                             <img class="solutions-logo" alt="welding-products logo" src="exomet/image/solutions/welding-products.svg" loading="lazy" width="99" height="99">
                             <h3>Welding Products</h3>

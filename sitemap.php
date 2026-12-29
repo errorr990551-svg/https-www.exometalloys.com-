@@ -21,7 +21,7 @@
         <link rel="shortcut icon" href="https://www.exometalloys.com/exomet/favicon.ico"/>
         <!--<link rel="stylesheet" href="exomet/nav.css?v=2865406c"/-->
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/sitemap", "url": "https://www.exometalloys.com/sitemap", "name": "Sitemap", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/sitemap#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/sitemap#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Sitemap", "item": "https://www.exometalloys.com/sitemap"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
         <style>
             #ab-head, #main-sitemap { max-width: 1280px; margin: 0 auto; padding: 32px 24px; box-sizing: border-box; font-family: Inter, 'Segoe UI', sans-serif; }

@@ -24,7 +24,7 @@ $banners = ExometDB::getActiveBanners();
   <meta name="keywords" content="EXOMET ALLOYS, Nickel Alloy, Monel, Inconel, Incoloy, Hastelloy, Seamless Pipes, Fittings, Bars, Sheets" />
   <meta name="author" content="<?= ex_h($exSettings['site_name'] ?? 'EXOMET ALLOYS') ?>" />
   <link rel="shortcut icon" href="exomet/favicon.ico" />
-  <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b" />
+  <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20" />
   <link rel="stylesheet" href="exomet/home-mockup.css?v=3828c21d" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/", "url": "https://www.exometalloys.com/", "name": "EXOMET ALLOYS", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "about": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "logo": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/logo-full.png"}, "address": {"@type": "PostalAddress", "streetAddress": "Shop No. 7, 3rd Cross Lane, 7-11, 3rd Falkland Road, opp. 6th Khetwadi Back Road", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "postalCode": "400004", "addressCountry": "IN"}, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "url": "https://www.exometalloys.com/contact-us", "availableLanguage": "en"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Nickel alloy products", "url": "https://www.exometalloys.com/nickel-alloy", "itemListElement": [{"@type": "OfferCatalog", "name": "Nickel Alloy Pipes", "url": "https://www.exometalloys.com/nickel-alloy-pipes"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Fittings", "url": "https://www.exometalloys.com/nickel-alloy-fittings"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Bars", "url": "https://www.exometalloys.com/nickel-alloy-bars"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Sheets", "url": "https://www.exometalloys.com/nickel-alloy-sheets"}, {"@type": "OfferCatalog", "name": "Nickel Alloy Wires", "url": "https://www.exometalloys.com/nickel-alloy-wires"}, {"@type": "OfferCatalog", "name": "Forgings", "url": "https://www.exometalloys.com/forgings"}, {"@type": "OfferCatalog", "name": "Fasteners", "url": "https://www.exometalloys.com/fasteners"}, {"@type": "OfferCatalog", "name": "Valves", "url": "https://www.exometalloys.com/valves"}, {"@type": "OfferCatalog", "name": "Gaskets", "url": "https://www.exometalloys.com/gaskets"}, {"@type": "OfferCatalog", "name": "Stainless, duplex, titanium and copper-nickel", "url": "https://www.exometalloys.com/other-metals"}]}, "description": "Supplier, stockist and exporter of nickel and other high-performance alloys, with its own forging works near Mumbai, India.", "foundingDate": "1992", "location": {"@type": "Place", "name": "Works and warehouse", "address": {"@type": "PostalAddress", "streetAddress": "Gala No. 3, National Highway No. 8, next to Baramasil Petrol Pump, near Kamatka Compound, Sativali", "addressLocality": "Vasai (E)", "addressRegion": "Maharashtra", "addressCountry": "IN"}}}]}</script>
 </head>
@@ -37,10 +37,13 @@ $banners = ExometDB::getActiveBanners();
   <section class="m-hero" id="heroSlider">
     <?php foreach ($banners as $i => $b): ?>
       <div class="m-slide <?= $i === 0 ? 'active' : '' ?>">
-        <?php $exImg = ex_webp($b['image_path']); $exPhone = preg_replace('/\.webp$/', '-phone.webp', $exImg); ?>
+        <?php $exImg = ex_webp($b['image_path']); $exPhone = preg_replace('/\.webp$/', '-phone.webp', $exImg); $exTablet = preg_replace('/\.webp$/', '-tablet.webp', $exImg); ?>
         <picture>
           <?php if ($exPhone !== $exImg && is_file(__DIR__ . '/' . $exPhone)): ?>
           <source media="(max-width: 600px)" <?= $i === 0 ? 'srcset' : 'data-srcset' ?>="<?= ex_h($exPhone) ?>" />
+          <?php endif; ?>
+          <?php if ($exTablet !== $exImg && is_file(__DIR__ . '/' . $exTablet)): ?>
+          <source media="(max-width: 1100px)" <?= $i === 0 ? 'srcset' : 'data-srcset' ?>="<?= ex_h($exTablet) ?>" />
           <?php endif; ?>
           <img class="m-slide-img" <?= $i === 0 ? 'src' : 'data-src' ?>="<?= ex_h(ex_webp($b['image_path'])) ?>" alt="<?= ex_h($b['title']) ?>" width="1920" height="700"<?= $i === 0 ? ' fetchpriority="high"' : '' ?> />
         </picture>
@@ -132,23 +135,23 @@ $banners = ExometDB::getActiveBanners();
 
       <div class="m-product-cards">
         <a href="/nickel-alloy-pipes" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/pipes_seamless.webp?v=2026" srcset="exomet/image/ai/pipes_seamless-500.webp?v=2026 500w, exomet/image/ai/pipes_seamless.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Pipes & Tubes" loading="lazy" width="1152" height="864" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/photos/nickel-alloy-pipe-bundle-4-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-4-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-4-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-4-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-bundle-4-1000.webp 1000w, exomet/image/photos/nickel-alloy-pipe-bundle-4-1200.webp 1200w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="Pipes & Tubes" loading="lazy" width="1200" height="900" /></div>
           <div class="m-pcard-foot"><span>Pipes &amp; Tubes</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="/nickel-alloy-fittings" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/fittings_elbow.webp?v=2026" srcset="exomet/image/ai/fittings_elbow-500.webp?v=2026 500w, exomet/image/ai/fittings_elbow.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Fittings" loading="lazy" width="1152" height="864" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/photos/nickel-alloy-fittings-7-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-7-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-7-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-7-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-7-1000.webp 1000w, exomet/image/photos/nickel-alloy-fittings-7-1200.webp 1200w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="Fittings" loading="lazy" width="1200" height="900" /></div>
           <div class="m-pcard-foot"><span>Fittings</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="/nickel-alloy-bars" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/bars_round.webp?v=2026" srcset="exomet/image/ai/bars_round-500.webp?v=2026 500w, exomet/image/ai/bars_round.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Bars & Rods" loading="lazy" width="1152" height="864" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/photos/nickel-alloy-round-bars-5-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-5-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-5-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-5-720.webp 720w, exomet/image/photos/nickel-alloy-round-bars-5-1000.webp 1000w, exomet/image/photos/nickel-alloy-round-bars-5-1200.webp 1200w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="Bars & Rods" loading="lazy" width="1200" height="900" /></div>
           <div class="m-pcard-foot"><span>Bars &amp; Rods</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="/nickel-alloy-sheets" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/sheets_plate.webp?v=2026" srcset="exomet/image/ai/sheets_plate-500.webp?v=2026 500w, exomet/image/ai/sheets_plate.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Sheets & Plates" loading="lazy" width="1152" height="864" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/photos/nickel-alloy-plates-7-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-7-320.webp 320w, exomet/image/photos/nickel-alloy-plates-7-500.webp 500w, exomet/image/photos/nickel-alloy-plates-7-720.webp 720w, exomet/image/photos/nickel-alloy-plates-7-1000.webp 1000w, exomet/image/photos/nickel-alloy-plates-7-1200.webp 1200w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="Sheets & Plates" loading="lazy" width="1200" height="900" /></div>
           <div class="m-pcard-foot"><span>Sheets &amp; Plates</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
         <a href="/nickel-alloy-wires" class="m-pcard">
-          <div class="m-pcard-img"><img src="exomet/image/ai/wires_spool.webp?v=2026" srcset="exomet/image/ai/wires_spool-500.webp?v=2026 500w, exomet/image/ai/wires_spool.webp?v=2026 1152w" sizes="(max-width: 600px) 45vw, 15vw" alt="Wires & Coils" loading="lazy" width="1152" height="864" /></div>
+          <div class="m-pcard-img"><img src="exomet/image/photos/nickel-alloy-wire-spools-6-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-6-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-6-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-6-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-6-1000.webp 1000w, exomet/image/photos/nickel-alloy-wire-spools-6-1152.webp 1152w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="Wires & Coils" loading="lazy" width="1152" height="864" /></div>
           <div class="m-pcard-foot"><span>Wires &amp; Coils</span><span class="m-arrow-circle">&rarr;</span></div>
         </a>
       </div>
@@ -197,14 +200,14 @@ $banners = ExometDB::getActiveBanners();
       </div>
 
       <div class="m-ind-grid">
-        <a href="/oil-gas" class="m-icard"><img src="exomet/image/industries/oil-gas.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Oil &amp; Gas</span></a>
-        <a href="/petro-processing" class="m-icard"><img src="exomet/image/industries/petrochemical.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Petrochemical</span></a>
-        <a href="/power-generation" class="m-icard"><img src="exomet/image/industries/power-energy.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Power &amp; Energy</span></a>
-        <a href="/chemical-processing" class="m-icard"><img src="exomet/image/industries/chemical.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Chemical Processing</span></a>
-        <a href="/marine" class="m-icard"><img src="exomet/image/industries/marine.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Marine &amp; Shipbuilding</span></a>
-        <a href="/aerospace" class="m-icard"><img src="exomet/image/industries/aerospace.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Aerospace &amp; Defence</span></a>
-        <a href="/solutions" class="m-icard"><img src="exomet/image/industries/pharmaceutical.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Pharmaceutical</span></a>
-        <a href="/pollution-waste" class="m-icard"><img src="exomet/image/industries/water-treatment.webp?v=2026" alt="" loading="lazy" width="600" height="480" /><span>Water Treatment</span></a>
+        <a href="/oil-gas" class="m-icard"><img src="exomet/image/photos/nickel-alloy-pipe-bundle-2-320.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-2-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="331" /><span>Oil &amp; Gas</span></a>
+        <a href="/petro-processing" class="m-icard"><img src="exomet/image/photos/industry-petrochemical-320.webp" srcset="exomet/image/photos/industry-petrochemical-320.webp 320w, exomet/image/photos/industry-petrochemical-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Petrochemical</span></a>
+        <a href="/power-generation" class="m-icard"><img src="exomet/image/photos/industry-power-energy-320.webp" srcset="exomet/image/photos/industry-power-energy-320.webp 320w, exomet/image/photos/industry-power-energy-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Power &amp; Energy</span></a>
+        <a href="/chemical-processing" class="m-icard"><img src="exomet/image/photos/industry-chemical-320.webp" srcset="exomet/image/photos/industry-chemical-320.webp 320w, exomet/image/photos/industry-chemical-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Chemical Processing</span></a>
+        <a href="/marine" class="m-icard"><img src="exomet/image/photos/industry-marine-320.webp" srcset="exomet/image/photos/industry-marine-320.webp 320w, exomet/image/photos/industry-marine-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Marine &amp; Shipbuilding</span></a>
+        <a href="/aerospace" class="m-icard"><img src="exomet/image/photos/industry-aerospace-320.webp" srcset="exomet/image/photos/industry-aerospace-320.webp 320w, exomet/image/photos/industry-aerospace-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Aerospace &amp; Defence</span></a>
+        <a href="/solutions" class="m-icard"><img src="exomet/image/photos/industry-pharmaceutical-320.webp" srcset="exomet/image/photos/industry-pharmaceutical-320.webp 320w, exomet/image/photos/industry-pharmaceutical-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Pharmaceutical</span></a>
+        <a href="/pollution-waste" class="m-icard"><img src="exomet/image/photos/industry-water-treatment-320.webp" srcset="exomet/image/photos/industry-water-treatment-320.webp 320w, exomet/image/photos/industry-water-treatment-500.webp 500w" sizes="(max-width: 600px) 42vw, (max-width: 1120px) 34vw, 170px" alt="" loading="lazy" width="500" height="400" /><span>Water Treatment</span></a>
       </div>
     </div>
   </section>
@@ -214,7 +217,7 @@ $banners = ExometDB::getActiveBanners();
     <div class="m-container m-qw-grid">
       <div class="m-quality-card">
         <div class="m-quality-img">
-          <img src="exomet/image/industries/quality-inspector.webp?v=2026" alt="EXOMET Quality & Compliance Inspector" loading="lazy" width="600" height="480" />
+          <img src="exomet/image/photos/industry-quality-inspector-320.webp" srcset="exomet/image/photos/industry-quality-inspector-320.webp 320w, exomet/image/photos/industry-quality-inspector-500.webp 500w" sizes="(max-width: 1120px) 60vw, 340px" alt="EXOMET Quality & Compliance Inspector" loading="lazy" width="500" height="400" />
         </div>
         <div class="m-quality-body">
           <div class="m-eyebrow">Quality &amp; Compliance</div>
@@ -300,7 +303,7 @@ $banners = ExometDB::getActiveBanners();
     // Auto-Scroll 3 Hero Banners
     (function(){
       // Load the other banners after the page itself
-      window.addEventListener('load', () => setTimeout(() => document.querySelectorAll('.m-slide-img[data-src]').forEach(i => { const s = i.parentNode.querySelector('source'); if (s) s.srcset = s.dataset.srcset; i.src = i.dataset.src; }), 1500));
+      window.addEventListener('load', () => setTimeout(() => document.querySelectorAll('.m-slide-img[data-src]').forEach(i => { i.parentNode.querySelectorAll('source').forEach(s => { s.srcset = s.dataset.srcset; }); i.src = i.dataset.src; }), 1500));
       const slides = document.querySelectorAll('.m-slide');
       const dots = document.querySelectorAll('.m-dot');
       const slider = document.getElementById('heroSlider');

@@ -18,8 +18,8 @@
         <meta property="og:image" content="https://www.exometalloys.com/exomet/image/banners/banner-1.jpg">
         <meta property="og:site_name" content="EXOMET ALLOYS">
         <meta property="og:description" content="INCOLOY® alloy MA956 (UNS S67956), first developed as an aerospace superalloy and now used in a range of industrial applications, combines excellent strength and ...">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades-mobile.webp" media="(max-width: 1024px)" fetchpriority="high">
-        <link rel="preload" as="image" href="/exomet/image/grades/grades.webp" media="(min-width: 1024.02px)" fetchpriority="high">
+        <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-flanges-12-320.webp 320w, exomet/image/photos/nickel-alloy-flanges-12-500.webp 500w" imagesizes="45vw" media="(max-width: 1024px)" fetchpriority="high">
+        <link rel="preload" as="image" imagesrcset="exomet/image/photos/nickel-alloy-strip-coil-9-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-9-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-9-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-9-1000.webp 1000w, exomet/image/photos/nickel-alloy-strip-coil-9-1200.webp 1200w" imagesizes="30vw" media="(min-width: 1024.02px)" fetchpriority="high">
         <link rel="shortcut icon" href="exomet/favicon.ico"/>
         <link id="navcss" rel="stylesheet" href="exomet/nav.css?v=2865406c"/>
         <link id="maincss" rel="stylesheet" href="exomet/grades/grades.css?v=799dd726"/>
@@ -38,7 +38,7 @@
                 }
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.exometalloys.com/incoloy-ma956", "url": "https://www.exometalloys.com/incoloy-ma956", "name": "Incoloy MA956", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/incoloy-ma956#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, "mainEntity": {"@id": "https://www.exometalloys.com/incoloy-ma956#article"}}, {"@type": "TechArticle", "@id": "https://www.exometalloys.com/incoloy-ma956#article", "headline": "Incoloy MA956 Technical Overview", "about": {"@type": "Thing", "name": "Incoloy MA956"}, "mainEntityOfPage": {"@id": "https://www.exometalloys.com/incoloy-ma956"}, "author": {"@id": "https://www.exometalloys.com/#organization"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "image": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/incoloy-ma956#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Incoloy", "item": "https://www.exometalloys.com/incoloy"}, {"@type": "ListItem", "position": 4, "name": "Incoloy MA956", "item": "https://www.exometalloys.com/incoloy-ma956"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -104,81 +104,63 @@
                 <div class="products-card-small">
                     <div class="products-detail-small">
                         <a href="/incoloy-ma956-seamless-pipe-tube">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-rack-1-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-rack-1-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-rack-1-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="665">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Seamless <br>Pipe & Tube</p>
                             <img class="logo-small" alt="incoloy MA956 seamless pipe & tube" src="exomet/image/logos/seamlesspipelogo.svg" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-welded-pipe-tube">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/welded-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/products/welded-pipe-tube/main-photo-1.webp?v=2026" alt="nickel alloy welded pipe & tube" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-pipe-rack-4-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-rack-4-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-rack-4-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-rack-4-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-rack-4-1000.webp 1000w" sizes="100vw" alt="nickel alloy welded pipe & tube" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Welded <br>Pipe & Tube</p>
                             <img class="logo-small" alt="incoloy MA956 welded pipe & tube" src="exomet/image/logos/weldedpipelogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-thick-walled-pipe">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/thick-walled-pipe/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/products/thick-walled-pipe/img3.webp?v=2026" alt="nickel alloy thick-walled pipe" loading="lazy" width="1200" height="900">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-pipe-rack-5-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-rack-5-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-rack-5-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-rack-5-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-rack-5-1000.webp 1000w, exomet/image/photos/nickel-alloy-pipe-rack-5-1200.webp 1200w" sizes="100vw" alt="nickel alloy thick-walled pipe" loading="lazy" width="1200" height="900">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Thick-walled <br>Pipe</p>
                             <img class="logo-small" alt="incoloy MA956 thick-walled pipe" src="exomet/image/logos/thickwalledpipelogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-round-bar-rod">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
-                                <img class="img-small" src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 55vw, 15vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-square-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 55vw, 15vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="665">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Round <br>Bar & Rod</p>
                             <img class="logo-small" alt="incoloy MA956 round bar & rod" src="exomet/image/logos/roundbarlogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-flat-bar">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/flat-bar/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/products/flat-bar/main-photo-1.webp?v=2026" alt="nickel alloy flat bar" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-square-bars-7-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-7-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-7-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-7-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-7-1000.webp 1000w" sizes="100vw" alt="nickel alloy flat bar" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Flat Bar</p>
                             <img class="logo-small" alt="incoloy MA956 flat bar" src="exomet/image/logos/flatbarlogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-sheet">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp" srcset="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-320.webp 320w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp 500w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-720.webp 720w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-1000.webp 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Sheet</p>
                             <img class="logo-small" alt="incoloy MA956 sheet" src="exomet/image/logos/sheetslogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-plate">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/plate/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/index/Nickel-Alloy-Sheets-photo.webp?v=2026" alt="nickel alloy plate" loading="lazy" width="1200" height="500">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-tubes-and-sheet-12-500.webp" srcset="exomet/image/photos/nickel-alloy-tubes-and-sheet-12-320.webp 320w, exomet/image/photos/nickel-alloy-tubes-and-sheet-12-500.webp 500w, exomet/image/photos/nickel-alloy-tubes-and-sheet-12-720.webp 720w, exomet/image/photos/nickel-alloy-tubes-and-sheet-12-1000.webp 1000w, exomet/image/photos/nickel-alloy-tubes-and-sheet-12-1200.webp 1200w" sizes="100vw" alt="nickel alloy plate" loading="lazy" width="1200" height="500">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Plate</p>
                             <img class="logo-small" alt="incoloy MA956 plate" src="exomet/image/logos/plateslogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-wire">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="nickel alloy wire" loading="lazy" width="1000" height="665">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Wire</p>
                             <img class="logo-small" alt="incoloy MA956 wire" src="exomet/image/logos/wireslogo.svg" loading="lazy" width="99" height="99">
                             <div>Learn More</div>
                         </a>
                         <a href="/incoloy-ma956-wire-rod">
-                            <picture>
-                                <source media="(max-width: 1024px)" srcset="exomet/image/products/wire-rod/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                <img class="img-small" src="exomet/image/products/wire-rod/main-photo-1.webp?v=2026" alt="nickel alloy wire rod" loading="lazy" width="1000" height="662">
+                            <picture><img class="img-small" src="exomet/image/photos/nickel-alloy-wire-spools-3-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-3-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-3-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-3-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-3-1000.webp 1000w" sizes="100vw" alt="nickel alloy wire rod" loading="lazy" width="1000" height="662">
                             </picture>
                             <p><span>Incoloy MA956</span> <br>Wire Rod</p>
                             <img class="logo-small" alt="incoloy MA956 wire rod" src="exomet/image/logos/wirerodlogo.svg" loading="lazy" width="99" height="99">
@@ -251,39 +233,39 @@
                 <h2 class="grade-h2"><span>EXOMET ALLOYS Production Gallery</span></h2>
                 <div id="gallery-page-2">
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p1s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p1s.webp?v=2026" alt="Incoloy MA956 pipe cap" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p2s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p2s.webp?v=2026" alt="Incoloy MA956 welded pipe" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p3s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p3s.webp?v=2026" alt="Incoloy MA956 square bar" loading="lazy" width="500" height="333"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-round-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-round-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 pipe cap" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-flanges-3-500.webp" srcset="exomet/image/photos/nickel-alloy-flanges-3-320.webp 320w, exomet/image/photos/nickel-alloy-flanges-3-500.webp 500w, exomet/image/photos/nickel-alloy-flanges-3-720.webp 720w, exomet/image/photos/nickel-alloy-flanges-3-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 welded pipe" loading="lazy" width="1000" height="662"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-strip-coil-1-500.webp" srcset="exomet/image/photos/nickel-alloy-strip-coil-1-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-1-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-1-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 square bar" loading="lazy" width="1000" height="665"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p4s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p4s.webp?v=2026" alt="Incoloy MA956 coil tube" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p5s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p5s.webp?v=2026" alt="Incoloy MA956 filler metal" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p6s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p6s.webp?v=2026" alt="Incoloy MA956 thick-walled pipe" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-square-bars-3-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-3-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-3-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-3-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-3-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 coil tube" loading="lazy" width="1000" height="665"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-2-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-2-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-bundle-2-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 filler metal" loading="lazy" width="1000" height="662"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-fittings-5-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-5-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-5-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-5-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 thick-walled pipe" loading="lazy" width="1000" height="669"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p7s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p7s.webp?v=2026" alt="Incoloy MA956 welding electrode" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p8s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p8s.webp?v=2026" alt="Incoloy MA956 flange" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p9s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p9s.webp?v=2026" alt="Incoloy MA956 capillary tube" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-round-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-round-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 welding electrode" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-plates-5-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-5-320.webp 320w, exomet/image/photos/nickel-alloy-plates-5-500.webp 500w, exomet/image/photos/nickel-alloy-plates-5-720.webp 720w, exomet/image/photos/nickel-alloy-plates-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 flange" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 capillary tube" loading="lazy" width="1000" height="665"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p10s.webp?v=2026" width="500" height="332"><img src="exomet/image/grades/grades/p10s.webp?v=2026" alt="Incoloy MA956 seamless pipe" loading="lazy" width="500" height="332"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p11s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p11s.webp?v=2026" alt="Incoloy MA956 sheet" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p12s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p12s.webp?v=2026" alt="Incoloy MA956 round bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-2-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-2-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-bundle-2-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 seamless pipe" loading="lazy" width="1000" height="662"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-fittings-5-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-5-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-5-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-5-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 sheet" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-round-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-round-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 round bar" loading="lazy" width="1000" height="669"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p13s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p13s.webp?v=2026" alt="Incoloy MA956 elbow" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p14s.webp?v=2026" width="407" height="270"><img src="exomet/image/grades/grades/p14s.webp?v=2026" alt="Incoloy MA956 wire" loading="lazy" width="407" height="270"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p15s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p15s.webp?v=2026" alt="Incoloy MA956 flat bar" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-plates-5-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-5-320.webp 320w, exomet/image/photos/nickel-alloy-plates-5-500.webp 500w, exomet/image/photos/nickel-alloy-plates-5-720.webp 720w, exomet/image/photos/nickel-alloy-plates-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 elbow" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 wire" loading="lazy" width="1000" height="665"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-flanges-3-500.webp" srcset="exomet/image/photos/nickel-alloy-flanges-3-320.webp 320w, exomet/image/photos/nickel-alloy-flanges-3-500.webp 500w, exomet/image/photos/nickel-alloy-flanges-3-720.webp 720w, exomet/image/photos/nickel-alloy-flanges-3-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 flat bar" loading="lazy" width="1000" height="662"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p16s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p16s.webp?v=2026" alt="Incoloy MA956 strip" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p17s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p17s.webp?v=2026" alt="Incoloy MA956 plate" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p18s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p18s.webp?v=2026" alt="Incoloy MA956 coil" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-strip-coil-1-500.webp" srcset="exomet/image/photos/nickel-alloy-strip-coil-1-320.webp 320w, exomet/image/photos/nickel-alloy-strip-coil-1-500.webp 500w, exomet/image/photos/nickel-alloy-strip-coil-1-720.webp 720w, exomet/image/photos/nickel-alloy-strip-coil-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 strip" loading="lazy" width="1000" height="665"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-square-bars-3-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-3-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-3-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-3-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-3-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 plate" loading="lazy" width="1000" height="665"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-2-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-2-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-2-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-bundle-2-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 coil" loading="lazy" width="1000" height="662"></picture>
                     </div>
                     <div class="gallery-1">
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p19s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p19s.webp?v=2026" alt="Incoloy MA956 reducer" loading="lazy" width="500" height="331"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p20s.webp?v=2026" width="500" height="333"><img src="exomet/image/grades/grades/p20s.webp?v=2026" alt="Incoloy MA956 hexagon bar" loading="lazy" width="500" height="333"></picture>
-                        <picture><source media="(max-width: 1024px)" srcset="exomet/image/grades/grades/p21s.webp?v=2026" width="500" height="331"><img src="exomet/image/grades/grades/p21s.webp?v=2026" alt="Incoloy MA956 tee" loading="lazy" width="500" height="331"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-fittings-5-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-5-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-5-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-5-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 reducer" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-plates-5-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-5-320.webp 320w, exomet/image/photos/nickel-alloy-plates-5-500.webp 500w, exomet/image/photos/nickel-alloy-plates-5-720.webp 720w, exomet/image/photos/nickel-alloy-plates-5-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 hexagon bar" loading="lazy" width="1000" height="669"></picture>
+                        <picture><img src="exomet/image/photos/nickel-alloy-wire-spools-1-500.webp" srcset="exomet/image/photos/nickel-alloy-wire-spools-1-320.webp 320w, exomet/image/photos/nickel-alloy-wire-spools-1-500.webp 500w, exomet/image/photos/nickel-alloy-wire-spools-1-720.webp 720w, exomet/image/photos/nickel-alloy-wire-spools-1-1000.webp 1000w" sizes="(max-width: 1024px) 27vw, 15vw" alt="Incoloy MA956 tee" loading="lazy" width="1000" height="665"></picture>
                     </div>
                 </div>
                 <div id="contactbutton2" class="click-event">
@@ -320,7 +302,7 @@
             <section id="solution-page">
                 <h2 class="grade-h2"><span>Incoloy MA956 Applications</span></h2>
                 <div id="solution-container-2">                    
-                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/aerospace"><picture><source media="(max-width: 1024px)" srcset="exomet/image/solutions/aerospace-small-mobile.webp?v=2026" width="500" height="500"><img class="solutions-photo" alt="aerospace photo" src="exomet/image/solutions/aerospace-small.webp?v=2026" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99"><h3>Aerospace</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
+                    <div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><a href="/aerospace"><picture><img class="solutions-photo" alt="aerospace photo" src="exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-bundle-7-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-bundle-7-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-bundle-7-667.webp 667w" sizes="(max-width: 600px) 36vw, (max-width: 1024px) 26vw, 18vw" loading="lazy" width="667" height="667"></picture><img class="solutions-logo" alt="aerospace logo" src="exomet/image/solutions/aerospace.svg" loading="lazy" width="99" height="99"><h3>Aerospace</h3></a><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div><div class="app-blanc"></div>                </div>
             </section>
             <section id="media-page" style="min-height:0;height:0;margin:0;padding:0;border:0"></section>
             <section id="more-grades">

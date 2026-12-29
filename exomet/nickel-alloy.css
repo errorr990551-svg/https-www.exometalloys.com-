@@ -1756,3 +1756,7 @@
 		background: rgba(15, 23, 42, .6);
 	}
 }
+/* These texts stand on a white background */
+#breadol, #breadol li, #breadol li a { color: #334155; text-shadow: none; }
+#breadol li a::after { background-color: #334155; }
+.products-h2 > span, #grades-page > h2 > span { color: #1f2937; text-shadow: none; }

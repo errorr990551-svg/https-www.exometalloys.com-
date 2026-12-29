@@ -2,6 +2,31 @@
 declare(strict_types=1);
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/layout.php';
+
+/**
+ * Saves an uploaded banner as WebP in three sizes (computer, tablet, phone) so the home page stays fast.
+ * Returns the file name to use; if the picture cannot be converted, the upload is kept as it is.
+ */
+function ex_banner_webp(string $dir, string $file): string
+{
+    if (!function_exists('imagewebp')) return $file;
+    $src = @imagecreatefromstring((string) file_get_contents($dir . '/' . $file));
+    if (!$src) return $file;
+    $w = imagesx($src);
+    $h = imagesy($src);
+    $base = pathinfo($file, PATHINFO_FILENAME) . '-web';
+    // Name ending, highest width, widest shape allowed (width / height); the middle of the picture is kept
+    foreach ([['', 1920, 99], ['-tablet', 1280, 1280 / 700], ['-phone', 760, 760 / 700]] as [$end, $max, $shape]) {
+        $cut = (int) min($w, round($h * $shape));
+        $newW = min($max, $cut);
+        $newH = max(1, (int) round($h * $newW / $cut));
+        $img = imagecreatetruecolor($newW, $newH);
+        imagefill($img, 0, 0, (int) imagecolorallocate($img, 255, 255, 255));
+        imagecopyresampled($img, $src, 0, 0, intdiv($w - $cut, 2), 0, $newW, $newH, $cut, $h);
+        if (!imagewebp($img, $dir . '/' . $base . $end . '.webp', 55)) return $file;
+    }
+    return $base . '.webp';
+}
 ex_require_admin();
 
 $pdo = ExometDB::conn();
@@ -35,7 +60,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     if (!is_dir($dir)) mkdir($dir, 0775, true);
                     $newName = 'banner-' . time() . '-' . random_int(100, 999) . '.' . $ext;
                     if (move_uploaded_file($_FILES['banner_image']['tmp_name'], $dir . '/' . $newName)) {
-                        $imagePath = 'exomet/image/banners/' . $newName;
+                        $imagePath = 'exomet/image/banners/' . ex_banner_webp($dir, $newName);
                     }
                 } else {
                     $err = 'Only JPG, PNG, or WEBP banner images are allowed.';

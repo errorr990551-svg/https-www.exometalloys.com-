@@ -27,7 +27,7 @@
                 --color: #909570;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/stellite", "description": "Buy Stellite castings, wear parts, 6B sheet and welding rod in batches. Hardness table, cast or rolled, and what changes the price of a batch.", "url": "https://www.exometalloys.com/stellite", "name": "Stellite Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/stellite#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/grades/stellite-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/stellite#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Stellite Alloys", "item": "https://www.exometalloys.com/stellite"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -258,9 +258,7 @@
                     <div>
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/grades/stellite-small-1.webp?v=2026" width="500" height="334">
-                                    <img src="exomet/image/grades/stellite-1.webp?v=2026" srcset="exomet/image/grades/stellite-1-500.webp?v=2026 500w, exomet/image/grades/stellite-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 45vw, 15vw" alt="Stellite Raw Materials" width="1000" height="669">
+                                <picture><img src="exomet/image/photos/nickel-alloy-fittings-5-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-5-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-5-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-5-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-5-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 29vw" alt="Stellite Raw Materials" width="1000" height="669">
                                 </picture>
                                 <p><span>Stellite</span> <br>Raw Materials</p>
                                 <ul>
@@ -277,9 +275,7 @@
                         </div>
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/grades/stellite-small-2.webp?v=2026" width="500" height="334">
-                                    <img src="exomet/image/grades/stellite-2.webp?v=2026" srcset="exomet/image/grades/stellite-2-500.webp?v=2026 500w, exomet/image/grades/stellite-2.webp?v=2026 1000w" sizes="(max-width: 1024px) 55vw, 15vw" alt="Stellite Customized Products" loading="lazy" width="1000" height="669">
+                                <picture><img src="exomet/image/photos/nickel-alloy-round-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-round-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-round-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-round-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-round-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 29vw" alt="Stellite Customized Products" loading="lazy" width="1000" height="669">
                                 </picture>
                                 <p><span>Stellite</span> <br>Customized Products</p>
                                 <ul>
@@ -296,9 +292,7 @@
                         </div>
                         <div class="products-card-stellite">
                             <div class="products-main-stellite">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/grades/stellite-small-3.webp?v=2026" width="500" height="334">
-                                    <img src="exomet/image/grades/stellite-3.webp?v=2026" srcset="exomet/image/grades/stellite-3-500.webp?v=2026 500w, exomet/image/grades/stellite-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 50vw, 15vw" alt="Stellite Welding Products" loading="lazy" width="1000" height="669">
+                                <picture><img src="exomet/image/photos/nickel-alloy-plates-5-500.webp" srcset="exomet/image/photos/nickel-alloy-plates-5-320.webp 320w, exomet/image/photos/nickel-alloy-plates-5-500.webp 500w, exomet/image/photos/nickel-alloy-plates-5-720.webp 720w, exomet/image/photos/nickel-alloy-plates-5-1000.webp 1000w" sizes="(max-width: 1024px) 60vw, 29vw" alt="Stellite Welding Products" loading="lazy" width="1000" height="669">
                                 </picture>
                                 <p><span>Stellite</span> <br>Welding Products</p>
                                 <ul>

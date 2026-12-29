@@ -426,7 +426,8 @@ footer.ex-site-footer::after {
 @media (max-width: 1024px) {
   .ex-top-contact a { display: inline-block; padding: 5px 0; }
   .ex-footer-col ul a, .ex-footer-bottom a { display: inline-block; padding: 4px 0; }
-  .xi-hero nav a, #breadol a { display: inline-block; padding: 9px 5px; margin: -9px -5px; }
+  .xi-hero nav a, #breadol a { position: relative; }
+  .xi-hero nav a::before, #breadol a::before { content: ""; position: absolute; inset: -12px -6px; }
 }
 /* Small laptops: a tighter menu, so that it stays on one line */
 .ex-nav-link { white-space: nowrap; }

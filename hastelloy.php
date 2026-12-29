@@ -27,7 +27,7 @@
                 --color: #475569;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=6c49939b"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/hastelloy", "description": "Buy Hastelloy C-276, C-22, B-3 and X in bulk. What each letter means, C-276 against C-22, and notes for project buyers of sheet, pipe and fittings.", "url": "https://www.exometalloys.com/hastelloy", "name": "Hastelloy Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/hastelloy#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/hastelloy#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Hastelloy Alloys", "item": "https://www.exometalloys.com/hastelloy"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 
@@ -374,9 +374,7 @@
                     <div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-pipes">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/seamless-pipe-tube/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-1.webp?v=2026" srcset="exomet/image/gallery/gallery-1-500.webp?v=2026 500w, exomet/image/gallery/gallery-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 60vw, 20vw" alt="nickel alloy seamless pipe & tube" width="1000" height="662">
+                                <picture><img src="exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp" srcset="exomet/image/photos/nickel-alloy-pipe-rack-1-320.webp 320w, exomet/image/photos/nickel-alloy-pipe-rack-1-500.webp 500w, exomet/image/photos/nickel-alloy-pipe-rack-1-720.webp 720w, exomet/image/photos/nickel-alloy-pipe-rack-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="nickel alloy seamless pipe & tube" width="1000" height="665">
                                 </picture>
                                 <p><span>Hastelloy</span> <br>Pipes</p>
                                 <div>Learn More</div>
@@ -411,9 +409,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-fittings">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/elbow/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/products/elbow/main-photo-1.webp?v=2026" srcset="exomet/image/products/elbow/main-photo-1-500.webp?v=2026 500w, exomet/image/products/elbow/main-photo-1.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 10vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="662">
+                                <picture><img src="exomet/image/photos/nickel-alloy-fittings-1-500.webp" srcset="exomet/image/photos/nickel-alloy-fittings-1-320.webp 320w, exomet/image/photos/nickel-alloy-fittings-1-500.webp 500w, exomet/image/photos/nickel-alloy-fittings-1-720.webp 720w, exomet/image/photos/nickel-alloy-fittings-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="nickel alloy elbow" loading="lazy" width="1000" height="665">
                                 </picture>
                                 <p><span>Hastelloy</span> <br>Fittings</p>
                                 <div>Learn More</div>
@@ -448,9 +444,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-bars">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/round-bar-rod/main-photo-small-1.webp?v=2026" width="407" height="270">
-                                    <img src="exomet/image/gallery/gallery-3.webp?v=2026" srcset="exomet/image/gallery/gallery-3-500.webp?v=2026 500w, exomet/image/gallery/gallery-3.webp?v=2026 1000w" sizes="(max-width: 1024px) 55vw, 15vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="662">
+                                <picture><img src="exomet/image/photos/nickel-alloy-square-bars-1-500.webp" srcset="exomet/image/photos/nickel-alloy-square-bars-1-320.webp 320w, exomet/image/photos/nickel-alloy-square-bars-1-500.webp 500w, exomet/image/photos/nickel-alloy-square-bars-1-720.webp 720w, exomet/image/photos/nickel-alloy-square-bars-1-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="nickel alloy round bar & rod" loading="lazy" width="1000" height="665">
                                 </picture>
                                 <p><span>Hastelloy</span> <br>Bars</p>
                                 <div>Learn More</div>
@@ -481,9 +475,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-sheets">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/sheet/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-4.webp?v=2026" srcset="exomet/image/gallery/gallery-4-500.webp?v=2026 500w, exomet/image/gallery/gallery-4.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 20vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
+                                <picture><img src="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp" srcset="exomet/image/photos/nickel-alloy-tubes-and-sheet-2-320.webp 320w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-500.webp 500w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-720.webp 720w, exomet/image/photos/nickel-alloy-tubes-and-sheet-2-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="nickel alloy sheet" loading="lazy" width="1000" height="662">
                                 </picture>
                                 <p><span>Hastelloy</span> <br>Sheets</p>
                                 <div>Learn More</div>
@@ -514,9 +506,7 @@
                         </div>
                         <div class="products-card">
                             <a class="products-main" href="/nickel-alloy-wires">
-                                <picture>
-                                    <source media="(max-width: 1024px)" srcset="exomet/image/products/wire/main-photo-small-1.webp?v=2026" width="500" height="331">
-                                    <img src="exomet/image/gallery/gallery-5.webp?v=2026" srcset="exomet/image/gallery/gallery-5-500.webp?v=2026 500w, exomet/image/gallery/gallery-5.webp?v=2026 1000w" sizes="(max-width: 1024px) 35vw, 20vw" alt="nickel alloy wire" loading="lazy" width="1000" height="662">
+                                <picture><img src="exomet/image/photos/nickel-alloy-welding-rods-2-500.webp" srcset="exomet/image/photos/nickel-alloy-welding-rods-2-320.webp 320w, exomet/image/photos/nickel-alloy-welding-rods-2-500.webp 500w, exomet/image/photos/nickel-alloy-welding-rods-2-720.webp 720w, exomet/image/photos/nickel-alloy-welding-rods-2-1000.webp 1000w" sizes="(max-width: 1024px) 45vw, 17vw" alt="nickel alloy wire" loading="lazy" width="1000" height="665">
                                 </picture>
                                 <p><span>Hastelloy</span> <br>Wires</p>
                                 <div>Learn More</div>
