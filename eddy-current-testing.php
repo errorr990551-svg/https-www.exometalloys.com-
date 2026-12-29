@@ -2,11 +2,18 @@
 declare(strict_types=1);
 require_once __DIR__ . '/includes/page.php';
 $faq = [
+    'What is eddy current testing in simple words?' => 'A coil sends a small electric current into the metal without touching it. If there is a crack, the current has to go around it, and an instrument sees the change. It is quick and needs no water, paint or X-rays.',
     'What do ET and ECT mean?' => 'Both are short for eddy current testing. It is one type of non-destructive testing (NDT), which means the part is not harmed.',
+    'What are the types of eddy current testing?' => 'By coil: surface, encircling and bobbin. By method: conventional testing for thin walls, array probes that cover a wide strip in one pass, remote field testing for magnetic steel tubes, and pulsed testing for looking under insulation.',
+    'What is eddy current testing used for?' => 'New tube at the mill, heat-exchanger tubes in service, aircraft skins and bolt holes, welds, bar and wire. It is also used to sort mixed metals and to measure paint or plating thickness.',
+    'What are its limits?' => 'It works on metal only and sees only a few millimetres deep. Bends, supports and tube ends confuse the signal. The operator needs training and a reference piece in the same alloy and size.',
+    'What is in an eddy current test system?' => 'A probe or coil, the instrument that drives it, a reference tube, software that records the signal, and in a mill also rollers, a marker or a gate that sets bad tubes aside. Probes are chosen for each tube size.',
+    'Is it the same as electromagnetic testing?' => 'It is one kind of it. Electromagnetic testing (also written ET) is the wider name, and it also covers remote field and flux leakage testing.',
     'Can it be used on any metal?' => 'Only on metals that conduct electricity, which includes all nickel alloys. Strongly magnetic steel needs an extra magnet to steady the signal.',
     'Does it replace a hydrostatic test?' => 'Sometimes. Some tube standards accept either test. Check yours, and ask for both if the tube is critical.',
     'Can it check heat treatment or mixed metals?' => 'Yes. The signal changes with conductivity, so an instrument set on a known good sample can pick out a part with the wrong alloy or the wrong heat treatment.',
     'Are your tubes tested?' => 'Yes. Every lot of pipe and tube we supply gets eddy current, ultrasonic and hydrostatic testing.',
+    'How do I order a large lot of tested tube?' => 'Name the tube standard, the test standard, the size of the reference hole or notch, and whether every tube or a sample is tested. Say if your inspector will watch, and ask for the results by heat number. Testing 5,000 tubes at the mill costs little for each one. Testing them again at your site does not.',
 ];
 ex_page_top([
     'slug' => 'eddy-current-testing',

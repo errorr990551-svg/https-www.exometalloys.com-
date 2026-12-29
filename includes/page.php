@@ -35,11 +35,7 @@ function ex_page_top(array $page): void
         ['@type' => 'Organization', '@id' => $site . '#organization', 'name' => 'EXOMET ALLOYS', 'url' => $site],
     ];
     if (!empty($page['faq'])) {
-        $graph[] = ['@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => array_map(
-            fn(string $q, string $a): array => ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($a)]],
-            array_keys($page['faq']),
-            $page['faq']
-        )];
+        $graph[] = ex_faq_schema($page['faq'], $url);
     }
     ?>
 <!DOCTYPE html>
@@ -87,6 +83,33 @@ function ex_faq(array $faq): void
     }
 }
 
+/** The same questions for search engines. */
+function ex_faq_schema(array $faq, string $url): array
+{
+    return ['@type' => 'FAQPage', '@id' => $url . '#faq', 'mainEntity' => array_map(
+        fn(string $q, string $a): array => ['@type' => 'Question', 'name' => $q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => strip_tags($a)]],
+        array_keys($faq),
+        array_values($faq)
+    )];
+}
+
+/** The block of questions above the footer. $set is a file from includes/faqs: ['heading' => ..., 'faq' => [question => answer]]. */
+function ex_faq_section(array $set): void
+{
+    $slug = basename((string) $_SERVER['SCRIPT_NAME'], '.php');
+    $url = 'https://www.exometalloys.com/' . ($slug === 'index' ? '' : $slug);
+    ?>
+<section class="ex-faqs" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title"><?= ex_h($set['heading']) ?></h2>
+  <div class="ex-faqs-list">
+<?php ex_faq($set['faq']); ?>
+  </div>
+<?php if (empty($GLOBALS['exCtaShown'])) { ex_guide_cta('Send your list for a price'); } ?>
+</section>
+<script type="application/ld+json"><?= json_encode(['@context' => 'https://schema.org'] + ex_faq_schema($set['faq'], $url), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?></script>
+<?php
+}
+
 /** A table. With more than three columns it scrolls sideways on phones. $rows may hold HTML. */
 function ex_table(array $head, array $rows): void
 {
@@ -111,6 +134,7 @@ function ex_table(array $head, array $rows): void
 /** The quote button that ends a buying guide (includes/guides). */
 function ex_guide_cta(string $button): void
 {
+    $GLOBALS['exCtaShown'] = true;
     echo '<div class="ex-guide-cta"><button type="button" class="js-open-quote">' . ex_h($button) . '</button>'
         . '<p>From 1 kg to bulk. EN 10204 3.1 certificate with every order. Price within 24 hours. <a href="/how-to-order">How to order</a></p></div>' . "\n";
 }

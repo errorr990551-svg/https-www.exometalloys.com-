@@ -2,11 +2,18 @@
 declare(strict_types=1);
 require_once __DIR__ . '/includes/page.php';
 $faq = [
+    'What is a hydrostatic test?' => 'A pressure test with water. The pipe or vessel is filled, pumped to a pressure above its working pressure, and held there. If nothing leaks and the gauge stays steady, it passes.',
     'Is a hydrotest the same as a hydrostatic test?' => 'Yes. Hydrotest and hydro test are short names for it.',
+    'What is the hydrotest procedure for piping?' => 'Check that the welds are inspected and the supports can carry the weight of water. Take out or block off instruments and relief valves. Fill from the low point and let air out at the high points. Raise the pressure in steps, hold, look at every joint, then lower it slowly and drain with the vents open.',
+    'Which liquid is used?' => 'Clean water in most cases. For nickel alloys and stainless steel, many specifications limit the chloride in the water, often to 50 ppm. Where water could freeze or do harm, the code may allow another safe liquid.',
+    'Is a hydrotest dangerous?' => 'It can be. Caps and plugs can fly off if they are not fitted well, and trapped air makes that worse. Keep people away while the pressure goes up, use a relief valve and a checked gauge, and never tighten a joint under pressure.',
     'Why use water and not air?' => 'Safety. Water hardly shrinks under pressure, so it stores little energy. If a pipe bursts, the pressure drops at once. Compressed air would burst out with great force.',
     'Can a hydrostatic test damage the pipe?' => 'Not at the right pressure. Damage comes from going above the stress limit, from water that freezes inside, or from dirty or salty water left in the pipe.',
+    'Is a pipeline hydrotest different?' => 'The idea is the same, but long pipelines are tested in sections and held for hours, commonly 8, because temperature changes move the pressure. The pipeline code for your country sets the numbers. Household plumbing follows the local plumbing code.',
+    'What is an external pressure test?' => 'Water presses on the outside of the pipe to see if it will collapse. Buyers of well casing and deep-sea pipe ask for it. Normal pipe standards do not include it, so agree it before the order.',
     'Do I need both a hydrostatic and an eddy current test?' => 'Check your standard. Some pipe standards accept either one. They find different things, so for critical service many buyers ask for both.',
     'Is your pipe tested?' => 'Yes. Every lot of pipe and tube we supply gets hydrostatic, ultrasonic and eddy current testing. Chemistry is checked too.',
+    'How do I buy a large lot of tested pipe?' => 'Give the pipe standard, the test pressure and holding time, the random or cut lengths, and the certificate you need. Ask for the test results listed by heat and lot. If an inspector must see the test, order it at the start, because it changes the mill plan.',
 ];
 ex_page_top([
     'slug' => 'hydrostatic-testing',

@@ -27,7 +27,7 @@
                 --color: #7D8D7C;
             }
         </style>
-        <link rel="stylesheet" href="exomet/shared-layout.css?v=c45bac20"/>
+        <link rel="stylesheet" href="exomet/shared-layout.css?v=8cefbdba"/>
         <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.exometalloys.com/nimonic", "description": "Buy Nimonic 75, 80A, 90, 105, 263 and 901 in bulk. British, UNS and W.Nr. numbers side by side, conditions, and ways to keep the cost of an order down.", "url": "https://www.exometalloys.com/nimonic", "name": "Nimonic Alloys", "inLanguage": "en", "isPartOf": {"@id": "https://www.exometalloys.com/#website"}, "publisher": {"@id": "https://www.exometalloys.com/#organization"}, "breadcrumb": {"@id": "https://www.exometalloys.com/nimonic#breadcrumb"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.exometalloys.com/exomet/image/gallery/gallery-1.webp"}}, {"@type": "BreadcrumbList", "@id": "https://www.exometalloys.com/nimonic#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.exometalloys.com/"}, {"@type": "ListItem", "position": 2, "name": "Grades", "item": "https://www.exometalloys.com/grades"}, {"@type": "ListItem", "position": 3, "name": "Nimonic Alloys", "item": "https://www.exometalloys.com/nimonic"}]}, {"@type": "WebSite", "@id": "https://www.exometalloys.com/#website", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/", "publisher": {"@id": "https://www.exometalloys.com/#organization"}}, {"@type": "Organization", "@id": "https://www.exometalloys.com/#organization", "name": "EXOMET ALLOYS", "url": "https://www.exometalloys.com/"}]}</script>
     </head>
 

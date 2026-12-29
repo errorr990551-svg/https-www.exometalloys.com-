@@ -4,6 +4,12 @@ if (!isset($exSettings)) {
     require_once __DIR__ . '/includes/db.php';
     $exSettings = ExometDB::getSettings();
 }
+// Questions and answers for this page, when includes/faqs has a file with the same name
+$exFaqFile = __DIR__ . '/includes/faqs/' . basename((string) ($_SERVER['SCRIPT_NAME'] ?? ''), '.php') . '.php';
+if (http_response_code() !== 404 && is_file($exFaqFile)) {
+    require_once __DIR__ . '/includes/page.php';
+    ex_faq_section(require $exFaqFile);
+}
 ?>
 <!-- EXOMET ALLOYS EXECUTIVE FOOTER (EXACT MOCKUP LAYOUT, NO SOCIAL MEDIA ICONS) -->
 <footer class="ex-site-footer">

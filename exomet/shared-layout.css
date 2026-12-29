@@ -588,9 +588,24 @@ h1 #small-h, #small-h { color: #475569; }
 .ex-guide-cta p { flex: 1 1 320px; margin: 0; font-size: 15px; color: #CBD5E1; }
 .ex-guide-cta a, .ex-guide-cta a:hover { color: #FBBF24; white-space: nowrap; }
 .ex-guide :is(a, button, .xi-scroll):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+/* Questions and answers above the footer (includes/faqs) */
+.ex-faqs { position: relative; clear: both; max-width: 1080px; margin: 0 auto; padding: 40px 24px 56px; box-sizing: border-box; font: 400 17px/1.65 Inter, 'Segoe UI', sans-serif; color: #1E293B; text-align: left; }
+.ex-faqs * { box-sizing: border-box; }
+.ex-faqs h2 { margin: 0 0 12px; padding: 0; font: 700 clamp(25px, 3vw, 32px)/1.22 'Plus Jakarta Sans', Inter, sans-serif; color: #0F172A; text-align: left; text-wrap: balance; }
+.ex-faqs .xi-faq { max-width: none; border-bottom: 1px solid #CBD5E1; }
+.ex-faqs summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; padding: 12px 4px; font-size: 18px; line-height: 1.4; font-weight: 600; color: #0F172A; cursor: pointer; list-style: none; }
+.ex-faqs summary::-webkit-details-marker { display: none; }
+.ex-faqs summary::after { content: ""; flex: none; width: 10px; height: 10px; margin: -5px 6px 0 0; border: solid #B45309; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); transition: transform .15s; }
+.ex-faqs details[open] > summary::after { margin-top: 5px; transform: rotate(225deg); }
+.ex-faqs summary:hover { color: #92400E; }
+.ex-faqs .xi-faq p { max-width: 760px; margin: 0; padding: 0 4px 18px; font: inherit; color: inherit; text-align: left; }
+.ex-faqs .xi-faq a { color: #1D4ED8; text-decoration: underline; text-underline-offset: 2px; }
+.ex-faqs .xi-faq a:hover { color: #B45309; }
+.ex-faqs :is(a, button, summary):focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
 @media (max-width: 600px) {
   .ex-guide, #grade-section + .ex-guide { padding: 24px 18px 40px; }
   .ex-guide table { font-size: 15px; }
   .ex-guide :is(th, td) { padding: 10px 11px; }
   .ex-guide-cta button { width: 100%; }
+  .ex-faqs { padding: 28px 18px 40px; }
 }
