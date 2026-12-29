@@ -1293,3 +1293,5 @@ main > * { margin-left: auto !important; margin-right: auto !important; }
 #price-table > div > .price:hover, #price-table > div > .price:last-child { background-color: #B45309; }
 #con-1 > .price { transform-origin: left center; }
 @media screen and (min-width: 560.02px) and (max-width: 1024px) { #pricepage { --vw: 5.6px; } }
+/* Phones and tablets only offer 30 days and 8 days, so the three long charts need not be built */
+@media screen and (max-width: 1024px) { #price-table > .G-price:nth-of-type(1), #price-table > .G-price:nth-of-type(2), #price-table > .G-price:nth-of-type(5) { display: none; } }
