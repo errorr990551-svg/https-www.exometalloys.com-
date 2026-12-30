@@ -3,8 +3,8 @@
 // and listen for the 'exquote' event. After every change to the website, run includes/tests/popup.js.
 (function () {
   var DAY = 86400000;
-  var AUTO_DELAY = 10000; // the popup opens by itself after 10 seconds on the website, counted over all pages
-  var AUTO_AGAIN = 1800000; // and not again within 30 minutes, or within a day once the form is sent
+  var AUTO_DELAY = 500; // rule from the owner: the popup opens by itself within 1 second when a visitor opens the website
+  var AUTO_AGAIN = 1800000; // on the next pages of the same visit only after 30 minutes; not for a day once the form is sent
   var popup = document.getElementById('exQuotePopup');
   var canOpen = popup && popup.showModal;
 
@@ -103,7 +103,11 @@
       fetch('/submit-quote.php', { method: 'POST', body: data })
         .then(function (r) { return r.json(); })
         .then(function (r) {
-          if (r.ok) { tell('sent'); store('exPopupNext', String(Date.now() + DAY)); }
+          if (r.ok) {
+            tell('sent');
+            store('exPopupNext', String(Date.now() + DAY));
+            store('exPopupSent', String(Date.now() + DAY));
+          }
           if (r.contact) {
             tell('contact');
             contact = r.contact;
@@ -166,14 +170,20 @@
 
   if (location.hash === '#quote-section') open('quote', true);
 
-  function waiting() { return Number(stored('exPopupNext') || 0) > Date.now(); }
-  if (!waiting()) {
-    var start = Date.now();
-    try { start = Number(sessionStorage.getItem('exVisit')) || start; sessionStorage.setItem('exVisit', String(start)); } catch (e) {}
-    setTimeout(function auto() {
-      var a = document.activeElement;
-      if (document.hidden || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { setTimeout(auto, 5000); return; }
-      if (!waiting()) open('quote', false);
-    }, Math.max(2000, start + AUTO_DELAY - Date.now()));
+  // Has the visitor just opened the website (search result, typed address, reload), or come from another page of it?
+  var arrived = (function () {
+    var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    var type = nav ? nav.type : 'navigate';
+    return type === 'reload' || (type === 'navigate' && document.referrer.split('/')[2] !== location.host);
+  })();
+  function waiting() { return Number(stored(arrived ? 'exPopupSent' : 'exPopupNext') || 0) > Date.now(); }
+  function auto() {
+    var a = document.activeElement;
+    if (document.hidden) document.addEventListener('visibilitychange', auto, { once: true }); // opened in a background tab
+    else if (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) setTimeout(auto, 5000); // do not interrupt typing
+    else if (!waiting()) open('quote', false);
   }
+  // A browser that stores nothing cannot tell that the popup was closed, so there it opens only on arrival
+  store('exPopupNext', stored('exPopupNext') || '0');
+  if (arrived || stored('exPopupNext') !== null) setTimeout(auto, AUTO_DELAY);
 })();

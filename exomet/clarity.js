@@ -6,6 +6,7 @@
   if (location.hostname !== 'www.exometalloys.com') return; // not on test copies
 
   var over = false; // true once the form is sent: this page may no longer be recorded
+  var early = []; // what happened before Clarity was started
 
   function answer() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
 
@@ -20,6 +21,7 @@
       document.head.appendChild(script);
     }
     if (allowed) window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+    early.splice(0).forEach(function (name) { window.clarity('event', name); });
   }
 
   function ask() {
@@ -52,11 +54,13 @@
     else if (said !== 'no') { if (europe) ask(); else start(false); }
   });
 
+  var names = { opened: 'Quote form opened', auto: 'Quote form opened by itself', sent: 'Quote form sent' };
+  var popup = document.getElementById('exQuotePopup');
+  if (popup && popup.open) early.push(location.hash ? names.opened : names.auto);
   document.addEventListener('exquote', function (e) {
     // From here on the WhatsApp link holds the buyer's name and request, so nothing more may be recorded
     if (e.detail === 'contact') over = true;
-    if (!window.clarity) return;
-    var names = { opened: 'Quote form opened', auto: 'Quote form opened by itself', sent: 'Quote form sent' };
+    if (!window.clarity) { if (names[e.detail]) early.push(names[e.detail]); return; }
     if (names[e.detail]) window.clarity('event', names[e.detail]);
     if (over) window.clarity('stop');
   });

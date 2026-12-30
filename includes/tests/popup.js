@@ -16,36 +16,58 @@ function check(ok, what) { checks++; if (!ok) { failed++; console.log('FAILED: '
   const jobs = [];
   for (const [name, options] of Object.entries(DEVICES)) {
     const { defaultBrowserType, ...device } = options;
-    const start = async () => {
+    const start = async (quiet = true) => {
       const context = await browser.newContext({ ...device, timezoneId: 'Asia/Kolkata' });
+      // Quiet: the popup does not open by itself, so that the buttons can be tested
+      if (quiet) await context.addInitScript(() => { for (const key of ['exPopupNext', 'exPopupSent']) localStorage.setItem(key, String(Date.now() + 1e9)); });
       await context.route('**/*clarity.ms/**', r => r.abort()); // do not count this test as a visitor
       const page = await context.newPage();
       page.on('pageerror', e => check(false, name + ' script error on ' + page.url() + ': ' + e.message));
       return { context, page };
     };
 
-    // It opens by itself, also when the visitor moves to another page, and then waits
+    // It opens by itself within 1 second when the visitor opens the website, and does not disturb on the next page
     jobs.push(async () => {
-      const { context, page } = await start();
+      const { context, page } = await start(false);
+      await page.addInitScript(() => {
+        new MutationObserver((list, me) => {
+          const popup = document.getElementById('exQuotePopup');
+          if (popup && popup.open) { window.openedAt = performance.now(); me.disconnect(); }
+        }).observe(document, { subtree: true, childList: true, attributes: true, attributeFilter: ['open'] });
+      });
+      const opens = async what => {
+        await page.waitForFunction(() => window.openedAt, null, { timeout: 5000 }).catch(() => {});
+        // Counted from the moment that the page can be seen and used
+        const ms = await page.evaluate(() => window.openedAt ? Math.round(window.openedAt - performance.getEntriesByType('navigation')[0].domInteractive) : null);
+        check(ms !== null && ms <= 1000, name + ': opens within 1 second ' + what + ' (' + ms + ' ms)');
+        return ms;
+      };
+      const click = async selector => { await page.click(selector); await page.waitForTimeout(100); };
       await page.goto(site + '/');
-      await page.waitForTimeout(5000);
-      check(!await isOpen(page), name + ': does not open at once');
-      await page.goto(site + '/inconel-625');
-      await page.waitForFunction(() => document.getElementById('exQuotePopup').open, null, { timeout: 12000 }).catch(() => {});
-      check(await isOpen(page), name + ': opens by itself');
+      const ms = await opens('on arrival');
       await page.waitForTimeout(600); // it slides in
       const box = await page.locator('#exQuotePopup').boundingBox();
       const view = page.viewportSize();
       check(box && box.width > 300 && box.x >= 0 && box.x + box.width <= view.width + 1 && box.y >= 0 && box.y + box.height <= view.height + 1, name + ': fits on the screen ' + JSON.stringify(box));
-      await page.click('.exq-close');
+      await click('.exq-close');
       check(!await isOpen(page), name + ': closes');
-      await page.goto(site + '/grades');
-      await page.waitForTimeout(4000);
-      check(!await isOpen(page), name + ': does not open again at once');
+      const inside = async () => { await page.evaluate(() => { const a = document.createElement('a'); a.href = '/grades'; document.body.append(a); a.click(); }); await page.waitForURL('**/grades'); await page.waitForTimeout(2000); };
+      await inside();
+      check(!await isOpen(page), name + ': does not open again on the next page');
+      await page.reload();
+      await opens('after a reload');
+      await click('.exq-close');
+      await page.goto(site + '/inconel-625');
+      await opens('when the website is opened again');
+      await click('.exq-close');
       await page.evaluate(() => localStorage.setItem('exPopupNext', String(Date.now() - 1000)));
+      await inside();
+      check(await isOpen(page), name + ': opens on the next page after the waiting time');
+      await page.evaluate(() => localStorage.setItem('exPopupSent', String(Date.now() + 1e7)));
       await page.goto(site + '/forgings');
-      await page.waitForTimeout(4000);
-      check(await isOpen(page), name + ': opens again after the waiting time');
+      await page.waitForTimeout(2000);
+      check(!await isOpen(page), name + ': does not open by itself after the form was sent');
+      console.log(name + ': opened by itself after ' + ms + ' ms');
       await context.close();
     });
 
@@ -53,7 +75,6 @@ function check(ok, what) { checks++; if (!ok) { failed++; console.log('FAILED: '
     jobs.push(async () => {
       const { context, page } = await start();
       await page.goto(site + '/');
-      await page.evaluate(() => localStorage.setItem('exPopupNext', String(Date.now() + 1e9)));
       for (const path of PAGES) {
         await page.goto(site + path);
         const buttons = page.locator(BUTTONS);
