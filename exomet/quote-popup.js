@@ -96,6 +96,11 @@
       fetch('/submit-quote.php', { method: 'POST', body: data })
         .then(function (r) { return r.json(); })
         .then(function (r) {
+          if (window.clarity) {
+            if (r.ok) window.clarity('event', 'Quote form sent');
+            // From here on the WhatsApp link holds the buyer's name and request, so nothing more is recorded on this page
+            if (r.contact) window.clarity('stop');
+          }
           if (r.contact) {
             contact = r.contact;
             store('exContact', JSON.stringify({ until: Date.now() + 90 * DAY, contact: contact }));
@@ -133,6 +138,7 @@
     lead.textContent = t[1];
     box.start();
     popup.showModal();
+    if (window.clarity) window.clarity('event', byVisitor ? 'Quote form opened' : 'Quote form opened by itself');
     // Start typing at once on a computer. On a phone this would push the keyboard over the form.
     (byVisitor && matchMedia('(hover: hover)').matches ? box.querySelector('[name=name]') : title).focus();
     store('exQuotePopupUntil', String(Date.now() + DAY)); // do not open by itself again for a day

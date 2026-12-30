@@ -471,7 +471,16 @@ footer.ex-site-footer::after {
   .ex-wa-float svg { width: 24px; height: 24px; }
   .ex-wa-float span { display: inline; }
 }
-@media print { .ex-bar { display: none; } }
+@media print { .ex-bar, .ex-ask { display: none; } }
+
+/* Question about visitor statistics, shown to visitors from Europe (clarity.js) */
+.ex-ask { position: fixed; z-index: 9998; left: 24px; bottom: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; box-sizing: border-box; width: 360px; padding: 16px; border: 1px solid #CBD5E1; border-radius: 12px; background: #fff; box-shadow: 0 10px 30px rgba(15, 23, 42, .2); font: 400 14px/1.5 Inter, 'Segoe UI', sans-serif; color: #334155; }
+.ex-ask p { grid-column: 1 / -1; margin: 0; }
+.ex-ask a { color: #1D4ED8; }
+.ex-ask button { min-height: 44px; border: 1px solid #0F172A; border-radius: 8px; background: #fff; color: #0F172A; font: inherit; font-weight: 600; cursor: pointer; }
+.ex-ask button:hover { background: #0F172A; color: #fff; }
+.ex-ask button:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; }
+@media (max-width: 1024px) { .ex-ask { left: 12px; bottom: calc(68px + env(safe-area-inset-bottom)); width: min(360px, calc(100vw - 24px)); } }
 
 .ex-top-bar, .ex-site-footer { position: relative; z-index: 2; }
 
