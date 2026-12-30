@@ -109,7 +109,8 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
 </footer>
 
 <?php include __DIR__ . '/quote-popup.php'; ?>
-<script src="exomet/clarity.js?v=821e301e" defer></script>
+<script src="exomet/clarity.js?v=6ddf3cfa" defer></script>
+<script src="exomet/webmcp.js?v=a9796dc9" defer></script>
 
 <!-- QUOTE AND WHATSAPP BUTTONS THAT STAY ON SCREEN -->
 <div class="ex-bar" role="region" aria-label="Quick contact">

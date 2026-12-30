@@ -1,13 +1,16 @@
 // Microsoft Clarity shows how visitors use the website: pages, clicks and scrolling.
-// Visitors from Europe are asked first. quote-popup.js stops the recording when the form is sent.
+// Visitors from Europe are asked first. The recording of a page stops when the form is sent.
 (function () {
   var PROJECT = '1015bokanxf';
   var KEY = 'exClarity'; // the visitor's answer: yes or no
   if (location.hostname !== 'www.exometalloys.com') return; // not on test copies
 
+  var over = false; // true once the form is sent: this page may no longer be recorded
+
   function answer() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
 
   function start(allowed) {
+    if (over) return;
     if (!window.clarity) {
       var c = window.clarity = function () { (c.q = c.q || []).push(arguments); };
       document.querySelectorAll('[data-contact], .exq-box').forEach(function (el) { el.setAttribute('data-clarity-mask', 'true'); });
@@ -47,6 +50,15 @@
     var said = answer();
     if (said === 'yes') start(true);
     else if (said !== 'no') { if (europe) ask(); else start(false); }
+  });
+
+  document.addEventListener('exquote', function (e) {
+    // From here on the WhatsApp link holds the buyer's name and request, so nothing more may be recorded
+    if (e.detail === 'contact') over = true;
+    if (!window.clarity) return;
+    var names = { opened: 'Quote form opened', auto: 'Quote form opened by itself', sent: 'Quote form sent' };
+    if (names[e.detail]) window.clarity('event', names[e.detail]);
+    if (over) window.clarity('stop');
   });
 
   // The button on the privacy page

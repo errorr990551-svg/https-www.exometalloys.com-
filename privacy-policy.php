@@ -32,7 +32,7 @@ ex_page_top([
 <p>Your details are seen by EXOMET ALLOYS and by the companies that run our website and deliver our email. Microsoft receives the visit data described above. We do not sell your details. We do not give them to anyone else without your consent, unless the law requires it.</p>
 
 <h2>What is saved in your browser</h2>
-<p>After you send the form, your browser remembers our phone number, WhatsApp and email address for 90 days, so you do not have to fill in the form again. It also remembers for one day that you closed the form, and it keeps your answer about Microsoft Clarity. You can remove all of this, and the Clarity cookies, at any time by clearing the data of this website in your browser. We do not show advertising.</p>
+<p>After you send the form, your browser remembers our phone number, WhatsApp and email address for 90 days, so you do not have to fill in the form again. It also remembers for up to one day that you closed or sent the form, and it keeps your answer about Microsoft Clarity. You can remove all of this, and the Clarity cookies, at any time by clearing the data of this website in your browser. We do not show advertising.</p>
 
 <h2>Correct or delete your details</h2>
 <p>To see, correct or delete the details you sent us, <a href="/contact-us">send us a message</a> from the same email address and tell us what you would like changed.</p>

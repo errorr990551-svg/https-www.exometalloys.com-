@@ -1,6 +1,10 @@
+// RULE FROM THE SITE OWNER: this form is the most important part of the website and must always work.
+// Do not change how it behaves unless the owner asks. Statistics, AI tools and other extras go in their own files
+// and listen for the 'exquote' event. After every change to the website, run includes/tests/popup.js.
 (function () {
   var DAY = 86400000;
-  var AUTO_DELAY = 25000; // the popup opens by itself after 25 seconds
+  var AUTO_DELAY = 10000; // the popup opens by itself after 10 seconds on the website, counted over all pages
+  var AUTO_AGAIN = 1800000; // and not again within 30 minutes, or within a day once the form is sent
   var popup = document.getElementById('exQuotePopup');
   var canOpen = popup && popup.showModal;
 
@@ -9,6 +13,9 @@
 
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
   function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+
+  // Tells other scripts what happened. An error in them cannot stop the form.
+  function tell(what) { try { document.dispatchEvent(new CustomEvent('exquote', { detail: what })); } catch (e) {} }
 
   function showContact(chatText) {
     document.querySelectorAll('[data-contact]').forEach(function (a) {
@@ -96,12 +103,9 @@
       fetch('/submit-quote.php', { method: 'POST', body: data })
         .then(function (r) { return r.json(); })
         .then(function (r) {
-          if (window.clarity) {
-            if (r.ok) window.clarity('event', 'Quote form sent');
-            // From here on the WhatsApp link holds the buyer's name and request, so nothing more is recorded on this page
-            if (r.contact) window.clarity('stop');
-          }
+          if (r.ok) { tell('sent'); store('exPopupNext', String(Date.now() + DAY)); }
           if (r.contact) {
+            tell('contact');
             contact = r.contact;
             store('exContact', JSON.stringify({ until: Date.now() + 90 * DAY, contact: contact }));
             showContact('Hello EXOMET ALLOYS, I am ' + fields.name.value.trim() + ' from ' + fields.company.value.trim() + '.\n' + fields.message.value.trim().slice(0, 1200));
@@ -138,39 +142,12 @@
     lead.textContent = t[1];
     box.start();
     popup.showModal();
-    if (window.clarity) window.clarity('event', byVisitor ? 'Quote form opened' : 'Quote form opened by itself');
     // Start typing at once on a computer. On a phone this would push the keyboard over the form.
     (byVisitor && matchMedia('(hover: hover)').matches ? box.querySelector('[name=name]') : title).focus();
-    store('exQuotePopupUntil', String(Date.now() + DAY)); // do not open by itself again for a day
+    store('exPopupNext', String(Date.now() + AUTO_AGAIN));
+    tell(byVisitor ? 'opened' : 'auto');
   }
   window.exOpenQuote = function () { open('quote', true); };
-
-  // AI assistants in the browser (WebMCP) can fill in the form. Only the visitor can send it.
-  try {
-    if (navigator.modelContext && navigator.modelContext.registerTool) navigator.modelContext.registerTool({
-      name: 'request_quote',
-      description: 'Opens the quote form of EXOMET ALLOYS and fills it in for a price on nickel alloy pipe, fittings, bar, sheet, wire or forgings. The visitor checks the form and sends it.',
-      inputSchema: {
-        type: 'object',
-        properties: {
-          message: { type: 'string', description: 'Alloy, product, size, quantity and delivery country' },
-          name: { type: 'string', description: 'Name of the buyer' },
-          email: { type: 'string', description: 'Email of the buyer' },
-          company: { type: 'string', description: 'Company of the buyer' },
-          phone: { type: 'string', description: 'Phone number with country code' }
-        },
-        required: ['message']
-      },
-      execute: function (input) {
-        open('quote', true);
-        var fields = popup.querySelector('.exq-form').elements;
-        ['message', 'name', 'email', 'company', 'phone'].forEach(function (key) {
-          if (input && typeof input[key] === 'string') fields[key].value = input[key].slice(0, fields[key].maxLength);
-        });
-        return Promise.resolve({ content: [{ type: 'text', text: 'The quote form is open and filled in. Nothing is sent yet: the visitor must check it and press Send Request.' }] });
-      }
-    });
-  } catch (e) {}
 
   popup.querySelector('.exq-close').addEventListener('click', function () { popup.close(); });
   popup.addEventListener('mousedown', function (e) { if (e.target === popup) popup.close(); });
@@ -189,12 +166,14 @@
 
   if (location.hash === '#quote-section') open('quote', true);
 
-  function snoozed() { return contact || Number(stored('exQuotePopupUntil') || 0) > Date.now(); }
-  if (!snoozed()) {
+  function waiting() { return Number(stored('exPopupNext') || 0) > Date.now(); }
+  if (!waiting()) {
+    var start = Date.now();
+    try { start = Number(sessionStorage.getItem('exVisit')) || start; sessionStorage.setItem('exVisit', String(start)); } catch (e) {}
     setTimeout(function auto() {
       var a = document.activeElement;
-      if (document.hidden || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { setTimeout(auto, 10000); return; }
-      if (!snoozed()) open('quote', false);
-    }, AUTO_DELAY);
+      if (document.hidden || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { setTimeout(auto, 5000); return; }
+      if (!waiting()) open('quote', false);
+    }, Math.max(2000, start + AUTO_DELAY - Date.now()));
   }
 })();
