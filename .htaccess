@@ -5,6 +5,9 @@ ErrorDocument 404 /Error.php
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Files that services look for on any of our addresses: no redirect
+  RewriteRule ^\.well-known/ - [L]
+
   # Block direct web access to SQLite database, PHP includes & Git files
   RewriteRule ^(data|includes|backend|\.git)(/|$) - [F,L]
 

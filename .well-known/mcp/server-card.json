@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "protocolVersion": "2025-11-25",
+  "name": "exomet-alloys",
+  "description": "Facts about the nickel and cobalt alloys that EXOMET ALLOYS, Mumbai, supplies: composition, standards, strength, density and weight.",
+  "serverInfo": { "name": "exomet-alloys", "title": "EXOMET ALLOYS", "version": "1.0.0" },
+  "documentationUrl": "https://www.exometalloys.com/llms.txt",
+  "transport": { "type": "streamable-http", "endpoint": "https://www.exometalloys.com/mcp" },
+  "capabilities": { "tools": {} },
+  "authentication": { "required": false },
+  "tools": ["dynamic"]
+}

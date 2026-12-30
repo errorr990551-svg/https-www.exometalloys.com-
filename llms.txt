@@ -14,6 +14,10 @@ Each alloy page gives its composition, standards, density, usual jobs and buying
 - Material that fails the buyer's inspection is taken back and replaced
 - Delivery terms: EXW, FCA, FAS, FOB, CFR, CIF, CPT, CIP, DDU, DDP
 
+## For AI assistants
+
+- [MCP server](https://www.exometalloys.com/mcp): find alloys, read their data and calculate weights (Streamable HTTP, no login)
+
 ## Alloys
 
 - [Monel alloys](https://www.exometalloys.com/monel): [Monel 400](https://www.exometalloys.com/monel-400), [Monel 401](https://www.exometalloys.com/monel-401), [Monel 404](https://www.exometalloys.com/monel-404), [Monel 502](https://www.exometalloys.com/monel-502), [Monel K-500](https://www.exometalloys.com/monel-k-500), [Monel R-405](https://www.exometalloys.com/monel-r-405)

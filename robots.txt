@@ -1,4 +1,6 @@
+# Search engines and AI answers may use this site. Training AI models on it is not allowed.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Disallow: /admin/
 Disallow: /submit-quote.php
 
