@@ -2,12 +2,12 @@
 declare(strict_types=1);
 require_once __DIR__ . '/includes/page.php';
 $files = [
-    ['company', 'Company-Brochure', 'Company brochure', 'Who we are, all products, sizes and grades'],
-    ['pipes', 'Alloy-Pipes-Catalog', 'Pipes and tubes', 'Seamless, welded, capillary, coil and thick-walled'],
-    ['fittings', 'Alloy-Fittings-Catalog', 'Fittings and flanges', 'Elbows, flanges, reducers, tees and caps'],
-    ['bars', 'Alloy-Bars-Catalog', 'Bars and rods', 'Round, flat, square and hexagon'],
-    ['sheets', 'Alloy-Sheets-Catalog', 'Sheet and plate', 'Sheet, plate, coil and strip'],
-    ['wires', 'Alloy-Wires-Catalog', 'Wire and welding', 'Wire, wire rod, filler metal and electrodes'],
+    ['company', 'Company-Brochure-EXOMET-ALLOYS', 'Company brochure', 'Who we are, all products, sizes and grades'],
+    ['pipes', 'exomet-pipes-and-tubes', 'Pipes and tubes', 'Seamless, welded, capillary, coil and thick-walled'],
+    ['fittings', 'exomet-fittings-and-flanges', 'Fittings and flanges', 'Elbows, flanges, reducers, tees and caps'],
+    ['bars', 'exomet-bars-and-rods', 'Bars and rods', 'Round, flat, square and hexagon'],
+    ['sheets', 'exomet-sheet-plate-and-strip', 'Sheet and plate', 'Sheet, plate, coil and strip'],
+    ['wires', 'exomet-wire-and-welding', 'Wire and welding', 'Wire, wire rod, filler metal and electrodes'],
 ];
 ex_page_top([
     'slug' => 'catalogues',
@@ -20,7 +20,7 @@ ex_page_top([
 ?>
 <ul class="xi-cards">
 <?php foreach ($files as [$cover, $file, $name, $text]):
-    $pdf = 'exomet/catalog/' . $file . '-EXOMET-ALLOYS.pdf'; ?>
+    $pdf = 'exomet/catalog/' . $file . '.pdf'; ?>
   <li><a href="/<?= $pdf ?>" target="_blank" rel="noopener">
     <img src="exomet/catalog/cover-<?= $cover ?>.webp" alt="" width="480" height="678" loading="lazy" />
     <span><strong><?= ex_h($name) ?></strong><?= ex_h($text) ?><br />PDF, <?= (int) round(filesize(__DIR__ . '/' . $pdf) / 1024) ?> KB</span>

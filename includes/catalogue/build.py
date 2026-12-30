@@ -13,6 +13,13 @@ from pathlib import Path
 
 from data import FAMILIES, GROUPS, ROOT, alloys, settings
 
+FILES = {
+    'Pipes': 'exomet-pipes-and-tubes',
+    'Fittings': 'exomet-fittings-and-flanges',
+    'Bars': 'exomet-bars-and-rods',
+    'Sheets': 'exomet-sheet-plate-and-strip',
+    'Wires': 'exomet-wire-and-welding',
+}
 OUT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT / 'exomet/catalog'
 S = settings()
 ALLOYS = alloys()
@@ -242,7 +249,7 @@ if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         jobs = []
-        for name, page in [(f'Alloy-{g}-Catalog-EXOMET-ALLOYS', catalogue(g)) for g in GROUPS] + [('Company-Brochure-EXOMET-ALLOYS', brochure())]:
+        for name, page in [(FILES[g], catalogue(g)) for g in GROUPS] + [('Company-Brochure-EXOMET-ALLOYS', brochure())]:
             src = Path(tmp) / f'{name}.html'
             src.write_text(page, 'utf-8')
             jobs.append([str(src), str(OUT / f'{name}.pdf')])

@@ -22,6 +22,13 @@ ErrorDocument 404 /Error.php
   RewriteCond %{THE_REQUEST} \s/+(exomet/)?index\.(php|html)[?\s] [NC]
   RewriteRule ^(exomet/)?index\.(php|html)$ / [L,R=301]
 
+  # Old names of the PDF catalogues
+  RewriteRule ^exomet/catalog/Alloy-Pipes-Catalog-EXOMET-ALLOYS\.pdf$ /exomet/catalog/exomet-pipes-and-tubes.pdf [L,R=301]
+  RewriteRule ^exomet/catalog/Alloy-Fittings-Catalog-EXOMET-ALLOYS\.pdf$ /exomet/catalog/exomet-fittings-and-flanges.pdf [L,R=301]
+  RewriteRule ^exomet/catalog/Alloy-Bars-Catalog-EXOMET-ALLOYS\.pdf$ /exomet/catalog/exomet-bars-and-rods.pdf [L,R=301]
+  RewriteRule ^exomet/catalog/Alloy-Sheets-Catalog-EXOMET-ALLOYS\.pdf$ /exomet/catalog/exomet-sheet-plate-and-strip.pdf [L,R=301]
+  RewriteRule ^exomet/catalog/Alloy-Wires-Catalog-EXOMET-ALLOYS\.pdf$ /exomet/catalog/exomet-wire-and-welding.pdf [L,R=301]
+
   # Building blocks of pages are not pages themselves
   RewriteRule ^(header|footer|quote-popup)(\.php)?$ Error.php [L]
 
