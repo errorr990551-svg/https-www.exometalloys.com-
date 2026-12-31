@@ -494,7 +494,7 @@ img { max-width: 100%; display: block; }
   .m-product-cards, .m-res-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 768px) {
-  .m-hero { display: grid; height: auto; min-height: 0; }
+  .m-hero { display: grid; grid-template-columns: minmax(0, 1fr); height: auto; min-height: 0; }
   .m-slide { position: relative; inset: auto; grid-area: 1 / 1; padding: 36px 0 108px; }
   .m-slide .m-hero-inner { padding-bottom: 0; }
   .m-hero-dots { bottom: 66px; left: 24px; }
@@ -503,14 +503,14 @@ img { max-width: 100%; display: block; }
   .m-stat-row { border-bottom: none; padding-bottom: 0; }
   .m-cap-bar { grid-template-columns: 1fr 1fr; }
   .m-cap-item { border-right: none; }
-  .m-product-cards, .m-hex-grid, .m-ind-grid, .m-res-grid { grid-template-columns: repeat(2, 1fr); }
+  .m-product-cards, .m-hex-grid, .m-ind-grid, .m-res-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .m-quality-card { grid-template-columns: 1fr; }
   .mf-row { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .m-cap-bar { padding: 16px 12px; gap: 14px 8px; }
   .m-cap-item { gap: 8px; padding: 0; }
-  .m-cap-item > * { min-width: 0; }
+  .m-cap-item > * { min-width: 0; line-height: 1.4; }
 }
 
 .m-product-intro .m-also { margin-top: 18px; font-size: 14.5px; line-height: 1.65; }
@@ -519,4 +519,10 @@ img { max-width: 100%; display: block; }
 /* Tablets: the five facts under the banner need the icon above the text */
 @media (min-width: 769px) and (max-width: 1100px) {
   .m-cap-item { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+/* The smallest phones */
+@media (max-width: 374px) {
+  .m-hero-stats { padding: 18px 10px; gap: 8px; }
+  .m-hex-grid { gap: 14px 10px; }
 }

@@ -233,6 +233,6 @@ $exSettings = ExometDB::getSettings();
       <a href="/contact-us" class="ex-btn-quote">Request a Quote &rarr;</a>
     </div>
 
-    <button class="ex-mobile-toggle" id="exMobileToggle" aria-label="Toggle menu">&#9776;</button>
+    <button class="ex-mobile-toggle" id="exMobileToggle" aria-label="Menu" aria-expanded="false" aria-controls="exNavLinks"></button>
   </div>
 </header>

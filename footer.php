@@ -102,7 +102,7 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
         <a href="/contact-us">Contact</a>
       </div>
     </div>
-    <p style="margin-top:12px; font-size:11.5px; color:#94A3B8; line-height:1.5;">
+    <p class="ex-footer-note">
       Trademark Notice: EXOMET ALLOYS is an independent supplier. Monel&reg;, Inconel&reg;, Incoloy&reg; &amp; Nimonic&reg; are registered trademarks of Special Metals Corp.; Hastelloy&reg; is a registered trademark of Haynes International, Inc.; Stellite&reg; is a registered trademark of Kennametal Inc. Trade names are used solely for standard alloy identification.
     </p>
   </div>
@@ -125,12 +125,4 @@ if (http_response_code() !== 404 && is_file($exFaqFile)) {
 
 <!-- Fetch the next page while the visitor is still about to tap its link -->
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/admin*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/submit-quote*"}}]},"eagerness":"moderate"}]}</script>
-<script>
-(function(){
-  var btn = document.getElementById('exMobileToggle');
-  var nav = document.getElementById('exNavLinks');
-  if (btn && nav) {
-    btn.addEventListener('click', function(){ nav.classList.toggle('open'); });
-  }
-})();
-</script>
+<script src="exomet/menu.js?v=f96e16f4" defer></script>

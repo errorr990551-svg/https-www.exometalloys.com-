@@ -30,4 +30,4 @@ require_once __DIR__ . '/includes/form.php';
     </div>
   </div>
 </dialog>
-<script src="exomet/quote-popup.js?v=b2d573d1" defer></script>
+<script src="exomet/quote-popup.js?v=b2d573d1" fetchpriority="high" defer></script>
